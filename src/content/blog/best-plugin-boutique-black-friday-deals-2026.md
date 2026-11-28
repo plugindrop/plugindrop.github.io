@@ -2,7 +2,7 @@
 title: 'Black Friday & Cyber Monday 2026 Plugin Deals: Real Price Drops We Tracked'
 description: Black Friday and Cyber Monday plugin deals based on price drops we observed.
 pubDate: '2026-06-08T00:00:00Z'
-updatedDate: '2026-11-28T10:10:04.354989+00:00'
+updatedDate: '2026-11-28T22:37:10.104103+00:00'
 tags:
 - guide
 - vst
@@ -35,10 +35,7 @@ priceTrack:
 - Softube Tape
 - UAD EMT 140 Classic Plate Reverberator
 - UAD Manley Vari Mu
-- UNMIX::DRUMS
-- BALANCE
 - ORANGE VOCODER IV
-- WORMHOLE
 - Output Analog Brass and Winds
 - Slate Digital VTM
 - dime[tt]
@@ -91,14 +88,13 @@ priceTrack:
 - FabFilter Pro-MB
 - iZotope Insight 2
 - iZotope Ozone 12 Standard
-- iZotope RX 12 Standard
 - iZotope Ozone 12 Advanced
 - iZotope Tonal Balance Control 3
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Compare 82 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
+**TL;DR:** Compare 78 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
 
 ## Ending November 29 and 30
 <!-- role:overview -->
@@ -126,10 +122,7 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - Softube Tape
 - UAD EMT 140 Classic Plate Reverberator
 - UAD Manley Vari Mu
-- UNMIX::DRUMS
-- BALANCE
 - ORANGE VOCODER IV
-- WORMHOLE
 - Output Analog Brass and Winds
 - Slate Digital VTM
 - dime[tt]
@@ -307,23 +300,11 @@ The UAD EMT 140 Classic Plate Reverberator suits mixers and producers who want t
 
 The UAD Manley Vari Mu suits mixing and mastering engineers who need glue and tonal cohesion across individual tracks, stereo buses, or a full mix. They can use it by linking channels for a matched stereo image, choosing Left/Right or Mid/Side operation to shape stereo imaging, and dialing in the plug-in's Dry/Wet Mix control for parallel compression.
 
-## UNMIX::DRUMS
-<!-- role:pick -->
-<!-- pick:UNMIX::DRUMS -->
-
-UNMIX::DRUMS suits producers, mixers, and remixers who need to shape drum presence within an already-mixed track or drum bus rather than working from individual stems. They can boost drums by up to +18dB or pull them down toward near-complete removal using frequency-dependent controls, the sub-bass resynthesizer, and SMOOTH or PUNCHY boost modes to rebalance a full mix for mastering, remixing, or sample-based production.
-
-## BALANCE
-<!-- role:pick -->
-<!-- pick:BALANCE -->
-
 ## ORANGE VOCODER IV
 <!-- role:pick -->
 <!-- pick:ORANGE VOCODER IV -->
 
-## WORMHOLE
-<!-- role:pick -->
-<!-- pick:WORMHOLE -->
+Orange Vocoder IV suits producers and sound designers who want vocal effects, robotic or creature voices, and mutated grooves, thanks to its 24 vocoding algorithms plus formant shifting, expansion, and stereo operation. They can shape sound further with the rewritten synthesizer section (Unison, Mono Legato, thru-zero linear FM), the new MIDI-controlled pitch quantizer with grain morphing, and the streamlined multi-view UI with module sub-presets and smart randomization, running as AU, AAX Native, VST 2.4, or VST 3 on macOS or Windows.
 
 ## Output Analog Brass and Winds
 <!-- role:pick -->
@@ -532,10 +513,6 @@ UNMIX::DRUMS suits producers, mixers, and remixers who need to shape drum presen
 ## iZotope Ozone 12 Standard
 <!-- role:pick -->
 <!-- pick:iZotope Ozone 12 Standard -->
-
-## iZotope RX 12 Standard
-<!-- role:pick -->
-<!-- pick:iZotope RX 12 Standard -->
 
 ## iZotope Ozone 12 Advanced
 <!-- role:pick -->

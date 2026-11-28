@@ -79,6 +79,69 @@
       "status": "pending",
       "product": "Soundtoys EchoBoy",
       "reject_reason": "reverify_failed"
+    },
+    {
+      "person": "MNDR",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "My favorite plug-ins, hands down, are Soundtoys EchoBoy, FilterFreak (1 and 2), and Decapitator… no lip service… they are just awesome and are all over this album and anything I make.",
+      "source_url": "https://www.soundtoys.com/artist/mndr/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-11-29",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "EchoBoy",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Andrew Sarlo",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "On Hovvdy’s True Love LP, I actually used the EchoBoy set to 0ms as a buss compressor for the drums. Open the style editor and set the output style to ‘pump’!",
+      "source_url": "https://www.soundtoys.com/artist/andrew-sarlo/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-11-29",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "EchoBoy",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Empress Of",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "EchoBoy has always been my favorite plug in by Soundtoys. I try to use it really creatively on chopped up vocals to create new textures.",
+      "source_url": "https://www.soundtoys.com/artist/empress-of/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-11-29",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "EchoBoy",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1808": [
@@ -190,6 +253,48 @@
       "role": "hip-hop producer",
       "product": "Soundtoys Decapitator",
       "reject_reason": "reverify_failed"
+    },
+    {
+      "person": "Focus…",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "Decapitator was used on the project “ Compton",
+      "source_url": "https://www.soundtoys.com/artist/focus/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-11-29",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "Decapitator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Jack Garratt",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "I mostly use Soundtoys to push sounds and tones to an intensity I can’t achieve with clean audio. In the song Fire, for example, I used both the Decapitator and the Little AlterBoy to affect the lead vocal in the outro. It turns that part of the song into a very poignant moment.",
+      "source_url": "https://www.soundtoys.com/artist/jack-garratt/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-11-29",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "quote_too_long",
+      "product": "Decapitator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1799": [

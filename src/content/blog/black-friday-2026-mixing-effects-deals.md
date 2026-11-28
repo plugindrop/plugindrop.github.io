@@ -2,7 +2,7 @@
 title: Black Friday 2026 Mixing Effects Deals
 description: Tracked Black Friday price drops for Mixing Effects plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-11-28T10:10:04.354989+00:00'
+updatedDate: '2026-11-28T22:37:10.104103+00:00'
 tags:
 - black-friday
 - vst
@@ -24,8 +24,6 @@ priceTrack:
 - Sonible smart:EQ 4
 - Soundtoys Devil-Loc Deluxe
 - Motion Bundle Upgrade from any Motion product
-- BALANCE
-- WORMHOLE
 - Lifeline Bundle
 - dime[ms]
 - iZotope FXEQ
@@ -34,7 +32,7 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 20 plugins and see [our evergreen comparisons](/best/reverb/) for longer-term research.
+**TL;DR:** Track temporary price drops for 18 plugins and see [our evergreen comparisons](/best/reverb/) for longer-term research.
 
 ## Waves Abbey Road Reverb Plates
 <!-- role:pick -->
@@ -103,14 +101,6 @@ Soundtoys Devil-Loc Deluxe suits producers and engineers working with drums, roo
 ## Motion Bundle Upgrade from any Motion product
 <!-- role:pick -->
 <!-- pick:Motion Bundle Upgrade from any Motion product -->
-
-## BALANCE
-<!-- role:pick -->
-<!-- pick:BALANCE -->
-
-## WORMHOLE
-<!-- role:pick -->
-<!-- pick:WORMHOLE -->
 
 ## Lifeline Bundle
 <!-- role:pick -->

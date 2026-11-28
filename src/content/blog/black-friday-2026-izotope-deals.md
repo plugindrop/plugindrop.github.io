@@ -2,7 +2,7 @@
 title: Black Friday 2026 iZotope Deals
 description: Tracked Black Friday price drops for iZotope plugins.
 pubDate: '2026-11-27'
-updatedDate: '2026-11-28T10:10:04.354989+00:00'
+updatedDate: '2026-11-28T22:37:10.104103+00:00'
 tags:
 - black-friday
 - vst
@@ -19,14 +19,13 @@ priceTrack:
 - iZotope Neutron 5
 - iZotope Insight 2
 - iZotope Ozone 12 Standard
-- iZotope RX 12 Standard
 - iZotope Ozone 12 Advanced
 - iZotope Tonal Balance Control 3
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 12 plugins and see [our evergreen comparisons](/brands/izotope/) for longer-term research.
+**TL;DR:** Track temporary price drops for 11 plugins and see [our evergreen comparisons](/brands/izotope/) for longer-term research.
 
 ## iZotope VocalSynth 2
 <!-- role:pick -->
@@ -81,12 +80,6 @@ iZotope Insight 2 suits mixing, mastering, and post-production engineers who nee
 <!-- pick:iZotope Ozone 12 Standard -->
 
 Ozone 12 Standard suits producers and mixers who want a complete, studio-grade mastering chain with guided but adjustable control, including those who want to shape low-end punch or keep vocals balanced in a mix. They can use the Custom Assistant flow to build a mastering chain targeting a specific genre or reference, apply Bass Control for low-end drive and balance, and use the IRC 5 Maximizer mode for louder, clearer limiting.
-
-## iZotope RX 12 Standard
-<!-- role:pick -->
-<!-- pick:iZotope RX 12 Standard -->
-
-RX 12 Standard suits audio post-production professionals, sound editors, and musicians who need to fix flawed recordings, remove noise, and restore dialogue, music, or field audio to a usable state. It can be used as a standalone application for detailed spectral editing and repair, or as a set of AAX, AU, and VST3 plugins loaded directly into DAWs and NLEs such as Pro Tools, Logic Pro, Ableton Live, Cubase, Nuendo, Studio One, Reaper, FL Studio, Adobe Audition, Premiere Pro, DaVinci Resolve, and Reason, letting users apply its machine-learning-driven restoration tools with either fast automated results or more surgical manual control within their existing workflow.
 
 ## iZotope Ozone 12 Advanced
 <!-- role:pick -->
