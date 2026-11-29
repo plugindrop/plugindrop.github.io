@@ -2,7 +2,7 @@
 title: Black Friday 2026 Native Instruments Deals
 description: Tracked Black Friday price drops for Native Instruments plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-11-29T10:37:44.987864+00:00'
+updatedDate: '2026-11-29T22:16:50.635176+00:00'
 tags:
 - black-friday
 - vst
@@ -11,6 +11,9 @@ evergreen: false
 draft: false
 priceTrack:
 - Native Instruments Traktor Play
+- Native Instruments FM8
+- Native Instruments Massive
+- Native Instruments Battery 4
 - Native Instruments Action Strings 2
 - Native Instruments Scene Nightshade
 - Native Instruments 24K Drums
@@ -27,13 +30,31 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 13 plugins and see [our evergreen comparisons](/brands/native-instruments/) for longer-term research.
+**TL;DR:** Track temporary price drops for 16 plugins and see [our evergreen comparisons](/brands/native-instruments/) for longer-term research.
 
 ## Native Instruments Traktor Play
 <!-- role:pick -->
 <!-- pick:Native Instruments Traktor Play -->
 
 Native Instruments Traktor Play suits beginner and laptop-only DJs who want core mixing tools without a steep learning curve, since it provides two decks, visualized waveforms, hot cues, pitch fader, and an accurate sync engine, and can be used with just a laptop or with supported controllers like the AlphaTheta DDJ-FLX2 and FLX4. It also fits DJs who want built-in track access and creative extras, as it includes login-free Beatport Previews, two free months of Beatport Streaming Advanced, AutoMix, Flux Mode, loop rolls, stem-based drum removal, and Native Instruments reverb, delay, and gater effects for shaping transitions and sound.
+
+## Native Instruments FM8
+<!-- role:pick -->
+<!-- pick:Native Instruments FM8 -->
+
+Native Instruments FM8 suits producers who want an accessible way into FM synthesis, especially those building melodic and percussive sounds like crystalline bells, keys, and bold brass. They can work through its Easy Edit Page for quick, musical tweaks, dig into the detailed operator pages and modulation matrix for deeper sound design, and shape results further with the arpeggiator and sound morphing features.
+
+## Native Instruments Massive
+<!-- role:pick -->
+<!-- pick:Native Instruments Massive -->
+
+Native Instruments Massive suits bass, electro, and sound design producers who want punchy, cutting basses and leads alongside deep wavetable synthesis. They can dial in a sound quickly from the over 1300 included presets, then use the eight macro controls to morph and customize it—or build from scratch with the three parallel Wave Scanning oscillators, filters, and effects.
+
+## Native Instruments Battery 4
+<!-- role:pick -->
+<!-- pick:Native Instruments Battery 4 -->
+
+Battery 4 suits producers who want to build and audition drum kits quickly, since its color-coded sample loading and drag-and-drop MIDI learn keep workflow fast without breaking creative flow. Users can load factory or their own samples, shape them with the seven sample modes and Time Machine Pro time-stretching via the waveform display, and use instant cell rendering for kit building and sound design.
 
 ## Native Instruments Action Strings 2
 <!-- role:pick -->

@@ -135044,7 +135044,9 @@
           "until": "2026-12-07"
         }
       ],
-      "image": "/images/plugin-prices/stageone-2.jpg"
+      "image": "/images/plugin-prices/stageone-2.jpg",
+      "image_lg": "/images/plugin-prices/stageone-2-lg.jpg",
+      "image_lg_width": 625
     },
     "SubLab XL": {
       "pb_url": "/product/1-Instruments/4-Synth/9354-SubLab-XL",
@@ -135902,7 +135904,9 @@
           "until": "2026-12-31"
         }
       ],
-      "image": "/images/plugin-prices/super-8.jpg"
+      "image": "/images/plugin-prices/super-8.jpg",
+      "image_lg": "/images/plugin-prices/super-8-lg.jpg",
+      "image_lg_width": 625
     },
     "Super-7": {
       "pb_url": "/product/1-Instruments/4-Synth/15978-Super-7",
@@ -136632,7 +136636,9 @@
           "until": "2026-12-05"
         }
       ],
-      "image": "/images/plugin-prices/synthesizer-v-studio-2-pro.jpg"
+      "image": "/images/plugin-prices/synthesizer-v-studio-2-pro.jpg",
+      "image_lg": "/images/plugin-prices/synthesizer-v-studio-2-pro-lg.jpg",
+      "image_lg_width": 625
     },
     "TOTAL VI MAX 2": {
       "pb_url": "/product/81-Bundles/97-Various-Category/16798-TOTAL-VI-MAX-2",
@@ -138733,7 +138739,9 @@
           "until": "2026-11-30"
         }
       ],
-      "image": "/images/plugin-prices/triton-triton-extreme.jpg"
+      "image": "/images/plugin-prices/triton-triton-extreme.jpg",
+      "image_lg": "/images/plugin-prices/triton-triton-extreme-lg.jpg",
+      "image_lg_width": 625
     },
     "Tokyo Dawn Labs TDR Nova GE": {
       "pb_url": "/product/2-Effects/16-EQ/4656-TDR-Nova-GE",
@@ -139309,7 +139317,9 @@
           "until": "2026-12-10"
         }
       ],
-      "image": "/images/plugin-prices/tomofon.jpg"
+      "image": "/images/plugin-prices/tomofon.jpg",
+      "image_lg": "/images/plugin-prices/tomofon-lg.jpg",
+      "image_lg_width": 625
     },
     "Toontrack EZbass": {
       "pb_url": "https://www.pluginboutique.com/search?q=Toontrack%20EZbass",
@@ -140276,7 +140286,9 @@
           "until": "2026-11-30"
         }
       ],
-      "image": "/images/plugin-prices/uad-1176-classic-limiter-collection.jpg"
+      "image": "/images/plugin-prices/uad-1176-classic-limiter-collection.jpg",
+      "image_lg": "/images/plugin-prices/uad-1176-classic-limiter-collection-lg.jpg",
+      "image_lg_width": 625
     },
     "UAD A Type Multiband Dynamic Enhancer": {
       "pb_url": "/product/2-Effects/42-Enhancer/15130-A-Type-Multiband-Dynamic-Enhancer",
@@ -141341,7 +141353,9 @@
           "until": "2026-11-30"
         }
       ],
-      "image": "/images/plugin-prices/uad-api-vision-channel-strip.jpg"
+      "image": "/images/plugin-prices/uad-api-vision-channel-strip.jpg",
+      "image_lg": "/images/plugin-prices/uad-api-vision-channel-strip-lg.jpg",
+      "image_lg_width": 625
     },
     "UAD Ampex ATR 102 Mastering Tape Recorder": {
       "pb_url": "/product/2-Effects/96-Tape-Emulation/12716-Ampex-ATR-102-Mastering-Tape-Recorder",
@@ -142735,7 +142749,9 @@
           "until": "2026-11-30"
         }
       ],
-      "image": "/images/plugin-prices/uad-brigade-chorus-pedal.jpg"
+      "image": "/images/plugin-prices/uad-brigade-chorus-pedal.jpg",
+      "image_lg": "/images/plugin-prices/uad-brigade-chorus-pedal-lg.jpg",
+      "image_lg_width": 625
     },
     "UAD Capitol Chambers": {
       "pb_url": "/product/2-Effects/49-Echo/11496-Capitol-Chambers",
@@ -146698,7 +146714,9 @@
           "until": "2026-11-30"
         }
       ],
-      "image": "/images/plugin-prices/uad-luna-studio.jpg"
+      "image": "/images/plugin-prices/uad-luna-studio.jpg",
+      "image_lg": "/images/plugin-prices/uad-luna-studio-lg.jpg",
+      "image_lg_width": 625
     },
     "UAD Lexicon 224 Digital Reverb": {
       "pb_url": "/product/2-Effects/17-Reverb/10174-Lexicon-224-Digital-Reverb",
@@ -206886,7 +206904,8 @@
           "cur": "USD",
           "until": "2026-12-30"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/melodyne-5-assistant-limited-time-offer.jpg"
     },
     "SSL Fusion Bundle": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/14036-SSL-Fusion-Bundle",
@@ -206921,7 +206940,8 @@
           "cur": "USD",
           "until": "2026-12-07"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/ssl-fusion-bundle.jpg"
     },
     "Speldosa": {
       "pb_url": "/product/1-Instruments/64-Virtual-Instruments/10487-Speldosa",
@@ -206956,7 +206976,8 @@
           "cur": "USD",
           "until": "2026-12-10"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/speldosa.jpg"
     },
     "Melodyne 5 Studio Limited Time Offer": {
       "pb_url": "/product/3-Studio-Tools/48-Audio-Editor/7684-Melodyne-5-Studio-Limited-Time-Offer",
@@ -206991,7 +207012,8 @@
           "cur": "USD",
           "until": "2026-12-30"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/melodyne-5-studio-limited-time-offer.jpg"
     },
     "Melodyne 5 Assistant Upgrade from Melodyne Essential": {
       "pb_url": "/product/3-Studio-Tools/48-Audio-Editor/6459-Melodyne-5-Assistant-Upgrade-from-Melodyne-Essential",
@@ -207026,7 +207048,8 @@
           "cur": "USD",
           "until": "2026-12-30"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/melodyne-5-assistant-upgrade-from-melodyne-essential.jpg"
     },
     "Serato Sample": {
       "pb_url": "/product/1-Instruments/5-Sampler/4113-Serato-Sample",
@@ -207061,7 +207084,8 @@
           "cur": "USD",
           "until": "2026-11-30"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/serato-sample.jpg"
     },
     "UAD B-Side Mix Tape": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/16916-UAD-B-Side-Mix-Tape",
@@ -207087,7 +207111,8 @@
           "cur": "USD",
           "until": "2026-11-30"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/uad-b-side-mix-tape.jpg"
     },
     "Virtual Pianist Bundle": {
       "pb_url": "/product/81-Bundles/58-Instrument-Bundles/10077-Virtual-Pianist-Bundle",
@@ -207113,7 +207138,8 @@
           "cur": "USD",
           "until": "2026-11-30"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/virtual-pianist-bundle.jpg"
     },
     "Melodyne 5 Studio Upgrade from Melodyne Essential": {
       "pb_url": "/product/3-Studio-Tools/48-Audio-Editor/6454-Melodyne-5-Studio-Upgrade-from-Melodyne-Essential",
@@ -207139,7 +207165,8 @@
           "cur": "USD",
           "until": "2026-12-30"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/melodyne-5-studio-upgrade-from-melodyne-essential.jpg"
     },
     "Ohmicide-S": {
       "pb_url": "/product/2-Effects/30-Distortion/17421-Ohmicide-S",
@@ -207165,7 +207192,8 @@
           "cur": "USD",
           "until": "2026-12-01"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/ohmicide-s.jpg"
     },
     "FabFilter Mastering Bundle": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/16651-FabFilter-Mastering-Bundle",
@@ -207191,7 +207219,8 @@
           "cur": "USD",
           "until": "2026-12-01"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/fabfilter-mastering-bundle.jpg"
     },
     "Ozone 12 Advanced Update from any previous version of Ozone Advanced": {
       "pb_url": "/product/2-Effects/52-Mastering-Suite/15512-Ozone-12-Advanced-Update-from-any-previous-version-of-Ozone-Advanced",
@@ -207217,7 +207246,8 @@
           "cur": "USD",
           "until": "2026-12-07"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/ozone-12-advanced-update-from-any-previous-version-of-ozone-advanced.jpg"
     }
   }
 }

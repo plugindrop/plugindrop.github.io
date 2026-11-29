@@ -2,7 +2,7 @@
 title: 'Black Friday & Cyber Monday 2026 Plugin Deals: Real Price Drops We Tracked'
 description: Black Friday and Cyber Monday plugin deals based on price drops we observed.
 pubDate: '2026-06-08T00:00:00Z'
-updatedDate: '2026-11-29T10:37:44.987864+00:00'
+updatedDate: '2026-11-29T22:16:50.635176+00:00'
 tags:
 - guide
 - vst
@@ -19,7 +19,6 @@ priceTrack:
 - 'Motion: Fractal'
 - Motion Bundle Upgrade from any Motion product
 - Excite Audio Bundle
-- Cherry Audio Wurlybird 140B
 - Cherry Audio Crumar Spirit
 - Lifeline Bundle
 - Kilohearts Phase Plant
@@ -39,6 +38,8 @@ priceTrack:
 - Waves Bass Rider
 - Waves L1 Ultramaximizer
 - Model 80 Five Voice Synthesizer
+- Softube Tape
+- UAD EMT 140 Classic Plate Reverberator
 - UAD Manley Vari Mu
 - ORANGE VOCODER IV
 - Output Analog Brass and Winds
@@ -48,9 +49,12 @@ priceTrack:
 - Waves Renaissance Reverb
 - Waves Renaissance Vox
 - Soundtoys Crystallizer
-- iZotope Trash
 - Sonible smart:EQ 4
+- Soundtoys Devil-Loc Deluxe
 - Native Instruments Traktor Play
+- Native Instruments FM8
+- Native Instruments Massive
+- Native Instruments Battery 4
 - Native Instruments Action Strings 2
 - Addictive Drums 2 Custom Collection
 - Minimal Audio Lucid
@@ -79,7 +83,7 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Compare 63 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
+**TL;DR:** Compare 67 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
 
 ## Ending November 29 and 30
 <!-- role:overview -->
@@ -91,7 +95,6 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - Motion: Fractal
 - Motion Bundle Upgrade from any Motion product
 - Excite Audio Bundle
-- Cherry Audio Wurlybird 140B
 - Cherry Audio Crumar Spirit
 - Lifeline Bundle
 - Kilohearts Phase Plant
@@ -111,6 +114,8 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - Waves Bass Rider
 - Waves L1 Ultramaximizer
 - Model 80 Five Voice Synthesizer
+- Softube Tape
+- UAD EMT 140 Classic Plate Reverberator
 - UAD Manley Vari Mu
 - ORANGE VOCODER IV
 - Output Analog Brass and Winds
@@ -124,7 +129,6 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - Bloom KSHMR
 - DeNoizzer
 - Motion: Fractal
-- Cherry Audio Wurlybird 140B
 - Cherry Audio Crumar Spirit
 - Waves Vocal Rider
 - Waves Abbey Road Reverb Plates
@@ -139,11 +143,11 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - L4 Ultramaximizer
 - Waves Bass Rider
 - Waves L1 Ultramaximizer
+- Softube Tape
 - Waves Tune Real-Time
 - Waves SSL E-Channel
 - Waves Renaissance Reverb
 - Waves Renaissance Vox
-- iZotope Trash
 - Native Instruments Traktor Play
 - Native Instruments Scene Nightshade
 - Native Instruments 24K Drums
@@ -195,12 +199,6 @@ This plugin suits producers who want to go beyond basic effects and shape sound 
 ## Excite Audio Bundle
 <!-- role:pick -->
 <!-- pick:Excite Audio Bundle -->
-
-## Cherry Audio Wurlybird 140B
-<!-- role:pick -->
-<!-- pick:Cherry Audio Wurlybird 140B -->
-
-Wurlybird 140B suits players and producers chasing the classic Wurlitzer electric piano sound for rock and pop tracks, since it's modeled on the sought-after 140B and carries the same rich, distinctive tone heard on hits by artists from Ray Charles to Billie Eilish. They can shape that sound further with the built-in Vibrato/Tremolo, Tune, Hum, and Velocity Curve controls, the stompbox-style effects chain (including Overdrive, Chorus, Delay, and Reverb), and the 50 included presets covering classic to modern tones.
 
 ## Cherry Audio Crumar Spirit
 <!-- role:pick -->
@@ -296,6 +294,14 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:Model 80 Five Voice Synthesizer -->
 
+## Softube Tape
+<!-- role:pick -->
+<!-- pick:Softube Tape -->
+
+## UAD EMT 140 Classic Plate Reverberator
+<!-- role:pick -->
+<!-- pick:UAD EMT 140 Classic Plate Reverberator -->
+
 ## UAD Manley Vari Mu
 <!-- role:pick -->
 <!-- pick:UAD Manley Vari Mu -->
@@ -332,17 +338,29 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:Soundtoys Crystallizer -->
 
-## iZotope Trash
-<!-- role:pick -->
-<!-- pick:iZotope Trash -->
-
 ## Sonible smart:EQ 4
 <!-- role:pick -->
 <!-- pick:Sonible smart:EQ 4 -->
 
+## Soundtoys Devil-Loc Deluxe
+<!-- role:pick -->
+<!-- pick:Soundtoys Devil-Loc Deluxe -->
+
 ## Native Instruments Traktor Play
 <!-- role:pick -->
 <!-- pick:Native Instruments Traktor Play -->
+
+## Native Instruments FM8
+<!-- role:pick -->
+<!-- pick:Native Instruments FM8 -->
+
+## Native Instruments Massive
+<!-- role:pick -->
+<!-- pick:Native Instruments Massive -->
+
+## Native Instruments Battery 4
+<!-- role:pick -->
+<!-- pick:Native Instruments Battery 4 -->
 
 ## Native Instruments Action Strings 2
 <!-- role:pick -->
@@ -445,8 +463,9 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 
 [Black Friday price history and timing](/posts/vst-plugin-black-friday-guide/).
 
-- [Virtual Instruments](/posts/black-friday-2026-instruments-deals/)
+- [Mixing Effects](/posts/black-friday-2026-mixing-effects-deals/)
 - [Native Instruments](/posts/black-friday-2026-native-instruments-deals/)
+- [Synths and Drum Machines](/posts/black-friday-2026-synths-deals/)
 - [Waves](/posts/black-friday-2026-waves-deals/)
 
 [Browse plugin brands](/brands/) · [Browse plugin categories](/best/)
