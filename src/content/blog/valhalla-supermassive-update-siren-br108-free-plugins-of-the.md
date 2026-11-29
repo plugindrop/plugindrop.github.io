@@ -21,6 +21,11 @@ draft: true
 </div>
 
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/Ck92MDL4APw" title="Valhalla Supermassive Free Reverb Plugin: 2 New MASSIVE  Modes Sound Demo With Synthesizers" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## What you actually get
 
 Valhalla Supermassive is a free reverb and delay plugin built around huge, modulated spaces rather than tight, natural rooms. The update refreshes an already-popular tool that producers use for pads, ambient textures, and transition effects. Siren is being positioned as a free alternative to Melodyne-style pitch correction and editing, aimed at vocal and monophonic instrument cleanup. BR108 models the sound of a British mixing console channel strip, giving a free option for adding analog-style character during mixing.
