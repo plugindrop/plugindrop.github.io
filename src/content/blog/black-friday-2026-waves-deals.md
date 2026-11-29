@@ -2,7 +2,7 @@
 title: Black Friday 2026 Waves Deals
 description: Tracked Black Friday price drops for Waves plugins.
 pubDate: '2026-11-27'
-updatedDate: '2026-11-27T09:28:47.419546+00:00'
+updatedDate: '2026-11-29T10:37:44.987864+00:00'
 tags:
 - black-friday
 - vst
@@ -14,21 +14,21 @@ priceTrack:
 - Waves Vocal Rider
 - Waves Abbey Road Reverb Plates
 - Waves API 2500
+- Waves CLA-2A
+- Waves CLA-76
+- Waves H-Reverb
 - Waves Kramer Master Tape
 - Waves PuigTec EQs
 - Waves SSL E-Channel
 - Waves Renaissance Reverb
 - Waves Renaissance Vox
-- Waves CLA-2A
-- Waves CLA-76
-- Waves H-Reverb
+- Waves Bass Rider
+- Waves L1 Ultramaximizer
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 12 plugins and see [our evergreen comparisons](/brands/waves/) for longer-term research.
-
-This lineup brings together Waves plugins that cover vocal leveling, compression, EQ, reverb, and tape saturation, spanning everyday mixing tasks through to mastering. The tools address vocals, bass, guitar, and drums, with several modeled on classic studio hardware such as vintage tube and optical compressors, passive EQs, and tape machines, alongside reverb designs drawn from classic plate and algorithmic technology.
+**TL;DR:** Track temporary price drops for 14 plugins and see [our evergreen comparisons](/brands/waves/) for longer-term research.
 
 ## Waves Tune Real-Time
 <!-- role:pick -->
@@ -51,6 +51,24 @@ Abbey Road Reverb Plates suits mixing and mastering engineers working on pop, fi
 <!-- pick:Waves API 2500 -->
 
 Producers working on hip hop, pop/R&B, and rock who want a single compressor that covers drum bus glue through full mix bus duty will find the API 2500's VCA-style flexibility a good fit. They can switch between feedback and feedforward topologies, dial in Thrust for bass shaping, and use the variable L/R linking and knee options to tailor punch and tone to the track.
+
+## Waves CLA-2A
+<!-- role:pick -->
+<!-- pick:Waves CLA-2A -->
+
+Waves CLA-2A suits engineers mixing vocals, bass, or guitar who want the character of a classic electro-optical tube compressor without hunting down vintage hardware. Users dial in the attack/release-free interface with Trim, Mix, and an optional Limiter mode, or start from the included Chris Lord-Alge presets for vocals, guitar, bass, and drums, then blend in parallel compression or sidechain filtering as needed.
+
+## Waves CLA-76
+<!-- role:pick -->
+<!-- pick:Waves CLA-76 -->
+
+This plugin suits mix engineers and producers who want a fast, aggressive FET-style compressor for tracking drum dynamics and leveling vocals, rather than the smoother sound of optical compressors. Users can apply its "Bluey" or "Blacky" tonal models with the super-fast attack and ALL ratio mode for punchy drum and vocal control, use the Mix knob for parallel compression, or load Chris Lord-Alge's presets as a starting point, all with zero added latency.
+
+## Waves H-Reverb
+<!-- role:pick -->
+<!-- pick:Waves H-Reverb -->
+
+Waves H-Reverb suits producers and mix engineers who want to move beyond a single reverb character and shape everything from natural rooms and halls to unconventional, non-linear spaces. They can use its blend of algorithmic and convolution technology alongside built-in EQ, compression, modulation, and pre/post delay to sculpt reverb tails precisely, or start from one of its 240-plus presets and adjust from there.
 
 ## Waves Kramer Master Tape
 <!-- role:pick -->
@@ -80,23 +98,13 @@ Renaissance Reverb suits producers and mix engineers who want a flexible, classi
 
 Ideal for singers, voiceover artists, and podcast creators who want a fast, reliable vocal compressor without digging through complex menus. Simply adjust the Gate, Compression, and Output Gain controls while watching the smart metering to dial in a polished, present vocal sound, and draw on the included presets as starting points.
 
-## Waves CLA-2A
+## Waves Bass Rider
 <!-- role:pick -->
-<!-- pick:Waves CLA-2A -->
+<!-- pick:Waves Bass Rider -->
 
-Waves CLA-2A suits engineers mixing vocals, bass, or guitar who want the character of a classic electro-optical tube compressor without hunting down vintage hardware. Users dial in the attack/release-free interface with Trim, Mix, and an optional Limiter mode, or start from the included Chris Lord-Alge presets for vocals, guitar, bass, and drums, then blend in parallel compression or sidechain filtering as needed.
-
-## Waves CLA-76
+## Waves L1 Ultramaximizer
 <!-- role:pick -->
-<!-- pick:Waves CLA-76 -->
-
-This plugin suits mix engineers and producers who want a fast, aggressive FET-style compressor for tracking drum dynamics and leveling vocals, rather than the smoother sound of optical compressors. Users can apply its "Bluey" or "Blacky" tonal models with the super-fast attack and ALL ratio mode for punchy drum and vocal control, use the Mix knob for parallel compression, or load Chris Lord-Alge's presets as a starting point, all with zero added latency.
-
-## Waves H-Reverb
-<!-- role:pick -->
-<!-- pick:Waves H-Reverb -->
-
-Waves H-Reverb suits producers and mix engineers who want to move beyond a single reverb character and shape everything from natural rooms and halls to unconventional, non-linear spaces. They can use its blend of algorithmic and convolution technology alongside built-in EQ, compression, modulation, and pre/post delay to sculpt reverb tails precisely, or start from one of its 240-plus presets and adjust from there.
+<!-- pick:Waves L1 Ultramaximizer -->
 
 ## Explore more
 <!-- role:related -->

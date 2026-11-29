@@ -2,7 +2,7 @@
 title: Black Friday 2026 Virtual Instruments Deals
 description: Tracked Black Friday price drops for Virtual Instruments plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-11-28T10:10:04.354989+00:00'
+updatedDate: '2026-11-29T10:37:44.987864+00:00'
 tags:
 - black-friday
 - vst
@@ -13,7 +13,6 @@ priceTrack:
 - UAD Moog Minimoog
 - Xpand!2
 - Bloom KSHMR
-- Cherry Audio Blue3 Tonewheel Organ
 - Cherry Audio Wurlybird 140B
 - Native Instruments Action Strings 2
 - Native Instruments Scene Nightshade
@@ -30,6 +29,7 @@ priceTrack:
 - Native Instruments Luxa
 - Native Instruments Nacht
 - Native Instruments Roux
+- Native Instruments Session Ukulele
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
@@ -49,12 +49,6 @@ The UAD Moog Minimoog plugin suits keyboard players and producers who want the c
 ## Bloom KSHMR
 <!-- role:pick -->
 <!-- pick:Bloom KSHMR -->
-
-## Cherry Audio Blue3 Tonewheel Organ
-<!-- role:pick -->
-<!-- pick:Cherry Audio Blue3 Tonewheel Organ -->
-
-Cherry Audio Blue3 Tonewheel Organ suits organists and keyboardists working across blues, gospel, rock, and jazz who want authentic tonewheel tones with full polyphony across upper, lower, and pedal manuals. Players can shape their sound using the drawbar utilities, scanner vibrato/chorus, adjustable rotary speaker and microphone settings, and the built-in tape echo, reverb, and seven-band EQ, or start from one of the over 200 included presets.
 
 ## Cherry Audio Wurlybird 140B
 <!-- role:pick -->
@@ -135,6 +129,10 @@ Native Instruments Nacht suits techno producers who want unforgiving synths and 
 ## Native Instruments Roux
 <!-- role:pick -->
 <!-- pick:Native Instruments Roux -->
+
+## Native Instruments Session Ukulele
+<!-- role:pick -->
+<!-- pick:Native Instruments Session Ukulele -->
 
 ## Explore more
 <!-- role:related -->

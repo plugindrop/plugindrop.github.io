@@ -2,7 +2,7 @@
 title: 'Black Friday & Cyber Monday 2026 Plugin Deals: Real Price Drops We Tracked'
 description: Black Friday and Cyber Monday plugin deals based on price drops we observed.
 pubDate: '2026-06-08T00:00:00Z'
-updatedDate: '2026-11-28T22:37:10.104103+00:00'
+updatedDate: '2026-11-29T10:37:44.987864+00:00'
 tags:
 - guide
 - vst
@@ -17,51 +17,40 @@ priceTrack:
 - Bloom KSHMR
 - DeNoizzer
 - 'Motion: Fractal'
-- Cherry Audio Blue3 Tonewheel Organ
 - Motion Bundle Upgrade from any Motion product
+- Excite Audio Bundle
 - Cherry Audio Wurlybird 140B
 - Cherry Audio Crumar Spirit
 - Lifeline Bundle
-- Arturia Analog Lab Pro
 - Kilohearts Phase Plant
-- Phase Plant
 - SubBoomBass 2
 - Waves Vocal Rider
+- Waves Abbey Road Reverb Plates
+- Waves API 2500
+- Waves CLA-2A
+- Waves CLA-76
+- Waves H-Reverb
 - Waves Kramer Master Tape
+- Waves PuigTec EQs
 - UAD Moog Minimoog
+- UAD Opal Morphing Synth
 - UAD Ampex ATR 102 Mastering Tape Recorder
 - L4 Ultramaximizer
+- Waves Bass Rider
+- Waves L1 Ultramaximizer
 - Model 80 Five Voice Synthesizer
-- Softube Tape
-- UAD EMT 140 Classic Plate Reverberator
 - UAD Manley Vari Mu
 - ORANGE VOCODER IV
 - Output Analog Brass and Winds
 - Slate Digital VTM
-- dime[tt]
-- dime[ms]
 - Waves Tune Real-Time
-- Waves Abbey Road Reverb Plates
-- Waves API 2500
-- Waves PuigTec EQs
 - Waves SSL E-Channel
-- iZotope VocalSynth 2
 - Waves Renaissance Reverb
 - Waves Renaissance Vox
-- Waves CLA-2A
-- Waves CLA-76
-- Waves H-Reverb
 - Soundtoys Crystallizer
 - iZotope Trash
 - Sonible smart:EQ 4
-- Soundtoys Devil-Loc Deluxe
-- Soundtoys Little AlterBoy
-- Excite Audio Bundle
 - Native Instruments Traktor Play
-- iZotope RX 12 Elements
-- Native Instruments FM8
-- Native Instruments Massive
-- Native Instruments Battery 4
 - Native Instruments Action Strings 2
 - Addictive Drums 2 Custom Collection
 - Minimal Audio Lucid
@@ -81,20 +70,16 @@ priceTrack:
 - Native Instruments Nacht
 - Native Instruments Roux
 - Native Instruments Session Ukulele
-- iZotope FXEQ
-- iZotope Ozone 12 Elements
 - iZotope RX 12 Advanced
 - iZotope Neutron 5
 - FabFilter Pro-MB
-- iZotope Insight 2
 - iZotope Ozone 12 Standard
 - iZotope Ozone 12 Advanced
-- iZotope Tonal Balance Control 3
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Compare 78 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
+**TL;DR:** Compare 63 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
 
 ## Ending November 29 and 30
 <!-- role:overview -->
@@ -104,29 +89,32 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - Bloom KSHMR
 - DeNoizzer
 - Motion: Fractal
-- Cherry Audio Blue3 Tonewheel Organ
 - Motion Bundle Upgrade from any Motion product
+- Excite Audio Bundle
 - Cherry Audio Wurlybird 140B
 - Cherry Audio Crumar Spirit
 - Lifeline Bundle
-- Arturia Analog Lab Pro
 - Kilohearts Phase Plant
-- Phase Plant
 - SubBoomBass 2
 - Waves Vocal Rider
+- Waves Abbey Road Reverb Plates
+- Waves API 2500
+- Waves CLA-2A
+- Waves CLA-76
+- Waves H-Reverb
 - Waves Kramer Master Tape
+- Waves PuigTec EQs
 - UAD Moog Minimoog
+- UAD Opal Morphing Synth
 - UAD Ampex ATR 102 Mastering Tape Recorder
 - L4 Ultramaximizer
+- Waves Bass Rider
+- Waves L1 Ultramaximizer
 - Model 80 Five Voice Synthesizer
-- Softube Tape
-- UAD EMT 140 Classic Plate Reverberator
 - UAD Manley Vari Mu
 - ORANGE VOCODER IV
 - Output Analog Brass and Winds
 - Slate Digital VTM
-- dime[tt]
-- dime[ms]
 
 ## Lower-priced picks
 <!-- role:overview -->
@@ -136,27 +124,25 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - Bloom KSHMR
 - DeNoizzer
 - Motion: Fractal
-- Cherry Audio Blue3 Tonewheel Organ
 - Cherry Audio Wurlybird 140B
 - Cherry Audio Crumar Spirit
 - Waves Vocal Rider
-- Waves Kramer Master Tape
-- UAD Moog Minimoog
-- L4 Ultramaximizer
-- Softube Tape
-- dime[tt]
-- dime[ms]
-- Waves Tune Real-Time
 - Waves Abbey Road Reverb Plates
 - Waves API 2500
-- Waves PuigTec EQs
-- Waves SSL E-Channel
-- iZotope VocalSynth 2
-- Waves Renaissance Reverb
-- Waves Renaissance Vox
 - Waves CLA-2A
 - Waves CLA-76
 - Waves H-Reverb
+- Waves Kramer Master Tape
+- Waves PuigTec EQs
+- UAD Moog Minimoog
+- UAD Opal Morphing Synth
+- L4 Ultramaximizer
+- Waves Bass Rider
+- Waves L1 Ultramaximizer
+- Waves Tune Real-Time
+- Waves SSL E-Channel
+- Waves Renaissance Reverb
+- Waves Renaissance Vox
 - iZotope Trash
 - Native Instruments Traktor Play
 - Native Instruments Scene Nightshade
@@ -169,8 +155,6 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - Native Instruments Luxa
 - Native Instruments Nacht
 - Native Instruments Roux
-- iZotope FXEQ
-- iZotope Ozone 12 Elements
 
 ## Xpand!2
 <!-- role:pick -->
@@ -202,17 +186,15 @@ DeNoizzer suits producers and engineers cleaning up imperfect recordings, such a
 
 Motion: Fractal suits sound designers who want to turn static sounds into evolving granular textures, pulsating rhythms, or glitched-out sequences. They can shape results with the built-in trance gate and stutter repeats, control parameters directly with the cursor, and route effects flexibly while watching the modulation respond in the immersive 3D visualisation.
 
-## Cherry Audio Blue3 Tonewheel Organ
-<!-- role:pick -->
-<!-- pick:Cherry Audio Blue3 Tonewheel Organ -->
-
-Cherry Audio's Blue3 suits organists and keyboardists working across blues, gospel, rock, and jazz who want authentic tonewheel organ tones with rotary speaker and vibrato character rather than samples. They can shape their sound using the Main, Edit, Cabinet, and Perform pages—adjusting drawbars, percussion, key click, and overdrive, then finishing with the built-in tape echo, reverb, and graphic EQ for stage or studio use.
-
 ## Motion Bundle Upgrade from any Motion product
 <!-- role:pick -->
 <!-- pick:Motion Bundle Upgrade from any Motion product -->
 
 This plugin suits producers who want to go beyond basic effects and shape sound with distortion, bitcrushing, delays, reverbs, and granular textures across a combined toolset. They can use it by routing audio through its FX sections, mapping macro sliders to parameters, and drawing on its preset library to quickly build layered, evolving sound design.
+
+## Excite Audio Bundle
+<!-- role:pick -->
+<!-- pick:Excite Audio Bundle -->
 
 ## Cherry Audio Wurlybird 140B
 <!-- role:pick -->
@@ -232,23 +214,11 @@ This plugin suits synthesizer enthusiasts and sound designers who want classic a
 
 This plugin suits producers who want a modular, drag-and-drop effects chain covering re-amping, saturation, bit reduction, stereo width, and reverb within one resizable, zero-latency interface. They can route audio through its five effects modules individually or in combination (up to 1024 configurations), using the included presets or building custom multiband chains with the gain, tone, and dry/wet controls on each module.
 
-## Arturia Analog Lab Pro
-<!-- role:pick -->
-<!-- pick:Arturia Analog Lab Pro -->
-
-Analog Lab Pro suits producers, performers, and sound designers who want fast access to vintage and modern synth and keyboard tones without hunting through individual instruments. Users browse the over 2000 curated V Collection and Pigments presets by type, style, or genre, then shape sounds instantly with the four macro controls, or combine two presets as layered or split Multis in the Studio view.
-
 ## Kilohearts Phase Plant
 <!-- role:pick -->
 <!-- pick:Kilohearts Phase Plant -->
 
 Phase Plant suits sound designers and music producers who want to build original patches from scratch rather than relying on presets, since its open modular architecture lets them freely combine generators, modulators, and effects. Users work within this semi-modular environment to design anything from compact synths to complex evolving patches, refining their own unique sound with precision in a workflow built to be intuitive.
-
-## Phase Plant
-<!-- role:pick -->
-<!-- pick:Phase Plant -->
-
-Phase Plant suits sound designers and music producers who want to build original synth sounds from scratch rather than tweak presets. With its open modular architecture, they can combine any number of generators, modulators, and effects to design patches ranging from simple synths to complex evolving sounds.
 
 ## SubBoomBass 2
 <!-- role:pick -->
@@ -258,15 +228,51 @@ Phase Plant suits sound designers and music producers who want to build original
 <!-- role:pick -->
 <!-- pick:Waves Vocal Rider -->
 
+## Waves Abbey Road Reverb Plates
+<!-- role:pick -->
+<!-- pick:Waves Abbey Road Reverb Plates -->
+
+## Waves API 2500
+<!-- role:pick -->
+<!-- pick:Waves API 2500 -->
+
+## Waves CLA-2A
+<!-- role:pick -->
+<!-- pick:Waves CLA-2A -->
+
+Producers and mix engineers working on vocal, bass, or guitar tracks who want a warm, natural compression sound even under heavy settings will find the Waves CLA-2A suits their needs well. They can use its attack/release behavior and tube emulation for musical, harmonic saturation, reach for the included Limiter mode to boost instrument sustain, dial in parallel compression with the Mix control, and start from the Chris Lord-Alge presets built for vocals, guitar, bass, and drums.
+
+## Waves CLA-76
+<!-- role:pick -->
+<!-- pick:Waves CLA-76 -->
+
+The Waves CLA-76 suits mix engineers and producers who want fast, aggressive FET-style compression—especially on vocals and drums where tight transient control and preamp-driven edge matter. Users can switch between the "Blacky" and "Bluey" character models, apply the exclusive ALL ratio mode for a more explosive compression sound, use the Mix and Trim controls for parallel compression and quick gain staging, and draw on Chris Lord-Alge's included presets as a starting point.
+
+## Waves H-Reverb
+<!-- role:pick -->
+<!-- pick:Waves H-Reverb -->
+
+Waves H-Reverb suits producers and mixing engineers who want to move between clean, natural room/hall reverb and more experimental, non-linear spaces within a single plugin, especially those who like shaping decay with added EQ, compression, and modulation rather than using a basic reverb. They can load it on a track in their DAW (VST/AU/AAX) and start from one of the over 240 presets, then adjust the FIR engine's decay envelope, pre-delay BPM sync, and damping controls to fit the mix, switching between the collapsed basic view and the expanded view for deeper control.
+
 ## Waves Kramer Master Tape
 <!-- role:pick -->
 <!-- pick:Waves Kramer Master Tape -->
+
+## Waves PuigTec EQs
+<!-- role:pick -->
+<!-- pick:Waves PuigTec EQs -->
 
 ## UAD Moog Minimoog
 <!-- role:pick -->
 <!-- pick:UAD Moog Minimoog -->
 
 This plugin suits performing synth players and producers chasing the classic Minimoog Model D sound who want near-zero-latency, exacting emulation of its oscillators and ladder filter for real-time playing and tracking. They can use it directly inside a supported DAW (Logic Pro, Ableton Live, Studio One, Cubase, Pro Tools, or LUNA) via Audio Units, VST 3, or AAX, exploring its self-oscillation, extreme resonance, and custom mods such as switchable note priority, legato, and the extra LFO to expand on the original hardware's sonic palette.
+
+## UAD Opal Morphing Synth
+<!-- role:pick -->
+<!-- pick:UAD Opal Morphing Synth -->
+
+Opal suits producers and sound designers who want big, record-ready analog-meets-wavetable sounds without getting lost in deep synthesis, thanks to morphing filters, oscillators, LFOs, noise, and curated presets for fast genre-spanning use. They can shape and finish sounds further using the onboard UA effects, including vintage spring reverb, tape delay, modulation, and 1176-style compression.
 
 ## UAD Ampex ATR 102 Mastering Tape Recorder
 <!-- role:pick -->
@@ -278,33 +284,25 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:L4 Ultramaximizer -->
 
+## Waves Bass Rider
+<!-- role:pick -->
+<!-- pick:Waves Bass Rider -->
+
+## Waves L1 Ultramaximizer
+<!-- role:pick -->
+<!-- pick:Waves L1 Ultramaximizer -->
+
 ## Model 80 Five Voice Synthesizer
 <!-- role:pick -->
 <!-- pick:Model 80 Five Voice Synthesizer -->
-
-## Softube Tape
-<!-- role:pick -->
-<!-- pick:Softube Tape -->
-
-Softube Tape suits computer-based mix engineers and producers who want their digital mixes to sound more cohesive and "glued together" rather than like a collection of separate tracks. They can place a single instance on the master bus to emulate mixing down to a stereo tape machine, or apply it more heavily across individual tracks for a vintage-style sound, choosing from three tape machine types and adjusting the Amount knob to taste.
-
-## UAD EMT 140 Classic Plate Reverberator
-<!-- role:pick -->
-<!-- pick:UAD EMT 140 Classic Plate Reverberator -->
-
-The UAD EMT 140 Classic Plate Reverberator suits mixers and producers who want the warm, authentic plate reverb sound heard on iconic recordings, particularly for making lead vocal tracks stand out in a dense mix. They can shape that tone using the plug-in's damping and filter controls, along with its Balance, Width, and Modulation settings.
 
 ## UAD Manley Vari Mu
 <!-- role:pick -->
 <!-- pick:UAD Manley Vari Mu -->
 
-The UAD Manley Vari Mu suits mixing and mastering engineers who need glue and tonal cohesion across individual tracks, stereo buses, or a full mix. They can use it by linking channels for a matched stereo image, choosing Left/Right or Mid/Side operation to shape stereo imaging, and dialing in the plug-in's Dry/Wet Mix control for parallel compression.
-
 ## ORANGE VOCODER IV
 <!-- role:pick -->
 <!-- pick:ORANGE VOCODER IV -->
-
-Orange Vocoder IV suits producers and sound designers who want vocal effects, robotic or creature voices, and mutated grooves, thanks to its 24 vocoding algorithms plus formant shifting, expansion, and stereo operation. They can shape sound further with the rewritten synthesizer section (Unison, Mono Legato, thru-zero linear FM), the new MIDI-controlled pitch quantizer with grain morphing, and the streamlined multi-view UI with module sub-presets and smart randomization, running as AU, AAX Native, VST 2.4, or VST 3 on macOS or Windows.
 
 ## Output Analog Brass and Winds
 <!-- role:pick -->
@@ -314,37 +312,13 @@ Orange Vocoder IV suits producers and sound designers who want vocal effects, ro
 <!-- role:pick -->
 <!-- pick:Slate Digital VTM -->
 
-## dime[tt]
-<!-- role:pick -->
-<!-- pick:dime[tt] -->
-
-## dime[ms]
-<!-- role:pick -->
-<!-- pick:dime[ms] -->
-
 ## Waves Tune Real-Time
 <!-- role:pick -->
 <!-- pick:Waves Tune Real-Time -->
 
-## Waves Abbey Road Reverb Plates
-<!-- role:pick -->
-<!-- pick:Waves Abbey Road Reverb Plates -->
-
-## Waves API 2500
-<!-- role:pick -->
-<!-- pick:Waves API 2500 -->
-
-## Waves PuigTec EQs
-<!-- role:pick -->
-<!-- pick:Waves PuigTec EQs -->
-
 ## Waves SSL E-Channel
 <!-- role:pick -->
 <!-- pick:Waves SSL E-Channel -->
-
-## iZotope VocalSynth 2
-<!-- role:pick -->
-<!-- pick:iZotope VocalSynth 2 -->
 
 ## Waves Renaissance Reverb
 <!-- role:pick -->
@@ -353,18 +327,6 @@ Orange Vocoder IV suits producers and sound designers who want vocal effects, ro
 ## Waves Renaissance Vox
 <!-- role:pick -->
 <!-- pick:Waves Renaissance Vox -->
-
-## Waves CLA-2A
-<!-- role:pick -->
-<!-- pick:Waves CLA-2A -->
-
-## Waves CLA-76
-<!-- role:pick -->
-<!-- pick:Waves CLA-76 -->
-
-## Waves H-Reverb
-<!-- role:pick -->
-<!-- pick:Waves H-Reverb -->
 
 ## Soundtoys Crystallizer
 <!-- role:pick -->
@@ -378,37 +340,9 @@ Orange Vocoder IV suits producers and sound designers who want vocal effects, ro
 <!-- role:pick -->
 <!-- pick:Sonible smart:EQ 4 -->
 
-## Soundtoys Devil-Loc Deluxe
-<!-- role:pick -->
-<!-- pick:Soundtoys Devil-Loc Deluxe -->
-
-## Soundtoys Little AlterBoy
-<!-- role:pick -->
-<!-- pick:Soundtoys Little AlterBoy -->
-
-## Excite Audio Bundle
-<!-- role:pick -->
-<!-- pick:Excite Audio Bundle -->
-
 ## Native Instruments Traktor Play
 <!-- role:pick -->
 <!-- pick:Native Instruments Traktor Play -->
-
-## iZotope RX 12 Elements
-<!-- role:pick -->
-<!-- pick:iZotope RX 12 Elements -->
-
-## Native Instruments FM8
-<!-- role:pick -->
-<!-- pick:Native Instruments FM8 -->
-
-## Native Instruments Massive
-<!-- role:pick -->
-<!-- pick:Native Instruments Massive -->
-
-## Native Instruments Battery 4
-<!-- role:pick -->
-<!-- pick:Native Instruments Battery 4 -->
 
 ## Native Instruments Action Strings 2
 <!-- role:pick -->
@@ -486,14 +420,6 @@ Orange Vocoder IV suits producers and sound designers who want vocal effects, ro
 <!-- role:pick -->
 <!-- pick:Native Instruments Session Ukulele -->
 
-## iZotope FXEQ
-<!-- role:pick -->
-<!-- pick:iZotope FXEQ -->
-
-## iZotope Ozone 12 Elements
-<!-- role:pick -->
-<!-- pick:iZotope Ozone 12 Elements -->
-
 ## iZotope RX 12 Advanced
 <!-- role:pick -->
 <!-- pick:iZotope RX 12 Advanced -->
@@ -506,10 +432,6 @@ Orange Vocoder IV suits producers and sound designers who want vocal effects, ro
 <!-- role:pick -->
 <!-- pick:FabFilter Pro-MB -->
 
-## iZotope Insight 2
-<!-- role:pick -->
-<!-- pick:iZotope Insight 2 -->
-
 ## iZotope Ozone 12 Standard
 <!-- role:pick -->
 <!-- pick:iZotope Ozone 12 Standard -->
@@ -518,20 +440,13 @@ Orange Vocoder IV suits producers and sound designers who want vocal effects, ro
 <!-- role:pick -->
 <!-- pick:iZotope Ozone 12 Advanced -->
 
-## iZotope Tonal Balance Control 3
-<!-- role:pick -->
-<!-- pick:iZotope Tonal Balance Control 3 -->
-
 ## Explore more
 <!-- role:related -->
 
 [Black Friday price history and timing](/posts/vst-plugin-black-friday-guide/).
 
 - [Virtual Instruments](/posts/black-friday-2026-instruments-deals/)
-- [iZotope](/posts/black-friday-2026-izotope-deals/)
-- [Mixing Effects](/posts/black-friday-2026-mixing-effects-deals/)
 - [Native Instruments](/posts/black-friday-2026-native-instruments-deals/)
-- [Synths and Drum Machines](/posts/black-friday-2026-synths-deals/)
 - [Waves](/posts/black-friday-2026-waves-deals/)
 
 [Browse plugin brands](/brands/) · [Browse plugin categories](/best/)
