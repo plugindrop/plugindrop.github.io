@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "source": "price_history.json",
   "methodology_url": "/how-we-track-prices/",
   "min_month": "2026-07",
@@ -10,8 +10,8 @@
       "month": "2026-11",
       "label": "November 2026",
       "is_current": true,
-      "generated_at": "2026-11-28",
-      "observations": 8667,
+      "generated_at": "2026-11-29",
+      "observations": 8939,
       "products_tracked": 607,
       "products_on_sale": 497,
       "on_sale_pct": 81.9,
@@ -620,7 +620,7 @@
       "month": "2026-10",
       "label": "October 2026",
       "is_current": false,
-      "generated_at": "2026-11-28",
+      "generated_at": "2026-11-29",
       "observations": 3527,
       "products_tracked": 526,
       "products_on_sale": 263,
@@ -1230,7 +1230,7 @@
       "month": "2026-09",
       "label": "September 2026",
       "is_current": false,
-      "generated_at": "2026-11-28",
+      "generated_at": "2026-11-29",
       "observations": 3561,
       "products_tracked": 503,
       "products_on_sale": 271,
@@ -1854,8 +1854,8 @@
       "month": "2026-08",
       "label": "August 2026",
       "is_current": false,
-      "generated_at": "2026-11-28",
-      "observations": 3583,
+      "generated_at": "2026-11-29",
+      "observations": 3576,
       "products_tracked": 420,
       "products_on_sale": 255,
       "on_sale_pct": 60.7,
@@ -1883,10 +1883,10 @@
           "name": "Waves Platinum Bundle",
           "slug": "waves-platinum-bundle",
           "category": "Bundle",
-          "regular": 1999,
-          "sale": 100,
+          "regular": 1999.0,
+          "sale": 99.99,
           "pct_off": 95,
-          "date": "2026-08-22",
+          "date": "2026-08-25",
           "pb_url": "/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle"
         },
         {
@@ -2434,27 +2434,27 @@
       ],
       "vs_previous_month": {
         "month": "2026-07",
-        "on_sale_pct_delta": 11.4,
-        "avg_discount_pct_delta": -3.3,
-        "products_tracked_delta": 134
+        "on_sale_pct_delta": 11.6,
+        "avg_discount_pct_delta": -3.1,
+        "products_tracked_delta": 135
       }
     },
     {
       "month": "2026-07",
       "label": "July 2026",
       "is_current": false,
-      "generated_at": "2026-11-28",
-      "observations": 1964,
-      "products_tracked": 286,
-      "products_on_sale": 141,
-      "on_sale_pct": 49.3,
-      "avg_discount_pct": 56.7,
-      "median_discount_pct": 51,
+      "generated_at": "2026-11-29",
+      "observations": 1963,
+      "products_tracked": 285,
+      "products_on_sale": 140,
+      "on_sale_pct": 49.1,
+      "avg_discount_pct": 56.5,
+      "median_discount_pct": 51.0,
       "discount_buckets": {
         "1-19": 7,
         "20-39": 21,
         "40-59": 52,
-        "60+": 61
+        "60+": 60
       },
       "all_time_low_hits": 82,
       "deepest_discounts": [
@@ -2559,16 +2559,6 @@
           "pb_url": "/product/2-Effects/16-EQ/8665-SSL-Native-X-EQ-2"
         },
         {
-          "name": "Waves Platinum Bundle",
-          "slug": "waves-platinum-bundle",
-          "category": "Bundle",
-          "regular": 1999,
-          "sale": 199,
-          "pct_off": 90,
-          "date": "2026-07-11",
-          "pb_url": "/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle"
-        },
-        {
           "name": "Baby Audio Super VHS",
           "slug": "baby-audio-super-vhs",
           "category": "Effects",
@@ -2607,6 +2597,16 @@
           "pct_off": 83,
           "date": "2026-07-19",
           "pb_url": "/product/2-Effects/10-Delay/10200-Zen-Delay-Virtual"
+        },
+        {
+          "name": "UAD Dream 65 Reverb Amp",
+          "slug": "uad-dream-65-reverb-amp",
+          "category": "Other",
+          "regular": 149.0,
+          "sale": 29.0,
+          "pct_off": 81,
+          "date": "2026-07-17",
+          "pb_url": "/product/2-Effects/18-Amp-Simulator/13321-UAD-Dream-65-Reverb-Amp"
         }
       ],
       "all_time_low_products": [
@@ -2775,10 +2775,10 @@
         },
         {
           "category": "Bundle",
-          "tracked": 6,
-          "on_sale": 4,
-          "on_sale_pct": 66.7,
-          "avg_discount_pct": 37.5
+          "tracked": 5,
+          "on_sale": 3,
+          "on_sale_pct": 60.0,
+          "avg_discount_pct": 20
         },
         {
           "category": "Vocal",
@@ -2930,13 +2930,6 @@
           "avg_discount_pct": 34
         },
         {
-          "category": "Waves",
-          "tracked": 4,
-          "on_sale": 4,
-          "on_sale_pct": 100.0,
-          "avg_discount_pct": 78.2
-        },
-        {
           "category": "Excite Audio",
           "tracked": 3,
           "on_sale": 2,
@@ -2949,6 +2942,13 @@
           "on_sale": 3,
           "on_sale_pct": 100.0,
           "avg_discount_pct": 75
+        },
+        {
+          "category": "Waves",
+          "tracked": 3,
+          "on_sale": 3,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 74.3
         },
         {
           "category": "Wavesfactory",
