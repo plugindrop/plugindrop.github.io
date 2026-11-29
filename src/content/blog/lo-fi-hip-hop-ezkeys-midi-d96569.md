@@ -4,7 +4,7 @@ title: "lo fi hip hop ezkeys midi"
 description: "Lo-Fi Hip Hop EZkeys MIDI is currently part of a Toontrack new-release promotion with up to 25% off EZkeys 2 content — a solid entry point into Toontrack's"
 pubDate: "2026-04-28T13:53:43Z"
 tags: ["vst-plugin", "music-production"]
-affiliate: "https://www.pluginboutique.com/search?q=lo%20fi%20hip%20hop%20ezkeys%20midi&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=lo-fi-hip-hop-ezkeys-midi-d96569&chan=art&data1=lo-fi-hip-hop-ezkeys-midi-d96569"
+affiliate: "https://www.toontrack.com/product/lo-fi-hip-hop-ezkeys-midi/"
 heroImage: "/images/lo-fi-hip-hop-ezkeys-midi-d96569.jpg"
 score: 6.00
 discount: "25% OFF"
@@ -12,7 +12,7 @@ xText: "lo-fi hip hop midi patterns for ezkeys just dropped and they hit differe
 draft: false
 ---
 
-**TL;DR:** Lo-Fi Hip Hop EZkeys MIDI is a Toontrack MIDI content pack for EZkeys 2. It supplies lo-fi chord progressions, melodic phrases, and song-section patterns, so you can start a beat from finished harmonic ideas. It only makes sense if you own EZkeys 2 or plan to buy it. Earlier listings tied the pack to a Toontrack new-release promotion of up to 25% off EZkeys 2 content. Treat that as a past reference point, not a guaranteed current offer. [→ See Lo-Fi Hip Hop EZkeys MIDI at Plugin Boutique](https://www.pluginboutique.com/search?q=lo%20fi%20hip%20hop%20ezkeys%20midi&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=lo-fi-hip-hop-ezkeys-midi-d96569&chan=art&data1=lo-fi-hip-hop-ezkeys-midi-d96569)
+**TL;DR:** Lo-Fi Hip Hop EZkeys MIDI is a Toontrack MIDI content pack for EZkeys 2. It supplies lo-fi chord progressions, melodic phrases, and song-section patterns, so you can start a beat from finished harmonic ideas. It only makes sense if you own EZkeys 2 or plan to buy it. Earlier listings tied the pack to a Toontrack new-release promotion of up to 25% off EZkeys 2 content. Treat that as a past reference point, not a guaranteed current offer. [→ See Lo-Fi Hip Hop EZkeys MIDI at Toontrack](https://www.toontrack.com/product/lo-fi-hip-hop-ezkeys-midi/)
 
 ---
 
@@ -86,7 +86,7 @@ The pack covers the main jobs a keys part does in a lo-fi arrangement.
 
 Toontrack tends to tie discounts to new-release windows instead of running frequent open-ended sales. If you want to buy, a promotion window is usually the better time. Verify current pricing and availability on the listing before you decide, since promotions can end without notice.
 
-[→ See Lo-Fi Hip Hop EZkeys MIDI at Plugin Boutique](https://www.pluginboutique.com/search?q=lo%20fi%20hip%20hop%20ezkeys%20midi&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=lo-fi-hip-hop-ezkeys-midi-d96569&chan=art&data1=lo-fi-hip-hop-ezkeys-midi-d96569)
+[→ See Lo-Fi Hip Hop EZkeys MIDI at Toontrack](https://www.toontrack.com/product/lo-fi-hip-hop-ezkeys-midi/)
 
 ---
 
@@ -139,7 +139,7 @@ A: No. It supplies note data, so you still need a piano or keyboard sound, which
 
 Lo-Fi Hip Hop EZkeys MIDI suits producers who already work in EZkeys 2 and want genre-matched progressions and section-based patterns without writing every chord from scratch. Producers without EZkeys 2 should compare standalone lo-fi instruments before buying.
 
-[→ See Lo-Fi Hip Hop EZkeys MIDI at Plugin Boutique](https://www.pluginboutique.com/search?q=lo%20fi%20hip%20hop%20ezkeys%20midi&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=lo-fi-hip-hop-ezkeys-midi-d96569&chan=art&data1=lo-fi-hip-hop-ezkeys-midi-d96569)
+[→ See Lo-Fi Hip Hop EZkeys MIDI at Toontrack](https://www.toontrack.com/product/lo-fi-hip-hop-ezkeys-midi/)
 
 ---
 

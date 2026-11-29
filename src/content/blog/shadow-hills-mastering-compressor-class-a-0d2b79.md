@@ -4,13 +4,13 @@ title: "Shadow Hills Mastering Compressor Class A: Features, Pricing & Is It Wor
 description: "The Shadow Hills Mastering Compressor Class A is a plugin emulation of the legendary Shadow Hills Industries hardware unit — a mastering-grade outboard."
 pubDate: '2026-04-23T18:28:11Z'
 tags: ["review", "vst-plugin", "effects", "compressor", "music-production"]
-affiliate: "https://www.pluginboutique.com/search?q=Shadow+Hills+Mastering+Compressor+Class+A&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=shadow-hills-mastering-compressor-class-a-0d2b79&chan=art&data1=shadow-hills-mastering-compressor-class-a-0d2b79"
+affiliate: "https://www.plugin-alliance.com/products/mastering-compressor-class-a"
 heroImage: /images/shadow-hills-mastering-compressor-class-a-0d2b79.jpg
 score: 8.25
 draft: false
 converted: true
 ---
-**Shadow Hills Mastering Compressor Class A** is available at Plugin Boutique. [Check the current price here.](https://www.pluginboutique.com/search?q=Shadow+Hills+Mastering+Compressor+Class+A&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=shadow-hills-mastering-compressor-class-a-0d2b79&chan=art&data1=shadow-hills-mastering-compressor-class-a-0d2b79)
+**Shadow Hills Mastering Compressor Class A** is available from Plugin Alliance. [Check the current price here.](https://www.plugin-alliance.com/products/mastering-compressor-class-a)
 
 ---
 
@@ -52,7 +52,7 @@ The Shadow Hills Mastering Compressor has a strong reputation in professional ma
 
 Verify current pricing on the product page — deals can change.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Shadow+Hills+Mastering+Compressor+Class+A&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=shadow-hills-mastering-compressor-class-a-0d2b79&chan=art&data1=shadow-hills-mastering-compressor-class-a-0d2b79)
+[Check current price at Plugin Alliance](https://www.plugin-alliance.com/products/mastering-compressor-class-a)
 
 ---
 
@@ -77,7 +77,7 @@ A: Plugin Alliance typically uses their own plugin manager for licensing rather 
 A: It supports standard plugin formats including VST, VST3, AU, and AAX. Check the product page for the current full list of supported formats and OS versions.
 
 **Q: What's the difference between the Class A and the standard Shadow Hills Mastering Compressor?**
-A: The "Class A" designation refers to the Class A discrete transistor stage in the signal path, which affects the tonal character of the compression. Verify the specific differences on the Plugin Boutique product page.
+A: The "Class A" designation refers to the Class A discrete transistor stage in the signal path, which affects the tonal character of the compression. Verify the specific differences on the Plugin Alliance product page.
 
 **Q: What is the refund policy?**
 A: Refund policies for software plugins vary. Check Plugin Boutique's terms and Plugin Alliance's official policy before purchasing.
@@ -88,7 +88,7 @@ A: Refund policies for software plugins vary. Check Plugin Boutique's terms and 
 
 At $50.00 — down from $164.00 —  Deals at this level don't last indefinitely.
 
-[Grab the Shadow Hills Mastering Compressor Class A at Plugin Boutique →](https://www.pluginboutique.com/search?q=Shadow+Hills+Mastering+Compressor+Class+A&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=shadow-hills-mastering-compressor-class-a-0d2b79&chan=art&data1=shadow-hills-mastering-compressor-class-a-0d2b79)
+[Grab the Shadow Hills Mastering Compressor Class A at Plugin Alliance →](https://www.plugin-alliance.com/products/mastering-compressor-class-a)
 
 ---
 
