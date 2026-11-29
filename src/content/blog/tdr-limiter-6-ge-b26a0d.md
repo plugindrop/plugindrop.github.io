@@ -66,7 +66,7 @@ A: Limiters like this are used in both contexts — on individual buses during m
 A: It's 52% off the regular $60 price at Plugin Boutique.
 
 **Q: Where can I buy TDR Limiter 6 GE at the discounted price?**
-A: It's on sale at [Plugin Boutique](https://www.pluginboutique.com/search?a_aid=69cb95abe1763&chan=art&data1=tdr-limiter-6-ge-b26a0d?
+A: It's on sale at [Plugin Boutique](https://www.pluginboutique.com/search?
 
 ## Should you buy now?
 
