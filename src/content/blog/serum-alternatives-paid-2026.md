@@ -89,7 +89,7 @@ The Kilohearts ecosystem argument is worth taking seriously. If you already use 
 
 ---
 
-[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant)
+[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026)
 
 ## Pigments
 

@@ -95,7 +95,7 @@ RC-20 lets you dial in character without building a multi-plugin chain manually.
 
 Last recorded sale: $29.00 on 2026-10-17.
 
-[View XLN Audio RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color)
+[View XLN Audio RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
 
 [Watch XLN Audio RC-20 Retro Color demo](https://www.youtube.com/watch?v=tba_KPAzDvk)
 
@@ -140,7 +140,7 @@ The underlying approach draws on an emulation method built around the behavior o
 
 Last recorded sale: $29.00 on 2026-11-14.
 
-[View Baby Audio TAIP on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/8102-TAIP)
+[View Baby Audio TAIP on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/8102-TAIP?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
 
 [Watch Baby Audio TAIP demo](https://www.youtube.com/watch?v=CbRucOvuXW8)
 

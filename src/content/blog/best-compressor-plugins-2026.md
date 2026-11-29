@@ -35,7 +35,7 @@ FabFilter Pro-C 3 is built to be the one compressor that covers nearly every job
 
 Last recorded sale: $149.00 on 2026-10-17.
 
-[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3)
+[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=best-compressor-plugins-2026)
 
 [Watch FabFilter Pro-C 3 demo](https://www.youtube.com/watch?v=mSzvpCz-M2k)
 
@@ -208,7 +208,7 @@ It's available for Mac in VST, AU, and AAX formats, and runs on Windows 10 or la
 
 Last recorded sale: $29.99 on 2026-11-14.
 
-[View Waves API 2500 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/13695-API-2500)
+[View Waves API 2500 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/13695-API-2500?a_aid=69cb95abe1763&chan=art&data1=best-compressor-plugins-2026)
 
 [Watch Waves API 2500 demo](https://www.youtube.com/watch?v=JakA6c8DVqE)
 

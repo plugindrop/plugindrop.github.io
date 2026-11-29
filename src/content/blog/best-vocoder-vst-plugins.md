@@ -69,7 +69,7 @@ On the system side, it runs natively on Apple silicon Macs under macOS Big Sur t
 | Tracked price | $199.00 |
 |---|---|
 
-[View iZotope VocalSynth 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/4413-VocalSynth-2)
+[View iZotope VocalSynth 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/4413-VocalSynth-2?a_aid=69cb95abe1763&chan=art&data1=best-vocoder-vst-plugins)
 
 [Watch iZotope VocalSynth 2 demo](https://www.youtube.com/watch?v=s88SEThesmo)
 

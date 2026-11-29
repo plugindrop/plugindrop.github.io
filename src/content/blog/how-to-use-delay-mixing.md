@@ -128,7 +128,7 @@ EchoBoy is a tape-style delay plugin built around recreations of more than thirt
 | Tracked price | $199.00 |
 |---|---|
 
-[View Soundtoys EchoBoy on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy)
+[View Soundtoys EchoBoy on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy?a_aid=69cb95abe1763&chan=art&data1=how-to-use-delay-mixing)
 
 ## TAL-Dub-X
 

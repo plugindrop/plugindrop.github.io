@@ -57,7 +57,7 @@ It runs as a native plugin on both Mac and Windows. On the Mac side it supports 
 | Tracked price | $49.00 |
 |---|---|
 
-[View Native Instruments Replika XT on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/10999-Replika-XT)
+[View Native Instruments Replika XT on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/10999-Replika-XT?a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-under-100-dollars)
 
 [Watch Native Instruments Replika XT demo](https://www.youtube.com/watch?v=v5S5rvmsHr4)
 
@@ -71,7 +71,7 @@ Snap Heap is a modular Snapin Host that lets you build up to seven effects chain
 
 The product is activated using a serial number system: after purchase, you receive a redeem code labeled as a serial number, which you enter along with your email address to complete registration. Once redeemed, an email arrives containing a personal installer link, and you download the installer version that matches your operating system to complete setup.
 
-[View Kilohearts Snap Heap on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/2397-Snap-Heap)
+[View Kilohearts Snap Heap on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/2397-Snap-Heap?a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-under-100-dollars)
 
 [Watch Kilohearts Snap Heap demo](https://www.youtube.com/watch?v=7No8ZX4S160)
 
@@ -88,7 +88,7 @@ On the compatibility side, the plugin runs natively on both Intel Macs and Apple
 | Tracked price | $99.00 |
 |---|---|
 
-[View iZotope RX 12 Elements on Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/51-Audio-Restoration-/17210-RX-12-Elements)
+[View iZotope RX 12 Elements on Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/51-Audio-Restoration-/17210-RX-12-Elements?a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-under-100-dollars)
 
 [Watch iZotope RX 12 Elements demo](https://www.youtube.com/watch?v=IrLbzohdSDY)
 

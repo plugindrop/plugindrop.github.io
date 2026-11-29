@@ -55,7 +55,7 @@ The **Snapin effects chain** processes the final signal and is where Phase Plant
 
 ---
 
-[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant)
+[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=phase-plant-review)
 
 ## The Free Tier
 
@@ -144,7 +144,7 @@ Sound-wise, the synth delivers a clear and flexible signal path through its thre
 
 Last recorded sale: $99.00 on 2026-09-01.
 
-[View u-he Hive 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2)
+[View u-he Hive 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=phase-plant-review)
 
 ## Verdict
 

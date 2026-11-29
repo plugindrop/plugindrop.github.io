@@ -240,7 +240,7 @@ Among comparable tools such as BALANCE, Eventide SplitEQ, and SSL Native X-EQ 2,
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4)
+[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=best-free-alternatives-to-waves)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -257,7 +257,7 @@ FabFilter Pro-C 3 can shape its compression to fit whatever the track calls for.
 
 Last recorded sale: $149.00 on 2026-10-17.
 
-[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3)
+[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=best-free-alternatives-to-waves)
 
 [Watch FabFilter Pro-C 3 demo](https://www.youtube.com/watch?v=mSzvpCz-M2k)
 

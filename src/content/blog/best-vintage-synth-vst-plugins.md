@@ -141,7 +141,7 @@ This makes it a good fit for producers who want authentic Moog-style character s
 
 Get Cherry Audio Memorymode 2: https://cherryaudio.com/products/memorymode-v2
 
-[View Cherry Audio Memorymode 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17746-Memorymode-2)
+[View Cherry Audio Memorymode 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17746-Memorymode-2?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 [Watch Cherry Audio Memorymode 2 demo](https://www.youtube.com/watch?v=DGiVmJhfkg4)
 
@@ -228,7 +228,7 @@ Jup-8 V models the Roland Jupiter-8, known for rich polyphonic filter sweeps and
 
 Last recorded sale: $99.00 on 2026-08-17.
 
-[View Arturia Jup-8 V on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/7147-Jup-8-V)
+[View Arturia Jup-8 V on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/7147-Jup-8-V?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 [Watch Arturia Jup-8 V demo](https://www.youtube.com/watch?v=aKth4B3Qi2A)
 
@@ -261,7 +261,7 @@ Prophet-5 V models Sequential's Prophet-5 — a five-voice polysynth whose Curti
 | Tracked price | $149.00 |
 |---|---|
 
-[View Arturia Prophet-5 V on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11232-Prophet-5-V)
+[View Arturia Prophet-5 V on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11232-Prophet-5-V?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 [Watch Arturia Prophet-5 V demo](https://www.youtube.com/watch?v=vlthG5utYHA)
 
@@ -296,7 +296,7 @@ Diva is not an emulation of one synthesizer — it models components from multip
 
 Last recorded sale: $119.00 on 2026-09-01.
 
-[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva)
+[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 ## Arturia ARP 2600 V3
 

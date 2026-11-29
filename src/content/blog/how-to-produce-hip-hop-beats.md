@@ -323,7 +323,7 @@ Beyond the core library, expansion packs are available that provide additional k
 
 Last recorded sale: $99.00 on 2026-08-16.
 
-[View Native Instruments Battery 4 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/10990-Battery-4)
+[View Native Instruments Battery 4 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/10990-Battery-4?a_aid=69cb95abe1763&chan=art&data1=how-to-produce-hip-hop-beats)
 
 [Watch Native Instruments Battery 4 demo](https://www.youtube.com/watch?v=vB66fKl1zpE)
 

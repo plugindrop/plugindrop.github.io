@@ -50,7 +50,7 @@ On the technical side, the plugin uses high-quality audio processing algorithms 
 
 Last recorded sale: $134.00 on 2024-11-18.
 
-[View FabFilter Pro-MB on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/919-FabFilter-Pro-MB)
+[View FabFilter Pro-MB on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/919-FabFilter-Pro-MB?a_aid=69cb95abe1763&chan=art&data1=best-multiband-compressor-plugins)
 
 [Watch FabFilter Pro-MB demo](https://www.youtube.com/watch?v=LNkaGACWuhs)
 

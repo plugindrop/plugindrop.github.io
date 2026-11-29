@@ -92,7 +92,7 @@ Measured against other FM-capable instruments on the market, including Atoms, KV
 
 Last recorded sale: $10.00 on 2026-09-26.
 
-[View Native Instruments FM8 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/8001-FM8)
+[View Native Instruments FM8 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/8001-FM8?a_aid=69cb95abe1763&chan=art&data1=dexed-free-dx7-emulation)
 
 [Watch Native Instruments FM8 demo](https://www.youtube.com/watch?v=lx_L9dPIa78)
 

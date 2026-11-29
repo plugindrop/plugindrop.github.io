@@ -67,7 +67,7 @@ These UA sales run multiple times a year rather than only at Black Friday, which
 
 Last recorded sale: $49.00 on 2026-07-11.
 
-[View UAD 1176 Classic Limiter Collection on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/10153-1176-Classic-Limiter-Collection)
+[View UAD 1176 Classic Limiter Collection on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/10153-1176-Classic-Limiter-Collection?a_aid=69cb95abe1763&chan=art&data1=plugins-never-pay-full-price)
 
 [Watch UAD 1176 Classic Limiter Collection demo](https://www.youtube.com/watch?v=qSgk9SwlldY)
 
@@ -94,7 +94,7 @@ NI Komplete 15 Ultimate — 50% off, recorded at both Black Friday and PB's own 
 
 Last recorded sale: $266.00 on 2024-11-28.
 
-[View NI Komplete 15 Ultimate on Plugin Boutique](https://www.pluginboutique.com/search?q=NI%20Komplete%2015%20Ultimate)
+[View NI Komplete 15 Ultimate on Plugin Boutique](https://www.pluginboutique.com/search?q=NI%20Komplete%2015%20Ultimate&a_aid=69cb95abe1763&chan=art&data1=plugins-never-pay-full-price)
 
 ## Softube
 

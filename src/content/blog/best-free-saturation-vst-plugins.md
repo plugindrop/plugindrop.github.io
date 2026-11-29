@@ -103,7 +103,7 @@ Klanghelm calls the free IVGI its "little brother", so IVGI is the free way to h
 | Tracked price | $27.00 |
 |---|---|
 
-[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR)
+[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR&a_aid=69cb95abe1763&chan=art&data1=best-free-saturation-vst-plugins)
 
 [Watch Klanghelm SDRR demo](https://www.youtube.com/watch?v=j1nNbQAXhYI)
 
@@ -124,7 +124,7 @@ Because each frequency band can be driven and shaped independently, with a full 
 
 Last recorded sale: $149.00 on 2026-11-15.
 
-[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2)
+[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=best-free-saturation-vst-plugins)
 
 [Watch FabFilter Saturn 2 demo](https://www.youtube.com/watch?v=LYwY8VTR1eE)
 
@@ -141,7 +141,7 @@ Decapitator uses five analog circuit models, voiced after specific transformer a
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator)
+[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-free-saturation-vst-plugins)
 
 ## How to choose
 

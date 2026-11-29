@@ -259,7 +259,7 @@ SDRR covers four distinct saturation and distortion modes — triode, pentode, d
 | Tracked price | $27.00 |
 |---|---|
 
-[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR)
+[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR&a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-under-50-dollars)
 
 [Watch Klanghelm SDRR demo](https://www.youtube.com/watch?v=j1nNbQAXhYI)
 

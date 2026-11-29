@@ -49,7 +49,7 @@ Beyond Spectral dynamics, the plug-in's Dynamic EQ mode lets individual bands re
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4)
+[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=best-plugins-for-techno-production)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -70,7 +70,7 @@ Overall, the plugin positions itself as flexible enough to handle delicate maste
 
 Last recorded sale: $149.00 on 2026-10-17.
 
-[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3)
+[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=best-plugins-for-techno-production)
 
 [Watch FabFilter Pro-C 3 demo](https://www.youtube.com/watch?v=mSzvpCz-M2k)
 
@@ -113,7 +113,7 @@ Its Drive control covers a wide range, from a light touch of warmth up to outrig
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator)
+[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-plugins-for-techno-production)
 
 ## u-he Diva
 
@@ -132,7 +132,7 @@ Diva runs on Mac OS X 10.9 or newer, including Apple Silicon M1 Macs, and on Win
 
 Last recorded sale: $119.00 on 2026-09-01.
 
-[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva)
+[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva?a_aid=69cb95abe1763&chan=art&data1=best-plugins-for-techno-production)
 
 ## How to choose
 

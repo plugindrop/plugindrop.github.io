@@ -157,7 +157,7 @@ Specific style choices tend to suit specific jobs. The A style, modeled on Ampex
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator)
+[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
 
 ## FabFilter Saturn 2
 
@@ -244,7 +244,7 @@ This guide brings together publicly available product information and prices tra
 
 Last recorded sale: $149.00 on 2026-11-15.
 
-[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2)
+[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
 
 [Watch FabFilter Saturn 2 demo](https://www.youtube.com/watch?v=LYwY8VTR1eE)
 

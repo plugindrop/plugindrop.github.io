@@ -182,7 +182,7 @@ Phase Plant — Modular Wavetable Architecture
 
 ---
 
-[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant)
+[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-free-wavetable-synth-vst)
 
 ## u-he Hive 2
 
@@ -199,7 +199,7 @@ A built-in arpeggiator and step sequencer support real-time recording, and a sca
 
 Last recorded sale: $99.00 on 2026-09-01.
 
-[View u-he Hive 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2)
+[View u-he Hive 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=best-free-wavetable-synth-vst)
 
 ## How to choose
 

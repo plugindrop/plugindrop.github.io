@@ -142,7 +142,7 @@ Because of this combination of precision, flexibility, and sound quality, it sta
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4)
+[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=drum-mixing-plugin-chain)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -305,7 +305,7 @@ This kind of per-band dynamic control is particularly suited to situations where
 
 Last recorded sale: $134.00 on 2024-11-18.
 
-[View FabFilter Pro-MB on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/919-FabFilter-Pro-MB)
+[View FabFilter Pro-MB on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/919-FabFilter-Pro-MB?a_aid=69cb95abe1763&chan=art&data1=drum-mixing-plugin-chain)
 
 [Watch FabFilter Pro-MB demo](https://www.youtube.com/watch?v=LNkaGACWuhs)
 

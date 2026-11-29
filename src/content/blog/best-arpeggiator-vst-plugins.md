@@ -73,7 +73,7 @@ The arp section offers per-step control of pitch offset, velocity, length, and o
 | Tracked price | $50.00 |
 |---|---|
 
-[View Xfer Cthulhu on Plugin Boutique](https://www.pluginboutique.com/search?q=Xfer%20Cthulhu)
+[View Xfer Cthulhu on Plugin Boutique](https://www.pluginboutique.com/search?q=Xfer%20Cthulhu&a_aid=69cb95abe1763&chan=art&data1=best-arpeggiator-vst-plugins)
 
 ## Riffer
 

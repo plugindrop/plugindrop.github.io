@@ -38,7 +38,7 @@ It also supports immersive and Dolby Atmos formats up to 9.1.6 and has a GPU-acc
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4)
+[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-vs-izotope-neutron)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -81,7 +81,7 @@ Sources: FabFilter's Pro-Q 4 product page and shop; iZotope's Neutron 5 product 
 | Tracked price | $299.00 |
 |---|---|
 
-[View iZotope Neutron 5 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5)
+[View iZotope Neutron 5 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-vs-izotope-neutron)
 
 [Watch iZotope Neutron 5 demo](https://www.youtube.com/watch?v=vsjZop8_Fq4)
 
@@ -98,7 +98,7 @@ The FabFilter Total Bundle includes several new and improved features. It has du
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle)
+[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-vs-izotope-neutron)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 

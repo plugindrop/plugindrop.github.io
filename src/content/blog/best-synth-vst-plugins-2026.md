@@ -172,7 +172,7 @@ Kilohearts is one of the more sale-friendly developers on this list — Phase Pl
 
 ---
 
-[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant)
+[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
 
 ## Arturia Pigments 7
 
@@ -243,7 +243,7 @@ Best suited for working producers who want genuine analog-style character and u-
 
 Last recorded sale: $99.00 on 2026-09-01.
 
-[View u-he Hive 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2)
+[View u-he Hive 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
 
 ## Serum
 
@@ -360,7 +360,7 @@ The overall selling point is authentic analog warmth and character that holds up
 
 Last recorded sale: $119.00 on 2026-09-01.
 
-[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva)
+[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
 
 ## u-he Zebra 2
 

@@ -44,7 +44,7 @@ The interface is not beginner-simple. Ample Sound's UI is dense, with separate t
 
 ---
 
-[View Ample Guitar M Lite II on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instrument/4520-Ample-Guitar-M-Lite-II)
+[View Ample Guitar M Lite II on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instrument/4520-Ample-Guitar-M-Lite-II?a_aid=69cb95abe1763&chan=art&data1=best-acoustic-guitar-vst-plugins)
 
 ## Session Guitarist Strummed Acoustic
 

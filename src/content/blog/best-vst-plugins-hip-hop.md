@@ -48,7 +48,7 @@ That level of per-hit control matters when a kick and a sub bass need to lock to
 
 Last recorded sale: $99.00 on 2026-08-16.
 
-[View Native Instruments Battery 4 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/10990-Battery-4)
+[View Native Instruments Battery 4 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/10990-Battery-4?a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-hip-hop)
 
 [Watch Native Instruments Battery 4 demo](https://www.youtube.com/watch?v=vB66fKl1zpE)
 

@@ -291,7 +291,7 @@ It suits anyone who already has a mastering chain in place and wants a limiter t
 
 Last recorded sale: $149.00 on 2026-10-16.
 
-[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2)
+[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=landr-mastering-worth-it-2026)
 
 [Watch FabFilter Pro-L 2 demo](https://www.youtube.com/watch?v=RSQoMiZkuGI)
 

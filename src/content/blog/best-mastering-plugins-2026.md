@@ -60,7 +60,7 @@ Band count tops out at six, and the crossover slope options remain fixed at four
 
 Last recorded sale: $149.00 on 2026-11-15.
 
-[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2)
+[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=best-mastering-plugins-2026)
 
 [Watch FabFilter Saturn 2 demo](https://www.youtube.com/watch?v=LYwY8VTR1eE)
 
@@ -87,7 +87,7 @@ Comparable options in this space include Softube Trident A-Range, FabFilter Pro-
 
 Last recorded sale: $270.00 on 2026-10-25.
 
-[View Sonnox Oxford EQ on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/494-Oxford-EQ)
+[View Sonnox Oxford EQ on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/494-Oxford-EQ?a_aid=69cb95abe1763&chan=art&data1=best-mastering-plugins-2026)
 
 [Watch Sonnox Oxford EQ demo](https://www.youtube.com/watch?v=YE9x2w_pXA8)
 
@@ -111,7 +111,7 @@ The plugin is available in common plugin formats for both Mac and PC hosts. On M
 
 Last recorded sale: $149.00 on 2026-10-16.
 
-[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2)
+[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=best-mastering-plugins-2026)
 
 [Watch FabFilter Pro-L 2 demo](https://www.youtube.com/watch?v=RSQoMiZkuGI)
 
@@ -132,7 +132,7 @@ On Apple hardware, the suite runs natively on Apple silicon as well as Intel Mac
 | Tracked price | $499.00 |
 |---|---|
 
-[View iZotope Ozone 12 Advanced on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced)
+[View iZotope Ozone 12 Advanced on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=best-mastering-plugins-2026)
 
 ## How to choose
 

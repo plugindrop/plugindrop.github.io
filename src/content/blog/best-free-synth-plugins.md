@@ -501,7 +501,7 @@ Phase Plant — Modular-style synthesis with a standout interface
 | Tracked price | $199.00 |
 |---|---|
 
-[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant)
+[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-plugins)
 
 ## u-he Hive 2
 

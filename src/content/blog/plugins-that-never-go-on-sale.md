@@ -67,7 +67,7 @@ Spectrasonics does not run promotional sales on it.
 | Tracked price | $499.00 |
 |---|---|
 
-[View Spectrasonics Omnisphere on Plugin Boutique](https://www.pluginboutique.com/search?q=Spectrasonics%20Omnisphere)
+[View Spectrasonics Omnisphere on Plugin Boutique](https://www.pluginboutique.com/search?q=Spectrasonics%20Omnisphere&a_aid=69cb95abe1763&chan=art&data1=plugins-that-never-go-on-sale)
 
 [Watch Spectrasonics Omnisphere demo](https://www.youtube.com/watch?v=UDqyskj-VbQ)
 
@@ -128,7 +128,7 @@ Pro-Q 4 sits alongside other EQ plugins such as BALANCE, Eventide SplitEQ, and S
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4)
+[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=plugins-that-never-go-on-sale)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -149,7 +149,7 @@ On the system side, Mac users need macOS 12, 13, or 14 with the latest update, r
 | Tracked price | $299.00 |
 |---|---|
 
-[View Native Instruments Kontakt 8 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/13195-Kontakt-8)
+[View Native Instruments Kontakt 8 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/13195-Kontakt-8?a_aid=69cb95abe1763&chan=art&data1=plugins-that-never-go-on-sale)
 
 [Watch Native Instruments Kontakt 8 demo](https://www.youtube.com/watch?v=bTbFEv_PCwI)
 
@@ -178,7 +178,7 @@ In terms of sound, the plugin recreates the frequency-dependent saturation and h
 
 Last recorded sale: $29.00 on 2026-11-14.
 
-[View Wavesfactory Cassette on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/5905-Cassette)
+[View Wavesfactory Cassette on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/5905-Cassette?a_aid=69cb95abe1763&chan=art&data1=plugins-that-never-go-on-sale)
 
 [Watch Wavesfactory Cassette demo](https://www.youtube.com/watch?v=jxBeTn1YBpU)
 

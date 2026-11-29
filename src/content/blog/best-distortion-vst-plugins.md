@@ -42,7 +42,7 @@ Decapitator works well on vocals, drum busses, and full mix busses, and generall
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator)
+[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-distortion-vst-plugins)
 
 ## FabFilter Saturn 2
 
@@ -63,7 +63,7 @@ In practice, the character of the saturation can range from subtle, clean, warm 
 
 Last recorded sale: $149.00 on 2026-11-15.
 
-[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2)
+[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=best-distortion-vst-plugins)
 
 [Watch FabFilter Saturn 2 demo](https://www.youtube.com/watch?v=LYwY8VTR1eE)
 
@@ -118,7 +118,7 @@ SDRR offers four distinct saturation modes — TUBE, TAPE, DIGI, and TRANS — e
 | Tracked price | $27.00 |
 |---|---|
 
-[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR)
+[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR&a_aid=69cb95abe1763&chan=art&data1=best-distortion-vst-plugins)
 
 [Watch Klanghelm SDRR demo](https://www.youtube.com/watch?v=j1nNbQAXhYI)
 
@@ -191,7 +191,7 @@ If you're also considering other character-driven dynamics tools, it sits alongs
 | Tracked price | $99.00 |
 |---|---|
 
-[View Soundtoys Devil-Loc Deluxe on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/1803-Devil-Loc-Deluxe)
+[View Soundtoys Devil-Loc Deluxe on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/1803-Devil-Loc-Deluxe?a_aid=69cb95abe1763&chan=art&data1=best-distortion-vst-plugins)
 
 ## Plugin Alliance Black Box Analog Design HG-2
 

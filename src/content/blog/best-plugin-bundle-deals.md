@@ -44,7 +44,7 @@ On the technical side, Gold runs on Mac in VST, AU, and AAX formats, and is comp
 
 Last recorded sale: $99.99 on 2026-11-13.
 
-[View Waves Gold Bundle on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/12534-Gold-Bundle)
+[View Waves Gold Bundle on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/12534-Gold-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-plugin-bundle-deals)
 
 [Watch Waves Gold Bundle demo](https://www.youtube.com/watch?v=2s3yU14xpJ8)
 
@@ -73,7 +73,7 @@ iZotope's Music Production Suite bundles Neutron (mixing assistant), Ozone (mast
 | Tracked price | $905.00 |
 |---|---|
 
-[View iZotope Music Production Suite on Plugin Boutique](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite)
+[View iZotope Music Production Suite on Plugin Boutique](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite?a_aid=69cb95abe1763&chan=art&data1=best-plugin-bundle-deals)
 
 [Watch iZotope Music Production Suite demo](https://www.youtube.com/watch?v=BbADT051Nuk)
 
@@ -140,7 +140,7 @@ The bundle runs with high-quality audio processing and 64-bit internal processin
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle)
+[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-plugin-bundle-deals)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 
@@ -163,7 +163,7 @@ On the format side, Mac users get VST, AU, and AAX support, while Windows compat
 
 Last recorded sale: $129.00 on 2026-11-15.
 
-[View Waves Platinum Bundle on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle)
+[View Waves Platinum Bundle on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-plugin-bundle-deals)
 
 [Watch Waves Platinum Bundle demo](https://www.youtube.com/watch?v=-XuHbj_63cY)
 

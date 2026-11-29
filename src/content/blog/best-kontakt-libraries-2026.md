@@ -181,7 +181,7 @@ On the system side, it runs on Mac with macOS 10.12, 10.13, or 10.14 (with the l
 
 Last recorded sale: $249.00 on 2026-11-14.
 
-[View Heavyocity Damage 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/6669-Damage-2)
+[View Heavyocity Damage 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/6669-Damage-2?a_aid=69cb95abe1763&chan=art&data1=best-kontakt-libraries-2026)
 
 [Watch Heavyocity Damage 2 demo](https://www.youtube.com/watch?v=-VFDHhFapZI)
 

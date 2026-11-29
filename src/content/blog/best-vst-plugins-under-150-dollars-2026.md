@@ -93,7 +93,7 @@ After purchase, access is handled through a serial number system: buyers receive
 
 Last recorded sale: $119.00 on 2026-02-01.
 
-[View Kilohearts Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant)
+[View Kilohearts Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-under-150-dollars-2026)
 
 [Watch Kilohearts Phase Plant demo](https://www.youtube.com/watch?v=yLnIUf63P-8)
 
@@ -188,7 +188,7 @@ The plugin suits people who want built-in tape delay character rather than a cle
 
 Last recorded sale: $29.00 on 2026-11-15.
 
-[View Baby Audio Comeback Kid on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/6204-Comeback-Kid)
+[View Baby Audio Comeback Kid on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/6204-Comeback-Kid?a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-under-150-dollars-2026)
 
 [Watch Baby Audio Comeback Kid demo](https://www.youtube.com/watch?v=I7cDWJgrZfw)
 
@@ -291,7 +291,7 @@ Because the effect targets specific bands rather than the whole signal, the proc
 
 Last recorded sale: $29.00 on 2026-11-15.
 
-[View Wavesfactory Trackspacer on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/3259-Trackspacer)
+[View Wavesfactory Trackspacer on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/3259-Trackspacer?a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-under-150-dollars-2026)
 
 [Watch Wavesfactory Trackspacer demo](https://www.youtube.com/watch?v=LKEkoQbsOsk)
 
@@ -320,7 +320,7 @@ Super VHS combines tape wobble, vintage saturation, chorus, and noise in a singl
 
 Last recorded sale: $29.00 on 2026-11-15.
 
-[View Baby Audio Super VHS on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/5900-Super-VHS)
+[View Baby Audio Super VHS on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/5900-Super-VHS?a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-under-150-dollars-2026)
 
 [Watch Baby Audio Super VHS demo](https://www.youtube.com/watch?v=3DCmpRXq8co)
 
@@ -381,7 +381,7 @@ Compared to free alternatives that also offer dynamic EQ, this plug-in distingui
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4)
+[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-under-150-dollars-2026)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 

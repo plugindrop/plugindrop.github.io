@@ -244,7 +244,7 @@ The plugin runs on both Windows and macOS, is available in VST, VST3, AU, and AA
 
 Last recorded sale: $29.99 on 2026-11-13.
 
-[View Waves CLA-76 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/13688-CLA-76-Compressor-Limiter)
+[View Waves CLA-76 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/13688-CLA-76-Compressor-Limiter?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-vocals-2026)
 
 [Watch Waves CLA-76 demo](https://www.youtube.com/watch?v=EoOOfgo4NSs)
 
@@ -287,7 +287,7 @@ This kind of transparent, program-dependent approach suits any vocal context whe
 | Tracked price | $179.00 |
 |---|---|
 
-[View FabFilter Pro-DS on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/59-De-Esser/923-FabFilter-Pro-DS)
+[View FabFilter Pro-DS on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/59-De-Esser/923-FabFilter-Pro-DS?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-vocals-2026)
 
 [Watch FabFilter Pro-DS demo](https://www.youtube.com/watch?v=abg3YGsqi2M)
 
@@ -308,7 +308,7 @@ This makes it especially well suited to vocals in busy electronic, pop, or rock 
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator)
+[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-vocals-2026)
 
 ## Valhalla VintageVerb
 

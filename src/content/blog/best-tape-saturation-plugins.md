@@ -120,7 +120,7 @@ Rather than piling on heavy vintage coloration, the plug-in is built to smooth, 
 
 Last recorded sale: $39.00 on 2026-10-30.
 
-[View Softube Tape on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/3416-Tape)
+[View Softube Tape on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/3416-Tape?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 ## RC-20 Retro Color
 
@@ -169,7 +169,7 @@ Comparable saturation tools in this space include FabFilter Saturn 2, Slate Digi
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator)
+[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 ## Slate Digital VTM
 
@@ -192,7 +192,7 @@ It works well as drum bus or full-mix bus processing, where the tape emulation r
 | Tracked price | $149.00 |
 |---|---|
 
-[View Slate Digital VTM on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/15817-Virtual-Tape-Machines)
+[View Slate Digital VTM on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/15817-Virtual-Tape-Machines?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 ## Klevgrand DAW Cassette
 
@@ -241,7 +241,7 @@ Klanghelm also makes the DC1A and MJUC compressors. SDRR is their saturation too
 | Tracked price | $27.00 |
 |---|---|
 
-[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR)
+[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR&a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 [Watch Klanghelm SDRR demo](https://www.youtube.com/watch?v=j1nNbQAXhYI)
 

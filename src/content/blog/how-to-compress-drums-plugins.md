@@ -152,7 +152,7 @@ Character modes add further flavor through Tube, Diode, and Bright settings, int
 
 Last recorded sale: $149.00 on 2026-10-17.
 
-[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3)
+[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=how-to-compress-drums-plugins)
 
 [Watch FabFilter Pro-C 3 demo](https://www.youtube.com/watch?v=mSzvpCz-M2k)
 

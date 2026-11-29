@@ -145,7 +145,7 @@ This EQ suits producers who want one tool that handles both corrective and creat
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4)
+[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -244,7 +244,7 @@ On the technical side, the plugins run on Mac in VST, AU, and AAX formats, and o
 
 Last recorded sale: $129.00 on 2026-11-15.
 
-[View Waves Platinum Bundle on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle)
+[View Waves Platinum Bundle on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
 
 [Watch Waves Platinum Bundle demo](https://www.youtube.com/watch?v=-XuHbj_63cY)
 
@@ -323,7 +323,7 @@ This guide brings together publicly available product information and prices tra
 | Tracked price | $905.00 |
 |---|---|
 
-[View iZotope Music Production Suite on Plugin Boutique](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite)
+[View iZotope Music Production Suite on Plugin Boutique](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
 
 [Watch iZotope Music Production Suite demo](https://www.youtube.com/watch?v=BbADT051Nuk)
 

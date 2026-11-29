@@ -181,7 +181,7 @@ If you decide you want more from the same maker beyond this one plugin, it's wor
 | Tracked price | $99.00 |
 |---|---|
 
-[View Soundtoys MicroShift on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/1809-MicroShift)
+[View Soundtoys MicroShift on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/1809-MicroShift?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
 
 [Watch Soundtoys MicroShift demo](https://www.youtube.com/watch?v=WmtmNQPreQA)
 
@@ -247,7 +247,7 @@ A dedicated Ribbon control lets you sweep the character of the delays from dark 
 
 Last recorded sale: $49.00 on 2026-09-06.
 
-[View Eventide MicroPitch on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/6350-MicroPitch)
+[View Eventide MicroPitch on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/6350-MicroPitch?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
 
 [Watch Eventide MicroPitch demo](https://www.youtube.com/watch?v=t_5JgtEcZHA)
 
@@ -286,7 +286,7 @@ On Mac, the plugins run in VST, AU, and AAX formats; on Windows, the system requ
 
 Last recorded sale: $129.00 on 2026-11-15.
 
-[View Waves Platinum Bundle on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle)
+[View Waves Platinum Bundle on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
 
 [Watch Waves Platinum Bundle demo](https://www.youtube.com/watch?v=-XuHbj_63cY)
 

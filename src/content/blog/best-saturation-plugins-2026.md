@@ -132,7 +132,7 @@ It runs on macOS 10.12 or later, supporting both Intel and Apple Silicon (M1) pr
 
 Last recorded sale: $149.00 on 2026-11-15.
 
-[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2)
+[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 [Watch FabFilter Saturn 2 demo](https://www.youtube.com/watch?v=LYwY8VTR1eE)
 
@@ -151,7 +151,7 @@ The plugin runs on both Windows and macOS and comes in VST, AAX, and AU formats.
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator)
+[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 ## Klanghelm SDRR
 
@@ -176,7 +176,7 @@ SDRR models four distinct saturation types: tube, transistor, tape, and digi —
 | Tracked price | $27.00 |
 |---|---|
 
-[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR)
+[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR&a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 [Watch Klanghelm SDRR demo](https://www.youtube.com/watch?v=j1nNbQAXhYI)
 
@@ -229,7 +229,7 @@ RC-20 bundles six vintage degradation modules — noise, wobble, distortion, spa
 
 Last recorded sale: $29.00 on 2026-10-17.
 
-[View XLN Audio RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color)
+[View XLN Audio RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 [Watch XLN Audio RC-20 Retro Color demo](https://www.youtube.com/watch?v=tba_KPAzDvk)
 
@@ -272,7 +272,7 @@ The plug-in suits anyone mixing inside a DAW who wants genuine tape character ap
 
 Last recorded sale: $39.00 on 2026-10-30.
 
-[View Softube Tape on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/3416-Tape)
+[View Softube Tape on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/3416-Tape?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 ## Tokyo Dawn Records Prism
 

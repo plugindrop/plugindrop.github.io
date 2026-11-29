@@ -112,7 +112,7 @@ FabFilter Pro-C 3 brings serious range to how it shapes sound. It can deliver cl
 
 Last recorded sale: $149.00 on 2026-10-17.
 
-[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3)
+[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=best-compressor-plugins-drums)
 
 [Watch FabFilter Pro-C 3 demo](https://www.youtube.com/watch?v=mSzvpCz-M2k)
 
@@ -143,7 +143,7 @@ Available directly at waves.com.
 
 Last recorded sale: $29.99 on 2026-11-13.
 
-[View Waves CLA-76 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/13688-CLA-76-Compressor-Limiter)
+[View Waves CLA-76 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/13688-CLA-76-Compressor-Limiter?a_aid=69cb95abe1763&chan=art&data1=best-compressor-plugins-drums)
 
 [Watch Waves CLA-76 demo](https://www.youtube.com/watch?v=EoOOfgo4NSs)
 
@@ -241,7 +241,7 @@ On the system side, it runs on both Windows and Mac. Windows needs Windows 10 or
 
 Last recorded sale: $33.00 on 2026-10-25.
 
-[View Native Instruments Supercharger GT on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/11005-Supercharger-GT)
+[View Native Instruments Supercharger GT on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/11005-Supercharger-GT?a_aid=69cb95abe1763&chan=art&data1=best-compressor-plugins-drums)
 
 [Watch Native Instruments Supercharger GT demo](https://www.youtube.com/watch?v=COlY_Qar3b0)
 

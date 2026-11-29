@@ -159,7 +159,7 @@ For bass sounds in particular, the filter modeling captures subtle non-linearity
 
 Last recorded sale: $119.00 on 2026-09-01.
 
-[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva)
+[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva?a_aid=69cb95abe1763&chan=art&data1=best-bass-synth-vst-plugins)
 
 ## Arturia Pigments
 
@@ -212,7 +212,7 @@ SubLab XL is a dedicated 808 and sub bass instrument, so you don't spend session
 
 Last recorded sale: $39.00 on 2026-10-29.
 
-[View SubLab XL on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/9354-SubLab-XL)
+[View SubLab XL on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/9354-SubLab-XL?a_aid=69cb95abe1763&chan=art&data1=best-bass-synth-vst-plugins)
 
 [Watch SubLab XL demo](https://www.youtube.com/watch?v=spLsQSPi1oQ)
 
@@ -233,7 +233,7 @@ Phase Plant is positioned within a broader synth category alongside tools like a
 
 Last recorded sale: $119.00 on 2026-02-01.
 
-[View Kilohearts Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant)
+[View Kilohearts Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-bass-synth-vst-plugins)
 
 [Watch Kilohearts Phase Plant demo](https://www.youtube.com/watch?v=yLnIUf63P-8)
 

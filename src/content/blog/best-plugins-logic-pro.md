@@ -42,7 +42,7 @@ This makes it well suited to both mixing and mastering work, including stereo, s
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4)
+[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=best-plugins-logic-pro)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -81,7 +81,7 @@ FabFilter Pro-C 3 is built to work across a wide range of compression needs. It 
 
 Last recorded sale: $149.00 on 2026-10-17.
 
-[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3)
+[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=best-plugins-logic-pro)
 
 [Watch FabFilter Pro-C 3 demo](https://www.youtube.com/watch?v=mSzvpCz-M2k)
 
@@ -246,7 +246,7 @@ It runs on both Mac and Windows systems, with macOS support covering OS X 10.9 a
 
 Last recorded sale: $119.00 on 2026-09-01.
 
-[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva)
+[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva?a_aid=69cb95abe1763&chan=art&data1=best-plugins-logic-pro)
 
 ## iZotope Neutron 4
 
@@ -307,7 +307,7 @@ The plugin is built to add harmonic density and texture to a sound without makin
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator)
+[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-plugins-logic-pro)
 
 ## Slate Digital Fresh Air
 
@@ -346,7 +346,7 @@ It runs only on macOS, which lines up naturally with a Logic Pro workflow, much 
 | Tracked price | $199.00 |
 |---|---|
 
-[View Soundtoys EchoBoy on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy)
+[View Soundtoys EchoBoy on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy?a_aid=69cb95abe1763&chan=art&data1=best-plugins-logic-pro)
 
 ## FabFilter Total Bundle
 
@@ -365,7 +365,7 @@ The plugins use high-quality 64-bit internal processing throughout and are avail
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle)
+[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-plugins-logic-pro)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 
@@ -442,7 +442,7 @@ Prices reflect recorded checks, not every day of a sale.
 | Tracked price | $905.00 |
 |---|---|
 
-[View iZotope Music Production Suite on Plugin Boutique](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite)
+[View iZotope Music Production Suite on Plugin Boutique](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite?a_aid=69cb95abe1763&chan=art&data1=best-plugins-logic-pro)
 
 [Watch iZotope Music Production Suite demo](https://www.youtube.com/watch?v=BbADT051Nuk)
 

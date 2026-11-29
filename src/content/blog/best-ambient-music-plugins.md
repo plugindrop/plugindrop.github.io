@@ -87,7 +87,7 @@ This makes the plug-in a strong fit for producers who handle their own mixing an
 
 Last recorded sale: $149.00 on 2026-10-18.
 
-[View FabFilter Pro-R 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/11576-FabFilter-Pro-R-2)
+[View FabFilter Pro-R 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/11576-FabFilter-Pro-R-2?a_aid=69cb95abe1763&chan=art&data1=best-ambient-music-plugins)
 
 [Watch FabFilter Pro-R 2 demo](https://www.youtube.com/watch?v=BuIXvKKtVSw)
 
@@ -227,7 +227,7 @@ Best for: producers working with field recordings or acoustic sources who want t
 
 Last recorded sale: $74.50 on 2026-11-15.
 
-[View Output Portal on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/45-Granular-FX/5458-Portal)
+[View Output Portal on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/45-Granular-FX/5458-Portal?a_aid=69cb95abe1763&chan=art&data1=best-ambient-music-plugins)
 
 [Watch Output Portal demo](https://www.youtube.com/watch?v=-tEGqUbdE-w)
 

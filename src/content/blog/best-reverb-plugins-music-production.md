@@ -47,7 +47,7 @@ This combination makes it well suited to drums and vocals that call for plate-st
 
 Last recorded sale: $149.00 on 2026-10-18.
 
-[View FabFilter Pro-R 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/11576-FabFilter-Pro-R-2)
+[View FabFilter Pro-R 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/11576-FabFilter-Pro-R-2?a_aid=69cb95abe1763&chan=art&data1=best-reverb-plugins-music-production)
 
 [Watch FabFilter Pro-R 2 demo](https://www.youtube.com/watch?v=BuIXvKKtVSw)
 

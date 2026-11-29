@@ -243,7 +243,7 @@ Waves H-Delay — Studio-standard hybrid delay at frequent sale pricing
 
 Last recorded sale: $29.99 on 2026-11-13.
 
-[View Waves H-Delay on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/13813-H-Delay-Hybrid-Delay)
+[View Waves H-Delay on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/13813-H-Delay-Hybrid-Delay?a_aid=69cb95abe1763&chan=art&data1=best-free-delay-vst-plugins)
 
 [Watch Waves H-Delay demo](https://www.youtube.com/watch?v=CUAUI7nm5wk)
 

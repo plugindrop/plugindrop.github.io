@@ -71,7 +71,7 @@ This compressor is well suited to gluing mix elements together, whether on drum 
 
 Last recorded sale: $29.99 on 2026-11-14.
 
-[View Waves API 2500 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/13695-API-2500)
+[View Waves API 2500 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/13695-API-2500?a_aid=69cb95abe1763&chan=art&data1=waves-vs-fabfilter-2026)
 
 [Watch Waves API 2500 demo](https://www.youtube.com/watch?v=JakA6c8DVqE)
 
@@ -94,7 +94,7 @@ H-Delay is available for Mac in VST, AU, and AAX formats, and runs on Windows 10
 
 Last recorded sale: $29.99 on 2026-11-15.
 
-[View Waves H-Delay on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/13813-H-Delay-Hybrid-Delay)
+[View Waves H-Delay on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/13813-H-Delay-Hybrid-Delay?a_aid=69cb95abe1763&chan=art&data1=waves-vs-fabfilter-2026)
 
 [Watch Waves H-Delay demo](https://www.youtube.com/watch?v=CUAUI7nm5wk)
 
@@ -115,7 +115,7 @@ At the heart of the processing is a tube saturation stage, which is especially u
 | Tracked price | $109.00 |
 |---|---|
 
-[View Waves Kramer Master Tape on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/13679-Kramer-Master-Tape)
+[View Waves Kramer Master Tape on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/13679-Kramer-Master-Tape?a_aid=69cb95abe1763&chan=art&data1=waves-vs-fabfilter-2026)
 
 [Watch Waves Kramer Master Tape demo](https://www.youtube.com/watch?v=cptbWy3eHSg)
 
@@ -136,7 +136,7 @@ On the sound side, Spectral Dynamics targets problem frequencies more precisely 
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4)
+[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=waves-vs-fabfilter-2026)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -153,7 +153,7 @@ FabFilter Pro-C 3 works equally well for transparent mastering or for grittier m
 
 Last recorded sale: $149.00 on 2026-10-17.
 
-[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3)
+[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=waves-vs-fabfilter-2026)
 
 [Watch FabFilter Pro-C 3 demo](https://www.youtube.com/watch?v=mSzvpCz-M2k)
 
@@ -174,7 +174,7 @@ A true peak limiter like this is considered an essential tool for virtually ever
 
 Last recorded sale: $149.00 on 2026-10-16.
 
-[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2)
+[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=waves-vs-fabfilter-2026)
 
 [Watch FabFilter Pro-L 2 demo](https://www.youtube.com/watch?v=RSQoMiZkuGI)
 
@@ -195,7 +195,7 @@ It suits a wide range of uses, from subtle tube or tape-style warmth on individu
 
 Last recorded sale: $149.00 on 2026-11-15.
 
-[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2)
+[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=waves-vs-fabfilter-2026)
 
 [Watch FabFilter Saturn 2 demo](https://www.youtube.com/watch?v=LYwY8VTR1eE)
 
@@ -232,7 +232,7 @@ For anyone comparing suites, the bundle sits alongside other large all-in-one pa
 
 Last recorded sale: $787.00 on 2026-11-16.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle)
+[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=waves-vs-fabfilter-2026)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 

@@ -139,7 +139,7 @@ Portal is built for Windows and Mac, available in VST, VST3, and AAX formats. Sy
 
 Last recorded sale: $74.50 on 2026-11-15.
 
-[View Output Portal on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/45-Granular-FX/5458-Portal)
+[View Output Portal on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/45-Granular-FX/5458-Portal?a_aid=69cb95abe1763&chan=art&data1=best-glitch-effect-plugins)
 
 [Watch Output Portal demo](https://www.youtube.com/watch?v=-tEGqUbdE-w)
 
@@ -204,7 +204,7 @@ Best for: producers who want tempo-synced, beat-precise stutter and gate effects
 
 Last recorded sale: $89.00 on 2026-11-15.
 
-[View Cableguys ShaperBox 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/9819-ShaperBox-3-Bundle)
+[View Cableguys ShaperBox 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/9819-ShaperBox-3-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-glitch-effect-plugins)
 
 [Watch Cableguys ShaperBox 3 demo](https://www.youtube.com/watch?v=SCPWwVZD1XE)
 
@@ -237,7 +237,7 @@ For producers who've built their free workflow around Glitch 2 and the Glitchmac
 
 Last recorded sale: $29.00 on 2026-10-17.
 
-[View XLN Audio RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color)
+[View XLN Audio RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-glitch-effect-plugins)
 
 [Watch XLN Audio RC-20 Retro Color demo](https://www.youtube.com/watch?v=tba_KPAzDvk)
 

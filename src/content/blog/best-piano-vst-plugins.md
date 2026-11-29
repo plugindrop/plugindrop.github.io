@@ -92,7 +92,7 @@ MTS-ESP ODDSOUND microtuning support is also built in for players working outsid
 | Tracked price | $199.00 |
 |---|---|
 
-[View Arturia Piano V3 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/10611-Piano-V3)
+[View Arturia Piano V3 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/10611-Piano-V3?a_aid=69cb95abe1763&chan=art&data1=best-piano-vst-plugins)
 
 [Watch Arturia Piano V3 demo](https://www.youtube.com/watch?v=Y1XrdvPuZIU)
 

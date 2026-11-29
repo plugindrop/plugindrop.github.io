@@ -59,7 +59,7 @@ On the system side, it runs on macOS 11 or later (64-bit, with M1 support) or Wi
 
 Last recorded sale: $99.00 on 2026-11-16.
 
-[View Pigments 7 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7)
+[View Pigments 7 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&chan=art&data1=arturia-pigments-review)
 
 [Watch Pigments 7 demo](https://www.youtube.com/watch?v=ZKBNaiKanfQ)
 
