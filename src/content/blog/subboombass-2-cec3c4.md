@@ -15,7 +15,7 @@ saleExpiry: "2026-12-30"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** SubBoomBass 2 is currently ~~$99~~ $69.3 at Plugin Boutique, a roughly 30% cut on the regular price. PluginDrop has tracked this plugin since March 2022 across 35 observations, and $69 is both the lowest price ever recorded and the typical sale price — so $69.3 sits within 5% of the floor. [Grab SubBoomBass 2 at Plugin Boutique](https://www.pluginboutique.com/search?q=SubBoomBass+2&a_aid=69cb95abe1763&chan=art&data1=subboombass-2-cec3c4&utm_source=plugindrop&utm_medium=article&utm_campaign=subboombass-2-cec3c4) while it's near the tracked low.
+**TL;DR:** SubBoomBass 2 is currently ~~$99~~ $69.3 at Plugin Boutique, a roughly 30% cut on the regular price. PluginDrop has tracked this plugin since March 2022 across 35 observations, and $69 is both the lowest price ever recorded and the typical sale price — so $69.3 sits within 5% of the floor. [Grab SubBoomBass 2 at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/3951-SubBoomBass-2?a_aid=69cb95abe1763&chan=art&data1=subboombass-2-cec3c4&utm_source=plugindrop&utm_medium=article&utm_campaign=subboombass-2-cec3c4) while it's near the tracked low.
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale

@@ -23458,7 +23458,9 @@
           "until": "2026-12-29"
         }
       ],
-      "image": "/images/plugin-prices/cherry-audio-cr-78-drum-machine.jpg"
+      "image": "/images/plugin-prices/cherry-audio-cr-78-drum-machine.jpg",
+      "image_lg": "/images/plugin-prices/cherry-audio-cr-78-drum-machine-lg.jpg",
+      "image_lg_width": 625
     },
     "Cherry Audio Crumar Spirit": {
       "pb_url": "/product/1-Instruments/4-Synth/15451-Crumar-Spirit",
@@ -29028,7 +29030,9 @@
           "until": "2026-12-06"
         }
       ],
-      "image": "/images/plugin-prices/cherry-audio-memorymode-2.jpg"
+      "image": "/images/plugin-prices/cherry-audio-memorymode-2.jpg",
+      "image_lg": "/images/plugin-prices/cherry-audio-memorymode-2-lg.jpg",
+      "image_lg_width": 625
     },
     "Cherry Audio Mercury 6": {
       "pb_url": "/product/1-Instruments/4-Synth/10332-Mercury-6",
@@ -120888,7 +120892,9 @@
           "until": "2026-11-30"
         }
       ],
-      "image": "/images/plugin-prices/softube-drawmer-s73.jpg"
+      "image": "/images/plugin-prices/softube-drawmer-s73.jpg",
+      "image_lg": "/images/plugin-prices/softube-drawmer-s73-lg.jpg",
+      "image_lg_width": 625
     },
     "Softube Model 72": {
       "pb_url": "https://www.pluginboutique.com/product/1-Instruments/4-Synth/6888-Model-72-Synthesizer-System",
@@ -121069,7 +121075,9 @@
           "until": "2026-12-13"
         }
       ],
-      "image": "/images/plugin-prices/softube-model-72.jpg"
+      "image": "/images/plugin-prices/softube-model-72.jpg",
+      "image_lg": "/images/plugin-prices/softube-model-72-lg.jpg",
+      "image_lg_width": 625
     },
     "Softube Producer Collection Exclusive": {
       "pb_url": "/product/81-Bundles/84-Mix-Master/15255-Softube-Producer-Collection-Exclusive-",
@@ -122789,7 +122797,9 @@
           "until": "2026-12-13"
         }
       ],
-      "image": "/images/plugin-prices/softube-weiss-ds1-mk3.jpg"
+      "image": "/images/plugin-prices/softube-weiss-ds1-mk3.jpg",
+      "image_lg": "/images/plugin-prices/softube-weiss-ds1-mk3-lg.jpg",
+      "image_lg_width": 625
     },
     "Sonible entropy:EQ": {
       "pb_url": "/product/2-Effects/16-EQ/3104-entropy-EQ-",
@@ -124458,7 +124468,9 @@
           "until": "2026-12-04"
         }
       ],
-      "image": "/images/plugin-prices/sonible-smart-chain.jpg"
+      "image": "/images/plugin-prices/sonible-smart-chain.jpg",
+      "image_lg": "/images/plugin-prices/sonible-smart-chain-lg.jpg",
+      "image_lg_width": 625
     },
     "Sonible smart deess": {
       "pb_url": "/product/2-Effects/59-De-Esser/11480-smart-deess",
@@ -151825,7 +151837,9 @@
           "until": "2026-11-30"
         }
       ],
-      "image": "/images/plugin-prices/uad-manley-vari-mu.jpg"
+      "image": "/images/plugin-prices/uad-manley-vari-mu.jpg",
+      "image_lg": "/images/plugin-prices/uad-manley-vari-mu-lg.jpg",
+      "image_lg_width": 625
     },
     "UAD Mix Tape Pro": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/17197-UAD-Mix-Tape-Pro",
@@ -153850,7 +153864,9 @@
           "until": "2026-11-30"
         }
       ],
-      "image": "/images/plugin-prices/uad-oxide-tape-recorder.jpg"
+      "image": "/images/plugin-prices/uad-oxide-tape-recorder.jpg",
+      "image_lg": "/images/plugin-prices/uad-oxide-tape-recorder-lg.jpg",
+      "image_lg_width": 625
     },
     "UAD Pick 5 Mix Tape": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/16916-UAD-Pick-5-Mix-Tape",
@@ -159623,7 +159639,9 @@
           "until": "2026-11-30"
         }
       ],
-      "image": "/images/plugin-prices/unmix-drums.jpg"
+      "image": "/images/plugin-prices/unmix-drums.jpg",
+      "image_lg": "/images/plugin-prices/unmix-drums-lg.jpg",
+      "image_lg_width": 600
     },
     "UVI Digital Synsations": {
       "pb_url": "https://www.pluginboutique.com/search?q=UVI%20Digital%20Synsations",
@@ -212144,7 +212162,8 @@
       ],
       "article_slug": "paradise-guitar-studio-v2-4b2f71",
       "all_time_low": 149.0,
-      "typical_sale": 149.0
+      "typical_sale": 149.0,
+      "image": "/images/plugin-prices/paradise-guitar-studio-v2.jpg"
     }
   }
 }
