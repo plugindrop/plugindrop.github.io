@@ -1200,6 +1200,13 @@
     "source": "pb_page",
     "official": true
   },
+  "FabFilter Mastering Bundle": {
+    "video_id": "Qog_wIM4NrE",
+    "title": "FabFilter - Mastering Bundle: Pro-Q4, Pro-C2, Pro-MB, Pro-L2 (Demo)",
+    "channel": "Jack Wryder",
+    "score": 8,
+    "source": "yt_api_fill"
+  },
   "FabFilter Micro": {
     "video_id": "NiwYtu_KKQM",
     "title": "How I Use FabFilter - Micro",
