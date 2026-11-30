@@ -2,7 +2,7 @@
 title: Black Friday 2026 Synths and Drum Machines Deals
 description: Tracked Black Friday price drops for Synths and Drum Machines plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-11-29T22:16:50.635176+00:00'
+updatedDate: '2026-11-30T10:10:09.631738+00:00'
 tags:
 - black-friday
 - vst
@@ -19,12 +19,14 @@ priceTrack:
 - Kilohearts Phase Plant
 - Native Instruments Battery 4
 - Super-7
+- Cherry Audio CR 78 Drum Machine
 - SubBoomBass 2
+- Cherry Audio Memorymode 2
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 10 plugins and see [our evergreen comparisons](/best/synth/) for longer-term research.
+**TL;DR:** Track temporary price drops for 12 plugins and see [our evergreen comparisons](/best/synth/) for longer-term research.
 
 ## UAD Opal Morphing Synth
 <!-- role:pick -->
@@ -74,9 +76,17 @@ Battery 4 suits producers who want a fast, clear drum sampling workflow for elec
 <!-- role:pick -->
 <!-- pick:Super-7 -->
 
+## Cherry Audio CR 78 Drum Machine
+<!-- role:pick -->
+<!-- pick:Cherry Audio CR 78 Drum Machine -->
+
 ## SubBoomBass 2
 <!-- role:pick -->
 <!-- pick:SubBoomBass 2 -->
+
+## Cherry Audio Memorymode 2
+<!-- role:pick -->
+<!-- pick:Cherry Audio Memorymode 2 -->
 
 ## Explore more
 <!-- role:related -->

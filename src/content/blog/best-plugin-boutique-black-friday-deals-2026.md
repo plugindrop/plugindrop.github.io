@@ -2,7 +2,7 @@
 title: 'Black Friday & Cyber Monday 2026 Plugin Deals: Real Price Drops We Tracked'
 description: Black Friday and Cyber Monday plugin deals based on price drops we observed.
 pubDate: '2026-06-08T00:00:00Z'
-updatedDate: '2026-11-29T22:16:50.635176+00:00'
+updatedDate: '2026-11-30T10:10:09.631738+00:00'
 tags:
 - guide
 - vst
@@ -43,14 +43,14 @@ priceTrack:
 - UAD Manley Vari Mu
 - ORANGE VOCODER IV
 - Output Analog Brass and Winds
-- Slate Digital VTM
 - Waves Tune Real-Time
 - Waves SSL E-Channel
 - Waves Renaissance Reverb
 - Waves Renaissance Vox
+- Bus Processor
 - Soundtoys Crystallizer
-- Sonible smart:EQ 4
 - Soundtoys Devil-Loc Deluxe
+- United Plugins Mirror
 - Native Instruments Traktor Play
 - Native Instruments FM8
 - Native Instruments Massive
@@ -58,22 +58,16 @@ priceTrack:
 - Native Instruments Action Strings 2
 - Addictive Drums 2 Custom Collection
 - Minimal Audio Lucid
-- Native Instruments Scene Nightshade
 - Super-7
 - UVI World Suite 3
 - XLN Audio Addictive Keys
 - XLN Audio Life
 - XLN Audio XO
-- Native Instruments 24K Drums
-- Native Instruments 24K Keys
-- Native Instruments Discoteca Drums
 - Native Instruments Glaze 2
-- Native Instruments Halo Vox
-- Native Instruments Hypr
-- Native Instruments Luxa
 - Native Instruments Nacht
-- Native Instruments Roux
-- Native Instruments Session Ukulele
+- iZotope FXEQ
+- Cherry Audio CR 78 Drum Machine
+- Cherry Audio Memorymode 2
 - iZotope RX 12 Advanced
 - iZotope Neutron 5
 - FabFilter Pro-MB
@@ -83,7 +77,7 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Compare 67 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
+**TL;DR:** Compare 61 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
 
 ## Ending November 29 and 30
 <!-- role:overview -->
@@ -119,7 +113,6 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - UAD Manley Vari Mu
 - ORANGE VOCODER IV
 - Output Analog Brass and Winds
-- Slate Digital VTM
 
 ## Lower-priced picks
 <!-- role:overview -->
@@ -148,17 +141,12 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - Waves SSL E-Channel
 - Waves Renaissance Reverb
 - Waves Renaissance Vox
+- United Plugins Mirror
 - Native Instruments Traktor Play
-- Native Instruments Scene Nightshade
-- Native Instruments 24K Drums
-- Native Instruments 24K Keys
-- Native Instruments Discoteca Drums
 - Native Instruments Glaze 2
-- Native Instruments Halo Vox
-- Native Instruments Hypr
-- Native Instruments Luxa
 - Native Instruments Nacht
-- Native Instruments Roux
+- iZotope FXEQ
+- Cherry Audio CR 78 Drum Machine
 
 ## Xpand!2
 <!-- role:pick -->
@@ -314,10 +302,6 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:Output Analog Brass and Winds -->
 
-## Slate Digital VTM
-<!-- role:pick -->
-<!-- pick:Slate Digital VTM -->
-
 ## Waves Tune Real-Time
 <!-- role:pick -->
 <!-- pick:Waves Tune Real-Time -->
@@ -334,17 +318,21 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:Waves Renaissance Vox -->
 
+## Bus Processor
+<!-- role:pick -->
+<!-- pick:Bus Processor -->
+
 ## Soundtoys Crystallizer
 <!-- role:pick -->
 <!-- pick:Soundtoys Crystallizer -->
 
-## Sonible smart:EQ 4
-<!-- role:pick -->
-<!-- pick:Sonible smart:EQ 4 -->
-
 ## Soundtoys Devil-Loc Deluxe
 <!-- role:pick -->
 <!-- pick:Soundtoys Devil-Loc Deluxe -->
+
+## United Plugins Mirror
+<!-- role:pick -->
+<!-- pick:United Plugins Mirror -->
 
 ## Native Instruments Traktor Play
 <!-- role:pick -->
@@ -374,10 +362,6 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:Minimal Audio Lucid -->
 
-## Native Instruments Scene Nightshade
-<!-- role:pick -->
-<!-- pick:Native Instruments Scene Nightshade -->
-
 ## Super-7
 <!-- role:pick -->
 <!-- pick:Super-7 -->
@@ -398,45 +382,25 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:XLN Audio XO -->
 
-## Native Instruments 24K Drums
-<!-- role:pick -->
-<!-- pick:Native Instruments 24K Drums -->
-
-## Native Instruments 24K Keys
-<!-- role:pick -->
-<!-- pick:Native Instruments 24K Keys -->
-
-## Native Instruments Discoteca Drums
-<!-- role:pick -->
-<!-- pick:Native Instruments Discoteca Drums -->
-
 ## Native Instruments Glaze 2
 <!-- role:pick -->
 <!-- pick:Native Instruments Glaze 2 -->
-
-## Native Instruments Halo Vox
-<!-- role:pick -->
-<!-- pick:Native Instruments Halo Vox -->
-
-## Native Instruments Hypr
-<!-- role:pick -->
-<!-- pick:Native Instruments Hypr -->
-
-## Native Instruments Luxa
-<!-- role:pick -->
-<!-- pick:Native Instruments Luxa -->
 
 ## Native Instruments Nacht
 <!-- role:pick -->
 <!-- pick:Native Instruments Nacht -->
 
-## Native Instruments Roux
+## iZotope FXEQ
 <!-- role:pick -->
-<!-- pick:Native Instruments Roux -->
+<!-- pick:iZotope FXEQ -->
 
-## Native Instruments Session Ukulele
+## Cherry Audio CR 78 Drum Machine
 <!-- role:pick -->
-<!-- pick:Native Instruments Session Ukulele -->
+<!-- pick:Cherry Audio CR 78 Drum Machine -->
+
+## Cherry Audio Memorymode 2
+<!-- role:pick -->
+<!-- pick:Cherry Audio Memorymode 2 -->
 
 ## iZotope RX 12 Advanced
 <!-- role:pick -->
@@ -463,6 +427,7 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 
 [Black Friday price history and timing](/posts/vst-plugin-black-friday-guide/).
 
+- [Virtual Instruments](/posts/black-friday-2026-instruments-deals/)
 - [Mixing Effects](/posts/black-friday-2026-mixing-effects-deals/)
 - [Native Instruments](/posts/black-friday-2026-native-instruments-deals/)
 - [Synths and Drum Machines](/posts/black-friday-2026-synths-deals/)

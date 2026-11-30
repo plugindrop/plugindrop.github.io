@@ -2,7 +2,7 @@
 title: Black Friday 2026 Mixing Effects Deals
 description: Tracked Black Friday price drops for Mixing Effects plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-11-29T22:16:50.635176+00:00'
+updatedDate: '2026-11-30T10:10:09.631738+00:00'
 tags:
 - black-friday
 - vst
@@ -21,18 +21,20 @@ priceTrack:
 - L4 Ultramaximizer
 - Waves Bass Rider
 - Waves L1 Ultramaximizer
+- Bus Processor
 - Soundtoys Crystallizer
 - UAD EMT 140 Classic Plate Reverberator
-- Sonible smart:EQ 4
 - Soundtoys Devil-Loc Deluxe
+- United Plugins Mirror
 - Motion Bundle Upgrade from any Motion product
 - Lifeline Bundle
+- iZotope FXEQ
 - FabFilter Pro-MB
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 18 plugins and see [our evergreen comparisons](/best/reverb/) for longer-term research.
+**TL;DR:** Track temporary price drops for 20 plugins and see [our evergreen comparisons](/best/reverb/) for longer-term research.
 
 ## Waves Abbey Road Reverb Plates
 <!-- role:pick -->
@@ -84,6 +86,10 @@ H-Reverb suits producers and engineers who want both natural-sounding spaces and
 <!-- role:pick -->
 <!-- pick:Waves L1 Ultramaximizer -->
 
+## Bus Processor
+<!-- role:pick -->
+<!-- pick:Bus Processor -->
+
 ## Soundtoys Crystallizer
 <!-- role:pick -->
 <!-- pick:Soundtoys Crystallizer -->
@@ -94,17 +100,15 @@ H-Reverb suits producers and engineers who want both natural-sounding spaces and
 
 The UAD EMT 140 Classic Plate Reverberator suits producers and mix engineers who want the warmth and presence of a classic plate reverb on vocals or dense mixes, using damping and filter controls alongside plug-in-only Balance, Width, and Modulation settings to shape the sound. It runs as a VST3, AU, or AAX plugin in a supported DAW on recent macOS or Windows 10/11 systems with an Intel, AMD, or Apple silicon processor, authorized via a free iLok account with optional iLok USB hardware.
 
-## Sonible smart:EQ 4
-<!-- role:pick -->
-<!-- pick:Sonible smart:EQ 4 -->
-
-smart:EQ 4 suits mixing engineers and producers who want AI-assisted spectral balance across vocals, drums, bass, and full mixes rather than manual band-by-band EQ work. They can use it by applying its smart:filter to individual tracks or busses to correct tonal imbalances, and by grouping up to ten instances together to build an unmasking hierarchy that keeps competing elements clear across an entire mix.
-
 ## Soundtoys Devil-Loc Deluxe
 <!-- role:pick -->
 <!-- pick:Soundtoys Devil-Loc Deluxe -->
 
 Soundtoys Devil-Loc Deluxe suits producers and engineers working with drums, room mics, vocals, acoustic guitar, or lo-fi loops who want an extreme, gritty compression effect capable of making tracks sound huge and dark. They can dial in the amount of grit with the Mix knob, shape tone with the Darkness control, and choose fast or slow release times to fit the source material.
+
+## United Plugins Mirror
+<!-- role:pick -->
+<!-- pick:United Plugins Mirror -->
 
 ## Motion Bundle Upgrade from any Motion product
 <!-- role:pick -->
@@ -113,6 +117,10 @@ Soundtoys Devil-Loc Deluxe suits producers and engineers working with drums, roo
 ## Lifeline Bundle
 <!-- role:pick -->
 <!-- pick:Lifeline Bundle -->
+
+## iZotope FXEQ
+<!-- role:pick -->
+<!-- pick:iZotope FXEQ -->
 
 ## FabFilter Pro-MB
 <!-- role:pick -->
