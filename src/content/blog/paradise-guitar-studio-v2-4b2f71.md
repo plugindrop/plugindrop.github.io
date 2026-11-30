@@ -8,13 +8,12 @@ heroImage: "/images/paradise-guitar-studio-v2-4b2f71.jpg"
 score: 10.00
 rawScore: 13.09
 productKey: "Paradise Guitar Studio V2"
-priceRecordPending: true
 dealPrice: "$149.00"
 originalPrice: "$199.00"
 discount: "25% OFF"
 saleExpiry: "2026-12-30"
 saleExpirySource: "fallback"
-draft: true
+draft: false
 ---
 **TL;DR:** Paradise Guitar Studio V2 is currently 25% off its ~~$199~~ regular price at Plugin Boutique, and the V2 release adds four new amp models plus a drive/distortion pedal lineup. If guitar tone shaping is part of your workflow, this is a sale worth a look. [Grab Paradise Guitar Studio V2 at 25% off](https://www.pluginboutique.com/search?q=Paradise+Guitar+Studio+V2&a_aid=69cb95abe1763&chan=art&data1=paradise-guitar-studio-v2-4b2f71&utm_source=plugindrop&utm_medium=article&utm_campaign=paradise-guitar-studio-v2-4b2f71).
 

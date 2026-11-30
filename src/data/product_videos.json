@@ -320,11 +320,11 @@
     "source": "yt_api_fill"
   },
   "Baby Audio TAIP": {
-    "video_id": "CbRucOvuXW8",
-    "title": "TAIP - BABY Audio - CJ Beatz Tutorial",
-    "channel": "Baby Audio",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "-1MkHotfxwg",
+    "title": "Introducing TAIP by Baby Audio | AI Infused Tape Saturation & Distortion",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Baby Audio Tekno": {
     "video_id": "TH1J3Ywh6DY",
@@ -1201,11 +1201,11 @@
     "official": true
   },
   "FabFilter Mastering Bundle": {
-    "video_id": "Qog_wIM4NrE",
-    "title": "FabFilter - Mastering Bundle: Pro-Q4, Pro-C2, Pro-MB, Pro-L2 (Demo)",
-    "channel": "Jack Wryder",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "LNkaGACWuhs",
+    "title": "Introduction to FabFilter Pro-MB Multiband Compressor / Expander",
+    "channel": "FabFilter",
+    "source": "pb_page",
+    "official": true
   },
   "FabFilter Micro": {
     "video_id": "NiwYtu_KKQM",
@@ -1779,10 +1779,24 @@
     "source": "pb_page",
     "official": false
   },
+  "Melodyne 5 Assistant Upgrade from Melodyne Essential": {
+    "video_id": "IA9kotwnVrk",
+    "title": "Melodyne 5: A quantum leap in vocal editing",
+    "channel": "Celemony",
+    "source": "pb_page",
+    "official": false
+  },
   "Melodyne 5 Essential": {
     "video_id": "YY-cuF2nrr8",
     "title": "BAD Singer vs. Melodyne",
     "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
+  "Melodyne 5 Studio Upgrade from Melodyne Essential": {
+    "video_id": "wSS1OSAEisE",
+    "title": "Melodyne 5: What’s new?",
+    "channel": "Celemony",
     "source": "pb_page",
     "official": false
   },
@@ -2166,6 +2180,13 @@
     "source": "pb_page",
     "official": false
   },
+  "Ohmicide-S": {
+    "video_id": "O_Ukk04LTFY",
+    "title": "Insane Multi-Band Distortion | Ohmicide[S]",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
   "Output Analog Brass and Winds": {
     "video_id": "EFkGHwZu9-w",
     "title": "Patching with Analog Brass & Winds by Output | Tutorial & Review of Features",
@@ -2221,6 +2242,13 @@
     "channel": "Output",
     "score": 11,
     "source": "yt_api_fill"
+  },
+  "Ozone 12 Advanced Update from any previous version of Ozone Advanced": {
+    "video_id": "UtH5djPb0Sc",
+    "title": "Ozone 12 Is Here",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "PEACH": {
     "video_id": "pDsBchGDziE",
@@ -2660,6 +2688,13 @@
     "source": "pb_page",
     "official": false
   },
+  "Serato Sample": {
+    "video_id": "bxWXNO7ki9k",
+    "title": "Serato Sample VST Plugin Review | Sample Tutorial in Ableton Live",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
   "Serum": {
     "video_id": "fJTEjZUd2D4",
     "title": "Serum 2 by Xfer Records - No talking demo",
@@ -2722,6 +2757,13 @@
   "Snapback": {
     "video_id": "BfxkDoPWp2U",
     "title": "5 Things to Do with Snapback by BT & Cableguys",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
+  "Softube Drawmer S73": {
+    "video_id": "rDcsoWlfXg8",
+    "title": "Drawmer S73 Intelligent Mastering Plugin By Softube - Show & Reveal",
     "channel": "Plugin Boutique",
     "source": "pb_page",
     "official": false
@@ -2980,6 +3022,13 @@
     "channel": "musictrackjp",
     "score": 8,
     "source": "yt_api_fill",
+    "official": false
+  },
+  "Speldosa": {
+    "video_id": "C1HxOj5PDuU",
+    "title": "Speldosa - Wintergatan Music Box",
+    "channel": "Klevgrand",
+    "source": "pb_page",
     "official": false
   },
   "Spitfire Albion Colossus": {
@@ -3836,6 +3885,13 @@
     "video_id": "TE9o7USYv3o",
     "title": "🎧 Simulate different spaces on headphones with SoundID Virtual Monitoring 🎧",
     "channel": "SoundID from Sonarworks",
+    "source": "pb_page",
+    "official": false
+  },
+  "Virtual Pianist Bundle": {
+    "video_id": "g5xkdEnMNEU",
+    "title": "Get pro piano sounds with RELIC, VOGUE, SCORE & VIBE. Electric, acoustic, cinematic—easy and fast!",
+    "channel": "ujam Instruments",
     "source": "pb_page",
     "official": false
   },
