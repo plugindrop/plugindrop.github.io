@@ -28331,6 +28331,12 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-01"
+        },
+        {
+          "date": "2025-05-20",
+          "regular": 29.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-lowdown.jpg",
@@ -209716,6 +209722,11 @@
         }
       ],
       "image": "/images/plugin-prices/ozone-12-advanced-update-from-any-previous-version-of-ozone-advanced.jpg"
+    },
+    "Paradise Guitar Studio V2": {
+      "pb_url": "https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/18431-Paradise-Guitar-Studio-V2",
+      "history": [],
+      "article_slug": "paradise-guitar-studio-v2-4b2f71"
     }
   }
 }
