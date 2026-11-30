@@ -30,12 +30,19 @@ export function resolveCardImage({ post, entry, siblings = [] }) {
 function postIsFree(post) { const price = String(post?.data?.dealPrice ?? '').toUpperCase(); return ['FREE', '$0', '$0.00', '0', '0.00'].includes(price); }
 export function buildDealPool(entries, posts, now) {
   const byId = new Map();
+  const deepest = new Map();
+  for (const e of Object.values(entries ?? {})) { const i = pbProductId(e?.pb_url); if (i) deepest.set(i, Math.max(deepest.get(i) ?? 0, e?.history?.length ?? 0)); }
   for (const deal of rankLiveDeals(entries, now, { limit: Number.MAX_SAFE_INTEGER, perKeyCap: Number.MAX_SAFE_INTEGER })) {
     if (dealState(deal.entry, now) !== 'live') continue;
     if (everydayPrice(deal.entry, now)) continue;
     const id = pbProductId(deal.entry.pb_url);
     // A renamed legacy entry (redirect stub page) must not displace its canonical twin as the card for this product.
     if (`/plugin-prices/${slugify(deal.name)}/` in staticRedirects && byId.has(id)) continue;
+    // Same PB product tracked under two names: keep the twin with the deeper history so a thin auto-crawl duplicate
+    // cannot displace the indexable canonical card (the thin one would fall back to a store-direct card body).
+    if ((deal.entry?.history?.length ?? 0) < (deepest.get(id) ?? 0)) continue; // thin duplicate of a better-tracked twin
+    const prev = byId.get(id);
+    if (prev && (prev.entry?.history?.length ?? 0) >= (deal.entry?.history?.length ?? 0)) continue;
     byId.set(id, { ...deal, kind: 'tracker', post: null });
   }
   for (const post of posts) {
