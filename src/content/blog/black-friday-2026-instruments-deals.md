@@ -2,7 +2,7 @@
 title: Black Friday 2026 Virtual Instruments Deals
 description: Tracked Black Friday price drops for Virtual Instruments plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-11-30T10:10:09.631738+00:00'
+updatedDate: '2026-11-30T22:26:34.577894+00:00'
 tags:
 - black-friday
 - vst
@@ -14,17 +14,24 @@ priceTrack:
 - Xpand!2
 - Bloom KSHMR
 - Native Instruments Action Strings 2
+- Native Instruments Scene Nightshade
 - Output Analog Brass and Winds
 - UVI World Suite 3
 - XLN Audio Addictive Keys
 - XLN Audio XO
+- Native Instruments 24K Drums
+- Native Instruments 24K Keys
+- Native Instruments Discoteca Drums
 - Native Instruments Glaze 2
-- Native Instruments Nacht
+- Native Instruments Halo Vox
+- Native Instruments Hypr
+- Native Instruments Luxa
+- Native Instruments Roux
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 10 plugins and see [our evergreen comparisons](/best/instrument/) for longer-term research.
+**TL;DR:** Track temporary price drops for 17 plugins and see [our evergreen comparisons](/best/instrument/) for longer-term research.
 
 ## UAD Moog Minimoog
 <!-- role:pick -->
@@ -46,6 +53,10 @@ The UAD Moog Minimoog plugin suits keyboard players and producers who want the c
 
 Native Instruments Action Strings 2 suits composers and producers working on cinematic soundtracks who need a full orchestral string ensemble sound with dramatic tension. They can compose string parts using a range of articulations captured from multiple mic positions, drawing on over 1,370 dynamic phrases that can be tweaked and blended in limitless combinations, via the free Kontakt Player (version 7.10 or higher).
 
+## Native Instruments Scene Nightshade
+<!-- role:pick -->
+<!-- pick:Native Instruments Scene Nightshade -->
+
 ## Output Analog Brass and Winds
 <!-- role:pick -->
 <!-- pick:Output Analog Brass and Winds -->
@@ -66,17 +77,43 @@ XLN Audio Addictive Keys (Studio Grand) suits pianists and producers who want th
 
 XLN Audio XO suits producers and beatmakers who want to quickly browse, sort, and dig through large or disorganized one-shot drum sample collections. They can load their own samples (including duplicates, vague filenames, or files scattered across folders and drives) into XO's similarity-based sorting space, then sweep through sounds, build beats with the built-in sequencer, shape groove using the Accentuator and Groove Templates, and export the results as audio or MIDI, or as WAV stems, directly into their DAW or OS.
 
+## Native Instruments 24K Drums
+<!-- role:pick -->
+<!-- pick:Native Instruments 24K Drums -->
+
+Native Instruments 24K Drums suits hip hop and trap producers who want golden-era 2000s drum sounds without programming a kit from scratch, since it delivers hard-hitting kicks, razor-sharp snares, and polished percussion alongside bold, rich melodics. Producers can load it in the free Kontakt Player or Kontakt 8.1+ and immediately customize tracks using the included kits and MIDI patterns, or tap the Play Series interface for real-time control over the raw-to-crisp tonal range.
+
+## Native Instruments 24K Keys
+<!-- role:pick -->
+<!-- pick:Native Instruments 24K Keys -->
+
+## Native Instruments Discoteca Drums
+<!-- role:pick -->
+<!-- pick:Native Instruments Discoteca Drums -->
+
 ## Native Instruments Glaze 2
 <!-- role:pick -->
 <!-- pick:Native Instruments Glaze 2 -->
 
 Native Instruments Glaze 2 suits pop and hip hop producers and vocalists who want ready-made vocal textures without building chords from scratch, especially those already working inside Kontakt or the free Kontakt Player. They can load any of its 150 presets, including the special chord sets for stacked chords, pads, leads, and talkbox sounds, then use the over 30 custom chord sets and background vocals mapped across the keyboard to trigger complex harmonies instantly, shaping the sound further with the included Kontakt effects macros and the Play Series interface's real-time controls.
 
-## Native Instruments Nacht
+## Native Instruments Halo Vox
 <!-- role:pick -->
-<!-- pick:Native Instruments Nacht -->
+<!-- pick:Native Instruments Halo Vox -->
 
-Native Instruments Nacht suits techno producers who want unforgiving synths and distorted textures for basslines, pads, and leads, plus an intuitive step sequencer for building rhythms and sequences. Users can shape sounds in real time with the macro controls and work from 150 editable presets, running it in Kontakt 7.10.5 or higher or the free Kontakt Player.
+Native Instruments Halo Vox is suited to producers and vocal-focused music makers who want ready-made choral and ethereal vocal textures without building vocal sounds from scratch. They can load it in Kontakt Player (or Kontakt 8.1+) and explore its 150 editable presets, shaping pure vowels, layered textures, and processed vocal tones directly through the Play Series' real-time controls.
+
+## Native Instruments Hypr
+<!-- role:pick -->
+<!-- pick:Native Instruments Hypr -->
+
+## Native Instruments Luxa
+<!-- role:pick -->
+<!-- pick:Native Instruments Luxa -->
+
+## Native Instruments Roux
+<!-- role:pick -->
+<!-- pick:Native Instruments Roux -->
 
 ## Explore more
 <!-- role:related -->

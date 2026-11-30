@@ -2,7 +2,7 @@
 title: 'Black Friday & Cyber Monday 2026 Plugin Deals: Real Price Drops We Tracked'
 description: Black Friday and Cyber Monday plugin deals based on price drops we observed.
 pubDate: '2026-06-08T00:00:00Z'
-updatedDate: '2026-11-30T10:10:09.631738+00:00'
+updatedDate: '2026-11-30T22:26:34.577894+00:00'
 tags:
 - guide
 - vst
@@ -12,8 +12,6 @@ tags:
 evergreen: false
 draft: false
 priceTrack:
-- Xpand!2
-- SubLab XL
 - Bloom KSHMR
 - DeNoizzer
 - 'Motion: Fractal'
@@ -22,19 +20,12 @@ priceTrack:
 - Cherry Audio Crumar Spirit
 - Lifeline Bundle
 - Kilohearts Phase Plant
-- SubBoomBass 2
-- Waves Vocal Rider
-- Waves Abbey Road Reverb Plates
-- Waves API 2500
 - Waves CLA-2A
 - Waves CLA-76
 - Waves H-Reverb
-- Waves Kramer Master Tape
-- Waves PuigTec EQs
 - UAD Moog Minimoog
 - UAD Opal Morphing Synth
 - UAD Ampex ATR 102 Mastering Tape Recorder
-- L4 Ultramaximizer
 - Waves Bass Rider
 - Waves L1 Ultramaximizer
 - Model 80 Five Voice Synthesizer
@@ -43,12 +34,12 @@ priceTrack:
 - UAD Manley Vari Mu
 - ORANGE VOCODER IV
 - Output Analog Brass and Winds
-- Waves Tune Real-Time
-- Waves SSL E-Channel
-- Waves Renaissance Reverb
-- Waves Renaissance Vox
+- Softube Model 72
+- Expanse 3D
 - Bus Processor
 - Soundtoys Crystallizer
+- Xpand!2
+- SubLab XL
 - Soundtoys Devil-Loc Deluxe
 - United Plugins Mirror
 - Native Instruments Traktor Play
@@ -58,13 +49,20 @@ priceTrack:
 - Native Instruments Action Strings 2
 - Addictive Drums 2 Custom Collection
 - Minimal Audio Lucid
+- Native Instruments Scene Nightshade
 - Super-7
 - UVI World Suite 3
 - XLN Audio Addictive Keys
 - XLN Audio Life
 - XLN Audio XO
+- Native Instruments 24K Drums
+- Native Instruments 24K Keys
+- Native Instruments Discoteca Drums
 - Native Instruments Glaze 2
-- Native Instruments Nacht
+- Native Instruments Halo Vox
+- Native Instruments Hypr
+- Native Instruments Luxa
+- Native Instruments Roux
 - iZotope FXEQ
 - Cherry Audio CR 78 Drum Machine
 - Cherry Audio Memorymode 2
@@ -77,13 +75,11 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Compare 61 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
+**TL;DR:** Compare 59 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
 
 ## Ending November 29 and 30
 <!-- role:overview -->
 
-- Xpand!2
-- SubLab XL
 - Bloom KSHMR
 - DeNoizzer
 - Motion: Fractal
@@ -92,19 +88,12 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - Cherry Audio Crumar Spirit
 - Lifeline Bundle
 - Kilohearts Phase Plant
-- SubBoomBass 2
-- Waves Vocal Rider
-- Waves Abbey Road Reverb Plates
-- Waves API 2500
 - Waves CLA-2A
 - Waves CLA-76
 - Waves H-Reverb
-- Waves Kramer Master Tape
-- Waves PuigTec EQs
 - UAD Moog Minimoog
 - UAD Opal Morphing Synth
 - UAD Ampex ATR 102 Mastering Tape Recorder
-- L4 Ultramaximizer
 - Waves Bass Rider
 - Waves L1 Ultramaximizer
 - Model 80 Five Voice Synthesizer
@@ -117,48 +106,34 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ## Lower-priced picks
 <!-- role:overview -->
 
-- Xpand!2
-- SubLab XL
 - Bloom KSHMR
 - DeNoizzer
 - Motion: Fractal
 - Cherry Audio Crumar Spirit
-- Waves Vocal Rider
-- Waves Abbey Road Reverb Plates
-- Waves API 2500
 - Waves CLA-2A
 - Waves CLA-76
 - Waves H-Reverb
-- Waves Kramer Master Tape
-- Waves PuigTec EQs
 - UAD Moog Minimoog
 - UAD Opal Morphing Synth
-- L4 Ultramaximizer
 - Waves Bass Rider
 - Waves L1 Ultramaximizer
 - Softube Tape
-- Waves Tune Real-Time
-- Waves SSL E-Channel
-- Waves Renaissance Reverb
-- Waves Renaissance Vox
+- Expanse 3D
+- Xpand!2
+- SubLab XL
 - United Plugins Mirror
 - Native Instruments Traktor Play
+- Native Instruments Scene Nightshade
+- Native Instruments 24K Drums
+- Native Instruments 24K Keys
+- Native Instruments Discoteca Drums
 - Native Instruments Glaze 2
-- Native Instruments Nacht
+- Native Instruments Halo Vox
+- Native Instruments Hypr
+- Native Instruments Luxa
+- Native Instruments Roux
 - iZotope FXEQ
 - Cherry Audio CR 78 Drum Machine
-
-## Xpand!2
-<!-- role:pick -->
-<!-- pick:Xpand!2 -->
-
-This plugin suits producers and composers who need a quick multitimbral workstation for bass, pad, or sound-design parts without assembling multiple separate instruments. Each patch lets them build up to four parts with independent MIDI channels, note ranges, and polyphonic (up to 64 voices) or monophonic voice modes, then sculpt the results with six context-sensitive smart knobs, tempo-syncable arpeggiation, and the built-in effects processors.
-
-## SubLab XL
-<!-- role:pick -->
-<!-- pick:SubLab XL -->
-
-SubLab XL suits producers working on macOS (10.12+, Intel or Apple Silicon) or Windows (8 and higher) who want a sub-bass synth with expanded sound-shaping tools like added FX, modulation, and macros. They can use it as a VST2, VST3, AU, or AAX plugin within their existing DAW setup on either platform.
 
 ## Bloom KSHMR
 <!-- role:pick -->
@@ -206,22 +181,6 @@ This plugin suits producers who want a modular, drag-and-drop effects chain cove
 
 Phase Plant suits sound designers and music producers who want to build original patches from scratch rather than relying on presets, since its open modular architecture lets them freely combine generators, modulators, and effects. Users work within this semi-modular environment to design anything from compact synths to complex evolving patches, refining their own unique sound with precision in a workflow built to be intuitive.
 
-## SubBoomBass 2
-<!-- role:pick -->
-<!-- pick:SubBoomBass 2 -->
-
-## Waves Vocal Rider
-<!-- role:pick -->
-<!-- pick:Waves Vocal Rider -->
-
-## Waves Abbey Road Reverb Plates
-<!-- role:pick -->
-<!-- pick:Waves Abbey Road Reverb Plates -->
-
-## Waves API 2500
-<!-- role:pick -->
-<!-- pick:Waves API 2500 -->
-
 ## Waves CLA-2A
 <!-- role:pick -->
 <!-- pick:Waves CLA-2A -->
@@ -239,14 +198,6 @@ The Waves CLA-76 suits mix engineers and producers who want fast, aggressive FET
 <!-- pick:Waves H-Reverb -->
 
 Waves H-Reverb suits producers and mixing engineers who want to move between clean, natural room/hall reverb and more experimental, non-linear spaces within a single plugin, especially those who like shaping decay with added EQ, compression, and modulation rather than using a basic reverb. They can load it on a track in their DAW (VST/AU/AAX) and start from one of the over 240 presets, then adjust the FIR engine's decay envelope, pre-delay BPM sync, and damping controls to fit the mix, switching between the collapsed basic view and the expanded view for deeper control.
-
-## Waves Kramer Master Tape
-<!-- role:pick -->
-<!-- pick:Waves Kramer Master Tape -->
-
-## Waves PuigTec EQs
-<!-- role:pick -->
-<!-- pick:Waves PuigTec EQs -->
 
 ## UAD Moog Minimoog
 <!-- role:pick -->
@@ -266,10 +217,6 @@ Opal suits producers and sound designers who want big, record-ready analog-meets
 
 The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who want to add analog tape character to a mix or master, available for both Apollo Realtime/UAD-2 hardware and as a UAD Native plug-in across Pro Tools, Logic Pro, Ableton Live, Cubase, and Studio One. Users can select between tape types and color settings to shape saturation and harmonics, route the full ATR-102 circuit including its transformers and amplifiers, and use Auto-Gain to keep Repro and Record levels properly staged while adjusting the sound.
 
-## L4 Ultramaximizer
-<!-- role:pick -->
-<!-- pick:L4 Ultramaximizer -->
-
 ## Waves Bass Rider
 <!-- role:pick -->
 <!-- pick:Waves Bass Rider -->
@@ -286,37 +233,37 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:Softube Tape -->
 
+Softube Tape suits computer-based mix engineers and producers who want their digital mixes to sound more cohesive and "glued together" rather than like a collection of separate tracks. They can place a single instance on the master bus to emulate mixing down to a stereo tape machine, or apply it more heavily across individual tracks for a vintage-style sound, choosing from three tape machine types and adjusting the Amount knob to taste.
+
 ## UAD EMT 140 Classic Plate Reverberator
 <!-- role:pick -->
 <!-- pick:UAD EMT 140 Classic Plate Reverberator -->
+
+The UAD EMT 140 Classic Plate Reverberator suits mixers and producers who want the warm, authentic plate reverb sound heard on iconic recordings, particularly for making lead vocal tracks stand out in a dense mix. They can shape that tone using the plug-in's damping and filter controls, along with its Balance, Width, and Modulation settings.
 
 ## UAD Manley Vari Mu
 <!-- role:pick -->
 <!-- pick:UAD Manley Vari Mu -->
 
+The UAD Manley Vari Mu suits mixing and mastering engineers who need glue and tonal cohesion across individual tracks, stereo buses, or a full mix. They can use it by linking channels for a matched stereo image, choosing Left/Right or Mid/Side operation to shape stereo imaging, and dialing in the plug-in's Dry/Wet Mix control for parallel compression.
+
 ## ORANGE VOCODER IV
 <!-- role:pick -->
 <!-- pick:ORANGE VOCODER IV -->
+
+Orange Vocoder IV suits producers and sound designers who want vocal effects, robotic or creature voices, and mutated grooves, thanks to its 24 vocoding algorithms plus formant shifting, expansion, and stereo operation. They can shape sound further with the rewritten synthesizer section (Unison, Mono Legato, thru-zero linear FM), the new MIDI-controlled pitch quantizer with grain morphing, and the streamlined multi-view UI with module sub-presets and smart randomization, running as AU, AAX Native, VST 2.4, or VST 3 on macOS or Windows.
 
 ## Output Analog Brass and Winds
 <!-- role:pick -->
 <!-- pick:Output Analog Brass and Winds -->
 
-## Waves Tune Real-Time
+## Softube Model 72
 <!-- role:pick -->
-<!-- pick:Waves Tune Real-Time -->
+<!-- pick:Softube Model 72 -->
 
-## Waves SSL E-Channel
+## Expanse 3D
 <!-- role:pick -->
-<!-- pick:Waves SSL E-Channel -->
-
-## Waves Renaissance Reverb
-<!-- role:pick -->
-<!-- pick:Waves Renaissance Reverb -->
-
-## Waves Renaissance Vox
-<!-- role:pick -->
-<!-- pick:Waves Renaissance Vox -->
+<!-- pick:Expanse 3D -->
 
 ## Bus Processor
 <!-- role:pick -->
@@ -325,6 +272,14 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 ## Soundtoys Crystallizer
 <!-- role:pick -->
 <!-- pick:Soundtoys Crystallizer -->
+
+## Xpand!2
+<!-- role:pick -->
+<!-- pick:Xpand!2 -->
+
+## SubLab XL
+<!-- role:pick -->
+<!-- pick:SubLab XL -->
 
 ## Soundtoys Devil-Loc Deluxe
 <!-- role:pick -->
@@ -362,6 +317,10 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:Minimal Audio Lucid -->
 
+## Native Instruments Scene Nightshade
+<!-- role:pick -->
+<!-- pick:Native Instruments Scene Nightshade -->
+
 ## Super-7
 <!-- role:pick -->
 <!-- pick:Super-7 -->
@@ -382,13 +341,37 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:XLN Audio XO -->
 
+## Native Instruments 24K Drums
+<!-- role:pick -->
+<!-- pick:Native Instruments 24K Drums -->
+
+## Native Instruments 24K Keys
+<!-- role:pick -->
+<!-- pick:Native Instruments 24K Keys -->
+
+## Native Instruments Discoteca Drums
+<!-- role:pick -->
+<!-- pick:Native Instruments Discoteca Drums -->
+
 ## Native Instruments Glaze 2
 <!-- role:pick -->
 <!-- pick:Native Instruments Glaze 2 -->
 
-## Native Instruments Nacht
+## Native Instruments Halo Vox
 <!-- role:pick -->
-<!-- pick:Native Instruments Nacht -->
+<!-- pick:Native Instruments Halo Vox -->
+
+## Native Instruments Hypr
+<!-- role:pick -->
+<!-- pick:Native Instruments Hypr -->
+
+## Native Instruments Luxa
+<!-- role:pick -->
+<!-- pick:Native Instruments Luxa -->
+
+## Native Instruments Roux
+<!-- role:pick -->
+<!-- pick:Native Instruments Roux -->
 
 ## iZotope FXEQ
 <!-- role:pick -->
@@ -431,7 +414,6 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 - [Mixing Effects](/posts/black-friday-2026-mixing-effects-deals/)
 - [Native Instruments](/posts/black-friday-2026-native-instruments-deals/)
 - [Synths and Drum Machines](/posts/black-friday-2026-synths-deals/)
-- [Waves](/posts/black-friday-2026-waves-deals/)
 
 [Browse plugin brands](/brands/) · [Browse plugin categories](/best/)
 

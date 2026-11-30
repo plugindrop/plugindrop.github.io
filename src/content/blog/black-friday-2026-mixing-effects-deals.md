@@ -2,7 +2,7 @@
 title: Black Friday 2026 Mixing Effects Deals
 description: Tracked Black Friday price drops for Mixing Effects plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-11-30T10:10:09.631738+00:00'
+updatedDate: '2026-11-30T22:26:34.577894+00:00'
 tags:
 - black-friday
 - vst
@@ -10,17 +10,12 @@ tags:
 evergreen: false
 draft: false
 priceTrack:
-- Waves Abbey Road Reverb Plates
-- Waves API 2500
 - Waves CLA-2A
 - Waves CLA-76
 - Waves H-Reverb
-- Waves PuigTec EQs
-- Waves Renaissance Reverb
-- Waves Renaissance Vox
-- L4 Ultramaximizer
 - Waves Bass Rider
 - Waves L1 Ultramaximizer
+- Expanse 3D
 - Bus Processor
 - Soundtoys Crystallizer
 - UAD EMT 140 Classic Plate Reverberator
@@ -34,15 +29,7 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 20 plugins and see [our evergreen comparisons](/best/reverb/) for longer-term research.
-
-## Waves Abbey Road Reverb Plates
-<!-- role:pick -->
-<!-- pick:Waves Abbey Road Reverb Plates -->
-
-## Waves API 2500
-<!-- role:pick -->
-<!-- pick:Waves API 2500 -->
+**TL;DR:** Track temporary price drops for 15 plugins and see [our evergreen comparisons](/best/reverb/) for longer-term research.
 
 ## Waves CLA-2A
 <!-- role:pick -->
@@ -62,22 +49,6 @@ The Waves CLA-76 suits mix engineers and producers who want a fast, aggressive F
 
 H-Reverb suits producers and engineers who want both natural-sounding spaces and more experimental, time-bending reverb textures, and who range from those wanting quick results to those wanting deep sonic control, since its interface can collapse to basic settings or expand for detailed shaping. Users can start from one of its over 240 presets or build a space from scratch by blending its algorithmic and convolution engines, then shape the result with EQ, compression, ducking, de-essing, modulation, overdrive, resonance, and pre/post delay (with BPM-synced pre-delay for rhythmic effects), in mono, stereo, or 5.0/5.1 surround.
 
-## Waves PuigTec EQs
-<!-- role:pick -->
-<!-- pick:Waves PuigTec EQs -->
-
-## Waves Renaissance Reverb
-<!-- role:pick -->
-<!-- pick:Waves Renaissance Reverb -->
-
-## Waves Renaissance Vox
-<!-- role:pick -->
-<!-- pick:Waves Renaissance Vox -->
-
-## L4 Ultramaximizer
-<!-- role:pick -->
-<!-- pick:L4 Ultramaximizer -->
-
 ## Waves Bass Rider
 <!-- role:pick -->
 <!-- pick:Waves Bass Rider -->
@@ -85,6 +56,10 @@ H-Reverb suits producers and engineers who want both natural-sounding spaces and
 ## Waves L1 Ultramaximizer
 <!-- role:pick -->
 <!-- pick:Waves L1 Ultramaximizer -->
+
+## Expanse 3D
+<!-- role:pick -->
+<!-- pick:Expanse 3D -->
 
 ## Bus Processor
 <!-- role:pick -->

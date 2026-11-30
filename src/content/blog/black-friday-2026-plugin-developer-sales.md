@@ -2,7 +2,7 @@
 title: Black Friday 2026 Plugin Developer Sales
 description: Developer Black Friday sale announcements, end dates, and official links.
 pubDate: '2026-11-27'
-updatedDate: '2026-11-27T22:12:05.860162+00:00'
+updatedDate: '2026-11-30T22:26:34.577894+00:00'
 tags:
 - black-friday
 - vst
@@ -73,6 +73,14 @@ Announced discount: up to 75%.
 
 [Official site](https://realitone.com/) · Announcement checked 2026-11-24.
 
+## Softube
+
+Announced discount: up to 80%.
+
+[Official site](https://www.softube.com/) · Announcement checked 2026-11-30.
+
+[Our price history for Softube Drawmer S73](/plugin-prices/softube-drawmer-s73/)
+
 ## Solid State Logic
 
 [Official site](https://www.solidstatelogic.com/) · Announcement checked 2026-11-23.
@@ -97,7 +105,7 @@ Announced discount: up to 60%.
 
 ## UJAM
 
-[Official site](https://www.ujam.com/) · Announcement checked 2026-11-27.
+[Official site](https://www.ujam.com/) · Announcement checked 2026-11-30.
 
 [Our price history for Virtual Guitarist Bundle](/plugin-prices/virtual-guitarist-bundle/)
 

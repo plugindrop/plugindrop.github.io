@@ -2,7 +2,7 @@
 title: Black Friday 2026 Synths and Drum Machines Deals
 description: Tracked Black Friday price drops for Synths and Drum Machines plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-11-30T10:10:09.631738+00:00'
+updatedDate: '2026-11-30T22:26:34.577894+00:00'
 tags:
 - black-friday
 - vst
@@ -12,6 +12,7 @@ draft: false
 priceTrack:
 - UAD Opal Morphing Synth
 - Model 80 Five Voice Synthesizer
+- Softube Model 72
 - SubLab XL
 - Cherry Audio Crumar Spirit
 - Native Instruments FM8
@@ -20,7 +21,6 @@ priceTrack:
 - Native Instruments Battery 4
 - Super-7
 - Cherry Audio CR 78 Drum Machine
-- SubBoomBass 2
 - Cherry Audio Memorymode 2
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
@@ -35,6 +35,10 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ## Model 80 Five Voice Synthesizer
 <!-- role:pick -->
 <!-- pick:Model 80 Five Voice Synthesizer -->
+
+## Softube Model 72
+<!-- role:pick -->
+<!-- pick:Softube Model 72 -->
 
 ## SubLab XL
 <!-- role:pick -->
@@ -79,10 +83,6 @@ Battery 4 suits producers who want a fast, clear drum sampling workflow for elec
 ## Cherry Audio CR 78 Drum Machine
 <!-- role:pick -->
 <!-- pick:Cherry Audio CR 78 Drum Machine -->
-
-## SubBoomBass 2
-<!-- role:pick -->
-<!-- pick:SubBoomBass 2 -->
 
 ## Cherry Audio Memorymode 2
 <!-- role:pick -->
