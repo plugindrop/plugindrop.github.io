@@ -14143,5 +14143,55 @@
     "maker_quote": "Paradise Guitar Studio 2 is a crushing update to Universal Audio’s complete virtual studio for guitar.",
     "maker_quote_source_url": "https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/18431-Paradise-Guitar-Studio-V2",
     "maker_quote_retrieved": "2026-12-01"
+  },
+  "Cherry Audio DW 8K Synthesizer": {
+    "pbProductId": "18471",
+    "brand": null,
+    "product": "Cherry Audio DW 8K Synthesizer",
+    "category": null,
+    "tagline": "Virtual reproduction of the Korg DW-8000 polysynth",
+    "source_url": "https://www.pluginboutique.com/product/1-Instruments/4-Synth/18471-DW-8K-Synthesizer",
+    "retrieved": "2026-12-02",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/1-Instruments/4-Synth/18471-DW-8K-Synthesizer",
+    "tagline_source_quote": "virtual reproduction of the Korg DW-8000",
+    "tagline_checked": "2026-12-02",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 1,
+    "maker_quote": "DW-8K is Cherry Audio’s virtual reproduction of the Korg DW-8000 and one of its most ambitious emulations to date.",
+    "maker_quote_source_url": "https://www.pluginboutique.com/product/1-Instruments/4-Synth/18471-DW-8K-Synthesizer",
+    "maker_quote_retrieved": "2026-12-02"
+  },
+  "Native Instruments Electric Keys Timber Duo": {
+    "pbProductId": "16678",
+    "brand": null,
+    "product": "Native Instruments Electric Keys Timber Duo",
+    "category": null,
+    "tagline": null,
+    "source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/16678-Electric-Keys-Timber-Duo",
+    "retrieved": "2026-12-02",
+    "machine_checks": {
+      "quote_in_source": false,
+      "grounded_noun": false,
+      "lint_pass": false
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/16678-Electric-Keys-Timber-Duo",
+    "tagline_source_quote": null,
+    "tagline_checked": "2026-12-02",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "rejected",
+    "reject_reason": "JSONDecodeError",
+    "validator_version": 2,
+    "attempts": 3,
+    "maker_quote": "Electric Keys – Teak offers a warm, expressive tone that feels smooth, personal, and deeply musical.",
+    "maker_quote_source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/16678-Electric-Keys-Timber-Duo",
+    "maker_quote_retrieved": "2026-12-02"
   }
 }

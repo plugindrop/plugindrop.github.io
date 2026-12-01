@@ -34333,6 +34333,60 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-01"
+        },
+        {
+          "date": "2022-01-02",
+          "regular": 27.51,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2022-08-11",
+          "regular": 39.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2022-11-15",
+          "regular": 34.1,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-03-01",
+          "regular": 49.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-04-04",
+          "regular": 39.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-09-10",
+          "regular": 49.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-12-04",
+          "regular": 49.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-03-18",
+          "regular": 39.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-05-24",
+          "regular": 29.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-quadra.jpg",
@@ -35027,6 +35081,42 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-01"
+        },
+        {
+          "date": "2022-10-06",
+          "regular": 40.3,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2022-11-29",
+          "regular": 39.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2022-12-23",
+          "regular": 38.68,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-03-06",
+          "regular": 39.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-04-04",
+          "regular": 49.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-07-16",
+          "regular": 49.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-sines-synthesizer.jpg",
@@ -214878,6 +214968,22 @@
       "all_time_low": 149.0,
       "typical_sale": 149.0,
       "image": "/images/plugin-prices/paradise-guitar-studio-v2.jpg"
+    },
+    "Native Instruments Electric Keys Timber Duo": {
+      "pb_url": "/product/1-Instruments/55-Kontakt-Instrument/16678-Electric-Keys-Timber-Duo",
+      "typical_regular": null,
+      "typical_sale": null,
+      "all_time_low": null,
+      "notes": "Auto-discovered 2026-12-01",
+      "history": []
+    },
+    "Cherry Audio DW 8K Synthesizer": {
+      "pb_url": "/product/1-Instruments/4-Synth/18471-DW-8K-Synthesizer",
+      "typical_regular": null,
+      "typical_sale": null,
+      "all_time_low": null,
+      "notes": "Auto-discovered 2026-12-01",
+      "history": []
     }
   }
 }
