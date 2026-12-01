@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { lintContent } from '../scripts/quarantine_content.mjs';
@@ -13,4 +14,9 @@ test('rejects CTA fragments and short Plugin Boutique search queries', () => {
 
 test('a disclaimer saying not a hands-on test is not an experience claim', () => {
   assert.ok(!lintContent('This section is a practical reading of the listed specs, not a hands-on test.', '2026-10-23').includes('unsupported_experience'));
+});
+
+test('quarantine limit scales with published post count instead of a fixed 5', () => {
+  const src = fs.readFileSync(new URL('../scripts/quarantine_content.mjs', import.meta.url), 'utf8');
+  assert.match(src, /Math\.max\(minLimit, Math\.ceil\(publishedCount \* 0\.1\)\)/);
 });

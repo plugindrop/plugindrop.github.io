@@ -51,7 +51,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === scriptPath) {
 const checkOnly = process.argv.includes('--check');
 const root = path.resolve(process.argv.find((arg, index) => index > 1 && arg !== '--check') ?? 'dist');
 const blog = path.resolve('src/content/blog');
-const limit = 5;
+const minLimit = 5;
+let publishedCount = 0;
 const findings = new Map();
 const tracker = JSON.parse(fs.readFileSync('src/data/price_history.json', 'utf8'));
 const trackerEntries = { ...tracker.plugins, ...tracker.bundles };
@@ -62,6 +63,7 @@ for (const file of fs.readdirSync(blog).filter(name => name.endsWith('.md'))) {
   const front = /^---\r?\n([\s\S]*?)\r?\n---/.exec(text);
   const data = front ? yaml.load(front[1]) : {};
   if (data?.draft === true) continue;
+  publishedCount += 1;
   const trackerEnded = isPostDealEnded({ id: slug, data, body: text }, trackerEntries);
   for (const reason of lintContent(text, todayLocal(), { trackerEnded })) add(slug, reason);
   if (/installed and ready to use, enjoy!|郢ｧ|邵ｺ/.test(text)) add(slug, 'corrupt specification text');
@@ -80,7 +82,10 @@ for (const slug of fs.readdirSync(path.join(root, 'posts'))) {
 for (const [slug, reasons] of [...findings]) {
   if (!fs.existsSync(path.join(root, 'posts', slug, 'index.html'))) findings.delete(slug);
 }
-if (findings.size > limit && !checkOnly) throw new Error(`${findings.size} content pages exceed quarantine limit ${limit}; notify maintainers before deployment`);
+// 暴走ブレーキ: 期限切れセールの自然な波(Black Friday終了等)で止めないよう公開記事数の10%を上限にする。
+// 通常の期限切れは「noindex+sitemap除外」で隔離するのが設計どおりの処理で、ビルド全停止は過剰。
+const limit = Math.max(minLimit, Math.ceil(publishedCount * 0.1));
+if (findings.size > limit && !checkOnly) throw new Error(`${findings.size} content pages exceed quarantine limit ${limit} (10% of ${publishedCount} published); likely a lint rule regression, notify maintainers before deployment`);
 if (!checkOnly) fs.writeFileSync(path.join(root, 'quarantine-manifest.json'), JSON.stringify([...findings.keys()].sort()));
 const sitemaps = fs.readdirSync(root).filter(name => /^sitemap.*\.xml$/.test(name));
 for (const [slug, reasons] of findings) {
