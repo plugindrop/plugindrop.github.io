@@ -2,7 +2,7 @@
 title: Black Friday 2026 Mixing Effects Deals
 description: Tracked Black Friday price drops for Mixing Effects plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-11-30T22:26:34.577894+00:00'
+updatedDate: '2026-12-01T22:23:48.507645+00:00'
 tags:
 - black-friday
 - vst
@@ -10,11 +10,6 @@ tags:
 evergreen: false
 draft: false
 priceTrack:
-- Waves CLA-2A
-- Waves CLA-76
-- Waves H-Reverb
-- Waves Bass Rider
-- Waves L1 Ultramaximizer
 - Expanse 3D
 - Bus Processor
 - Soundtoys Crystallizer
@@ -22,40 +17,13 @@ priceTrack:
 - Soundtoys Devil-Loc Deluxe
 - United Plugins Mirror
 - Motion Bundle Upgrade from any Motion product
-- Lifeline Bundle
 - iZotope FXEQ
 - FabFilter Pro-MB
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 15 plugins and see [our evergreen comparisons](/best/reverb/) for longer-term research.
-
-## Waves CLA-2A
-<!-- role:pick -->
-<!-- pick:Waves CLA-2A -->
-
-The Waves CLA-2A suits engineers mixing vocal, bass, and guitar tracks who want the alluring, warm sound of the classic electro-optical tube compressor without hunting down the original hardware. They can use its Limiter mode to boost instrument sustain, its Mix knob for parallel compression, the included Chris Lord-Alge presets as a starting point, and the sidechain frequency filter for more targeted control, all with zero added latency in the studio or live.
-
-## Waves CLA-76
-<!-- role:pick -->
-<!-- pick:Waves CLA-76 -->
-
-The Waves CLA-76 suits mix engineers and producers who want a fast, aggressive FET-style compressor for tracking transient-heavy sources like drums and vocals, offering a choice between the "Blacky" and "Bluey" tonal characters. Users can apply it with zero added latency in both studio and live mixing contexts, dial in sound using the ALL ratio mode or Chris Lord-Alge's presets, and use the Mix and Trim controls for parallel compression and level matching.
-
-## Waves H-Reverb
-<!-- role:pick -->
-<!-- pick:Waves H-Reverb -->
-
-H-Reverb suits producers and engineers who want both natural-sounding spaces and more experimental, time-bending reverb textures, and who range from those wanting quick results to those wanting deep sonic control, since its interface can collapse to basic settings or expand for detailed shaping. Users can start from one of its over 240 presets or build a space from scratch by blending its algorithmic and convolution engines, then shape the result with EQ, compression, ducking, de-essing, modulation, overdrive, resonance, and pre/post delay (with BPM-synced pre-delay for rhythmic effects), in mono, stereo, or 5.0/5.1 surround.
-
-## Waves Bass Rider
-<!-- role:pick -->
-<!-- pick:Waves Bass Rider -->
-
-## Waves L1 Ultramaximizer
-<!-- role:pick -->
-<!-- pick:Waves L1 Ultramaximizer -->
+**TL;DR:** Track temporary price drops for 9 plugins and see [our evergreen comparisons](/best/reverb/) for longer-term research.
 
 ## Expanse 3D
 <!-- role:pick -->
@@ -88,10 +56,6 @@ Soundtoys Devil-Loc Deluxe suits producers and engineers working with drums, roo
 ## Motion Bundle Upgrade from any Motion product
 <!-- role:pick -->
 <!-- pick:Motion Bundle Upgrade from any Motion product -->
-
-## Lifeline Bundle
-<!-- role:pick -->
-<!-- pick:Lifeline Bundle -->
 
 ## iZotope FXEQ
 <!-- role:pick -->

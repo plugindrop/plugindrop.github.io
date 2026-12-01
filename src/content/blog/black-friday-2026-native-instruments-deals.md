@@ -2,7 +2,7 @@
 title: Black Friday 2026 Native Instruments Deals
 description: Tracked Black Friday price drops for Native Instruments plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-11-30T22:26:34.577894+00:00'
+updatedDate: '2026-12-01T22:23:48.507645+00:00'
 tags:
 - black-friday
 - vst
@@ -10,7 +10,6 @@ tags:
 evergreen: false
 draft: false
 priceTrack:
-- Native Instruments Traktor Play
 - Native Instruments FM8
 - Native Instruments Massive
 - Native Instruments Battery 4
@@ -19,7 +18,6 @@ priceTrack:
 - Native Instruments 24K Drums
 - Native Instruments 24K Keys
 - Native Instruments Discoteca Drums
-- Native Instruments Glaze 2
 - Native Instruments Halo Vox
 - Native Instruments Hypr
 - Native Instruments Luxa
@@ -28,13 +26,7 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 14 plugins and see [our evergreen comparisons](/brands/native-instruments/) for longer-term research.
-
-## Native Instruments Traktor Play
-<!-- role:pick -->
-<!-- pick:Native Instruments Traktor Play -->
-
-Native Instruments Traktor Play suits beginner and laptop-only DJs who want core mixing tools without a steep learning curve, since it provides two decks, visualized waveforms, hot cues, pitch fader, and an accurate sync engine, and can be used with just a laptop or with supported controllers like the AlphaTheta DDJ-FLX2 and FLX4. It also fits DJs who want built-in track access and creative extras, as it includes login-free Beatport Previews, two free months of Beatport Streaming Advanced, AutoMix, Flux Mode, loop rolls, stem-based drum removal, and Native Instruments reverb, delay, and gater effects for shaping transitions and sound.
+**TL;DR:** Track temporary price drops for 12 plugins and see [our evergreen comparisons](/brands/native-instruments/) for longer-term research.
 
 ## Native Instruments FM8
 <!-- role:pick -->
@@ -81,12 +73,6 @@ Native Instruments 24K Drums suits hip hop producers who want an authentic 2000s
 <!-- pick:Native Instruments Discoteca Drums -->
 
 Native Instruments Discoteca Drums suits Italo disco and retro-futuristic dance producers who want kicks, snares, hi-hats, and percussion modeled on classic drum machines without digging through vintage gear. Using the free Kontakt Player (or Kontakt 8.1+), they can pull from 579 sounds across 30 curated kits and apply the included MIDI patterns for quick, customizable grooves in any DAW.
-
-## Native Instruments Glaze 2
-<!-- role:pick -->
-<!-- pick:Native Instruments Glaze 2 -->
-
-Native Instruments Glaze 2 is best suited to pop and hip hop producers who want fast, chord-driven vocal textures without building harmonies by hand. With over 30 custom chord sets and background vocals mapped to keys, plus 150 presets spanning pads, leads, and talkbox-style sounds, users can trigger complex, layered vocal harmonies instantly and shape them further using the instrument's Kontakt effects macros in Native Instruments' Play Series interface.
 
 ## Native Instruments Halo Vox
 <!-- role:pick -->

@@ -2,7 +2,7 @@
 title: Black Friday 2026 Plugin Developer Sales
 description: Developer Black Friday sale announcements, end dates, and official links.
 pubDate: '2026-11-27'
-updatedDate: '2026-11-30T22:26:34.577894+00:00'
+updatedDate: '2026-12-01T22:23:48.507645+00:00'
 tags:
 - black-friday
 - vst
@@ -59,9 +59,9 @@ Announced discount: up to 87%.
 
 ## Moog Music
 
-Announced discount: up to 63%.
+Announced discount: up to 66%.
 
-[Official site](https://www.moogmusic.com/) · Announcement checked 2026-11-26.
+[Official site](https://www.moogmusic.com/) · Announcement checked 2026-12-01.
 
 ## NUGEN Audio
 
@@ -83,7 +83,7 @@ Announced discount: up to 80%.
 
 ## Solid State Logic
 
-[Official site](https://www.solidstatelogic.com/) · Announcement checked 2026-11-23.
+[Official site](https://www.solidstatelogic.com/) · Announcement checked 2026-12-01.
 
 [Our price history for SSL 4K B](/plugin-prices/ssl-4k-b/)
 
@@ -111,7 +111,7 @@ Announced discount: up to 60%.
 
 ## Universal Audio
 
-[Official site](https://www.uaudio.com/) · Announcement checked 2026-11-27.
+[Official site](https://www.uaudio.com/) · Announcement checked 2026-12-01.
 
 [Our price history for UAD 1176 Classic Limiter Collection](/plugin-prices/uad-1176-classic-limiter-collection/)
 
