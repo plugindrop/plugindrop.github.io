@@ -454,11 +454,11 @@
     "official": true
   },
   "Cherry Audio CR 78 Drum Machine": {
-    "video_id": "KSxlhlDPhIY",
-    "title": "CR-78 Drum Machine | Cherry Audio",
+    "video_id": "E1oRIcDvM6g",
+    "title": "Mr BeatBox - The CR-78 Teaser Video",
     "channel": "Cherry Audio",
-    "score": 10,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": true
   },
   "Cherry Audio Crumar Spirit": {
     "video_id": "Qu9MQ2eOBGk",
@@ -1183,6 +1183,13 @@
     "video_id": "APnJR6VaXYw",
     "title": "The Sound of the Future | Evolve Elastic",
     "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
+  "Expanse 3D": {
+    "video_id": "r2caGauuYsI",
+    "title": "Expanse 3D by JMG Sound - Introduction",
+    "channel": "United Plugins",
     "source": "pb_page",
     "official": false
   },
@@ -2775,6 +2782,13 @@
     "source": "pb_page",
     "official": false
   },
+  "Softube Model 72": {
+    "video_id": "YGcQmm31fHY",
+    "title": "Model 72 Synthesizer System – Softube",
+    "channel": "SoftubeStudios",
+    "source": "pb_page",
+    "official": false
+  },
   "Softube Summit Audio TLA-100A": {
     "video_id": "6CTycw2MU-4",
     "title": "Softube | Summit Audio TLA 100A | Sounds Like This (No Talking)",
@@ -3786,11 +3800,11 @@
     "source": "yt_api_fill"
   },
   "United Plugins Mirror": {
-    "video_id": "zF7oAUZ6ZFM",
-    "title": "United Plugins - Mirror No Talking  Demo",
-    "channel": "felice music labs",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "QlNBunhrqzY",
+    "title": "Mirror by United Plugins | Glitch Vocal Tutorial & Review of Key Features",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Usynth Core": {
     "video_id": "9QQWmBNJTp4",
