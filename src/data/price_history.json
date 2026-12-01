@@ -139548,7 +139548,9 @@
           "cur": "USD"
         }
       ],
-      "image": "/images/plugin-prices/spitfire-audio-bbc-symphony-orchestra-professional.jpg"
+      "image": "/images/plugin-prices/spitfire-audio-bbc-symphony-orchestra-professional.jpg",
+      "image_lg": "/images/plugin-prices/spitfire-audio-bbc-symphony-orchestra-professional-lg.jpg",
+      "image_lg_width": 1200
     },
     "Spitfire Chamber Strings": {
       "pb_url": "https://www.spitfireaudio.com/chamber-strings",
@@ -163557,7 +163559,9 @@
         }
       ],
       "category": "Instrument",
-      "image": "/images/plugin-prices/uvi-world-suite-3.jpg"
+      "image": "/images/plugin-prices/uvi-world-suite-3.jpg",
+      "image_lg": "/images/plugin-prices/uvi-world-suite-3-lg.jpg",
+      "image_lg_width": 625
     },
     "Unfiltered Audio BYOME": {
       "pb_url": "/search?q=Unfiltered%20Audio%20BYOME",
@@ -166776,7 +166780,9 @@
           "until": "2026-01-10"
         }
       ],
-      "image": "/images/plugin-prices/vps-avenger-2.jpg"
+      "image": "/images/plugin-prices/vps-avenger-2.jpg",
+      "image_lg": "/images/plugin-prices/vps-avenger-2-lg.jpg",
+      "image_lg_width": 625
     },
     "VRAC+": {
       "pb_url": "/product/1-Instruments/7-Drum-Machine/17673-VRAC-",
@@ -167553,7 +167559,9 @@
           "until": "2026-12-09"
         }
       ],
-      "image": "/images/plugin-prices/virtual-drummer-2-bundle.jpg"
+      "image": "/images/plugin-prices/virtual-drummer-2-bundle.jpg",
+      "image_lg": "/images/plugin-prices/virtual-drummer-2-bundle-lg.jpg",
+      "image_lg_width": 625
     },
     "Vital": {
       "pb_url": "/search?q=Vital",
@@ -168300,7 +168308,9 @@
           "until": "2026-12-17"
         }
       ],
-      "image": "/images/plugin-prices/wavestation.jpg"
+      "image": "/images/plugin-prices/wavestation.jpg",
+      "image_lg": "/images/plugin-prices/wavestation-lg.jpg",
+      "image_lg_width": 625
     },
     "WORMHOLE": {
       "pb_url": "/product/2-Effects/53-Multi-Effect-/2709-WORMHOLE-",
@@ -170463,7 +170473,9 @@
           "until": "2026-12-06"
         }
       ],
-      "image": "/images/plugin-prices/waves-kramer-master-tape.jpg"
+      "image": "/images/plugin-prices/waves-kramer-master-tape.jpg",
+      "image_lg": "/images/plugin-prices/waves-kramer-master-tape-lg.jpg",
+      "image_lg_width": 625
     },
     "Waves L1 Ultramaximizer": {
       "pb_url": "/product/2-Effects/9-Limiter/13606-L1-Ultramaximizer",
@@ -171939,7 +171951,9 @@
           "until": "2026-12-06"
         }
       ],
-      "image": "/images/plugin-prices/waves-vocal-rider.jpg"
+      "image": "/images/plugin-prices/waves-vocal-rider.jpg",
+      "image_lg": "/images/plugin-prices/waves-vocal-rider-lg.jpg",
+      "image_lg_width": 625
     },
     "Wavesfactory Cassette": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/5905-Cassette",
@@ -172389,7 +172403,9 @@
           "until": "2026-12-01"
         }
       ],
-      "image": "/images/plugin-prices/wavesfactory-cassette.jpg"
+      "image": "/images/plugin-prices/wavesfactory-cassette.jpg",
+      "image_lg": "/images/plugin-prices/wavesfactory-cassette-lg.jpg",
+      "image_lg_width": 625
     },
     "Wavesfactory Spectre": {
       "pb_url": "/product/2-Effects/42-Enhancer/4801-Spectre",
@@ -173115,7 +173131,9 @@
           "until": "2026-12-01"
         }
       ],
-      "image": "/images/plugin-prices/wavesfactory-spectre.jpg"
+      "image": "/images/plugin-prices/wavesfactory-spectre.jpg",
+      "image_lg": "/images/plugin-prices/wavesfactory-spectre-lg.jpg",
+      "image_lg_width": 625
     },
     "Wavesfactory Trackspacer": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/3259-Trackspacer",
@@ -173802,7 +173820,9 @@
           "until": "2026-12-01"
         }
       ],
-      "image": "/images/plugin-prices/wavesfactory-trackspacer.jpg"
+      "image": "/images/plugin-prices/wavesfactory-trackspacer.jpg",
+      "image_lg": "/images/plugin-prices/wavesfactory-trackspacer-lg.jpg",
+      "image_lg_width": 625
     },
     "Weiss MM-1": {
       "pb_url": "/product/2-Effects/50-Mastering-/4181-Weiss-MM-1",
@@ -217406,7 +217426,8 @@
           "cur": "USD",
           "until": "2026-12-31"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/native-instruments-electric-keys-timber-duo.jpg"
     },
     "Cherry Audio DW 8K Synthesizer": {
       "pb_url": "/product/1-Instruments/4-Synth/18471-DW-8K-Synthesizer",

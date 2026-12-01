@@ -14,7 +14,7 @@ discount: "25% OFF"
 saleExpiry: "2026-09-23"
 draft: false
 ---
-**TL;DR:** Tonal Balance Control 3 is down to $97 from a ~~$129~~ regular price, a 25% drop that matches the lowest price tracked so far. It adds a standalone desktop app, DAW target capture, and three new meters (Vocal Balance, Dynamics, Stereo Width) on top of the existing tonal balance meter. Grab it at [Plugin Boutique](https://www.pluginboutique.com/search?q=Tonal+Balance+Control+3&a_aid=69cb95abe1763&chan=art&data1=tonal-balance-control-3-b202ba&utm_source=plugindrop&utm_medium=article&utm_campaign=tonal-balance-control-3-b202ba) while the sale is live.
+**TL;DR:** Tonal Balance Control 3 is down to $97 from a ~~$129~~ regular price, a 25% drop that matches the lowest price tracked so far. It adds a standalone desktop app, DAW target capture, and three new meters (Vocal Balance, Dynamics, Stereo Width) on top of the existing tonal balance meter. Grab it at [Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/16973-Tonal-Balance-Control-3?a_aid=69cb95abe1763&chan=art&data1=tonal-balance-control-3-b202ba&utm_source=plugindrop&utm_medium=article&utm_campaign=tonal-balance-control-3-b202ba) while the sale is live.
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
