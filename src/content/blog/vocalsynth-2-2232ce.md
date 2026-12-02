@@ -14,7 +14,7 @@ discount: "85% OFF"
 saleExpiry: "2022-06-18"
 draft: false
 ---
-**TL;DR:** VocalSynth 2 is currently priced at $29, down from ~~$199~~. That matches the lowest price PluginDrop has tracked for this plugin since it started monitoring it on 2022-06-18. Grab it from [Plugin Boutique](https://www.pluginboutique.com/search?q=VocalSynth+2&a_aid=69cb95abe1763&chan=art&data1=vocalsynth-2-2232ce&utm_source=plugindrop&utm_medium=article&utm_campaign=vocalsynth-2-2232ce) while it sits at that floor.
+**TL;DR:** VocalSynth 2 is currently priced at $29, down from ~~$199~~. That matches the lowest price PluginDrop has tracked for this plugin since it started monitoring it on 2022-06-18. Grab it from [Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/4413-VocalSynth-2?a_aid=69cb95abe1763&chan=art&data1=vocalsynth-2-2232ce&utm_source=plugindrop&utm_medium=article&utm_campaign=vocalsynth-2-2232ce) while it sits at that floor.
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
@@ -80,7 +80,7 @@ A: The listing describes three play modes: Auto Mode, MIDI Mode, and Sidechain M
 
 ## Should you buy now?
 
-The tracked data points to buy now: $29 is both the lowest price and the typical sale price PluginDrop has recorded across 52 observations since 2022-06-18, and the current price is within 5% of that floor. With 100% of the 5 vocal-category products tracked in December 2026 also discounted, there's no strong signal that waiting will produce a better number. Buy through [Plugin Boutique](https://www.pluginboutique.com/search?q=VocalSynth+2&a_aid=69cb95abe1763&chan=art&data1=vocalsynth-2-2232ce&utm_source=plugindrop&utm_medium=article&utm_campaign=vocalsynth-2-2232ce) if the format and OS requirements line up with your setup.
+The tracked data points to buy now: $29 is both the lowest price and the typical sale price PluginDrop has recorded across 52 observations since 2022-06-18, and the current price is within 5% of that floor. With 100% of the 5 vocal-category products tracked in December 2026 also discounted, there's no strong signal that waiting will produce a better number. Buy through [Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/4413-VocalSynth-2?a_aid=69cb95abe1763&chan=art&data1=vocalsynth-2-2232ce&utm_source=plugindrop&utm_medium=article&utm_campaign=vocalsynth-2-2232ce) if the format and OS requirements line up with your setup.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

@@ -15,7 +15,7 @@ saleExpiry: "2027-01-01"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Lounge Lizard EP 5 is currently $89, down from a ~~$199~~ regular price. That matches the $89 lowest price tracked across 32 observations since 2025-07-03, and it's well under the $99 typical sale price. If you want an electric piano instrument without hardware, [grab it at Plugin Boutique](https://www.pluginboutique.com/search?q=Lounge+Lizard+EP+5&a_aid=69cb95abe1763&chan=art&data1=lounge-lizard-ep-5-ce5f99&utm_source=plugindrop&utm_medium=article&utm_campaign=lounge-lizard-ep-5-ce5f99) while it's at the tracked floor.
+**TL;DR:** Lounge Lizard EP 5 is currently $89, down from a ~~$199~~ regular price. That matches the $89 lowest price tracked across 32 observations since 2025-07-03, and it's well under the $99 typical sale price. If you want an electric piano instrument without hardware, [grab it at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/14967-Lounge-Lizard-EP-5-?a_aid=69cb95abe1763&chan=art&data1=lounge-lizard-ep-5-ce5f99&utm_source=plugindrop&utm_medium=article&utm_campaign=lounge-lizard-ep-5-ce5f99) while it's at the tracked floor.
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale

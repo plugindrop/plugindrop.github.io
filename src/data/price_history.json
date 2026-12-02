@@ -178128,7 +178128,9 @@
           "until": "2026-12-08"
         }
       ],
-      "image": "/images/plugin-prices/xln-audio-addictive-keys.jpg"
+      "image": "/images/plugin-prices/xln-audio-addictive-keys.jpg",
+      "image_lg": "/images/plugin-prices/xln-audio-addictive-keys-lg.jpg",
+      "image_lg_width": 625
     },
     "XLN Audio DS 10 Drum Shaper": {
       "pb_url": "/product/2-Effects/36-Transient-Shaper/1812-DS-10-Drum-Shaper",
@@ -178517,7 +178519,9 @@
           "until": "2026-12-08"
         }
       ],
-      "image": "/images/plugin-prices/xln-audio-ds-10-drum-shaper.jpg"
+      "image": "/images/plugin-prices/xln-audio-ds-10-drum-shaper.jpg",
+      "image_lg": "/images/plugin-prices/xln-audio-ds-10-drum-shaper-lg.jpg",
+      "image_lg_width": 625
     },
     "XLN Audio Life": {
       "pb_url": "/product/1-Instruments/5-Sampler/11740-Life",
@@ -178836,7 +178840,9 @@
           "until": "2026-12-08"
         }
       ],
-      "image": "/images/plugin-prices/xln-audio-life.jpg"
+      "image": "/images/plugin-prices/xln-audio-life.jpg",
+      "image_lg": "/images/plugin-prices/xln-audio-life-lg.jpg",
+      "image_lg_width": 625
     },
     "XLN Audio RC-20 Retro Color": {
       "pb_url": "/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color",
@@ -179675,7 +179681,9 @@
           "until": "2026-12-08"
         }
       ],
-      "image": "/images/plugin-prices/xln-audio-xo.jpg"
+      "image": "/images/plugin-prices/xln-audio-xo.jpg",
+      "image_lg": "/images/plugin-prices/xln-audio-xo-lg.jpg",
+      "image_lg_width": 625
     },
     "XV-5080": {
       "pb_url": "/product/1-Instruments/4-Synth/15297-XV-5080",
@@ -180856,7 +180864,9 @@
           "until": "2026-12-06"
         }
       ],
-      "image": "/images/plugin-prices/xpand-2.jpg"
+      "image": "/images/plugin-prices/xpand-2.jpg",
+      "image_lg": "/images/plugin-prices/xpand-2-lg.jpg",
+      "image_lg_width": 625
     },
     "Zen Delay Virtual": {
       "pb_url": "/product/2-Effects/10-Delay/10200-Zen-Delay-Virtual",
@@ -182318,7 +182328,9 @@
           "until": "2026-12-07"
         }
       ],
-      "image": "/images/plugin-prices/izotope-fxeq.jpg"
+      "image": "/images/plugin-prices/izotope-fxeq.jpg",
+      "image_lg": "/images/plugin-prices/izotope-fxeq-lg.jpg",
+      "image_lg_width": 625
     },
     "iZotope Insight 2": {
       "pb_url": "/product/2-Effects/25-Spectral-Analysis/4688-Insight-2",
@@ -182708,7 +182720,9 @@
           "until": "2026-12-07"
         }
       ],
-      "image": "/images/plugin-prices/izotope-insight-2.jpg"
+      "image": "/images/plugin-prices/izotope-insight-2.jpg",
+      "image_lg": "/images/plugin-prices/izotope-insight-2-lg.jpg",
+      "image_lg_width": 625
     },
     "iZotope Iris 2": {
       "pb_url": "https://www.pluginboutique.com/search?q=iZotope%20Iris%202",
@@ -183272,7 +183286,9 @@
         }
       ],
       "category": "Utility",
-      "image": "/images/plugin-prices/izotope-neutron-5.jpg"
+      "image": "/images/plugin-prices/izotope-neutron-5.jpg",
+      "image_lg": "/images/plugin-prices/izotope-neutron-5-lg.jpg",
+      "image_lg_width": 625
     },
     "iZotope Ozone 12 Advanced": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced",
@@ -183635,7 +183651,9 @@
         }
       ],
       "category": "Mastering",
-      "image": "/images/plugin-prices/izotope-ozone-12-advanced.jpg"
+      "image": "/images/plugin-prices/izotope-ozone-12-advanced.jpg",
+      "image_lg": "/images/plugin-prices/izotope-ozone-12-advanced-lg.jpg",
+      "image_lg_width": 625
     },
     "iZotope Ozone 12 Elements": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15508-Ozone-12-Elements",
@@ -183888,7 +183906,9 @@
         }
       ],
       "category": "Mastering",
-      "image": "/images/plugin-prices/izotope-ozone-12-elements.jpg"
+      "image": "/images/plugin-prices/izotope-ozone-12-elements.jpg",
+      "image_lg": "/images/plugin-prices/izotope-ozone-12-elements-lg.jpg",
+      "image_lg_width": 625
     },
     "iZotope Ozone 12 Standard": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15507-Ozone-12-Standard",
