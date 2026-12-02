@@ -2,7 +2,7 @@
 title: Black Friday 2026 Synths and Drum Machines Deals
 description: Tracked Black Friday price drops for Synths and Drum Machines plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-12-01T22:23:48.507645+00:00'
+updatedDate: '2026-12-02T10:12:38.405918+00:00'
 tags:
 - black-friday
 - vst
@@ -16,14 +16,13 @@ priceTrack:
 - Native Instruments Massive
 - Native Instruments Battery 4
 - Super-7
-- Cherry Audio Crumar Spirit
 - Cherry Audio CR 78 Drum Machine
 - Cherry Audio Memorymode 2
 heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 9 plugins and see [our evergreen comparisons](/best/synth/) for longer-term research.
+**TL;DR:** Track temporary price drops for 8 plugins and see [our evergreen comparisons](/best/synth/) for longer-term research.
 
 ## Model 80 Five Voice Synthesizer
 <!-- role:pick -->
@@ -54,12 +53,6 @@ Battery 4 suits producers who want a fast, clear drum sampling workflow for elec
 ## Super-7
 <!-- role:pick -->
 <!-- pick:Super-7 -->
-
-## Cherry Audio Crumar Spirit
-<!-- role:pick -->
-<!-- pick:Cherry Audio Crumar Spirit -->
-
-Crumar Spirit suits musicians and sound designers who want an analog monosynth with modern flexibility, offering multi-voice modes, extensive modulation, and built-in effects for everything from classic monophonic leads to richer layered textures. Users can play it monophonically or switch into unison, polyphonic (4, 8, or 16 voice), or cycle modes, then shape sounds further with the dual-filter section, Mod X/Shaper Y modulation, the Matrix Z mod matrix, the arpeggiator, and the two independent effects chains, drawing on over 430 included presets as a starting point.
 
 ## Cherry Audio CR 78 Drum Machine
 <!-- role:pick -->

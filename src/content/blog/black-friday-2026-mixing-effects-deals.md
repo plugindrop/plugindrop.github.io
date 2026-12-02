@@ -2,7 +2,7 @@
 title: Black Friday 2026 Mixing Effects Deals
 description: Tracked Black Friday price drops for Mixing Effects plugins.
 pubDate: '2026-11-23'
-updatedDate: '2026-12-01T22:23:48.507645+00:00'
+updatedDate: '2026-12-02T10:12:38.405918+00:00'
 tags:
 - black-friday
 - vst
@@ -13,7 +13,6 @@ priceTrack:
 - Expanse 3D
 - Bus Processor
 - Soundtoys Crystallizer
-- UAD EMT 140 Classic Plate Reverberator
 - Soundtoys Devil-Loc Deluxe
 - United Plugins Mirror
 - Motion Bundle Upgrade from any Motion product
@@ -23,7 +22,7 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Track temporary price drops for 9 plugins and see [our evergreen comparisons](/best/reverb/) for longer-term research.
+**TL;DR:** Track temporary price drops for 8 plugins and see [our evergreen comparisons](/best/reverb/) for longer-term research.
 
 ## Expanse 3D
 <!-- role:pick -->
@@ -36,12 +35,6 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ## Soundtoys Crystallizer
 <!-- role:pick -->
 <!-- pick:Soundtoys Crystallizer -->
-
-## UAD EMT 140 Classic Plate Reverberator
-<!-- role:pick -->
-<!-- pick:UAD EMT 140 Classic Plate Reverberator -->
-
-The UAD EMT 140 Classic Plate Reverberator suits producers and mix engineers who want the warmth and presence of a classic plate reverb on vocals or dense mixes, using damping and filter controls alongside plug-in-only Balance, Width, and Modulation settings to shape the sound. It runs as a VST3, AU, or AAX plugin in a supported DAW on recent macOS or Windows 10/11 systems with an Intel, AMD, or Apple silicon processor, authorized via a free iLok account with optional iLok USB hardware.
 
 ## Soundtoys Devil-Loc Deluxe
 <!-- role:pick -->

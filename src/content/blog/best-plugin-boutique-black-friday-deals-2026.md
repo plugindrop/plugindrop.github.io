@@ -2,7 +2,7 @@
 title: 'Black Friday & Cyber Monday 2026 Plugin Deals: Real Price Drops We Tracked'
 description: Black Friday and Cyber Monday plugin deals based on price drops we observed.
 pubDate: '2026-06-08T00:00:00Z'
-updatedDate: '2026-12-01T22:23:48.507645+00:00'
+updatedDate: '2026-12-02T10:12:38.405918+00:00'
 tags:
 - guide
 - vst
@@ -12,18 +12,14 @@ tags:
 evergreen: false
 draft: false
 priceTrack:
-- Model 80 Five Voice Synthesizer
-- ORANGE VOCODER IV
-- Output Analog Brass and Winds
 - UAD Moog Minimoog
 - UAD Ampex ATR 102 Mastering Tape Recorder
+- Model 80 Five Voice Synthesizer
 - Softube Model 72
 - Expanse 3D
 - Bus Processor
 - Soundtoys Crystallizer
-- UAD EMT 140 Classic Plate Reverberator
 - UAD Manley Vari Mu
-- DeNoizzer
 - 'Motion: Fractal'
 - Soundtoys Devil-Loc Deluxe
 - United Plugins Mirror
@@ -36,6 +32,7 @@ priceTrack:
 - Addictive Drums 2 Custom Collection
 - Minimal Audio Lucid
 - Native Instruments Scene Nightshade
+- Output Analog Brass and Winds
 - Super-7
 - UVI World Suite 3
 - XLN Audio Addictive Keys
@@ -49,7 +46,7 @@ priceTrack:
 - Native Instruments Luxa
 - Native Instruments Roux
 - iZotope FXEQ
-- Cherry Audio Crumar Spirit
+- ORANGE VOCODER IV
 - Cherry Audio CR 78 Drum Machine
 - Cherry Audio Memorymode 2
 - iZotope RX 12 Advanced
@@ -61,21 +58,13 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 ---
 <!-- guide:v4 kind=roundup -->
 
-**TL;DR:** Compare 45 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
-
-## Ending November 29 and 30
-<!-- role:overview -->
-
-- Model 80 Five Voice Synthesizer
-- ORANGE VOCODER IV
-- Output Analog Brass and Winds
+**TL;DR:** Compare 42 Black Friday and Cyber Monday plugin deals whose prices fell below their recent tracked levels.
 
 ## Lower-priced picks
 <!-- role:overview -->
 
 - UAD Moog Minimoog
 - Expanse 3D
-- DeNoizzer
 - Motion: Fractal
 - United Plugins Mirror
 - Native Instruments Scene Nightshade
@@ -89,20 +78,6 @@ heroImage: /images/best-plugin-boutique-black-friday-deals-2026.jpg
 - iZotope FXEQ
 - Cherry Audio CR 78 Drum Machine
 
-## Model 80 Five Voice Synthesizer
-<!-- role:pick -->
-<!-- pick:Model 80 Five Voice Synthesizer -->
-
-## ORANGE VOCODER IV
-<!-- role:pick -->
-<!-- pick:ORANGE VOCODER IV -->
-
-Orange Vocoder IV suits producers and sound designers who want vocal effects, robotic or creature voices, and mutated grooves, thanks to its 24 vocoding algorithms plus formant shifting, expansion, and stereo operation. They can shape sound further with the rewritten synthesizer section (Unison, Mono Legato, thru-zero linear FM), the new MIDI-controlled pitch quantizer with grain morphing, and the streamlined multi-view UI with module sub-presets and smart randomization, running as AU, AAX Native, VST 2.4, or VST 3 on macOS or Windows.
-
-## Output Analog Brass and Winds
-<!-- role:pick -->
-<!-- pick:Output Analog Brass and Winds -->
-
 ## UAD Moog Minimoog
 <!-- role:pick -->
 <!-- pick:UAD Moog Minimoog -->
@@ -114,6 +89,10 @@ This plugin suits performing synth players and producers chasing the classic Min
 <!-- pick:UAD Ampex ATR 102 Mastering Tape Recorder -->
 
 The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who want to add analog tape character to a mix or master, available for both Apollo Realtime/UAD-2 hardware and as a UAD Native plug-in across Pro Tools, Logic Pro, Ableton Live, Cubase, and Studio One. Users can select between tape types and color settings to shape saturation and harmonics, route the full ATR-102 circuit including its transformers and amplifiers, and use Auto-Gain to keep Repro and Record levels properly staged while adjusting the sound.
+
+## Model 80 Five Voice Synthesizer
+<!-- role:pick -->
+<!-- pick:Model 80 Five Voice Synthesizer -->
 
 ## Softube Model 72
 <!-- role:pick -->
@@ -131,23 +110,11 @@ The Ampex ATR-102 plug-in suits producers and mixing/mastering engineers who wan
 <!-- role:pick -->
 <!-- pick:Soundtoys Crystallizer -->
 
-## UAD EMT 140 Classic Plate Reverberator
-<!-- role:pick -->
-<!-- pick:UAD EMT 140 Classic Plate Reverberator -->
-
-The UAD EMT 140 Classic Plate Reverberator suits mixers and producers who want the warm, authentic plate reverb sound heard on iconic recordings, particularly for making lead vocal tracks stand out in a dense mix. They can shape that tone using the plug-in's damping and filter controls, along with its Balance, Width, and Modulation settings.
-
 ## UAD Manley Vari Mu
 <!-- role:pick -->
 <!-- pick:UAD Manley Vari Mu -->
 
 The UAD Manley Vari Mu suits mixing and mastering engineers who need glue and tonal cohesion across individual tracks, stereo buses, or a full mix. They can use it by linking channels for a matched stereo image, choosing Left/Right or Mid/Side operation to shape stereo imaging, and dialing in the plug-in's Dry/Wet Mix control for parallel compression.
-
-## DeNoizzer
-<!-- role:pick -->
-<!-- pick:DeNoizzer -->
-
-DeNoizzer suits producers and engineers cleaning up imperfect recordings, such as removing electronic hum, traffic rumble, or room ambience, without dulling the rest of the mix. They can use the Learn button on an isolated section of the noise for a few seconds to capture its profile, then shape the result with Threshold, Speed, and the High and Low Pass Filters, checking progress on the live spectrum display or by toggling AB comparison.
 
 ## Motion: Fractal
 <!-- role:pick -->
@@ -201,6 +168,10 @@ This plugin suits producers who want to go beyond basic effects and shape sound 
 <!-- role:pick -->
 <!-- pick:Native Instruments Scene Nightshade -->
 
+## Output Analog Brass and Winds
+<!-- role:pick -->
+<!-- pick:Output Analog Brass and Winds -->
+
 ## Super-7
 <!-- role:pick -->
 <!-- pick:Super-7 -->
@@ -253,9 +224,9 @@ This plugin suits producers who want to go beyond basic effects and shape sound 
 <!-- role:pick -->
 <!-- pick:iZotope FXEQ -->
 
-## Cherry Audio Crumar Spirit
+## ORANGE VOCODER IV
 <!-- role:pick -->
-<!-- pick:Cherry Audio Crumar Spirit -->
+<!-- pick:ORANGE VOCODER IV -->
 
 ## Cherry Audio CR 78 Drum Machine
 <!-- role:pick -->
