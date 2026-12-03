@@ -8,13 +8,12 @@ heroImage: "/images/lofi-keys-2-6e8f7b.jpg"
 score: 9.17
 rawScore: 9.17
 productKey: "Lofi Keys 2"
-priceRecordPending: true
 dealPrice: "$29.00"
 originalPrice: "$79.00"
 discount: "63% OFF"
 saleExpiry: "2027-01-02"
 saleExpirySource: "fallback"
-draft: true
+draft: false
 ---
 **TL;DR:** Lofi Keys 2 is discounted 63% off its ~~$79~~ regular price at Plugin Boutique right now. It's a lo-fi keyboard plugin built around sampled vintage instruments, a built-in coloring module, and a studio-grade effect rack, aimed at producers who want warm, worn-in keys without stacking five separate plugins. Check the [Plugin Boutique listing](https://www.pluginboutique.com/search?q=Lofi+Keys+2&a_aid=69cb95abe1763&chan=art&data1=lofi-keys-2-6e8f7b&utm_source=plugindrop&utm_medium=article&utm_campaign=lofi-keys-2-6e8f7b) for the current checkout price.
 
