@@ -187692,7 +187692,9 @@
         }
       ],
       "category": "Mastering",
-      "image": "/images/plugin-prices/izotope-ozone-12-standard.jpg"
+      "image": "/images/plugin-prices/izotope-ozone-12-standard.jpg",
+      "image_lg": "/images/plugin-prices/izotope-ozone-12-standard-lg.jpg",
+      "image_lg_width": 625
     },
     "iZotope Ozone EQ": {
       "pb_url": "/product/2-Effects/16-EQ/11504-iZotope-Ozone-EQ",
@@ -188118,7 +188120,9 @@
         }
       ],
       "category": "Utility",
-      "image": "/images/plugin-prices/izotope-tonal-balance-control-3.jpg"
+      "image": "/images/plugin-prices/izotope-tonal-balance-control-3.jpg",
+      "image_lg": "/images/plugin-prices/izotope-tonal-balance-control-3-lg.jpg",
+      "image_lg_width": 625
     },
     "iZotope Trash": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/30-Distortion/11987-Trash",
@@ -188423,7 +188427,9 @@
         }
       ],
       "category": "Saturation",
-      "image": "/images/plugin-prices/izotope-trash.jpg"
+      "image": "/images/plugin-prices/izotope-trash.jpg",
+      "image_lg": "/images/plugin-prices/izotope-trash-lg.jpg",
+      "image_lg_width": 625
     },
     "iZotope VEA": {
       "pb_url": "/product/2-Effects/54-Vocal-Processing/11847-VEA",
@@ -188930,7 +188936,9 @@
           "until": "2026-12-07"
         }
       ],
-      "image": "/images/plugin-prices/izotope-velvet.jpg"
+      "image": "/images/plugin-prices/izotope-velvet.jpg",
+      "image_lg": "/images/plugin-prices/izotope-velvet-lg.jpg",
+      "image_lg_width": 625
     },
     "iZotope VocalSynth 2": {
       "pb_url": "/product/2-Effects/54-Vocal-Processing/4413-VocalSynth-2",
@@ -189350,7 +189358,9 @@
           "cur": "USD"
         }
       ],
-      "image": "/images/plugin-prices/izotope-vocalsynth-2.jpg"
+      "image": "/images/plugin-prices/izotope-vocalsynth-2.jpg",
+      "image_lg": "/images/plugin-prices/izotope-vocalsynth-2-lg.jpg",
+      "image_lg_width": 625
     },
     "oeksound Soothe2": {
       "pb_url": "/search?q=oeksound%20Soothe2",
@@ -195579,7 +195589,9 @@
           "until": "2026-12-10"
         }
       ],
-      "image": "/images/plugin-prices/skaka.jpg"
+      "image": "/images/plugin-prices/skaka.jpg",
+      "image_lg": "/images/plugin-prices/skaka-lg.jpg",
+      "image_lg_width": 625
     },
     "DANDY": {
       "pb_url": "/product/1-Instruments/64-Virtual-Instruments/6618-DANDY",
@@ -196176,7 +196188,9 @@
           "until": "2026-12-10"
         }
       ],
-      "image": "/images/plugin-prices/esspresso.jpg"
+      "image": "/images/plugin-prices/esspresso.jpg",
+      "image_lg": "/images/plugin-prices/esspresso-lg.jpg",
+      "image_lg_width": 625
     },
     "Walls": {
       "pb_url": "/product/2-Effects/17-Reverb/15146-Walls",
@@ -227410,7 +227424,8 @@
       ],
       "article_slug": "lofi-keys-2-6e8f7b",
       "all_time_low": 29.0,
-      "typical_sale": 29.0
+      "typical_sale": 29.0,
+      "image": "/images/plugin-prices/lofi-keys-2.jpg"
     }
   }
 }

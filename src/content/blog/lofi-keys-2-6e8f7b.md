@@ -15,7 +15,7 @@ saleExpiry: "2027-01-02"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Lofi Keys 2 is discounted 63% off its ~~$79~~ regular price at Plugin Boutique right now. It's a lo-fi keyboard plugin built around sampled vintage instruments, a built-in coloring module, and a studio-grade effect rack, aimed at producers who want warm, worn-in keys without stacking five separate plugins. Check the [Plugin Boutique listing](https://www.pluginboutique.com/search?q=Lofi+Keys+2&a_aid=69cb95abe1763&chan=art&data1=lofi-keys-2-6e8f7b&utm_source=plugindrop&utm_medium=article&utm_campaign=lofi-keys-2-6e8f7b) for the current checkout price.
+**TL;DR:** Lofi Keys 2 is discounted 63% off its ~~$79~~ regular price at Plugin Boutique right now. It's a lo-fi keyboard plugin built around sampled vintage instruments, a built-in coloring module, and a studio-grade effect rack, aimed at producers who want warm, worn-in keys without stacking five separate plugins. Check the [Plugin Boutique listing](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14657-Lofi-Keys-2?a_aid=69cb95abe1763&chan=art&data1=lofi-keys-2-6e8f7b&utm_source=plugindrop&utm_medium=article&utm_campaign=lofi-keys-2-6e8f7b) for the current checkout price.
 
 <div class="video-embed">
 <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/pMyUwZbGaIs" title="63% Off Lofi Keys 2 — Warm Lo-Fi Keys for Atmospheric Tracks — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -41,7 +41,7 @@ Lofi Keys 2 is positioned for the sketch-to-arrangement stage, where you need a 
 
 ## Pricing and deal details
 
-Lofi Keys 2 normally lists for $79, and the current promotion brings that down by 63%. That's a meaningful cut on a $79 plugin, though the exact checkout total can shift with regional pricing and store-side rounding, so check the product page for current pricing before buying. The discount applies to the full plugin as listed at Plugin Boutique; nothing here indicates it's exclusive to any other storefront. You can review the listing and current price directly through the [affiliate link](https://www.pluginboutique.com/search?q=Lofi+Keys+2&a_aid=69cb95abe1763&chan=art&data1=lofi-keys-2-6e8f7b&utm_source=plugindrop&utm_medium=article&utm_campaign=lofi-keys-2-6e8f7b).
+Lofi Keys 2 normally lists for $79, and the current promotion brings that down by 63%. That's a meaningful cut on a $79 plugin, though the exact checkout total can shift with regional pricing and store-side rounding, so check the product page for current pricing before buying. The discount applies to the full plugin as listed at Plugin Boutique; nothing here indicates it's exclusive to any other storefront. You can review the listing and current price directly through the [affiliate link](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14657-Lofi-Keys-2?a_aid=69cb95abe1763&chan=art&data1=lofi-keys-2-6e8f7b&utm_source=plugindrop&utm_medium=article&utm_campaign=lofi-keys-2-6e8f7b).
 
 ## Skip it if
 
