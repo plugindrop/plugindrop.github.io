@@ -14193,5 +14193,30 @@
     "maker_quote": "Electric Keys – Teak offers a warm, expressive tone that feels smooth, personal, and deeply musical.",
     "maker_quote_source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/16678-Electric-Keys-Timber-Duo",
     "maker_quote_retrieved": "2026-12-02"
+  },
+  "Lofi Keys 2": {
+    "pbProductId": "14657",
+    "brand": null,
+    "product": "Lofi Keys 2",
+    "category": null,
+    "tagline": "Wavetable keyboard sounds and AI-powered reverb for hip-hop",
+    "source_url": "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14657-Lofi-Keys-2",
+    "retrieved": "2026-12-04",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14657-Lofi-Keys-2",
+    "tagline_source_quote": "a wavetable engine, neural-modeled effects, and an AI-powered reverb",
+    "tagline_checked": "2026-12-04",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 1,
+    "maker_quote": "Lofi Keys 2 comes with a compact interface that blends nostalgic 90s aesthetics with modern functionality.",
+    "maker_quote_source_url": "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14657-Lofi-Keys-2",
+    "maker_quote_retrieved": "2026-12-04"
   }
 }
