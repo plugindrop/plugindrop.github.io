@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import fs from 'node:fs';
 import vm from 'node:vm';
-import { resolveInternalFlag, tagPbHrefForInternal } from '../src/lib/internalTraffic.mjs';
+import { resolveInternalFlag, tagPbHrefForInternal, resolveClickMeta } from '../src/lib/internalTraffic.mjs';
 
 for (const [search, stored, expected] of [
   ['?internal=1', null, { flag: true, write: '1' }],
@@ -95,4 +95,27 @@ test('built inline script initializes gtag and tags an internal PB click', () =>
   handlers.get('click')({ target: { closest: () => anchor } });
   assert.equal(new URL(anchor.href).searchParams.has('data2'), false);
   assert.equal(window.dataLayer[2][2].traffic_type, undefined);
+  assert.equal(window.dataLayer[2][2].page_type, 'home');
+  assert.equal(window.dataLayer[2][2].placement, 'unset');
+
+  const outbound = { href: 'https://vital.audio/', closest: () => null, getAttribute: () => '' };
+  handlers.get('click')({ target: { closest: () => outbound } });
+  const last = window.dataLayer.at(-1);
+  assert.equal(last[1], 'outbound_nonpb');
+  assert.equal(last[2].link_domain, 'vital.audio');
+  assert.equal(last[2].slug, 'home');
+  const before = window.dataLayer.length;
+  handlers.get('click')({ target: { closest: () => ({ href: 'https://plugindrop.net/posts/x/', closest: () => null, getAttribute: () => '' }) } });
+  assert.equal(window.dataLayer.length, before, 'own-site links send no event');
+});
+
+test('resolveClickMeta falls back from data-slug to data1 to the path slug', () => {
+  assert.deepEqual(resolveClickMeta({ hostSlug: 'a', anchorSlug: 'b', data1: 'c', chan: 'art', data2: 'body', pathname: '/posts/x/' }),
+    { slug: 'a', chan: 'art', placement: 'body', page_type: 'posts' });
+  assert.equal(resolveClickMeta({ anchorSlug: 'b', data1: 'c', pathname: '/posts/x/' }).slug, 'b');
+  assert.equal(resolveClickMeta({ data1: 'c', pathname: '/posts/x/' }).slug, 'c');
+  assert.equal(resolveClickMeta({ pathname: '/posts/best-free/' }).slug, 'best-free');
+  assert.equal(resolveClickMeta({ pathname: '/plugin-prices/serum-2/' }).page_type, 'plugin-prices');
+  assert.equal(resolveClickMeta({ pathname: '/free/' }).page_type, 'free_index');
+  assert.deepEqual(resolveClickMeta({ pathname: '/' }), { slug: 'home', chan: 'unset', placement: 'unset', page_type: 'home' });
 });
