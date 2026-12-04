@@ -32,7 +32,7 @@ const { pluginNames } = Astro.props;
 
 const UTM = "utm_source=plugindrop&utm_medium=article&utm_campaign=price-tracker&chan=art";
 function pbLink(path: string, name: string) {
-  return basePbLink(path, UTM, { data1: slugify(name) });
+  return basePbLink(path, UTM, { data1: slugify(name), placement: 'inline-tracker' });
 }
 
 const priceData = priceDataRaw as { last_updated: string; bundles: Record<string, PriceEntry>; plugins?: Record<string, PriceEntry> };

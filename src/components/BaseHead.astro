@@ -61,10 +61,11 @@ document.addEventListener('click', function (ev) {
     var url = new URL(a.href, location.href);
     var isPb = url.hostname === 'pluginboutique.com' || url.hostname === 'www.pluginboutique.com';
     var host = a.closest('[data-slug]');
+    var linkData1 = url.searchParams.get('data1') || '';
     var meta = resolveClickMeta({
       hostSlug: host ? host.getAttribute('data-slug') : '',
       anchorSlug: a.getAttribute('data-slug') || '',
-      data1: url.searchParams.get('data1') || '',
+      data1: linkData1,
       chan: url.searchParams.get('chan') || '',
       data2: url.searchParams.get('data2') || '',
       pathname: location.pathname
@@ -77,7 +78,7 @@ document.addEventListener('click', function (ev) {
       }
       return;
     }
-    var eventData = { slug: meta.slug, chan: meta.chan, placement: meta.placement, page_type: meta.page_type, link_data1: url.searchParams.get('data1') || '' };
+    var eventData = { slug: meta.slug, chan: meta.chan, placement: meta.placement, page_type: meta.page_type, link_data1: linkData1 };
     if (internalState.flag) {
       eventData.traffic_type = 'internal';
       a.href = tagPbHrefForInternal(a.href);

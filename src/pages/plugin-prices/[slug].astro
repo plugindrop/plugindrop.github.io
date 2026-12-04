@@ -23,7 +23,7 @@ import { resolveCardImage, toCardModel } from '../../lib/homeDeals.mjs';
 import { taglineForProduct, makerQuoteForProduct } from '../../lib/dealCopy.mjs';
 import { cardCopyLine } from '../../lib/cardCopy.mjs';
 import { rarityTag, supportChips } from '../../lib/dealSignals.mjs';
-import { composeHeadline } from '../../lib/headline.mjs';
+import { composeHeadline, composePricePageTitle } from '../../lib/headline.mjs';
 import { detectBrand } from '../../lib/brands.mjs';
 import { dealState } from '../../lib/articleDeal.mjs';
 import { verdictLabel } from '../../lib/verdict.mjs';
@@ -403,7 +403,7 @@ const peerDeals = peers.map(peer => {
 });
 
 // --- Meta / JSON-LD -----------------------------------------------------------
-const pageTitle = `${name} Price History & Sale Tracker | ${SITE_TITLE}`;
+const pageTitle = composePricePageTitle(name, SITE_TITLE);
 const pageDescription = current !== null
   ? `${name} price history: currently ${formatPrice(current)}${regular !== null && onSale ? ` (regular ${formatPrice(regular)})` : ''}${seenLow ? `, lowest seen at Plugin Boutique ${formatPrice(seenLow.price)}` : ''}. Every sale we tracked, with dates.`
   : `Price history and sale tracking for ${name} at Plugin Boutique — updated regularly.`;

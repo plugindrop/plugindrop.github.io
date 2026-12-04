@@ -203,7 +203,7 @@ const _dealCopyRecord = _trackerMatch ? (dealCopy as Record<string, any>)[_track
 const _dealTagline = validatedTagline(_dealCopyRecord);
 const _dealOff = _dealState === 'live' && _fact ? pctOff(_fact.current, _fact.regular) : 0;
 const _composedTitle = _isSingleProductDeal ? composeHeadline({ brand: _dealBrand, product: _dealProduct, tagline: _dealTagline, off: _dealOff, state: _dealState, category: categoryForProduct(_trackerMatch.name, _trackerMatch.entry, _bundleNames.has(_trackerMatch.name)) }) : (_dealState !== 'live' ? title.replace(/:\s*\$\d+(?:\.\d+)?\s*\(\d+% Off\).*$/i, ': price history and last sale').replace(/\b\d{1,3}%\s*Off\b/ig, '').replace(/\s{2,}/g, ' ').replace(/^\s*[-:–—]\s*/, '').trim() : title);
-const _seoTitle = _isSingleProductDeal && currentSlug === 'amber-2-33f0f2' ? title : (_isSingleProductDeal ? composeSeoTitle({ brand: _dealBrand, product: _dealProduct, off: _dealOff, state: _dealState }) : _composedTitle);
+const _seoTitle = _isSingleProductDeal ? composeSeoTitle({ brand: _dealBrand, product: _dealProduct, off: _dealOff, state: _dealState }) : _composedTitle;
 const _urgency = _trackerMatch && _dealState === 'live' ? urgencyTag(_trackerMatch.entry, Date.now()) : null;
 const _rarity = _trackerMatch && _dealState === 'live' ? rarityTag(_trackerMatch.entry, Date.now()) : null;
 const _historyChips = _trackerMatch ? supportChips(_trackerMatch.entry, Date.now(), 3) : [];
@@ -1239,7 +1239,11 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 				{_guideParsed ? (
 					<GuideV4Body parsed={_guideParsed} traffic={_traffic} officialOnly={_trafficOfficial} officialUrl={officialUrl} trafficBrand={_trafficBrandPage} picks={_guidePicks} candidates={_alternativeCandidates} lastUpdated={priceData.last_updated} slug={currentSlug} writtenDate={(updatedDate ?? pubDate).toISOString().slice(0, 10)}>
 						<Fragment slot="header"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/posts/">Guides</a><span class="sep">/</span><span>{_composedTitle}</span></nav><div class="article-header"><h1>{_composedTitle}</h1><div class="meta"><span class="author-byline">By <a href="/about/" rel="author">SignalDrop</a></span><span class="date"><FormattedDate date={pubDate} /></span><span class="reading-time">{readingTime}</span></div></div>{!_traffic && (_showFactsTable || _showPlanTable || _showLegacyFactCard) && <details id="compare-table" class="quick-facts" open><summary>Quick facts</summary>{_showPlanTable ? <PlanTable vendorProducts={_currentVendorIds} kind={_catalog?.kind as 'comparison' | 'review'} /> : _showLegacyFactCard ? <LegacyFactCard vendorProduct={_legacyId!} /> : _compareModel.mode === 'table' ? <FactsTable model={_compareModel} /> : <VerifiedFactsList model={_compareModel} />}</details>}</Fragment>
-						<Fragment slot="footer"><AuthorBox />{!_trafficOfficial && <div class="affiliate-disclosure"><p>This post contains affiliate links. We may earn a small commission at no extra cost to you.</p></div>}</Fragment>
+						<Fragment slot="footer">
+							{freePaidModel && <FreeToPaidCta model={freePaidModel} />}
+							<AuthorBox />
+							{!_trafficOfficial && <div class="affiliate-disclosure"><p>This post contains affiliate links. We may earn a small commission at no extra cost to you.</p></div>}
+						</Fragment>
 					</GuideV4Body>
 				) : _v4Parsed && _trackerMatch ? (
 					<V4ArticleBody parsed={_v4Parsed} entry={_trackerMatch.entry} name={_trackerMatch.name} image={imageStr} state={_dealState} href={_ctaHref} pricePath={_fullPriceHistoryName ? `/plugin-prices/${slugifyProduct(_fullPriceHistoryName)}/` : null} expiry={_countdownExpiry} candidates={_alternativeCandidates} lastUpdated={priceData.last_updated} writtenDate={(updatedDate ?? pubDate).toISOString().slice(0, 10)} ctaText={_ctaLabel}>

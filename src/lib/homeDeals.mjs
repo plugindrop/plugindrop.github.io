@@ -60,7 +60,7 @@ export function buildDealPool(entries, posts, now) {
 // Some tracker pb_urls carry another page's tags (e.g. chan=art from an article deal). A card must tag its own channel.
 function untagged(url) { try { const u = new URL(url, 'https://www.pluginboutique.com'); if (!/pluginboutique\.com$/i.test(u.hostname)) return url; for (const k of ['chan', 'data1', 'data2', 'utm_source', 'utm_medium', 'utm_campaign']) u.searchParams.delete(k); return url.startsWith('/') ? u.pathname + u.search : u.toString(); } catch { return url; } }
 
-function cardChannel(source) { return { home: ['home', 'homepage', 'home-card'], tracker: ['trk', 'tracker', 'plugin-prices'], article: ['art', 'article', 'alternatives'] }[source] ?? ['home', 'homepage', 'home-card']; }
+function cardChannel(source) { return { home: ['home', 'homepage', 'home-card'], tracker: ['trk', 'tracker', 'plugin-prices'], article: ['art', 'article', 'alternatives'], brand: ['trk', 'tracker', 'brands'] }[source] ?? ['home', 'homepage', 'home-card']; }
 
 const sectionData1 = (name, section) => `${slugify(name)}${section ? `--${section}` : ''}`;
 // A renamed legacy entry only has a redirect stub page; point the card at its canonical page when that one is indexable.
@@ -80,7 +80,7 @@ export function cardTarget(deal, priceData, source = 'home', section, contentDat
   if (postPage) return `/posts/${deal.post.id}/`;
   if (pricePage) return `/plugin-prices/${slugify(deal.name)}/`;
   const channel = cardChannel(source);
-  return pbLink(untagged(deal.entry.pb_url), `chan=${channel[0]}`, { medium: channel[1], campaign: channel[2], data1: sectionData1(deal.name, section), placement: 'home-card' });
+  return pbLink(untagged(deal.entry.pb_url), `chan=${channel[0]}`, { medium: channel[1], campaign: channel[2], data1: sectionData1(deal.name, section), placement: source === 'brand' ? 'brand-card' : 'home-card' });
 }
 
 export function toCardModel(deal, { entries, priceData, now, videos = {}, copy = {}, facts = {}, source = 'home', section }) {
@@ -96,7 +96,7 @@ export function toCardModel(deal, { entries, priceData, now, videos = {}, copy =
   const rarity = deal.kind === 'tracker' ? rarityTag(deal.entry, now) : null;
   const image = resolveCardImage({ post: deal.post, entry: deal.entry, siblings });
   const channel = cardChannel(source);
-  const ctaHref = pbLink(untagged(deal.entry.pb_url), `chan=${channel[0]}`, { medium: channel[1], campaign: channel[2], data1: sectionData1(deal.name, section), placement: 'home-card' });
+  const ctaHref = pbLink(untagged(deal.entry.pb_url), `chan=${channel[0]}`, { medium: channel[1], campaign: channel[2], data1: sectionData1(deal.name, section), placement: source === 'brand' ? 'brand-card' : 'home-card' });
   const tagline = taglineForProduct(deal.name, copy);
   const aboveState = aboveUsualState(deal.entry, deal.current, now);
   const aboveUsual = aboveState?.above ?? false;
@@ -152,4 +152,10 @@ const CATEGORY_GROUPS = [
 ];
 export function categoryTiles(cards) { const published = new Set(['Synth','Reverb','Compressor','EQ','Saturation','Instrument','Bundle']); return CATEGORY_GROUPS.map(([label, categories]) => { const deals = cards.filter(c => categories.includes(c.category)); return { label, count: deals.length, image: deals.find(c => c.image.src)?.image ?? null, href: published.has(categories[0]) ? `/best/${slugify(categories[0])}/` : '/categories/' }; }).filter(t => t.count > 0); }
 function brandHref(brand, entries) { const count = Object.entries(entries).filter(([name, entry]) => detectBrand(name, entry.notes) === brand && !isSearchUrl(entry.pb_url) && isPricePageIndexable(entry)).length; return isBrandPageIndexable(count) ? `/brands/${slugify(brand)}/` : '/brands/'; }
-export function brandTiles(cards, entries = {}) { const groups = new Map(); for (const c of cards) if (c.brand) groups.set(c.brand, (groups.get(c.brand) ?? 0) + 1); return [...groups].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([brand, count]) => ({ brand, count, href: brandHref(brand, entries) })); }
+export function brandTiles(stats, entries = {}) {
+  return [...stats]
+    .filter(([, { onSaleNow }]) => onSaleNow > 0)
+    .sort(([, a], [, b]) => b.onSaleNow - a.onSaleNow)
+    .slice(0, 12)
+    .map(([brand, { onSaleNow }]) => ({ brand, count: onSaleNow, href: brandHref(brand, entries) }));
+}

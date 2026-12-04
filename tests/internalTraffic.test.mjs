@@ -98,6 +98,16 @@ test('built inline script initializes gtag and tags an internal PB click', () =>
   assert.equal(window.dataLayer[2][2].page_type, 'home');
   assert.equal(window.dataLayer[2][2].placement, 'unset');
 
+  location = new URL('https://plugindrop.net/brands/fabfilter/');
+  anchor.getAttribute = () => '';
+  anchor.href = 'https://www.pluginboutique.com/product/3?chan=trk&data1=fabfilter-pro-l-2&data2=brand';
+  handlers.get('click')({ target: { closest: () => anchor } });
+  assert.equal(window.dataLayer.at(-1)[2].slug, 'fabfilter-pro-l-2');
+  anchor.href = 'https://www.pluginboutique.com/product/3?chan=trk&data2=brand';
+  handlers.get('click')({ target: { closest: () => anchor } });
+  assert.equal(window.dataLayer.at(-1)[2].slug, 'fabfilter');
+  location = new URL('https://plugindrop.net/');
+
   const outbound = { href: 'https://vital.audio/', closest: () => null, getAttribute: () => '' };
   handlers.get('click')({ target: { closest: () => outbound } });
   const last = window.dataLayer.at(-1);

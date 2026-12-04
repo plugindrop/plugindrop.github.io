@@ -60,7 +60,7 @@ const cardEntries = { ...priceData.bundles, ...priceData.plugins };
 const cardNow = Date.now();
 const dealPool = buildDealPool(cardEntries, [], cardNow);
 const stats = brandStats(priceData, { now: cardNow, dealPool });
-const cards = dealPool.map(deal => toCardModel(deal, { entries: cardEntries, priceData, now: cardNow, videos, copy }));
+const cards = dealPool.map(deal => toCardModel(deal, { entries: cardEntries, priceData, now: cardNow, videos, copy, source: 'brand' }));
 
 interface BrandSummary {
   brand: string;

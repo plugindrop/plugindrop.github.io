@@ -16,7 +16,7 @@ import freeFacts from '../data/free_plugin_facts.json';
 import videos from '../data/product_videos.json';
 import copy from '../data/deal_copy.json';
 import facts from '../data/plugin_facts.json';
-import { siteStats } from '../lib/siteStats.mjs';
+import { brandStats, siteStats } from '../lib/siteStats.mjs';
 import { bfPhase, pickBfCards, BF_HUB_PATH, BF_DEVELOPERS_PATH } from '../lib/bfWindow.mjs';
 import { buildDealPool, toCardModel, pickSpotlight, orderForVariety, endingSoon, brandSaleClusters, categoryTiles, brandTiles, allocateSections } from '../lib/homeDeals.mjs';
 
@@ -71,7 +71,8 @@ const bfPhaseNow = bfPhase(now);
 const bfCards = bfPhaseNow ? pickBfCards(cards).map(card => withSection(card, 'bf')) : [];
 const gridCards = [...sections.gridInitial, ...sections.gridExtra];
 const gridOrders = gridOrderAttrs(gridCards);
-const categories = categoryTiles(cards), brands = brandTiles(cards, entries);
+const categories = categoryTiles(cards);
+const brands = brandTiles(brandStats(priceData, { dealPool: pool }), entries);
 const topCategories = categories.slice().sort((a, b) => b.count - a.count).slice(0, 4).map(c => ({'Synths':'Synth','Reverb & Delay':'Reverb','Compression':'Compressor','EQ & Mixing':'EQ'}[c.label] ?? c.label));
 const stats = siteStats(priceData);
 const month = stats.trackingSince ? new Date(`${stats.trackingSince}T00:00:00Z`).toLocaleDateString('en-US',{month:'short',year:'numeric',timeZone:'UTC'}) : '';
