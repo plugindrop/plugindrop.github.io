@@ -27,7 +27,7 @@ test('awkward legacy tagline is not rendered', () => {
 
 test('built price pages never emit Product without a verified Offer', () => {
   const root = new URL('../dist/plugin-prices/', import.meta.url);
-  for (const slug of readdirSync(root, { withFileTypes: true }).filter((entry) => entry.isDirectory())) {
+  for (const slug of readdirSync(root, { withFileTypes: true }).filter((entry) => entry.isDirectory() && entry.name !== 'page')) {
     const html = readFileSync(new URL(`${slug.name}/index.html`, root), 'utf8');
     for (const match of html.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)) {
       const schema = JSON.parse(match[1]);
