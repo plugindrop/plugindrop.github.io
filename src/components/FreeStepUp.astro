@@ -1,0 +1,34 @@
+---
+import { pbLink, slugify } from '../lib/priceUtils';
+// One paid step-up slot per category on /free/. `models` come from freeToPaid() so the
+// price line is only shown when a recent tracker check exists (same rule as FreeToPaidCta).
+const { models } = Astro.props;
+const slots = models.map((model) => ({
+  model,
+  pricePath: `/plugin-prices/${slugify(model.name)}/`,
+  pbUrl: model.showPrice ? pbLink(model.entry.pb_url, 'chan=freecta', { placement: 'free-stepup', campaign: model.slug, data1: model.slug }) : null,
+}));
+---
+<section class="free-stepup" aria-label="Paid plugins we track">
+  <h2>Want more than free? Paid options we track</h2>
+  <p>Affiliate links: we may earn a commission at no extra cost to you. Prices come from our own checks.</p>
+  <div class="stepup-grid">
+    {slots.map(({ model, pricePath, pbUrl }) => (
+      <article class="stepup-card" data-slug={model.slug}>
+        <span class="stepup-cat">{model.category}</span>
+        <h3>{model.name}</h3>
+        <p>{model.body}</p>
+        <div class="stepup-actions"><a href={pricePath}>See price history</a>{pbUrl && <a href={pbUrl} target="_blank" rel="noopener sponsored">Check current price</a>}</div>
+      </article>
+    ))}
+  </div>
+</section>
+<style>
+.free-stepup{margin:2rem 0}.free-stepup h2{font-size:1.2rem;font-weight:700;margin:0 0 .4rem}.free-stepup>p{font-size:.85rem;color:var(--text-muted);margin:0 0 1rem}
+.stepup-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.75rem}
+.stepup-card{display:flex;flex-direction:column;gap:.35rem;padding:1rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-card)}
+.stepup-cat{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--text-muted)}
+.stepup-card h3{margin:0;font-size:1rem}.stepup-card p{margin:0;font-size:.85rem;color:var(--text-muted)}
+.stepup-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem}
+.stepup-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem .9rem;border:1px solid var(--accent);border-radius:4px;font-size:.85rem;text-align:center}
+</style>

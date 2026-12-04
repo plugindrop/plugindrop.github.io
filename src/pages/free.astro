@@ -6,6 +6,10 @@ import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import FreeCard from '../components/FreeCard.astro';
 import GuideCard from '../components/GuideCard.astro';
+import FreeStepUp from '../components/FreeStepUp.astro';
+import freeToPaidMap from '../data/free_to_paid_map.json';
+import priceDataRaw from '../data/price_history.json';
+import { freeStepUpModels } from '../lib/freeToPaid.mjs';
 import { SITE_TITLE } from '../consts';
 import freeFacts from '../data/free_plugin_facts.json';
 
@@ -21,6 +25,8 @@ const VERIFIED_GUIDES = Object.entries(freeFacts.articles).map(([slug, products]
 	title: allPosts.find(post => post.id.replace(/\.mdx?$/, '') === slug)?.data.title ?? slug,
 	count: products.filter(product => ['license', 'os', 'formats', 'version_date', 'registration'].filter(field => product.facts[field]).length >= 3).length,
 })).filter(guide => guide.count > 0);
+
+const stepUpModels = freeStepUpModels(freeToPaidMap, priceDataRaw);
 
 const guidePosts = allPosts.filter(post => !post.data.draft && post.data.heroImage && post.data.aiImage !== true && post.id.startsWith("best-free-")).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()).slice(0, 8);
 
@@ -118,6 +124,8 @@ const breadcrumbLD = {
 				<p>{freePosts.length} free music production tools — updated daily</p>
 			</div>
 			{freeItems.length > 0 && <section aria-label="Free plugin downloads"><h2>Download from the developer</h2><div class="free-grid">{freeItems.map(item => <FreeCard item={item} />)}</div></section>}
+
+			{stepUpModels.length > 0 && <FreeStepUp models={stepUpModels} />}
 
 			<section class="guide-section" aria-label="Developer verified comparisons">
 				<h2>Compare facts from developer pages</h2>

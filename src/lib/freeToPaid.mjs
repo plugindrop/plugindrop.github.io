@@ -18,3 +18,13 @@ export function freeToPaid(slug, map, prices, now = new Date()) {
     body: recent && current != null ? `${name} is a paid ${selection.category} plugin. Tracked price: $${current}${regular != null ? ` (regular $${regular})` : ''}, checked ${new Date(latest.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}.${pct != null ? ` ${pct}% off right now.` : ''}` : `${name} is a paid ${selection.category} plugin.`,
     showPrice: Boolean(recent && current != null), pct };
 }
+
+// One step-up slot per paid product and per category (the map repeats the same pick across guides).
+export function freeStepUpModels(map, prices, now = new Date()) {
+  const models = [];
+  for (const slug of Object.keys(map ?? {})) {
+    const model = freeToPaid(slug, map, prices, now);
+    if (model && !models.some(other => other.name === model.name || other.category === model.category)) models.push(model);
+  }
+  return models;
+}
