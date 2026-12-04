@@ -85,7 +85,7 @@ function isSaleDeal(tags: string[], hasPriceOrAffiliate: boolean): boolean {
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={`All Deals | ${SITE_TITLE}`} description={SITE_DESCRIPTION} />
+		<BaseHead title={`Articles & Guides | ${SITE_TITLE}`} description={SITE_DESCRIPTION} />
 		<style>
 			.posts-onsale{margin:0 0 2rem}.posts-onsale-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:.8rem}.posts-onsale-head h2{margin:0;font-size:1.25rem}.posts-onsale-head a{font-size:.85rem}
 			.posts-onsale-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;align-items:stretch}
@@ -338,7 +338,7 @@ function isSaleDeal(tags: string[], hasPriceOrAffiliate: boolean): boolean {
 		<Header />
 		<main id="main-content">
 			<div class="page-intro">
-				<h1>All Deals</h1>
+				<h1>Articles</h1>
 				<p>{posts.length} plugin deals, free downloads &amp; flash sales</p>
 			</div>
 
@@ -358,7 +358,7 @@ function isSaleDeal(tags: string[], hasPriceOrAffiliate: boolean): boolean {
 
 			<!-- Filter bar -->
 			<div class="filter-bar" role="group" aria-label="Filter deals">
-				<button class="filter-btn active" data-filter="all">All Deals</button>
+				<button class="filter-btn active" data-filter="all">All</button>
 				<button class="filter-btn" data-filter="free">
 					<span class="dot" style="background: var(--free-text)"></span> Free
 				</button>
