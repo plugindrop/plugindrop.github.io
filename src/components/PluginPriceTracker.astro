@@ -1,0 +1,528 @@
+---
+import BaseHead from './BaseHead.astro';
+import Footer from './Footer.astro';
+import Header from './Header.astro';
+import { SITE_TITLE } from '../consts';
+import programmaticPages from '../data/programmatic_pages.json';
+import { formatPrice, pbLink } from '../lib/priceUtils';
+import { slugifyProduct } from '../lib/indexPolicy.mjs';
+import { allRows, categoryCounts, developers, last_updated, onSaleCount, totalTracked, CATEGORIES, PAGE_SIZE, pageCount, trackerPagePath } from '../lib/priceTracker';
+
+interface Props {
+  page?: number;
+}
+
+const { page = 1 } = Astro.props;
+const first = (page - 1) * PAGE_SIZE;
+const pageRows = allRows.slice(first, first + PAGE_SIZE);
+const sections = [
+  { id: 'individual', title: 'Individual Plugins', label: 'Plugin' },
+  { id: 'bundles', title: 'Plugin Bundles', label: 'Bundle' },
+].map(section => ({ ...section, rows: pageRows.filter(row => row.section === section.id) }));
+const categories = [...new Set([...CATEGORIES, ...categoryCounts.keys()])];
+const title = `Plugin Bundle Price Tracker — VST Bundle Price History${page > 1 ? ` (Page ${page})` : ''} | ${SITE_TITLE}`;
+
+function fableVerdictLabel(verdict: 'good' | 'ok' | 'bad' | 'none', onSale: boolean): string {
+  if (verdict === 'none') return 'WAIT';
+  if (verdict === 'good') return 'BUY NOW';
+  if (verdict === 'ok') return 'FAIR SALE';
+  return onSale ? 'AVERAGE' : 'WAIT';
+}
+
+const pageLD = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "VST Plugin Price Tracker — Bundles & Individual Plugins",
+  "description": "Track current and historical prices for major VST plugins and bundles at Plugin Boutique. FabFilter, Kilohearts, iZotope, Waves, Serum 2 and more. Updated regularly.",
+  "url": new URL(trackerPagePath(page), Astro.site).href,
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title={title}
+      description="Track current and historical prices for major VST plugin bundles at Plugin Boutique: FabFilter, NI Komplete, iZotope, Arturia, Waves, Soundtoys. Updated weekly."
+    />
+    <script type="application/ld+json" set:html={JSON.stringify(pageLD)} />
+    <style>
+      main { max-width: 1360px; margin: 0 auto; padding: .3rem 1rem; }
+
+      .page-header { margin-bottom: .35rem; max-width: 720px; }
+      .page-header h1 { font-size: 1.8rem; font-weight: 800; margin: 0 0 0.6rem; line-height: 1.2; }
+      .page-header .subtitle { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; margin: 0 0 0.4rem; }
+      .page-header .meta { display:none; font-size: 0.78rem; color: var(--text-muted); }
+      .page-header .meta a { color: var(--accent); }
+
+      /* Stat chips */
+      .stats-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: .1rem 0 .2rem; }
+      .stat-chip {
+        display: flex; align-items: center; gap: 0.65rem;
+        background: transparent; border: 0;
+        padding: 0 .7rem 0 0; border-radius: 0;
+      }
+      .stat-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+      .stat-dot.sale { background: var(--sale-text); }
+      .stat-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-muted); margin: 0 0 0.15rem; }
+      .stat-value {
+        font-size: 0.95rem; font-weight: 800; color: var(--text-primary);
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      }
+
+      h2.section-title {
+        font-size: 1.1rem; font-weight: 800; margin: 0 0 .3rem; color: var(--text-primary);
+        padding-top: 0;
+      }
+
+      /* Search and filters */
+      .tracker-toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        background: var(--bg-base);
+        padding: 0.35rem 0;
+        margin: 0 0 .5rem;
+        border-bottom: 1px solid var(--border);
+      }
+      .search-wrap {
+        display: flex; align-items: center; gap: 0.85rem; flex-wrap: wrap;
+        margin-bottom: 0.4rem;
+      }
+      .search-input {
+        flex: 1 1 260px; min-width: 200px;
+        background: var(--bg-card); border: 1px solid var(--border); color: var(--text-primary);
+        padding: 0.55rem 0.9rem; border-radius: 8px; font-size: 0.9rem; font-family: inherit;
+      }
+      .search-input::placeholder { color: var(--text-muted); }
+      .search-input:focus { outline: none; border-color: var(--accent-border-hover); }
+      .search-count { font-size: 0.75rem; color: var(--text-muted); white-space: nowrap; }
+
+      .tracker-results { min-width: 0; }
+
+      @media (max-width: 800px) {
+        .tracker-toolbar { position: static; }
+      }
+
+      /* Ledger table */
+      .ledger-wrap {
+        overflow-x: auto;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        background: var(--bg-card);
+        margin-bottom: 1rem;
+        -webkit-overflow-scrolling: touch;
+      }
+      .ledger-table { width: 100%; min-width: 700px; border-collapse: collapse; font-size: 0.78rem; }
+      .ledger-table thead th {
+        text-align: left; padding: 0.65rem 1rem; background: var(--bg-low);
+        color: var(--text-muted); font-size: 0.68rem; text-transform: uppercase;
+        letter-spacing: 0.06em; font-weight: 700; white-space: nowrap;
+        border-bottom: 1px solid var(--border);
+      }
+      .ledger-table thead th[data-sort] { cursor: pointer; user-select: none; }
+      .ledger-table thead th[data-sort]:hover { color: var(--text-secondary); }
+      .ledger-table thead th[data-sort]::after {
+        content: '\2195'; display: inline-block; margin-left: 0.35em; opacity: 0.35; font-size: 0.85em;
+      }
+      .ledger-table thead th[data-sort].sorted-asc::after { content: '\2191'; opacity: 1; color: var(--accent); }
+      .ledger-table thead th[data-sort].sorted-desc::after { content: '\2193'; opacity: 1; color: var(--accent); }
+
+      .ledger-table tbody tr { border-bottom: 1px solid var(--border-light); transition: background 0.15s; }
+      .ledger-table tbody tr:last-child { border-bottom: none; }
+      .ledger-table tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.015); }
+      .ledger-table tbody tr:hover { background: var(--bg-card-hover); }
+      .ledger-table tbody tr.is-sale td:first-child { box-shadow: inset 3px 0 0 var(--sale-text); }
+      .ledger-table td { padding: 0 .4rem; vertical-align: middle; color: var(--text-secondary); }
+
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .plugin-name-link { font-weight: 700; color: var(--text-primary); font-size: 0.95rem; text-decoration: none; }
+      .plugin-name-link:hover { color: var(--accent); }
+      .plugin-notes {
+        font-size: 0.72rem; color: var(--text-muted); margin-top: 0.2rem;
+        line-height: 1.4; max-width: 300px;
+      }
+      .cat-tag {
+        display: inline-block; margin-top: 0.35rem; padding: 0.1rem 0.5rem; border-radius: 4px;
+        background: var(--tag-bg); color: var(--tag-text); font-size: 0.64rem; font-weight: 700;
+        text-transform: uppercase; letter-spacing: 0.05em;
+      }
+
+      .price-current { font-size: 1rem; font-weight: 800; color: var(--text-primary); }
+      .price-current.on-sale { color: var(--sale-text); }
+      .price-regular-strike { text-decoration: line-through; color: var(--text-muted); font-weight: 400; }
+
+      .off-badge {
+        display: inline-block; padding: 0.15rem 0.55rem; border-radius: 4px;
+        background: var(--sale-bg); color: var(--sale-text);
+        font-weight: 700; font-size: 0.72rem; white-space: nowrap;
+      }
+      .off-none { color: var(--text-muted); }
+
+      .score-badge {
+        display: inline-block; min-width: 2.25rem; padding: 0.15rem 0.45rem;
+        border-radius: var(--radius-sm); text-align: center; font-weight: 700; font-size: 0.78rem;
+      }
+      .score-badge.good { background: var(--verdict-good); color: var(--bg-base); }
+      .score-badge.ok { background: var(--verdict-ok); color: var(--bg-base); }
+      .score-badge.bad { background: var(--verdict-bad); color: var(--text-primary); }
+      .verdict-chip-card {
+        display: inline-block;
+        font-size: 0.62rem; font-weight: 700; text-transform: uppercase;
+        letter-spacing: 0.07em; padding: 0.15rem 0.45rem;
+        border-radius: 4px; border: 1px solid currentColor;
+        background: color-mix(in srgb, currentColor 10%, transparent);
+        white-space: nowrap; margin-left: 0.35rem; vertical-align: middle;
+      }
+      .vchip-buy  { color: #4ade80; }
+      .vchip-fair { color: #facc15; }
+      .vchip-avg  { color: var(--text-muted); }
+      .score-none { color: var(--text-muted); }
+      .score-legend { display:none; }
+
+      .spark-svg { display: block; }
+      .spark-placeholder { color: var(--text-muted); font-size: 0.85rem; }
+
+      .low-price { font-weight: 700; color: var(--text-primary); }
+      .low-date { font-size: 0.68rem; color: var(--text-muted); margin-top: 0.15rem; }
+      .low-none { font-size: 0.75rem; color: var(--text-muted); font-style: italic; white-space: nowrap; }
+
+      .cta-btn-sm {
+        display: inline-block; padding: 0.4rem 0.85rem; border-radius: 6px;
+        background: transparent; color: var(--accent); border: 1px solid var(--accent);
+        text-decoration: none; font-size: 0.78rem; font-weight: 700; white-space: nowrap;
+        transition: background 0.15s, color 0.15s;
+      }
+      .cta-btn-sm:hover { background: var(--accent); color: #0b0e0d; }
+
+      /* Footer note */
+      .footer-note {
+        margin-top: 1rem; padding: 1.25rem 1.5rem;
+        border-left: 3px solid var(--accent-muted);
+        color: var(--text-secondary); font-size: 0.875rem; line-height: 1.7;
+      }
+      .footer-note p { margin: 0 0 0.4rem; }
+      .footer-note p:last-child { margin: 0; }
+
+      /* 640px breakpoint */
+      @media (max-width: 640px) {
+        .search-row {
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0.5rem;
+        }
+        .search-input { min-width: 0; width: 100%; }
+        .verdict-chip-card { font-size: 0.58rem; padding: 0.1rem 0.35rem; }
+        .tracker-toolbar {
+          flex-wrap: wrap;
+          gap: 0.5rem;
+        }
+        .ledger-table th, .ledger-table td {
+          padding: 0.4rem 0.5rem;
+          font-size: 0.78rem;
+        }
+        .score-badge {
+          font-size: 0.65rem;
+          padding: 0.1rem 0.3rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .page-header h1 { font-size: 1.5rem; }
+        .stats-row { gap: 0.5rem; }
+        .stat-chip { padding: 0.5rem 0.75rem; }
+      }
+      .quick-filters, .tracker-presets { display:flex; align-items:center; flex-wrap:wrap; gap:.45rem; }
+      .tracker-toolbar { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem; }
+      .search-wrap { flex:1 1 300px; min-width:250px; margin:0; }
+      .quick-filters { flex:1 1 auto; }
+      .tracker-toolbar[hidden], .tracker-presets[hidden], .tracker-pages[hidden], .ledger-wrap[hidden] { display: none; }
+      .tracker-pages { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem; margin: 1rem 0; }
+      .tracker-pages a { color: var(--accent); }
+      .tracker-pages button { padding: .35rem .65rem; border: 1px solid var(--border); background: var(--bg-card); color: var(--text-primary); font: inherit; }
+      .tracker-pages button:disabled { opacity: .5; }
+      #tracker-status { margin: .4rem 0; color: var(--text-secondary); }
+      .quick-filters label { color:var(--text-muted); font:.68rem var(--font-mono); }
+      .quick-filters select { margin-left:.2rem; padding:.4rem; background:var(--bg-card); border:1px solid var(--border); color:var(--text-primary); font:inherit; }
+      .quick-filters .sale-toggle { display:flex; align-items:center; gap:.25rem; color:var(--text-primary); }
+      .tracker-presets { margin-bottom:.35rem; }
+      .tracker-presets button { padding:.45rem .7rem; border:1px solid var(--border); background:var(--bg-card); color:var(--text-secondary); font:.7rem var(--font-mono); cursor:pointer; }
+      .tracker-presets button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
+      .ledger-art { float:left; width:96px; height:60px; margin-right:.55rem; background:var(--bg-low); }.ledger-thumb[hidden]{display:none}.ledger-thumb { display:block; width:100%; height:100%; object-fit:cover; }.ledger-fallback[hidden]{display:none}.ledger-fallback{display:flex;width:100%;height:100%;align-items:center;justify-content:center;color:var(--text-muted);font:700 1.4rem var(--font-display)}
+      .ledger-brand, .ends-label, .history-link { display:block; font-size:.65rem; color:var(--text-muted); }
+      .history-link { color:var(--accent); margin-top:.2rem; }
+      .ends-label { margin-top:.3rem; white-space:nowrap; }
+      .plugin-notes { display:none; }
+      .cat-tag { margin-top:.1rem; }
+      .ledger-table th:nth-child(5), .ledger-table td:nth-child(5), .ledger-table th:nth-child(6), .ledger-table td:nth-child(6) { display:none; }
+      .ledger-table tbody tr.ledger-row { height:60px; }
+      .ledger-art { height:60px; }
+      .tracker-links { margin:.5rem 0; color:var(--text-secondary); }
+      .tracker-links a { color:var(--accent); margin-right:.7rem; white-space:nowrap; }
+      @media(max-width:700px) {
+        main { overflow-x:hidden; }
+        .tracker-toolbar { display:block; }
+        .search-wrap { min-width:0; margin-bottom:.4rem; }
+        .stats-row { gap:.3rem; }
+        .stat-chip { padding:.3rem .4rem; }
+        .stat-value { font-size:.75rem; }
+        .tracker-presets { flex-wrap:nowrap; overflow-x:auto; }
+        .tracker-presets button { flex:none; }
+        .quick-filters select { max-width:130px; }
+        .tracker-toolbar { position:sticky; }
+        .ledger-wrap { overflow:visible; border:0; background:transparent; }
+        .ledger-table { min-width:0; display:block; }
+        .ledger-table thead { display:none; }
+        .ledger-table tbody { display:block; }
+        .ledger-table tbody tr.ledger-row { display:grid; grid-template-columns: minmax(0,1fr) 105px; height:auto; gap:.1rem .3rem; margin-bottom:.3rem; padding:.35rem; border:1px solid var(--border); background:var(--bg-card); }
+        .ledger-table tbody tr.ledger-row[style*="display: none"] { display:none; }
+        .ledger-table td { padding:.1rem; }
+        .ledger-table td:first-child { grid-column:1 / -1; min-height:56px; min-width:0; }
+        .ledger-table td:nth-child(2) { grid-column:1; grid-row:2; }
+        .ledger-table td:nth-child(3) { grid-column:1; grid-row:3; }
+        .ledger-table td:nth-child(4) { grid-column:2; grid-row:2; }
+        .ledger-table td:nth-child(5), .ledger-table td:nth-child(6) { display:none; }
+        .ledger-table td:nth-child(7) { grid-column:1; grid-row:4; }
+        .ledger-table td:nth-child(8) { grid-column:2; grid-row:3 / 5; }
+        .ledger-table .ends-label { white-space:normal; font-size:.58rem; }
+        .ledger-table .plugin-name-link { overflow-wrap:anywhere; }
+        .ledger-art { width:88px; height:56px; }
+        .plugin-name-link { font-size:.83rem; }
+        .stats-row { margin-bottom:.5rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#main-content" class="sr-only">Skip to content</a>
+    <Header />
+    <main id="main-content" data-tracker-page={page} data-page-size={PAGE_SIZE} data-total-tracked={totalTracked}>
+      <div class="page-header">
+        <h1>VST Plugin Price Tracker</h1>
+        <p class="subtitle">
+          Compare current plugin deals and browse the price records behind them.
+        </p>
+        <p class="meta">
+          <a href="#individual">Individual Plugins</a> &nbsp;·&nbsp;
+          <a href="#bundles">Plugin Bundles</a> &nbsp;·&nbsp;
+          <a href="/sale-stats/">Monthly sale statistics &rarr;</a>
+        </p>
+      </div>
+
+
+      <div class="stats-row">
+        <div class="stat-chip">
+          <span class="stat-dot"></span>
+          <div>
+            <p class="stat-label">Products Tracked</p>
+            <p class="stat-value">{totalTracked}</p>
+          </div>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-dot sale"></span>
+          <div>
+            <p class="stat-label">On Sale Now</p>
+            <p class="stat-value">{onSaleCount}</p>
+          </div>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-dot"></span>
+          <div>
+            <p class="stat-label">Last Checked</p>
+            <p class="stat-value">{last_updated}</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tracker-toolbar" hidden>
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="plugin-search"
+            class="search-input"
+            placeholder="Search name or brand…"
+            aria-label="Search tracked plugins"
+            autocomplete="off"
+          />
+          <span class="search-count" id="search-count" role="status">Showing {pageRows.length} of {totalTracked}</span>
+        </div>
+        <div class="quick-filters">
+          <label>Category <select id="tracker-category"><option value="all">All categories</option>{categories.filter(cat => cat !== 'All').map(cat => <option value={cat.toLowerCase()}>{cat}</option>)}</select></label>
+          <label>Brand <select id="tracker-brand"><option value="">All brands</option>{developers.slice().sort((a,b) => b.count - a.count).slice(0, 20).map(brand => <option value={brand.name}>{brand.name}</option>)}</select></label>
+          <label>Sort <select id="tracker-sort"><option value="off">Biggest discount</option><option value="price">Lowest price</option><option value="ends">Ending soonest</option><option value="name">A–Z</option></select></label>
+          <label class="sale-toggle"><input id="tracker-sale" type="checkbox" /> On sale only</label>
+        </div>
+      </div>
+
+      <div class="tracker-presets" hidden aria-label="Price tracker views">
+        <button type="button" data-preset="drops" aria-pressed="true">Biggest drops</button>
+        <button type="button" data-preset="low">Matches lowest tracked</button>
+        <button type="button" data-preset="ending">Ending soon</button>
+      </div>
+
+      <div class="tracker-results">
+          <p class="score-legend mono">Deal Score uses recorded prices only. Green ≥70 · Amber ≥40 · Red &lt;40</p>
+
+          {sections.map(section => (
+            <>
+              <h2 id={section.id} class="section-title" hidden={section.rows.length === 0}>{section.title}</h2>
+              <div class="ledger-wrap" hidden={section.rows.length === 0}>
+                <table class="ledger-table">
+                  <thead>
+                    <tr>
+                      <th data-sort="name">{section.label}</th>
+                      <th data-sort="price">Current</th>
+                      <th>Regular</th>
+                      <th data-sort="off" data-dir="desc" class="sorted-desc">% Off</th>
+                      <th data-sort="score">Score</th>
+                      <th>Trend</th>
+                      <th data-sort="low">Lowest Tracked</th>
+                      <th data-sort="ends">Ends / Deal</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.rows.map((row, index) => (
+                      <tr
+                        class={row.currentIsSale ? 'ledger-row is-sale' : 'ledger-row'}
+                        data-row={row.id}
+                      >
+                        <td>
+                          <span class="ledger-art">{row.bundle.image && <img class="ledger-thumb" src={row.bundle.image} width="96" height="60" loading={section.id === 'individual' && index < 4 ? 'eager' : 'lazy'} decoding="async" alt="" />}<span class="ledger-fallback" hidden={!!row.bundle.image} aria-hidden="true">{row.name.charAt(0).toUpperCase()}</span></span>
+                          <span class="ledger-brand mono">{row.developer ?? '—'}</span>
+                          <a
+                            href={`/plugin-prices/${row.slug}/`}
+                            class="plugin-name-link"
+                          >
+                            {row.name}
+                          </a>
+                          {row.bundle.notes && <div class="plugin-notes">{row.bundle.notes}</div>}
+                          <div class="cat-tag">{row.category}</div>
+                          <a class="history-link" href={`/plugin-prices/${row.slug}/`}>History</a>
+                        </td>
+                        <td class="mono">
+                          <span class={row.currentIsSale ? 'price-current on-sale' : 'price-current'}>
+                            {formatPrice(row.current)}
+                          </span>
+                        </td>
+                        <td class="mono">
+                          {row.currentIsSale ? (
+                            <span class="price-regular-strike">{formatPrice(row.regular)}</span>
+                          ) : (
+                            <span>{formatPrice(row.regular)}</span>
+                          )}
+                        </td>
+                        <td>
+                          {row.off > 0 ? <span class="off-badge">-{row.off}%</span> : <span class="off-none">—</span>}
+                        </td>
+                        <td class="mono">
+                          {row.dealScore.verdict === 'none' ? (
+                            <span class="score-none" title="No discount history — price is stable">—</span>
+                          ) : (() => {
+                            const onSale = row.current !== null && row.regular !== null && (row.current < row.regular);
+                            const label = fableVerdictLabel(row.dealScore.verdict, onSale);
+                            const chipCls = row.dealScore.verdict === 'good' ? 'vchip-buy' : row.dealScore.verdict === 'ok' ? 'vchip-fair' : 'vchip-avg';
+                            return (
+                              <>
+                                <span class={`score-badge ${row.dealScore.verdict}`}>{row.dealScore.score}</span>
+                                <span class={`verdict-chip-card ${chipCls}`}>{label}</span>
+                              </>
+                            );
+                          })()}
+                        </td>
+                        <td>
+                          {row.pts ? (
+                            <svg
+                              class="spark-svg"
+                              width="72"
+                              height="26"
+                              viewBox="0 0 100 28"
+                              preserveAspectRatio="none"
+                              aria-hidden="true"
+                            >
+                              <polyline
+                                points={row.pts}
+                                fill="none"
+                                stroke={row.currentIsSale ? 'var(--sale-text)' : 'var(--accent)'}
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          ) : (
+                            <span class="spark-placeholder">—</span>
+                          )}
+                        </td>
+                        <td>
+                          {row.bundle.all_time_low !== null ? (
+                            <>
+                              <div class="mono low-price">{formatPrice(row.bundle.all_time_low)}</div>
+                              {row.lowestDate && <div class="low-date">{row.lowestDate}</div>}
+                            </>
+                          ) : (
+                            <span class="low-none">tracking since 2026</span>
+                          )}
+                        </td>
+                        <td>
+                          <a
+                            href={pbLink(row.bundle.pb_url, 'chan=trk', { campaign: 'plugin-prices-index', data1: row.slug, placement: 'pp-index' })}
+                            class="cta-btn-sm"
+                            target="_blank"
+                            rel="noopener sponsored"
+                          >
+                            Get deal
+                          </a>
+                          <span class="ends-label">{row.ends ? `Ends ${row.ends}` : 'End date unavailable'}</span>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </>
+          ))}
+      </div>
+
+      <p id="tracker-status" role="status" hidden></p>
+      <nav class="tracker-pages" aria-label="Price tracker pages">
+        {page > 1 && <a href={trackerPagePath(page - 1)} rel="prev">Previous</a>}
+        <span>Page {page} of {pageCount}</span>
+        {page < pageCount && <a href={trackerPagePath(page + 1)} rel="next">Next</a>}
+      </nav>
+      <nav class="tracker-pages" id="tracker-filter-pages" aria-label="Filtered results pages" hidden>
+        <button id="tracker-prev" type="button">Previous</button>
+        <span id="tracker-filter-page"></span>
+        <button id="tracker-next" type="button">Next</button>
+      </nav>
+      <details class="tracker-links"><summary>Browse categories and brands</summary>
+        <p>Categories: {CATEGORIES.filter(cat => cat !== 'All' && !programmaticPages.categories.some(c => c.slug === cat.toLowerCase() && c.status === 'unlisted')).map(cat => <a href={`/best/${cat.toLowerCase()}/`}>{cat}</a>)}</p>
+        <p>Brands: {developers.filter(brand => brand.count >= 3).map(brand => <a href={`/brands/${slugifyProduct(brand.name)}/`}>{brand.name}</a>)}</p>
+      </details>
+      <details class="footer-note"><summary>How price tracking works</summary>
+        <p>
+          <strong>How this works:</strong> Prices are checked weekly via Plugin Boutique and logged automatically.
+          "Regular" and "Current" reflect the most recent check. "Lowest tracked" is the lowest price we have
+          recorded since we began tracking in 2026 — not a guaranteed historical minimum. Rows sorted by biggest
+          current discount first.
+        </p>
+        <p>
+          Prices change frequently — Plugin Boutique runs flash sales, anniversary promotions, and manufacturer-specific events throughout the year.
+          Use this tracker to decide when to buy, not just whether to buy.
+        </p>
+        <p>
+          Last checked: {last_updated} &nbsp;|&nbsp;
+          <a href="/about/#affiliate" style="color: var(--accent);">Affiliate disclosure</a> &nbsp;|&nbsp;
+          <a href="/bundle-comparison/" style="color: var(--accent);">Compare bundles by $/plugin</a>
+        </p>
+      </details>
+    </main>
+    <Footer />
+    <script>
+      import { initializePriceTracker } from '../lib/priceTracker.client';
+      initializePriceTracker();
+    </script>
+    <script>const showLedgerFallback=(img: HTMLImageElement)=>{if(!img.classList.contains('ledger-thumb'))return;img.hidden=true;const fallback=img.parentElement?.querySelector<HTMLElement>('.ledger-fallback');if(fallback)fallback.hidden=false};document.addEventListener('error',event=>{if(event.target instanceof HTMLImageElement)showLedgerFallback(event.target)},true);document.querySelectorAll<HTMLImageElement>('.ledger-thumb').forEach(img=>{if(img.complete&&!img.naturalWidth)showLedgerFallback(img)});</script>
+  </body>
+</html>

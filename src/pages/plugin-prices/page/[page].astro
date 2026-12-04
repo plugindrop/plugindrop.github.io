@@ -1,0 +1,14 @@
+---
+import PluginPriceTracker from '../../../components/PluginPriceTracker.astro';
+import { pageCount } from '../../../lib/priceTracker';
+
+export function getStaticPaths() {
+  return Array.from({ length: pageCount - 1 }, (_, index) => {
+    const page = index + 2;
+    return { params: { page: String(page) }, props: { page } };
+  });
+}
+
+const { page } = Astro.props;
+---
+<PluginPriceTracker page={page} />
