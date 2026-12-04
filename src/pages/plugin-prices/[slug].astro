@@ -176,6 +176,8 @@ const notableKey = String(entry.pbProductId ?? entry.pb_url?.match(/\/(\d+)(?:-[
 const verifiedLive = dealState(entry, Date.now()) === 'live';
 const buildDate = new Date().toISOString().slice(0, 10);
 const { fresh, lastCheck } = freshness(entry, buildDate);
+// Sticky bar: same "recorded" honesty as the hero, in a short form (e.g. "Dec 2").
+const stickyAsOf = !verifiedLive && lastCheck && /^\d{4}-\d{2}-\d{2}/.test(lastCheck) ? new Date(`${lastCheck.slice(0, 10)}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }) : null;
 const discount = DISCOUNT_CHECK_ENABLED && verifiedLive ? discountCheck(entry, { buildDate }) : null;
 const headline = `${name.replace(/^Universal Audio UAD\s+/i, 'Universal Audio ').replace(/^Solid State Logic SSL\s+/i, 'Solid State Logic ')} price history`.slice(0, 70).trimEnd();
 const productImage = resolveCardImage({ entry, siblings: Object.values({ ...priceData.bundles, ...priceData.plugins }).filter(other => other.pb_url === entry.pb_url) });
@@ -1247,7 +1249,7 @@ const faqLD = {
       )}
 
     </main>
-    <div class="sticky-buy" data-sticky-buy hidden><span class="sticky-name">{name}</span><strong>{formatPrice(current)}</strong><a href={pbLink(entry.pb_url, 'chan=trk', { medium: 'tracker', campaign: 'plugin-prices', data1: slug, placement: 'pp-sticky' })} class="cta-primary" target="_blank" rel="noopener sponsored" data-slug={slug}>{isSearchUrl(entry.pb_url) ? 'Find current price' : 'Check current price'}</a></div>
+    <div class="sticky-buy" data-sticky-buy hidden><span class="sticky-name">{name}</span><strong>{formatPrice(current)}</strong>{stickyAsOf && <span class="sticky-asof">recorded {stickyAsOf}</span>}<a href={pbLink(entry.pb_url, 'chan=trk', { medium: 'tracker', campaign: 'plugin-prices', data1: slug, placement: 'pp-sticky' })} class="cta-primary" target="_blank" rel="noopener sponsored" data-slug={slug}>{isSearchUrl(entry.pb_url) ? 'Find current price' : 'Check current price'}</a></div>
     <Footer />
     <script src="/js/pip-preview.js" defer></script>
     <script is:inline>
@@ -1273,15 +1275,23 @@ const faqLD = {
         });
       })();
 
-      // Show the mobile buy bar once the hero link scrolls above the viewport.
+      // Show the buy bar (mobile and desktop) once the hero link scrolls above the viewport; hide it again over the footer.
       (function() {
         var hero = document.querySelector('[data-hero-cta]');
         var bar = document.querySelector('[data-sticky-buy]');
         if (!hero || !bar || !('IntersectionObserver' in window)) return;
+        var heroGone = false, footerShown = false;
+        function sync() { bar.hidden = !heroGone || footerShown; }
         new IntersectionObserver(function(entries) {
           var entry = entries[0];
-          bar.hidden = entry.isIntersecting || entry.boundingClientRect.top > 0;
+          heroGone = !(entry.isIntersecting || entry.boundingClientRect.top > 0);
+          sync();
         }).observe(hero);
+        var footer = document.querySelector('footer');
+        if (footer) new IntersectionObserver(function(entries) {
+          footerShown = entries[0].isIntersecting;
+          sync();
+        }).observe(footer);
       })();
 
       // Watch alert toggle + submit
@@ -1385,6 +1395,12 @@ const faqLD = {
   .maker-quote-small span{display:block;font-weight:600;margin-bottom:.2rem}
   .maker-quote-small q{margin-right:.35rem}
   .sticky-buy{display:none}
+  .sticky-asof{white-space:nowrap;font-size:.72rem;color:var(--text-muted)}
+  @media(min-width:681px){
+    .sticky-buy:not([hidden]){display:flex;align-items:center;justify-content:center;gap:1rem;position:fixed;z-index:100;bottom:0;left:0;right:0;padding:.45rem 1.5rem;background:var(--bg-card);border-top:1px solid var(--border)}
+    .sticky-name{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .sticky-buy .cta-primary{white-space:nowrap;padding:.5rem 1.1rem;font-size:.85rem}
+  }
   @media(max-width:680px){
     main#main-content{padding:.75rem .75rem 2rem}
     main#main-content .breadcrumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:.7rem}
