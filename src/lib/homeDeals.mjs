@@ -159,3 +159,24 @@ export function brandTiles(stats, entries = {}) {
     .slice(0, 12)
     .map(([brand, { onSaleNow }]) => ({ brand, count: onSaleNow, href: brandHref(brand, entries) }));
 }
+
+// Keep the home page light: limit the hidden "show more" cards so the whole page carries ~target cards.
+// Extras are picked round-robin across categories (original order inside each) so every category stays represented.
+export function capGridExtra(extra, otherCount, target = 110) {
+  const room = Math.max(0, target - otherCount);
+  if (extra.length <= room) return extra;
+  const queues = new Map();
+  for (const card of extra) { const key = card.category ?? ''; if (!queues.has(key)) queues.set(key, []); queues.get(key).push(card); }
+  const picked = new Set();
+  while (picked.size < room) {
+    let progressed = false;
+    for (const queue of queues.values()) {
+      const next = queue.shift();
+      if (!next) continue;
+      picked.add(next); progressed = true;
+      if (picked.size >= room) break;
+    }
+    if (!progressed) break;
+  }
+  return extra.filter(card => picked.has(card));
+}
