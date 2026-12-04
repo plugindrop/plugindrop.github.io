@@ -17,7 +17,7 @@ import videos from '../data/product_videos.json';
 import copy from '../data/deal_copy.json';
 import facts from '../data/plugin_facts.json';
 import { brandStats, siteStats } from '../lib/siteStats.mjs';
-import { bfPhase, pickBfCards, BF_HUB_PATH, BF_DEVELOPERS_PATH } from '../lib/bfWindow.mjs';
+import { bfPhase, pickBfCards, BF_WINDOW, BF_HUB_PATH, BF_DEVELOPERS_PATH } from '../lib/bfWindow.mjs';
 import { buildDealPool, toCardModel, pickSpotlight, orderForVariety, endingSoon, brandSaleClusters, categoryTiles, brandTiles, allocateSections } from '../lib/homeDeals.mjs';
 
 const now = Date.now();
@@ -85,7 +85,7 @@ const guides = posts.filter(p => !p.data.noindex && (p.data.evergreen || p.data.
 <!doctype html>
 <html lang="en"><head><BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} /><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'WebSite',name:'PluginDrop',url:'https://plugindrop.net',description:SITE_DESCRIPTION,potentialAction:{'@type':'SearchAction',target:{'@type':'EntryPoint',urlTemplate:'https://plugindrop.net/posts/?q={search_term_string}'},'query-input':'required name=search_term_string'}})} /></head>
 <body><a href="#main-content" class="sr-only">Skip to content</a><Header /><main id="main-content" class="home-main">
-  {bfCards.length > 0 && <section class="home-section home-deal-rail bf-home" data-bf-home data-bf-end="2026-12-02" aria-label="Black Friday and Cyber Monday deals"><div class="section-heading"><div><span class="eyebrow">{bfPhaseNow === 'cm' ? 'CYBER MONDAY' : 'BLACK FRIDAY'} · ENDING SOONEST</span><h2>{bfPhaseNow === 'cm' ? 'Cyber Monday' : 'Black Friday'} deals</h2></div><a href={BF_HUB_PATH}>All Black Friday deals →</a></div><div class="compact-rail">{bfCards.map(card => <DealCard deal={card} variant="row" />)}</div><p class="bf-sub"><a href={BF_DEVELOPERS_PATH}>Sales by developer →</a></p></section>}
+  {bfCards.length > 0 && <section class="home-section home-deal-rail bf-home" data-bf-home data-bf-end={BF_WINDOW.end} aria-label="Black Friday and Cyber Monday deals"><div class="section-heading"><div><span class="eyebrow">{bfPhaseNow === 'cm' ? 'CYBER MONDAY' : 'BLACK FRIDAY'} · ENDING SOONEST</span><h2>{bfPhaseNow === 'cm' ? 'Cyber Monday' : 'Black Friday'} deals</h2></div><a href={BF_HUB_PATH}>All Black Friday deals →</a></div><div class="compact-rail">{bfCards.map(card => <DealCard deal={card} variant="row" />)}</div><p class="bf-sub"><a href={BF_DEVELOPERS_PATH}>Sales by developer →</a></p></section>}
   <div class="home-intro"><div class="masthead-title"><span class="eyebrow">PLUGIN DEALS · LIVE PRICES</span><h1>On sale now</h1></div><p>{cards.length} deals tracked · prices checked {checked}</p></div>
   {sections.spotlight && <section class="feature-section" aria-label="Featured deals"><div class="feature-main"><DealCard deal={sections.spotlight} variant="spotlight" eager /></div><div class="hot-block"><h2>Worth a look</h2><div class="hot-grid">{sections.hot.map(card => <DealCard deal={card} variant="row" />)}</div></div></section>}
   <section class="home-section"><div class="section-heading"><div><span class="eyebrow">FIND YOUR SOUND</span><h2>What are you making?</h2></div><a href="/categories/">Browse categories →</a></div><CategoryTiles tiles={categories} chips /></section>
