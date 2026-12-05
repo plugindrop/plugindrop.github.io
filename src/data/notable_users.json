@@ -142,6 +142,50 @@
       "product": "EchoBoy",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Jason LaRocca",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "EchoBoy was an essential part of the ‘signature’ sound of my mixes on the score for The Accountant. The ‘Reverb’ presets on this plug in are just incredible.",
+      "source_url": "https://www.soundtoys.com/artist/jason-larocca/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "pending",
+      "reject_reason": "role_unverified",
+      "context_before": "",
+      "context_after": "",
+      "product": "EchoBoy",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Scott Hansen",
+      "person_source": "h1",
+      "role": "producer",
+      "claim_type": "manufacturer_artist_page",
+      "quote": "Hardware is a big part of my sound and I rely heavily on analog and early digital delays and reverbs to give a color and texture to my recordings. Because the computer is at the center of my process I am always looking for ways to further centralize elements of my process and to leverage the power and flexibility of the DAW. I feel that despite slight differences I might hear between a piece of hardware and its digitally emulated counterpart, using a plugin will often lead to more compelling results as you can take the time in post to manipulate the effects chain and parameters. This has always felt like a necessary trade-off, sound for flexibility. Soundtoys were the first plugins I found where that trade-off fell away and I had these tools as my disposal which were full of the life and depth of hardware while having the infinite potential of software. EchoBoy and PrimalTap are the most used out of any plugins I own; they’re all over the records. Decapitator is indispensable for adding that final bit of crunch to a track, allowing me to record less destructively so that I have flexibility at mixdown.",
+      "source_url": "https://www.soundtoys.com/artist/scott-hansen/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": true,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "quote_too_long",
+      "product": "EchoBoy",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1808": [
@@ -208,6 +252,48 @@
       "status": "pending",
       "product": "Soundtoys Little AlterBoy",
       "reject_reason": "reverify_failed"
+    },
+    {
+      "person": "Sylvia Massy",
+      "person_source": "h1",
+      "role": "producer",
+      "claim_type": "manufacturer_artist_page",
+      "quote": "Check out Sylvia’s explanation of this non-traditional use for Little AlterBoy, where she pitch-shifts the drum overhead mic on this Taylor Hawkins (Foo Fighters) session to make it enormous:",
+      "source_url": "https://www.soundtoys.com/artist/sylvia-massy/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": true,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "no_quote_marks",
+      "product": "Little AlterBoy",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Focus…",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "I use Little AlterBoy on most of my productions to degenerate sounds/samples, giving them grit and hip hop elements as I see fit.",
+      "source_url": "https://www.soundtoys.com/artist/focus/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "Little AlterBoy",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "6343": [
@@ -295,6 +381,69 @@
       "product": "Decapitator",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Scott Hansen",
+      "person_source": "h1",
+      "role": "producer",
+      "claim_type": "manufacturer_artist_page",
+      "quote": "Hardware is a big part of my sound and I rely heavily on analog and early digital delays and reverbs to give a color and texture to my recordings. Because the computer is at the center of my process I am always looking for ways to further centralize elements of my process and to leverage the power and flexibility of the DAW. I feel that despite slight differences I might hear between a piece of hardware and its digitally emulated counterpart, using a plugin will often lead to more compelling results as you can take the time in post to manipulate the effects chain and parameters. This has always felt like a necessary trade-off, sound for flexibility. Soundtoys were the first plugins I found where that trade-off fell away and I had these tools as my disposal which were full of the life and depth of hardware while having the infinite potential of software. EchoBoy and PrimalTap are the most used out of any plugins I own; they’re all over the records. Decapitator is indispensable for adding that final bit of crunch to a track, allowing me to record less destructively so that I have flexibility at mixdown.",
+      "source_url": "https://www.soundtoys.com/artist/scott-hansen/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": true,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "quote_too_long",
+      "product": "Decapitator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "ODESZA",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "We run just about everything through Decapitator or Radiator before it hits anything else.",
+      "source_url": "https://www.soundtoys.com/artist/odesza/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_section",
+      "product": "Decapitator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Dan Deacon",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "I use a Decapitator on almost everything. It brings any soft-synth to life.",
+      "source_url": "https://www.soundtoys.com/artist/dan-deacon/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_section",
+      "product": "Decapitator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1799": [
@@ -379,6 +528,96 @@
       "status": "rejected",
       "reject_reason": "other_section",
       "product": "Crystallizer",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    }
+  ],
+  "1806": [
+    {
+      "person": "Jason LaRocca",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "The PanMan plug-in is totally addictive. I love to put it on synth sounds that need more spatial movement or that need to clear a bit of space in the middle for drums and bass. I often set the modulation mode to ‘LFO’ and the smoothing to ‘Soft’ and then adjust the rate to taste. It is all over my mixes on the score for the new video game ‘Fortnite.'",
+      "source_url": "https://www.soundtoys.com/artist/jason-larocca/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "quote_too_long",
+      "product": "PanMan",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    }
+  ],
+  "1857": [
+    {
+      "person": "Scott Hansen",
+      "person_source": "h1",
+      "role": "producer",
+      "claim_type": "manufacturer_artist_page",
+      "quote": "Hardware is a big part of my sound and I rely heavily on analog and early digital delays and reverbs to give a color and texture to my recordings. Because the computer is at the center of my process I am always looking for ways to further centralize elements of my process and to leverage the power and flexibility of the DAW. I feel that despite slight differences I might hear between a piece of hardware and its digitally emulated counterpart, using a plugin will often lead to more compelling results as you can take the time in post to manipulate the effects chain and parameters. This has always felt like a necessary trade-off, sound for flexibility. Soundtoys were the first plugins I found where that trade-off fell away and I had these tools as my disposal which were full of the life and depth of hardware while having the infinite potential of software. EchoBoy and PrimalTap are the most used out of any plugins I own; they’re all over the records. Decapitator is indispensable for adding that final bit of crunch to a track, allowing me to record less destructively so that I have flexibility at mixdown.",
+      "source_url": "https://www.soundtoys.com/artist/scott-hansen/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": true,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "quote_too_long",
+      "product": "PrimalTap",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    }
+  ],
+  "1802": [
+    {
+      "person": "ODESZA",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "We run just about everything through Decapitator or Radiator before it hits anything else.",
+      "source_url": "https://www.soundtoys.com/artist/odesza/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_section",
+      "product": "Radiator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Dan Deacon",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "I used Soundtoys pretty heavily in the score for Rat Film. Decapitator and Radiator brought a subtle warmth to the soft synths I was using that brought many of the more haunting lines in the distance to life.",
+      "source_url": "https://www.soundtoys.com/artist/dan-deacon/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-06",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "other_section",
+      "product": "Radiator",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
     }

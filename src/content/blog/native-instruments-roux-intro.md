@@ -17,6 +17,11 @@ officialUrl: "https://www.native-instruments.com/"
 
 **TL;DR:** Native Instruments Roux is a New Orleans bounce-inspired instrument built around 150 presets and intuitive macro controls, so a producer can shape a sound quickly without digging through layers of menus. Its vibrant live basses, energetic synths, and authentic brass mix live-recorded material with digital synth design, giving the instrument a varied palette for bounce-leaning tracks. The sounds were captured at Esplanade Studios with Divided Souls Entertainment, and the instrument belongs to the Play Series, which centers on ready-to-use presets paired with real-time control. It suits producers working on New Orleans bounce material who want basses, synths, and brass tones they can adjust on the fly through the macro controls rather than building patches from scratch.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/tIvSv4M9lqc" title="Native Instruments | Play Series: Roux &amp; Brass n Bounce Exp | Walkthrough and Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## Roux: A New Orleans Bounce Instrument for Kontakt
 <!-- role:intro -->
 <!-- pick:Native Instruments Roux -->

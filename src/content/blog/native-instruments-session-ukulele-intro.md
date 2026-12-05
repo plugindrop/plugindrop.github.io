@@ -17,6 +17,11 @@ officialUrl: "https://www.native-instruments.com/"
 
 **TL;DR:** Session Ukulele from Native Instruments brings three handcrafted string instruments into one tool: soprano ukulele, tenor ukulele, and charango. Alongside the core tones it layers in slides, mutes, finger vibrato, resonance controls, and fret noises, so the playing feels detailed rather than flat. There are 385 playable strumming and picking patterns built in, plus song presets for easy pattern switching and natural chord inversions, which means a producer can find a rhythm that fits a track quickly instead of programming it note by note. Patterns can also be dragged straight into a DAW for further editing once a pattern is chosen. On the recording side, Session Ukulele offers multiple mic options, a dynamic setup paired with two condenser setups, along with a doubling switch, and effects covering delay, reverb, modulation, compression, EQ, and lo-fi processing to shape the final sound. It also integrates fully with Kontrol S-Series keyboards and supports Light Guide. This makes it a fit for songwriters building melodies, composers who want authentic strummed or picked parts without recording a real player, and producers looking to add ukulele or charango textures into existing arrangements with minimal setup.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/Xr91UDWw0W8" title="Introducing Session Ukulele | Native Instruments" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## What Session Ukulele Covers, From Instruments to Controls
 <!-- role:intro -->
 <!-- pick:Native Instruments Session Ukulele -->
