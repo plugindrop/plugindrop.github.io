@@ -63,13 +63,6 @@
     "source": "pb_page",
     "official": false
   },
-  "AmpliTube 5": {
-    "video_id": "PqNCiwh0Mpk",
-    "title": "IK Multimedia Amplitube 5 - Is This The Best Guitar AmpSim?",
-    "channel": "The Studio Rats",
-    "score": 9,
-    "source": "yt_api_fill"
-  },
   "AmpliTube 5 MAX v2": {
     "video_id": "FX6FY6ymGZs",
     "title": "AmpliTube 5 Max V2 | Factory Sound | IK Multimedia",
@@ -112,13 +105,6 @@
     "channel": "Arturia",
     "source": "pb_page",
     "official": true
-  },
-  "Arturia CS-80 V4": {
-    "video_id": "ut3uIWrTSVI",
-    "title": "Arturia CS-80 V4 | No Talking |",
-    "channel": "DKS SYNTH LAB",
-    "score": 10,
-    "source": "yt_api_fill"
   },
   "Arturia FX Collection 6 Pro": {
     "video_id": "zuS2scnH4Pg",
@@ -1513,13 +1499,6 @@
     "source": "pb_page",
     "official": false
   },
-  "JV-1080": {
-    "video_id": "yUh3cqu8qts",
-    "title": "Roland JV-1080 Demo & Review",
-    "channel": "musictrackjp",
-    "score": 10,
-    "source": "yt_api_fill"
-  },
   "Jura": {
     "video_id": "K8lbbhzvM28",
     "title": "Introducing AIR: Jura The Synth Of 82",
@@ -1623,13 +1602,6 @@
     "title": "Cool Gear Demo - Klanghelm SDRR - Affordable Saturation Plugin",
     "channel": "ReaperTV",
     "score": 8,
-    "source": "yt_api_fill"
-  },
-  "L4 Ultramaximizer": {
-    "video_id": "agzeEzNJN9w",
-    "title": "Get Started with L4 Ultramaximizer: More Than Just Loud",
-    "channel": "Waves Audio",
-    "score": 9,
     "source": "yt_api_fill"
   },
   "LANDR Mastering Plugin PRO": {
@@ -1863,20 +1835,6 @@
     "score": 9,
     "source": "yt_api_fill"
   },
-  "Minimal Audio Morph EQ": {
-    "video_id": "J5znU5e689s",
-    "title": "Morph EQ by Minimal Audio - Walkthrough",
-    "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
-  "Minimal Audio Poly Flanger": {
-    "video_id": "VyCHQHhxFfs",
-    "title": "Poly Flanger by Minimal Audio",
-    "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "Minimal Audio Rift 2.0": {
     "video_id": "Mcd9NLflwes",
     "title": "Hands on with Minimal Audio RIFT 2.0!",
@@ -1891,26 +1849,12 @@
     "source": "pb_page",
     "official": false
   },
-  "Minimal Audio Ripple Phaser": {
-    "video_id": "rXL6sQXHyJY",
-    "title": "Ripple Phaser by Minimal Audio",
-    "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "Minimal Audio Swarm Reverb": {
     "video_id": "jCPQ95Cx2i8",
     "title": "Swarm Reverb: Walkthrough",
     "channel": "Minimal Audio",
     "source": "pb_page",
     "official": false
-  },
-  "Minimal Audio Wave Shifter": {
-    "video_id": "P3ID1DCoKZw",
-    "title": "Wave Shifter by Minimal Audio",
-    "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
   },
   "Model 80 Five Voice Synthesizer": {
     "video_id": "ffD9MRCEppU",
@@ -2723,13 +2667,6 @@
     "source": "pb_page",
     "official": false
   },
-  "Serum": {
-    "video_id": "fJTEjZUd2D4",
-    "title": "Serum 2 by Xfer Records - No talking demo",
-    "channel": "ADL-MusicLab",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "Serum 2": {
     "video_id": "3gjqON4gTQU",
     "title": "Dubstep Serum 2 Presets Demo",
@@ -3184,13 +3121,6 @@
     "channel": "RolandChannel",
     "source": "pb_page",
     "official": false
-  },
-  "TR-909": {
-    "video_id": "NGAzhmmakco",
-    "title": "Roland TR-909 Demo",
-    "channel": "Perfect Circuit",
-    "score": 10,
-    "source": "yt_api_fill"
   },
   "TRITON / TRITON Extreme": {
     "video_id": "u67Rf3YpgDo",
@@ -4049,13 +3979,6 @@
     "source": "pb_page",
     "official": true
   },
-  "Waves Mercury Bundle": {
-    "video_id": "eCHkyLi9MOU",
-    "title": "Mercury Bundle by Waves",
-    "channel": "WavesUniverse",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "Waves Platinum Bundle": {
     "video_id": "-XuHbj_63cY",
     "title": "Producing Rap Vocals: 4 Beginner Tips",
@@ -4155,13 +4078,6 @@
     "score": 7,
     "source": "article_embed",
     "official": false
-  },
-  "XLN Audio XO": {
-    "video_id": "hbxcu7hzKmM",
-    "title": "Generate infinite beats with XO by XLN Audio",
-    "channel": "XLN Audio",
-    "score": 8,
-    "source": "yt_api_fill"
   },
   "XV-5080": {
     "video_id": "qoawaFG6Q_g",
@@ -4412,13 +4328,6 @@
     "source": "yt_api_fill",
     "official": true
   },
-  "u-he Repro": {
-    "video_id": "hjcsG9iXx7I",
-    "title": "U-HE REPRO DEMO - Orchestral Manoeuvres In The Dark",
-    "channel": "Woody Piano Shack",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "u-he Satin": {
     "video_id": "jZ_06w0zTu8",
     "title": "u-he Satin Basics, Part 1: Studio",
@@ -4438,13 +4347,6 @@
     "title": "Zebra Motions Bundle - +337 Immersive sounds for U-He Zebra Legacy and Zebra HZ - Preset Showcase 1",
     "channel": "Ocean Swift / Faxi Nadu",
     "score": 8,
-    "source": "yt_api_fill"
-  },
-  "u-he Zebralette 3": {
-    "video_id": "W_J50lR3X1w",
-    "title": "u-he Zebralette 3 (Free) - Demo by Crazik",
-    "channel": "cra zik",
-    "score": 10,
     "source": "yt_api_fill"
   }
 }

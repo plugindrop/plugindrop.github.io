@@ -14,7 +14,7 @@ discount: "50% OFF"
 saleExpiry: "2024-05-23"
 draft: true
 ---
-**TL;DR:** Plugin Boutique has Soundtoys Effect Rack discounted, and PluginDrop's tracking shows a typical sale price of $179 against a ~~$299~~ regular price, with a historical low of $99. That data comes from 35 observations tracked since 2024-05-23, so there's a real price history behind this one rather than a one-off markdown. Check current pricing and grab it here: [Soundtoys Effect Rack at Plugin Boutique](https://www.pluginboutique.com/search?q=Soundtoys+Effect+Rack&a_aid=69cb95abe1763&chan=art&data1=soundtoys-effect-rack-f99acc&utm_source=plugindrop&utm_medium=article&utm_campaign=soundtoys-effect-rack-f99acc).
+**TL;DR:** Plugin Boutique has Soundtoys Effect Rack discounted, and PluginDrop's tracking shows a typical sale price of $179 against a ~~$299~~ regular price, with a historical low of $99. That data comes from 35 observations tracked since 2024-05-23, so there's a real price history behind this one rather than a one-off markdown. Check current pricing and grab it here: [Soundtoys Effect Rack at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/6343-Soundtoys-Effect-Rack?a_aid=69cb95abe1763&chan=art&data1=soundtoys-effect-rack-f99acc&utm_source=plugindrop&utm_medium=article&utm_campaign=soundtoys-effect-rack-f99acc).
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
