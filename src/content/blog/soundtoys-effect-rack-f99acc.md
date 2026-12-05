@@ -1,65 +1,94 @@
 ---
-title: "Soundtoys Effect Rack: price history and last sale"
-description: "The last recorded sale on Soundtoys Effect Rack was $179.00, down from the $299.00 regular price, seen on 2026-08-01. This page tracks its price history at Plugin Boutique."
-pubDate: '2026-04-23T18:27:33Z'
-tags: ["review", "effects", "music-production"]
-affiliate: "https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/6343-Soundtoys-Effect-Rack?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=soundtoys-effect-rack-f99acc&chan=art&data1=soundtoys-effect-rack-f99acc"
-heroImage: /images/soundtoys-effect-rack-f99acc.jpg
+title: "Soundtoys Effect Rack 50% Off"
+description: "Plugin Boutique has Soundtoys Effect Rack discounted, and PluginDrop's tracking shows a typical sale price of $179 against a $299 regular price, with a..."
+pubDate: "2026-12-05T10:05:22Z"
+tags: ["sale", "music-production"]
+affiliate: "https://www.pluginboutique.com/search?q=Soundtoys+Effect+Rack&a_aid=69cb95abe1763&chan=art&data1=soundtoys-effect-rack-f99acc&utm_source=plugindrop&utm_medium=article&utm_campaign=soundtoys-effect-rack-f99acc"
+heroImage: "/images/soundtoys-effect-rack-f99acc.jpg"
 score: 10.00
-saleExpiry: '2026-08-01'
-draft: false
-converted: true
-dealPrice: "$179.00"
+rawScore: 16.63
+productKey: "Soundtoys Effect Rack"
+dealPrice: "$149.00"
 originalPrice: "$299.00"
-discount: "40% OFF"
-updatedDate: "2026-11-16"
+discount: "50% OFF"
+saleExpiry: "2024-05-23"
+draft: true
 ---
-**TL;DR:** Soundtoys Effect Rack has a recorded sale history. Its last recorded sale was $179.00 on 2026-08-01; that sale has ended. The recorded regular price was $299.00. The tracked low was $179.00.
+**TL;DR:** Plugin Boutique has Soundtoys Effect Rack discounted, and PluginDrop's tracking shows a typical sale price of $179 against a ~~$299~~ regular price, with a historical low of $99. That data comes from 35 observations tracked since 2024-05-23, so there's a real price history behind this one rather than a one-off markdown. Check current pricing and grab it here: [Soundtoys Effect Rack at Plugin Boutique](https://www.pluginboutique.com/search?q=Soundtoys+Effect+Rack&a_aid=69cb95abe1763&chan=art&data1=soundtoys-effect-rack-f99acc&utm_source=plugindrop&utm_medium=article&utm_campaign=soundtoys-effect-rack-f99acc).
 
-## The Recycle Loop Built Into Effect Rack's 14-Plugin Chain
-<!-- role:product -->
+<!-- deal-context-sale-windows:start -->
+## Last three times this went on sale
+- 2026-12-03 → 2026-12-05: as low as $99
+- 2026-07-26 → 2026-07-26: as low as $179
+<!-- deal-context-sale-windows:end -->
 
-Soundtoys packages 14 of its own effects—among them EchoBoy, PrimalTap, Decapitator, Radiator, Tremolator, and FilterFreak—into Effect Rack, a single plug-in that runs as one self-contained chain rather than 14 separate inserts. Producers can arrange the included effects in any order inside the Rack and store the resulting chain as a preset, so a layered delay-into-saturation-into-filter combination loads back as one unit on a new track.
+<div class="video-embed">
+<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/EJaWTfQP_dk" title="Soundtoys Effect Rack 50% Off — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
 
-A global Mix knob blends the processed chain with the dry signal for parallel processing, and a global Recycle control routes the chain's output back into its input, which the brief describes as a way to construct modulated reverbs and extended delay tails without patching several plug-ins together. Compared with Virtual Guitarist Bundle, which centers on an instrument mode and a guitar model built around picking and strumming phrases, or Excite Audio Bundle, which draws on four sound sources run through sample and synth oscillator engines, Effect Rack is built around processing an existing signal through a configurable chain of 14 effects rather than generating new instrument material.
 
-<!-- deal-context-video:start -->
-<iframe src="https://www.youtube.com/embed/19bqeQ4mXjA" title="Get Started With Soundtoys Effect Rack" frameborder="0" allowfullscreen></iframe>
+## What you actually get
 
-*Get Started With Soundtoys Effect Rack*
-<!-- deal-context-video:end -->
+Soundtoys Effect Rack is an effects bundle sold through Plugin Boutique's Effects Bundles category. It ships in VST3, VST2, AU, and AAX formats, covering the major DAW plugin standards.
 
-## The Pitch and Chorus Tone Crystallizer and MicroShift Recreate
-<!-- role:sound -->
+On Mac it runs on macOS 10.12 Sierra and later, with native support for Intel, M1, and M2 Apple Silicon, as 64-bit only. On Windows it requires Windows 10 or later, also 64-bit only, with a minimum supported sample rate of 44.1 kHz. That format spread means it should load in any mainstream 64-bit DAW on either platform without a separate bridge.
 
-Within Effect Rack, Crystallizer and MicroShift carry over pitch-shift, chorus, and stereo-widening character modeled on classic studio processing, per the plugin's documented lineage. That gives the Rack a route into vintage-style doubling and widening textures alongside its delay and saturation effects, without needing either plugin loaded as a separate insert.
+## Where it fits in a session
 
-## Effect Rack's $179.00 Low Against Its $299.00 Regular Price
-<!-- role:price -->
+As a mixing-focused effects bundle, this is the kind of toolkit that gets inserted on individual channel strips, buses, or a master chain rather than used once and forgotten. Producers working on vocal chains, drum buses, or print stages typically reach for bundles like this when they want character and coloration beyond stock DAW plugins.
 
-Plugin Boutique last recorded Effect Rack on sale for $179.00 on 2026-08-01, matching the lowest price tracked for the bundle. That sale price sat $120.00 under the bundle's $299.00 regular and typical price. No current sale or confirmed future date is in effect, so the figure worth watching on a future sale is a return to at or near that $179.00 tracked low against the $299.00 regular price.
+Because it covers multiple effect types in one package, it also suits anyone consolidating several single-purpose plugins into fewer, more flexible tools during mix setup. That can simplify template building across projects.
+
+## Pricing and deal details
+
+PluginDrop's price tracking puts the regular price at $299, with a typical sale price of $179 and a lowest tracked price of $99. That range comes from 35 recorded observations going back to 2024-05-23, giving a fairly long baseline for judging whether a current offer is strong.
+
+A deal landing near or below the $179 typical-sale mark sits in the normal discount zone for this bundle. One priced closer to $99 would match the lowest point tracked over that period.
+
+## Skip it if
+
+- Your host application is strictly 32-bit, since both the Mac and Windows builds are listed as 64-bit only.
+- You're running Windows 8 or earlier, since the listed minimum is Windows 10.
+- You're on a pre-Sierra macOS version, since 10.12 is the stated floor.
+- Your DAW relies on a format not listed among VST3, VST2, AU, and AAX — it isn't listed among the supported formats here.
+- You already own equivalent single-purpose effects plugins from other vendors covering the same mixing tasks, since a bundle adds the least value when there's heavy overlap with your existing rack.
 
 <!-- deal-context-formats:start -->
 ## Formats and system requirements
 - Formats: VST3, VST2, AU, AAX
 - Mac requirements: macOS 10.12 Sierra and later (Intel / M1 / M2 Apple Silicon supported) (64-bit only); VST2, VST3, AU, AAX Native, AAX AudioSuite
 - Windows requirements: Windows 10 and later (64-bit only); VST2, VST3, AAX Native, AAX AudioSuite; Supported Sample Rates:; Minimum - 44.1 kHz
-- Source: pluginboutique.com product page, retrieved 2026-11-16
+- Source: pluginboutique.com product page, retrieved 2026-12-05
 <!-- deal-context-formats:end -->
 
+<!-- deal-context-video:start -->
+## Hear it before you buy
+
+<iframe src="https://www.youtube.com/embed/7j-p8xyoLlI" title="Soundtoys Effect Rack — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+*Crystallizer - Crystalline Guitar Effects*
+<!-- deal-context-video:end -->
+
 ## FAQ
-<!-- role:faq -->
 
-Q: What does the Recycle control do in Effect Rack?
-A: It routes the chain's output back into its input, which the brief describes as a way to build modulated reverbs and extended delay effects without separate routing between plug-ins.
+**Q: What formats does Soundtoys Effect Rack support?**
+A: It's available in VST3, VST2, AU, and AAX, covering the plugin formats most Mac and Windows DAWs use.
 
-Q: Is the $179.00 Effect Rack price still active?
-A: No. That price was last recorded on 2026-08-01, and no current or upcoming sale on Effect Rack is confirmed.
+**Q: Does it work on Apple Silicon Macs?**
+A: Yes, the Mac build supports Intel, M1, and M2 Apple Silicon on macOS 10.12 Sierra and later, as a 64-bit plugin.
 
-Q: How does Effect Rack store a custom effect chain?
-A: The arrangement of the 14 included effects, along with the global Mix, Recycle, and tempo-sync settings, can be saved together as a single preset.
+**Q: Is this the lowest price Soundtoys Effect Rack has had?**
+A: The lowest price PluginDrop has tracked is $99, compared with a typical sale price of $179 and a $299 regular price, based on 35 observations since 2024-05-23. Visit the product page to confirm the current price against that history.
 
-Q: What tone do Crystallizer and MicroShift add inside the Rack?
-A: They carry over classic studio pitch-shift, chorus, and widening character, giving the Rack a vintage-style doubling option alongside its delay and saturation effects.
+**Q: What are the Windows system requirements?**
+A: Windows 10 or later, 64-bit only, with a minimum supported sample rate of 44.1 kHz.
+
+## Should you buy now?
+
+Based on PluginDrop's tracked range, a deal priced near the $179 typical sale point is a reasonable buy, while anything approaching the $99 historical low is the stronger entry point. With 35 observations logged since 2024-05-23 against a $299 regular price, there's enough history here to treat $179 as a normal discount rather than an exceptional one. Buyers prioritizing the best possible price may want to compare the current offer against that $99 low before deciding.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
+
+## Related Guides
+
+- [Best Plugin Bundle Deals in 2026](/posts/best-plugin-bundle-deals/)
