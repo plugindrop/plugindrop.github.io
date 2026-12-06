@@ -40,6 +40,17 @@ if (!fs.existsSync(sitemapPath)) {
   const manifest = JSON.parse(fs.readFileSync(path.join(projectRoot, 'src', 'data', 'programmatic_pages.json'), 'utf8'));
   const policyNoindexPaths = noindexPricePagePaths(priceData);
   let violations = 0;
+  // A URL served as 410 (gone_urls.json -> Cloudflare worker) must never also be advertised in the sitemap.
+  const gonePath = path.join(projectRoot, 'src', 'data', 'gone_urls.json');
+  if (fs.existsSync(gonePath)) {
+    for (const gone of JSON.parse(fs.readFileSync(gonePath, 'utf8'))) {
+      const route = gone.endsWith('/') ? gone : `${gone}/`;
+      if (sitemapRoutes.has(route)) {
+        fail(`gone_urls.json lists a sitemap URL (would serve 410): ${route}`);
+        violations += 1;
+      }
+    }
+  }
 
   for (const route of policyNoindexPaths) {
     const htmlPath = htmlPathForRoute(route);
