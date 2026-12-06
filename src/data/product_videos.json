@@ -1604,6 +1604,13 @@
     "score": 8,
     "source": "yt_api_fill"
   },
+  "L4 Ultramaximizer": {
+    "video_id": "wkj9nfM0nss",
+    "title": "Introducing L4 Ultramaximizer: A New Era of Loud.",
+    "channel": "Waves Audio",
+    "source": "pb_page",
+    "official": false
+  },
   "LANDR Mastering Plugin PRO": {
     "video_id": "IslBZmbz47Q",
     "title": "Mastering a Song with LANDR Mastering Plugin",
@@ -2116,6 +2123,13 @@
     "channel": "Native Instruments",
     "source": "pb_page",
     "official": true
+  },
+  "Neutron 5 Elements": {
+    "video_id": "pqEbcq-4dgA",
+    "title": "Neutron 5 Elements Mix Assistant: What’s new and how to use it | iZotope",
+    "channel": "iZotope, Inc.",
+    "source": "pb_page",
+    "official": false
   },
   "Notes": {
     "video_id": "NSZhwEmA13M",
@@ -4077,6 +4091,13 @@
     "channel": "High Resolution co.,ltd.  ハイ・リゾリューション",
     "score": 7,
     "source": "article_embed",
+    "official": false
+  },
+  "XLN Audio XO": {
+    "video_id": "Q3y2xu3QHqY",
+    "title": "XO by XLN Audio | Next Level Drum Sequencer | Tutorial & Review of Main Features",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
     "official": false
   },
   "XV-5080": {

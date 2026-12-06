@@ -15,7 +15,7 @@ saleExpiry: "2027-01-05"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Guitar Rig 7 Pro is discounted to $99 at Plugin Boutique, down from a ~~$189~~ regular price. PluginDrop has tracked this title since 2023-11-15 across 50 observations, and $99 sits within 5% of the $94.5 floor it has hit before. [Check the current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Guitar+Rig+7+Pro&a_aid=69cb95abe1763&chan=art&data1=guitar-rig-7-pro-ad05e6&utm_source=plugindrop&utm_medium=article&utm_campaign=guitar-rig-7-pro-ad05e6).
+**TL;DR:** Guitar Rig 7 Pro is discounted to $99 at Plugin Boutique, down from a ~~$189~~ regular price. PluginDrop has tracked this title since 2023-11-15 across 50 observations, and $99 sits within 5% of the $94.5 floor it has hit before. [Check the current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/11108-Guitar-Rig-7-Pro?a_aid=69cb95abe1763&chan=art&data1=guitar-rig-7-pro-ad05e6&utm_source=plugindrop&utm_medium=article&utm_campaign=guitar-rig-7-pro-ad05e6).
 
 <div class="video-embed">
 <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Jyg66HxW_BY" title="Native Instruments Guitar Rig 7 Pro 48% Off — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -86,7 +86,7 @@ A: In December 2026, 80% of the 20 Effects products PluginDrop tracks were disco
 
 ## Should you buy now?
 
-PluginDrop's verdict is **buy now**: the $99 price is within 5% of the $94.5 lowest price tracked across 50 observations since 2023-11-15, and that $94.5 figure also matches the typical sale price, so there's little historical room left below the current offer. With the regular price at $189, waiting for a meaningfully deeper discount than the $94.5 floor this product has already shown isn't supported by the tracked data. [Get Guitar Rig 7 Pro at Plugin Boutique](https://www.pluginboutique.com/search?q=Guitar+Rig+7+Pro&a_aid=69cb95abe1763&chan=art&data1=guitar-rig-7-pro-ad05e6&utm_source=plugindrop&utm_medium=article&utm_campaign=guitar-rig-7-pro-ad05e6) while the discount is live.
+PluginDrop's verdict is **buy now**: the $99 price is within 5% of the $94.5 lowest price tracked across 50 observations since 2023-11-15, and that $94.5 figure also matches the typical sale price, so there's little historical room left below the current offer. With the regular price at $189, waiting for a meaningfully deeper discount than the $94.5 floor this product has already shown isn't supported by the tracked data. [Get Guitar Rig 7 Pro at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/11108-Guitar-Rig-7-Pro?a_aid=69cb95abe1763&chan=art&data1=guitar-rig-7-pro-ad05e6&utm_source=plugindrop&utm_medium=article&utm_campaign=guitar-rig-7-pro-ad05e6) while the discount is live.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

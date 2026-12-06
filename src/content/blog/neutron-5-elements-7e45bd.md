@@ -15,7 +15,7 @@ saleExpiry: "2027-01-05"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Neutron 5 Elements is currently 47% off at Plugin Boutique, against a tracked regular price of $55. It's iZotope's entry point into the Neutron line — a channel strip built around Assistant View, Mix Assistant processing, and Tonal Balance metering. If you're mixing without any reference curve or guided starting point right now, this is worth a look — [check it out at Plugin Boutique](https://www.pluginboutique.com/search?q=Neutron+5+Elements&a_aid=69cb95abe1763&chan=art&data1=neutron-5-elements-7e45bd&utm_source=plugindrop&utm_medium=article&utm_campaign=neutron-5-elements-7e45bd).
+**TL;DR:** Neutron 5 Elements is currently 47% off at Plugin Boutique, against a tracked regular price of $55. It's iZotope's entry point into the Neutron line — a channel strip built around Assistant View, Mix Assistant processing, and Tonal Balance metering. If you're mixing without any reference curve or guided starting point right now, this is worth a look — [check it out at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13567-Neutron-5-Elements?a_aid=69cb95abe1763&chan=art&data1=neutron-5-elements-7e45bd&utm_source=plugindrop&utm_medium=article&utm_campaign=neutron-5-elements-7e45bd).
 
 <div class="video-embed">
 <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/pqEbcq-4dgA" title="47% Off Neutron 5 Elements — Channel Strip for Mixing ($55) — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

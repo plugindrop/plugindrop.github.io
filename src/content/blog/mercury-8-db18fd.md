@@ -15,7 +15,7 @@ saleExpiry: "2027-01-05"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Mercury 8 is discounted from ~~$69~~ to $39 at Plugin Boutique, a 43% cut aimed at producers who want classic analog synth tones with modern plugin convenience. PluginDrop's tracking shows a lower price has been seen before, so this is a solid discount but not the floor. [Check the current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Mercury+8&a_aid=69cb95abe1763&chan=art&data1=mercury-8-db18fd&utm_source=plugindrop&utm_medium=article&utm_campaign=mercury-8-db18fd).
+**TL;DR:** Mercury 8 is discounted from ~~$69~~ to $39 at Plugin Boutique, a 43% cut aimed at producers who want classic analog synth tones with modern plugin convenience. PluginDrop's tracking shows a lower price has been seen before, so this is a solid discount but not the floor. [Check the current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/16443-Mercury-8?a_aid=69cb95abe1763&chan=art&data1=mercury-8-db18fd&utm_source=plugindrop&utm_medium=article&utm_campaign=mercury-8-db18fd).
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
