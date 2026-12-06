@@ -168,7 +168,7 @@ const rows: Row[] = products
 const evidenceByName = new Map(productEvidenceRows(products).map(row => [row.name, row]));
 
 const onSaleRows = rows.filter((r) => r.onSale);
-const saleCards = dealPool.filter(deal => products.some(product => product.name === deal.name)).map(deal => toCardModel(deal, { entries: cardEntries, priceData, now: cardNow, videos, copy: dealCopy, source: 'brand' })).sort((a,b) => Number(!!b.image.src) - Number(!!a.image.src));
+const saleCards = dealPool.filter(deal => products.some(product => product.name === deal.name)).map(deal => toCardModel(deal, { entries: cardEntries, priceData, now: cardNow, videos, copy: dealCopy, source: 'brand' })).filter(card => !/^https?:\/\//.test(card.href)).sort((a,b) => Number(!!b.image.src) - Number(!!a.image.src));
 
 // --- Honest, data-driven "when does {brand} go on sale" note ------------------
 // Synthesized purely from the numbers we actually have (how many tracked

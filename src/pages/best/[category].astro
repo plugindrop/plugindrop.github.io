@@ -69,7 +69,7 @@ const guides = (await getCollection('blog', (post) => !post.data.draft && !post.
 const onSaleRows = rows.filter((r) => r.hasLiveDrop);
 const cardEntries = { ...priceData.bundles, ...priceData.plugins };
 const cardNow = Date.now();
-const saleCards = buildDealPool(cardEntries, [], cardNow).filter(deal => category.products.includes(deal.name)).map(deal => toCardModel(deal, { entries: cardEntries, priceData, now: cardNow, videos, copy: dealCopy })).sort((a,b) => Number(!!b.image.src) - Number(!!a.image.src));
+const saleCards = buildDealPool(cardEntries, [], cardNow).filter(deal => category.products.includes(deal.name)).map(deal => toCardModel(deal, { entries: cardEntries, priceData, now: cardNow, videos, copy: dealCopy })).filter(card => !/^https?:\/\//.test(card.href)).sort((a,b) => Number(!!b.image.src) - Number(!!a.image.src));
 const rarelyDiscountsRows = rows.filter((r) => r.rarelyDiscounts);
 const faqs = categoryFaqs(category.label, rows);
 
