@@ -294,7 +294,7 @@ Convology XT comes from Impulse Record, a company whose primary business is sell
 
 **Best for:** Convolution reverb with high-quality acoustic space IRs, producers new to IR-based reverb.
 
-[→ Download Convology XT Free (Official)](https://www.impulserecord.com/convology-xt/)
+[→ Download Convology XT Free (Official)](https://wavearts.com/products/plugins/convology)
 
 ---
 

@@ -159,7 +159,7 @@ The difference between convolution and algorithmic reverb is most obvious on aco
 
 **Best for:** Realistic acoustic spaces, hardware reverb emulation, guitar and bass production, film and game audio.
 
-[→ Download Convology XT Free](https://www.impulserecord.com/convology-xt/)
+[→ Download Convology XT Free](https://wavearts.com/products/plugins/convology)
 
 ---
 

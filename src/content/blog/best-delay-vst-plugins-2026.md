@@ -151,7 +151,7 @@ Valhalla DSP rarely discounts its plugins, so unlike most entries on this list, 
 | Tracked price | $50.00 |
 |---|---|
 
-[View Valhalla Delay (official page)](https://valhalladsp.com/shop/delay/valhalla-delay/)
+[View Valhalla Delay (official page)](https://valhalladsp.com/shop/delay/valhalladelay/)
 
 [Watch Valhalla Delay demo](https://www.youtube.com/watch?v=1pDVayo9GWc)
 

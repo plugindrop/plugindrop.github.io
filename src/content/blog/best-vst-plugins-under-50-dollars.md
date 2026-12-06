@@ -170,7 +170,7 @@ MJUC jr. is the free edition of Klanghelm's MJUC variable-mu tube compressor, an
 
 [→ Get MJUC jr.
 
-[→ Download MJUC jr. Free](https://klanghelm.com)
+[→ Download MJUC jr. Free](https://klanghelm.com/contents/products/MJUCjr.html)
 
 ---
 

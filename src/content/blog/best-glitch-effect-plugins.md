@@ -118,7 +118,7 @@ iZotope's developer documentation confirms over 400 presets, full AAX support fo
 
 **Best for:** Producers and audio engineers who need real-time MIDI-triggered stutter with Pro Tools compatibility.
 
-[→ Get iZotope Stutter Edit 2](https://www.native-instruments.com/products/stutter-edit-2)
+[→ Get iZotope Stutter Edit 2](https://izotope.com/products/stutter-edit)
 
 ---
 
