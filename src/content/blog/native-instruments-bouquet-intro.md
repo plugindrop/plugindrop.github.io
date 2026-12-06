@@ -17,6 +17,11 @@ officialUrl: "https://www.native-instruments.com/"
 
 **TL;DR:** Bouquet is a soulful R&B instrument built around a wide set of analog synths, keys, guitars, basses, organs, and pads, giving producers a broad melodic palette with vibrant tones and dreamy textures. Each of its 150 presets is fully editable, and custom Kontakt effects macros let you shape character and texture in real time, including building your own effects chains for added depth. It's a good fit for pop and R&B producers who want soulful melodic material along with a varied set of synth, key, guitar, bass, organ, and pad sounds to draw from when writing or producing tracks.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/F0adst9dsF0" title="BEST INSTRUMENT FOR R&amp;B!? Native Instruments Bouquet" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## What Bouquet Is For
 <!-- role:intro -->
 <!-- pick:Native Instruments Bouquet -->
