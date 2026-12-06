@@ -70816,6 +70816,24 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2024-03-02",
+          "regular": 169.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-11-23",
+          "regular": 134.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-07-09",
+          "regular": 179.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "category": "Reverb",
@@ -71352,6 +71370,12 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2023-05-19",
+          "regular": 129.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/fabfilter-saturn-2.jpg",
