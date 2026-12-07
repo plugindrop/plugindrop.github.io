@@ -235373,7 +235373,9 @@
           "until": "2026-12-17"
         }
       ],
-      "image": "/images/plugin-prices/sonnox-producer-power-bundle-oxford-inflator-oxford-limiter.jpg"
+      "image": "/images/plugin-prices/sonnox-producer-power-bundle-oxford-inflator-oxford-limiter.jpg",
+      "image_lg": "/images/plugin-prices/sonnox-producer-power-bundle-oxford-inflator-oxford-limiter-lg.jpg",
+      "image_lg_width": 576
     },
     "Oberheim Matrix-12": {
       "pb_url": "/product/1-Instruments/4-Synth/18205-Oberheim-Matrix-12",
@@ -236636,7 +236638,9 @@
           "until": "2026-12-31"
         }
       ],
-      "image": "/images/plugin-prices/uad-native-producer-bundle.jpg"
+      "image": "/images/plugin-prices/uad-native-producer-bundle.jpg",
+      "image_lg": "/images/plugin-prices/uad-native-producer-bundle-lg.jpg",
+      "image_lg_width": 625
     },
     "UAD Native Pro Bundle": {
       "pb_url": "/product/81-Bundles/97-Various-Category/17617-UAD-Native-Pro-Bundle",
@@ -236893,7 +236897,9 @@
           "until": "2026-12-31"
         }
       ],
-      "image": "/images/plugin-prices/uad-native-pro-bundle.jpg"
+      "image": "/images/plugin-prices/uad-native-pro-bundle.jpg",
+      "image_lg": "/images/plugin-prices/uad-native-pro-bundle-lg.jpg",
+      "image_lg_width": 625
     },
     "TONEX MAX": {
       "pb_url": "/product/2-Effects/18-Amp-Simulator/12452-TONEX-MAX",
@@ -237401,7 +237407,9 @@
           "until": "2026-12-17"
         }
       ],
-      "image": "/images/plugin-prices/sonnox-vocal-production-bundle-oxford-inflator-claro.jpg"
+      "image": "/images/plugin-prices/sonnox-vocal-production-bundle-oxford-inflator-claro.jpg",
+      "image_lg": "/images/plugin-prices/sonnox-vocal-production-bundle-oxford-inflator-claro-lg.jpg",
+      "image_lg_width": 625
     },
     "UAD Native Studio Bundle": {
       "pb_url": "/product/81-Bundles/97-Various-Category/17616-UAD-Native-Studio-Bundle",
@@ -237658,7 +237666,9 @@
           "until": "2026-12-31"
         }
       ],
-      "image": "/images/plugin-prices/uad-native-studio-bundle.jpg"
+      "image": "/images/plugin-prices/uad-native-studio-bundle.jpg",
+      "image_lg": "/images/plugin-prices/uad-native-studio-bundle-lg.jpg",
+      "image_lg_width": 625
     },
     "SSL Blitzer": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/8-Compressor/10384-SSL-Blitzer",
@@ -238276,7 +238286,9 @@
       "article_slug": "evolve-elastic-lite-327ffb",
       "all_time_low": 19.0,
       "typical_sale": 19.0,
-      "image": "/images/plugin-prices/evolve-elastic-lite.jpg"
+      "image": "/images/plugin-prices/evolve-elastic-lite.jpg",
+      "image_lg": "/images/plugin-prices/evolve-elastic-lite-lg.jpg",
+      "image_lg_width": 625
     },
     "UAD Capitol Studios": {
       "pb_url": "/product/2-Effects/17-Reverb/18187-UAD-Capitol-Studios",
@@ -239712,7 +239724,9 @@
           "until": "2026-12-09"
         }
       ],
-      "image": "/images/plugin-prices/virtual-pianist-vibe.jpg"
+      "image": "/images/plugin-prices/virtual-pianist-vibe.jpg",
+      "image_lg": "/images/plugin-prices/virtual-pianist-vibe-lg.jpg",
+      "image_lg_width": 625
     },
     "SSL Native Channel Strip 2": {
       "pb_url": "/product/2-Effects/21-Channel-Strip/8653-SSL-Native-Channel-Strip-2",
@@ -240298,7 +240312,9 @@
           "until": "2026-12-31"
         }
       ],
-      "image": "/images/plugin-prices/massive-xl-update-from-massive-x.jpg"
+      "image": "/images/plugin-prices/massive-xl-update-from-massive-x.jpg",
+      "image_lg": "/images/plugin-prices/massive-xl-update-from-massive-x-lg.jpg",
+      "image_lg_width": 625
     },
     "Triaz": {
       "pb_url": "/product/1-Instruments/7-Drum-Machine/11945-Triaz",
@@ -247201,7 +247217,8 @@
       ],
       "article_slug": "drumsssx-drum-remixer-5dedc9",
       "all_time_low": 19.0,
-      "typical_sale": 19.0
+      "typical_sale": 19.0,
+      "image": "/images/plugin-prices/drumsssx-drum-remixer.jpg"
     }
   }
 }

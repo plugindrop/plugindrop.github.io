@@ -17,7 +17,7 @@ draft: false
 ---
 If you only add one modular rack to your DAW this month, make it Reason Rack 14 — it brings Reason's patch-cable synthesis into whatever host you already produce in.
 
-**TL;DR:** Reason Rack 14 is down to $133, matching the lowest price PluginDrop has tracked since 2026-10-18 across 28 observations. That's against a $199 regular price and a $149 typical sale, so this sits at the floor rather than a mid-tier discount. Grab it at [Plugin Boutique](https://www.pluginboutique.com/search?q=Reason+Rack+14&a_aid=69cb95abe1763&chan=art&data1=reason-rack-14-9f23f6&utm_source=plugindrop&utm_medium=article&utm_campaign=reason-rack-14-9f23f6) while it's parked there.
+**TL;DR:** Reason Rack 14 is down to $133, matching the lowest price PluginDrop has tracked since 2026-10-18 across 28 observations. That's against a $199 regular price and a $149 typical sale, so this sits at the floor rather than a mid-tier discount. Grab it at [Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17336-Reason-Rack-14?a_aid=69cb95abe1763&chan=art&data1=reason-rack-14-9f23f6&utm_source=plugindrop&utm_medium=article&utm_campaign=reason-rack-14-9f23f6) while it's parked there.
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
@@ -97,7 +97,7 @@ A: Those details are listed on the Plugin Boutique product page, since specs can
 
 ## Should you buy now?
 
-Yes, based on the tracked numbers: $133 now against a $149 typical sale and $199 regular price, with that $133 figure matching the lowest price seen across 28 tracked observations since 2026-10-18. That combination is why this lands as a buy-now call rather than a wait-for-a-better-price one. Grab it from [Plugin Boutique](https://www.pluginboutique.com/search?q=Reason+Rack+14&a_aid=69cb95abe1763&chan=art&data1=reason-rack-14-9f23f6&utm_source=plugindrop&utm_medium=article&utm_campaign=reason-rack-14-9f23f6) while it's at the floor.
+Yes, based on the tracked numbers: $133 now against a $149 typical sale and $199 regular price, with that $133 figure matching the lowest price seen across 28 tracked observations since 2026-10-18. That combination is why this lands as a buy-now call rather than a wait-for-a-better-price one. Grab it from [Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17336-Reason-Rack-14?a_aid=69cb95abe1763&chan=art&data1=reason-rack-14-9f23f6&utm_source=plugindrop&utm_medium=article&utm_campaign=reason-rack-14-9f23f6) while it's at the floor.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 
