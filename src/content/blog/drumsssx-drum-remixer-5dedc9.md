@@ -8,13 +8,12 @@ heroImage: "/images/drumsssx-drum-remixer-5dedc9.jpg"
 score: 8.78
 rawScore: 8.78
 productKey: "DrumsSSX Drum Remixer"
-priceRecordPending: true
 dealPrice: "$19.00"
 originalPrice: "$89.00"
 discount: "79% OFF"
 saleExpiry: "2027-01-06"
 saleExpirySource: "fallback"
-draft: true
+draft: false
 ---
 **TL;DR:** DrumsSSX Drum Remixer from Fuse Audio Labs is on sale at Plugin Boutique, with PluginDrop's tracker showing a current low of $24 against a ~~$49~~ regular price. That $24 figure matches the lowest price recorded across 47 tracked observations since November 2023, with a more typical sale price of $28. [Check the current price on Plugin Boutique](https://www.pluginboutique.com/search?q=DrumsSSX+Drum+Remixer&a_aid=69cb95abe1763&chan=art&data1=drumsssx-drum-remixer-5dedc9&utm_source=plugindrop&utm_medium=article&utm_campaign=drumsssx-drum-remixer-5dedc9).
 
