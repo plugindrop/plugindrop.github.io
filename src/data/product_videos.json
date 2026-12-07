@@ -2173,6 +2173,13 @@
     "source": "pb_page",
     "official": true
   },
+  "Neutron 5 Crossgrade from any paid iZotope product": {
+    "video_id": "vsjZop8_Fq4",
+    "title": "What’s new in Neutron 5, intelligent mixing suite | iZotope",
+    "channel": "iZotope, Inc.",
+    "source": "pb_page",
+    "official": true
+  },
   "Neutron 5 Elements": {
     "video_id": "pqEbcq-4dgA",
     "title": "Neutron 5 Elements Mix Assistant: What’s new and how to use it | iZotope",
@@ -2414,6 +2421,13 @@
   "Pulsar 8200": {
     "video_id": "IGWPmKM1GJM",
     "title": "Faithfully Emulated Legendary EQ | Pulsar 8200",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
+  "Pulsar Vocal Studio": {
+    "video_id": "N_YDFXD_1k0",
+    "title": "All-in-One Vocal Processing",
     "channel": "Plugin Boutique",
     "source": "pb_page",
     "official": false
@@ -3175,6 +3189,13 @@
     "video_id": "I4DPPsQAU2A",
     "title": "Introduction to TDR Limiter 6 GE",
     "channel": "TokyoDawnRecords",
+    "source": "pb_page",
+    "official": false
+  },
+  "TDR Special Filters Bundle": {
+    "video_id": "S4hfOS_7-Xo",
+    "title": "ypsilon",
+    "channel": "Ólafur Arnalds - Topic",
     "source": "pb_page",
     "official": false
   },
