@@ -78345,6 +78345,42 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-18"
+        },
+        {
+          "date": "2022-07-03",
+          "regular": 274.5,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-02-06",
+          "regular": 549.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-11-07",
+          "regular": 281.07,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-07-21",
+          "regular": 549.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-01-05",
+          "regular": 598.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-05-17",
+          "regular": 549.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "category": "Instrument",
@@ -82665,6 +82701,12 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2025-08-07",
+          "regular": 143.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/jupiter-8.jpg",
@@ -83143,6 +83185,12 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2025-08-07",
+          "regular": 92.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/jv-1080.jpg"
@@ -83409,6 +83457,36 @@
           "store": "plugin_boutique",
           "reg_src": "typical",
           "cur": "USD"
+        },
+        {
+          "date": "2022-11-17",
+          "regular": 72.33,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-01-29",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-10-13",
+          "regular": 149.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-11-02",
+          "regular": 163.63,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-02-13",
+          "regular": 79.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/knock.jpg",
@@ -83812,6 +83890,18 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2024-10-03",
+          "regular": 55.8,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-01-16",
+          "regular": 89.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/komplete-synthesizer-collection.jpg"
