@@ -87752,6 +87752,12 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2024-09-19",
+          "regular": 39.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/kilohearts-convolver.jpg"
@@ -88648,6 +88654,12 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2024-07-17",
+          "regular": 59.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/kilohearts-faturator.jpg"
@@ -89473,6 +89485,18 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2022-06-04",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2022-08-12",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/kilohearts-multipass.jpg"
@@ -90862,6 +90886,18 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2023-06-06",
+          "regular": 79.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-07-17",
+          "regular": 79.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/kilohearts-slice-eq.jpg"
@@ -249838,6 +249874,14 @@
       "all_time_low": 19.0,
       "typical_sale": 19.0,
       "image": "/images/plugin-prices/drumsssx-drum-remixer.jpg"
+    },
+    "UAD Paradise Guitar Studio V2": {
+      "pb_url": "/product/2-Effects/18-Amp-Simulator/18431-Paradise-Guitar-Studio-V2",
+      "typical_regular": null,
+      "typical_sale": null,
+      "all_time_low": null,
+      "notes": "Auto-discovered 2026-12-08",
+      "history": []
     }
   }
 }
