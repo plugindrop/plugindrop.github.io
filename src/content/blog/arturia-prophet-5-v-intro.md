@@ -16,6 +16,11 @@ trafficBrand: "arturia"
 
 **TL;DR:** Prophet-5 V is a software production keyboard that runs inside a DAW or as a standalone instrument, with an analog-style design. It carries 2 modeled SSM VCOs with 5 waveforms, noise generator, and hard-sync, paired with the Modeled Dave Rossum-designed SSM 2040 Low-Pass Filter for shaping the tone. A 3-shape LFO with quick destination controls and a 5-pattern Arpeggiator with Hold mode give you more ways to move and sequence a patch. The Unique Poly-Mod feature and Unison Detune add further options for layering and modulating sounds. Anyone working on analog-style keyboard parts in a DAW or on stage with a standalone synth might want to spend time with these controls.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/oTzfyUy_nDo" title="Arturia Prophet-5 V Demo &amp; Review" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## Prophet-5 V Core Purpose and Controls
 <!-- role:intro -->
 <!-- pick:Arturia Prophet-5 V -->

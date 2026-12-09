@@ -15,6 +15,11 @@ trafficBrand: "arturia"
 
 **TL;DR:** Arturia CS-80 V4 recreates a classic synthesizer architecture as a virtual instrument that runs inside a DAW or on its own, controlled by a MIDI keyboard. Its engine includes 2 VCOs with 3 shapes, PWN, and Noise, 4 VCFs (high-pass, low-pass), 2 LFOs, 4 Envelopes, 2 VCAs, and a Sub-Oscillator. A virtual Ribbon controller, ring modulator, chorus, and tremolo sit alongside this engine, and polyphonic aftertouch with MPE compatibility let it respond across a musical performance. That combination suits sound design and cinematic work, including soundtrack material, as well as players who want expressive, hands on control over every note they play.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/mjVUuky8EnM" title="Arturia CS-80 V4 Review: Hear Every Preset in Action🔥🎹" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## CS-80 V4: Purpose and Playing Controls
 <!-- role:intro -->
 <!-- pick:Arturia CS-80 V4 -->
