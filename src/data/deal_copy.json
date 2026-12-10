@@ -14418,5 +14418,30 @@
     "maker_quote": "Paradise Guitar Studio 2 is a crushing update to Universal Audio’s complete virtual studio for guitar.",
     "maker_quote_source_url": "https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/18431-Paradise-Guitar-Studio-V2",
     "maker_quote_retrieved": "2026-12-09"
+  },
+  "Synth Anthology 5": {
+    "pbProductId": "17582",
+    "brand": null,
+    "product": "Synth Anthology 5",
+    "category": null,
+    "tagline": "300 hardware synths captured from vintage to modern, dual-layer engine",
+    "source_url": "https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17582-Synth-Anthology-5",
+    "retrieved": "2026-12-11",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17582-Synth-Anthology-5",
+    "tagline_source_quote": "The authentic sound of 300 synthesizers, from vintage to modern",
+    "tagline_checked": "2026-12-11",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 2,
+    "maker_quote": "Add depth, detail, and create sounds never heard before with Synth Anthology 5's powerful dual-layer engine.",
+    "maker_quote_source_url": "https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17582-Synth-Anthology-5",
+    "maker_quote_retrieved": "2026-12-11"
   }
 }
