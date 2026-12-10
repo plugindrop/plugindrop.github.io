@@ -15,6 +15,11 @@ trafficBrand: "arturia"
 
 **TL;DR:** Arturia Piano V3 models twelve piano types, including American Grand, German Grand, Jazz Upright, Glass Grand, Metal Grand, and Tack Upright, using modeling rather than recorded samples. Players can adjust hammer action, string age, unison detuning, stretch tuning, lid position, and soundboard, sympathetic, and duplex resonance. It includes 4 flexible macro controls for quick sound tweaking, grouping several parameters for fast adjustment. A Velocity Curve editor to match your keyboard action lets a player match its response to their own keybed, and Multiple microphone positions give a choice of how each piano is captured. Pedal, key, and hammer noise can each be adjusted, and MTS-ESP ODDSOUND microtuning compatibility supports alternate tuning systems. This could suit composers, session keyboard players, and sound designers who want control over piano tone, tuning, and mechanical detail without being limited to a fixed set of samples.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/d0BR1T3RlXM" title="Is the Arturia Piano V3 &quot;The Perfect Production Piano?&quot; | Best Piano VSTs of 2025 |" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## Core purpose and playing controls
 <!-- role:intro -->
 <!-- pick:Arturia Piano V3 -->
