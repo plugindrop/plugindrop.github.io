@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "bundles": {
     "Arturia FX Collection 6 Pro": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/16835-FX-Collection-6-PRO",
@@ -25763,6 +25763,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-09"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 9.0,
+          "regular": 129.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cinedream.jpg",
@@ -70290,6 +70299,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 349.0,
+          "regular": 778.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/excite-audio-bundle.jpg",
@@ -71506,6 +71524,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 289.0,
+          "regular": 778.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/excite-audio-bundle-crossgrade-from-any-excite-audio-product.jpg",
@@ -98491,6 +98518,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-17"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 49.99,
+          "regular": 99.99,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/m1.jpg",
@@ -102840,6 +102876,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-14"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 59.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/melody-sauce-3.jpg",
@@ -132422,6 +132467,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 99.0,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/pigments-7.jpg",
@@ -144359,6 +144413,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-17"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 79.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/scaler-3.jpg",
@@ -153482,6 +153545,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 39.0,
+          "regular": 156.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "noindex": true
@@ -156972,6 +157044,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 69.0,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/soundtoys-decapitator.jpg",
@@ -157889,6 +157970,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 69.0,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/soundtoys-echoboy.jpg",
@@ -158247,6 +158337,15 @@
         },
         {
           "date": "2026-12-10",
+          "sale": 149.0,
+          "regular": 299.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-11",
           "sale": 149.0,
           "regular": 299.0,
           "source": "pb_deals_poll",
@@ -159543,6 +159642,15 @@
         },
         {
           "date": "2026-12-10",
+          "sale": 49.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-11",
           "sale": 49.0,
           "regular": 99.0,
           "source": "pb_deals_poll",
@@ -168274,6 +168382,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 49.99,
+          "regular": 1499.92,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/total-vi-max-2.jpg",
@@ -194567,6 +194684,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-25"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 44.0,
+          "regular": 89.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/vision-4x.jpg",
@@ -207796,6 +207922,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 29.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/xpand-2.jpg",
@@ -246335,6 +246470,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-12"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 19.0,
+          "regular": 39.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/rc-20-retro-color-v2-upgrade.jpg",
@@ -247156,6 +247300,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-12"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 99.0,
+          "regular": 129.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/rc-20-retro-color-v2.jpg",
@@ -252951,6 +253104,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-24"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 9.0,
+          "regular": 129.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/virtual-pianist-vibe.jpg",
@@ -253614,6 +253776,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 49.0,
+          "regular": 69.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/massive-xl-update-from-massive-x.jpg",
@@ -257407,7 +257578,9 @@
       "article_slug": "infinity-audio-wood-organic-afro-house-samples-loops-c0ef58",
       "all_time_low": 10.0,
       "typical_sale": 10.0,
-      "image": "/images/plugin-prices/infinity-audio-wood.jpg"
+      "image": "/images/plugin-prices/infinity-audio-wood.jpg",
+      "image_lg": "/images/plugin-prices/infinity-audio-wood-lg.jpg",
+      "image_lg_width": 1000
     },
     "Soulful &amp; Tech House Vocals": {
       "pb_url": "https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/",
@@ -257533,7 +257706,9 @@
       "article_slug": "soulful-amp-tech-house-vocals-f2ea1e",
       "all_time_low": 10.48,
       "typical_sale": 10.48,
-      "image": "/images/plugin-prices/soulful-amp-tech-house-vocals.jpg"
+      "image": "/images/plugin-prices/soulful-amp-tech-house-vocals.jpg",
+      "image_lg": "/images/plugin-prices/soulful-amp-tech-house-vocals-lg.jpg",
+      "image_lg_width": 500
     },
     "m1d1": {
       "pb_url": "https://www.adsrsounds.com/product/presets/m1d1-pop/",
@@ -257821,7 +257996,9 @@
       "article_slug": "patchmaker-500-massive-x-presets-ff076e",
       "all_time_low": 9.5,
       "typical_sale": 9.5,
-      "image": "/images/plugin-prices/patchmaker-500-massive-x-presets.jpg"
+      "image": "/images/plugin-prices/patchmaker-500-massive-x-presets.jpg",
+      "image_lg": "/images/plugin-prices/patchmaker-500-massive-x-presets-lg.jpg",
+      "image_lg_width": 500
     },
     "UFX REVERB Version 2": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/14101-UFX-REVERB-Version-2",
@@ -258186,7 +258363,9 @@
       "article_slug": "classic-house-vocals-timeless-90s-vocal-house-essentials",
       "image": "/images/plugin-prices/classic-house-vocals.jpg",
       "all_time_low": 22.48,
-      "typical_sale": 22.48
+      "typical_sale": 22.48,
+      "image_lg": "/images/plugin-prices/classic-house-vocals-lg.jpg",
+      "image_lg_width": 1000
     },
     "Cycles and Spots Chaos": {
       "pb_url": "https://www.adsrsounds.com/product/presets/cycles-and-spots-chaos-chiptune-16-bit-melodies/",
@@ -258573,7 +258752,9 @@
       "article_slug": "outrun-ep-1-for-serum-4743ca",
       "image": "/images/plugin-prices/outrun-ep-1.jpg",
       "all_time_low": 11.5,
-      "typical_sale": 11.5
+      "typical_sale": 11.5,
+      "image_lg": "/images/plugin-prices/outrun-ep-1-lg.jpg",
+      "image_lg_width": 500
     },
     "Serum": {
       "pb_url": "https://www.pluginboutique.com/search?q=Serum&a_aid=69cb95abe1763&chan=art&data1=serum-vs-phase-plant-2026-on-sale",
@@ -259047,12 +259228,23 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-30"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 25.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "article_slug": "melodyne-5-essential-89fd15",
       "all_time_low": 25.0,
       "typical_sale": 25.0,
-      "image": "/images/plugin-prices/melodyne-5-essential.jpg"
+      "image": "/images/plugin-prices/melodyne-5-essential.jpg",
+      "image_lg": "/images/plugin-prices/melodyne-5-essential-lg.jpg",
+      "image_lg_width": 625
     },
     "Melodyne": {
       "pb_url": "https://www.pluginboutique.com/search?q=Melodyne&a_aid=69cb95abe1763&chan=art&data1=melodyne-alternatives-2026-on-sale",
@@ -259353,7 +259545,9 @@
           "until": "2026-12-31"
         }
       ],
-      "image": "/images/plugin-prices/native-instruments-cremona-quartet-ensemble.jpg"
+      "image": "/images/plugin-prices/native-instruments-cremona-quartet-ensemble.jpg",
+      "image_lg": "/images/plugin-prices/native-instruments-cremona-quartet-ensemble-lg.jpg",
+      "image_lg_width": 625
     },
     "Chain Pop Vol 1": {
       "pb_url": "https://www.adsrsounds.com/product/presets/chain-pop-vol-1/",
@@ -259479,7 +259673,9 @@
       "article_slug": "chain-pop-vol-1-ac4ebe",
       "all_time_low": 20.0,
       "typical_sale": 20.0,
-      "image": "/images/plugin-prices/chain-pop-vol-1.jpg"
+      "image": "/images/plugin-prices/chain-pop-vol-1.jpg",
+      "image_lg": "/images/plugin-prices/chain-pop-vol-1-lg.jpg",
+      "image_lg_width": 500
     },
     "FREE: ValhallaSupermassive v6.0": {
       "pb_url": "https://valhalladsp.com/shop/reverb/valhalla-supermassive/",
@@ -259707,9 +259903,20 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-30"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 75.0,
+          "regular": 248.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
-      "image": "/images/plugin-prices/melodyne-5-assistant-limited-time-offer.jpg"
+      "image": "/images/plugin-prices/melodyne-5-assistant-limited-time-offer.jpg",
+      "image_lg": "/images/plugin-prices/melodyne-5-assistant-limited-time-offer-lg.jpg",
+      "image_lg_width": 625
     },
     "SSL Fusion Bundle": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/14036-SSL-Fusion-Bundle",
@@ -260136,9 +260343,20 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-10"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 5.0,
+          "regular": 9.99,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
-      "image": "/images/plugin-prices/speldosa.jpg"
+      "image": "/images/plugin-prices/speldosa.jpg",
+      "image_lg": "/images/plugin-prices/speldosa-lg.jpg",
+      "image_lg_width": 625
     },
     "Melodyne 5 Studio Limited Time Offer": {
       "pb_url": "/product/3-Studio-Tools/48-Audio-Editor/7684-Melodyne-5-Studio-Limited-Time-Offer",
@@ -260361,6 +260579,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-30"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 274.0,
+          "regular": 698.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/melodyne-5-studio-limited-time-offer.jpg"
@@ -260576,6 +260803,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-30"
+        },
+        {
+          "date": "2026-12-11",
+          "sale": 49.0,
+          "regular": 149.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/melodyne-5-assistant-upgrade-from-melodyne-essential.jpg"
@@ -261899,7 +262135,8 @@
       ],
       "article_slug": "synth-anthology-5-d7e25b",
       "all_time_low": 89.0,
-      "typical_sale": 89.0
+      "typical_sale": 89.0,
+      "image": "/images/plugin-prices/synth-anthology-5.jpg"
     }
   }
 }
