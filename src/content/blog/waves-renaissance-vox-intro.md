@@ -16,6 +16,11 @@ officialUrl: "https://www.waves.com/"
 
 **TL;DR:** Renaissance Vox is a compressor plugin built for vocals, voiceovers, and podcasts, working through just three controls: Gate, Compression, and Output Gain. It calculates settings in real time for specific vocal styles, which keeps setup fast. Ideal for vocals, VO and podcasts: Compression optimized for voice. Gives power and body, so vocals stand out in the mix. Smart metering makes it easy to see the compression's sweet spot. Simple yet highly effective interface: 3 controls do the job. Presets from top-tier producers and engineers are included as starting points for different vocal styles. The plugin suits podcasters, voiceover artists, and mixing engineers who want a fast, dependable way to tighten and lift a vocal without working through detailed compressor settings.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/kNzJj6CZAMA" title="Waves Renaissance Vox: Why Is Everyone In Love With This Thing???" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## Renaissance Vox: Purpose and the Three Controls
 <!-- role:intro -->
 <!-- pick:Waves Renaissance Vox -->
