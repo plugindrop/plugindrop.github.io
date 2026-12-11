@@ -113746,6 +113746,12 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-13"
+        },
+        {
+          "date": "2025-01-18",
+          "regular": 69.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/model-80-five-voice-synthesizer.jpg",
@@ -114399,6 +114405,36 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2024-01-16",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-03-04",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-05-14",
+          "regular": 49.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-08-06",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-09-09",
+          "regular": 49.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/moog-mariana.jpg",
@@ -114854,6 +114890,12 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-22"
+        },
+        {
+          "date": "2025-06-02",
+          "regular": 39.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/motion-fractal.jpg",
@@ -116186,6 +116228,24 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2024-01-16",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-02-08",
+          "regular": 208.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-05-05",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/native-instruments-battery-4.jpg",
