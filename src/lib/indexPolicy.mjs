@@ -133,6 +133,8 @@ export function ownTrackingDays(entry) {
 
 const priceEntries = [...Object.entries(priceHistory.plugins ?? {}), ...Object.entries(priceHistory.bundles ?? {})];
 const isRedirectedName = (name) => `/plugin-prices/${slugifyProduct(name)}/` in staticRedirects;
+// Redirect-stub entries (renamed/duplicate legacy names) must never become indexable by history: their page is a noindex stub.
+const redirectedEntries = new WeakSet(priceEntries.filter(([name]) => isRedirectedName(name)).map(([, entry]) => entry));
 const redirectedPbUrls = new Set(priceEntries.filter(([name, entry]) => isRedirectedName(name) && typeof entry?.pb_url === 'string').map(([, entry]) => entry.pb_url));
 // Keyed by pb_url so any copy of the price data resolves the same way. Redirected legacy names never count (their pages are noindex stubs).
 const contentDepthPbUrls = new Set(
@@ -166,6 +168,7 @@ export function isPricePageIndexableByHistory(entry) {
  * @returns {boolean}
  */
 export function isPricePageIndexable(entry) {
+  if (entry && typeof entry === "object" && redirectedEntries.has(entry)) return false;
   if (entry?.noindex === true) return false; // explicit manual noindex (e.g. delisted products) always wins
   if (typeof entry?.pb_url === 'string' && entry.pb_url.includes('/search?')) return false;
   if (typeof entry?.pb_url === 'string' && contentDepthPbUrls.has(entry.pb_url)) return true;
