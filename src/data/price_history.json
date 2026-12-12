@@ -123019,6 +123019,54 @@
           "store": "plugin_boutique",
           "reg_src": "typical",
           "cur": "USD"
+        },
+        {
+          "date": "2023-05-25",
+          "regular": 101.15,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-06-06",
+          "regular": 98.66,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-01-16",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-04-05",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-08-12",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-04-24",
+          "regular": 99.5,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-05-21",
+          "regular": 99.5,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-07-06",
+          "regular": 99.5,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "category": "Synth",

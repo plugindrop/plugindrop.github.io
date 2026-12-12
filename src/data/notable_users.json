@@ -209,6 +209,27 @@
       "role": "musician, producer and audio engineer",
       "product": "Soundtoys PhaseMistress",
       "reject_reason": "reverify_failed"
+    },
+    {
+      "person": "Noah Georgeson",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "Andy Shauf’s ‘ The Party ‘ is a very tight, controlled, and considered album, punctuated by moments of expansive, explosive wildness. 99% of the record needed the subtle application of effects, and 1% needed ALL of the effects! Soundtoys was incredibly helpful in achieving both. A gentle application of PhaseMistress on the drums and backing vocals, a subtle chorus from EchoBoy on the bass, and a very slight slap delay on the lead vocal were enough for most of the record. And then those moments came that needed EVERYTHING! Echoboy and Crystallizer to create expanses of space and dimension, fuzzy bursts of Decapitator, and sweeping and shifting spectral waves from FilterFreak!",
+      "source_url": "https://www.soundtoys.com/artist/noah-georgeson/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-13",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "PhaseMistress",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1807": [
@@ -316,6 +337,27 @@
       "status": "pending",
       "product": "Soundtoys Effect Rack",
       "reject_reason": "reverify_failed"
+    },
+    {
+      "person": "Marc Urselli",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "When Soundtoys released the Effect Rack my head exploded and I really got into playing with multiple combinations of things… Now when a client says something like ‘get creative with it,’ I pretty much drop Effect Rack in right away and I know I’ll get creative in ways I couldn’t even imagine!",
+      "source_url": "https://www.soundtoys.com/artist/marc-urselli/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-13",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "Effect Rack",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1801": [
@@ -444,6 +486,113 @@
       "product": "Decapitator",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Mija",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "If there’s a sound that doesn’t quite have the edge that I want, I’ll use Decapitator to give it more angst. But where it really shines, is placing it on a full drum group to glue all the elements together. It easily creates the sound I want, which I struggle to get from other distortion plugins.",
+      "source_url": "https://www.soundtoys.com/artist/mija/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-13",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "Decapitator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Zedd",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "The Soundtoys 5 bundle is a must have in my plugin arsenal. Decapitator is one of the best distortion plugins out there!",
+      "source_url": "https://www.soundtoys.com/artist/zedd/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-13",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "pending",
+      "reject_reason": "role_unverified",
+      "context_before": "Born Anton Zaslavski, Zedd has distinguished himself by drawing from his diverse musical training and a background spanning classical to post-hardcore/metal to electro house. He creates detailed, carefully produced compositions that also ap",
+      "context_after": "After signing with Interscope Records in 2012, Zedd released Clarity to much critical acclaim. The title track climbed to No. 2 at Top 40 radio, went Top 10 on the Billboard Hot 100, and won a 2014 GRAMMY Award for Best Dance Recording. The",
+      "product": "Decapitator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Noah Georgeson",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "Andy Shauf’s ‘ The Party ‘ is a very tight, controlled, and considered album, punctuated by moments of expansive, explosive wildness. 99% of the record needed the subtle application of effects, and 1% needed ALL of the effects! Soundtoys was incredibly helpful in achieving both. A gentle application of PhaseMistress on the drums and backing vocals, a subtle chorus from EchoBoy on the bass, and a very slight slap delay on the lead vocal were enough for most of the record. And then those moments came that needed EVERYTHING! Echoboy and Crystallizer to create expanses of space and dimension, fuzzy bursts of Decapitator, and sweeping and shifting spectral waves from FilterFreak!",
+      "source_url": "https://www.soundtoys.com/artist/noah-georgeson/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-13",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "Decapitator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Marc Urselli",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "I’ve recently gotten more interested in sub-harmonics and therefore I’ve been playing more and more with the Decapitator.",
+      "source_url": "https://www.soundtoys.com/artist/marc-urselli/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-13",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "Decapitator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Greg Wells",
+      "person_source": "h1",
+      "role": "musician",
+      "claim_type": "manufacturer_artist_page",
+      "quote": "I’m using Soundtoys plug-ins all the time, sometimes in very obvious ways and sometimes in a subtle textural way. I constantly put Devil-Loc on a hi-hat track. I often use Decapitator on vocals in such a way that you wouldn’t notice it. I’d be dead in the water without the Memory Man preset in EchoBoy. The Katy Perry song “By The Grace Of God",
+      "source_url": "https://www.soundtoys.com/artist/greg-wells/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-13",
+      "verification": {
+        "person_found": true,
+        "role_found": true,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "Decapitator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1799": [
@@ -530,6 +679,27 @@
       "product": "Crystallizer",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Mija",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "Crystallizer was my intro to Soundtoys and it was a game-changer. I used it in almost every song on my last EP, How to Measure The Distance Between Lovers, and is still my go-to plug-in when I want to make something dry/dull become ethereal and sparkling. I’ll also use it as a tool to generate new ideas, as the wide range of pitch/delay settings guarantees a new outcome each time. It’s kind of like a Space Echo on LSD (which is amazing). Personally, I’m a more of a reversed crystals type of girl.",
+      "source_url": "https://www.soundtoys.com/artist/mija/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-13",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "quote_too_long",
+      "product": "Crystallizer",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1806": [
@@ -550,6 +720,27 @@
       },
       "status": "rejected",
       "reject_reason": "quote_too_long",
+      "product": "PanMan",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Marc Urselli",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "When coming across something bland and un-exciting that I am asked to mix, I often try to think of ways to spruce up the final result and I’ve done so in a number of different ways. For example, sometimes I get mono recordings of acoustic guitars (which to me is almost a small crime in an age of surround sound!) and I use PanMan to liven up the stereo field of the mono-signal of the guitar. I love using dynamic panning that responds to the amplitude of the signal, or random panning that just makes it jump out in the mix… it doesn’t have to be hard-panned or extreme, subtle adjustments really help!",
+      "source_url": "https://www.soundtoys.com/artist/marc-urselli/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-13",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "other_section",
       "product": "PanMan",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
@@ -618,6 +809,29 @@
       "status": "rejected",
       "reject_reason": "other_section",
       "product": "Radiator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    }
+  ],
+  "1800": [
+    {
+      "person": "Noah Georgeson",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "Andy Shauf’s ‘ The Party ‘ is a very tight, controlled, and considered album, punctuated by moments of expansive, explosive wildness. 99% of the record needed the subtle application of effects, and 1% needed ALL of the effects! Soundtoys was incredibly helpful in achieving both. A gentle application of PhaseMistress on the drums and backing vocals, a subtle chorus from EchoBoy on the bass, and a very slight slap delay on the lead vocal were enough for most of the record. And then those moments came that needed EVERYTHING! Echoboy and Crystallizer to create expanses of space and dimension, fuzzy bursts of Decapitator, and sweeping and shifting spectral waves from FilterFreak!",
+      "source_url": "https://www.soundtoys.com/artist/noah-georgeson/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-13",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "FilterFreak",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
     }

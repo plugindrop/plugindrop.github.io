@@ -16,6 +16,11 @@ officialUrl: "https://www.waves.com/"
 
 **TL;DR:** Abbey Road Reverb Plates is a plugin built around all four reverb plates installed at Abbey Road Studios in 1957, including the custom hybrid preamp circuits made for them. It gives vocals and instruments a bright, present reverb quality, and its high diffusion smooths out drums and other percussive instruments. Decay times range from short and snappy to huge and lush, so it can handle a wide spread of material. Film score composers, classical producers, and pop mixers can all use it, particularly for projects where a bright, idealized reverb suits the source better than a natural room sound.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/NlWiUtTGhr4" title="Waves Abbey Road Reverb Plates Plugin – Audio Demos" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## What This Plugin Does and How You Shape It
 <!-- role:intro -->
 <!-- pick:Waves Abbey Road Reverb Plates -->
