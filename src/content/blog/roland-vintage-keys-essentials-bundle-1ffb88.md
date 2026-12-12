@@ -15,7 +15,7 @@ saleExpiry: "2027-01-10"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Roland's Vintage Keys Essentials Bundle is down to $99, a steep cut from the ~~$447~~ regular price. PluginDrop has tracked this bundle across 6 observations since September 2026, and $99 sits right at the lowest point recorded. Grab it through [Plugin Boutique](https://www.pluginboutique.com/search?q=Roland+Vintage+Keys+Essentials+Bundle&a_aid=69cb95abe1763&chan=art&data1=roland-vintage-keys-essentials-bundle-1ffb88&utm_source=plugindrop&utm_medium=article&utm_campaign=roland-vintage-keys-essentials-bundle-1ffb88) before pricing resets.
+**TL;DR:** Roland's Vintage Keys Essentials Bundle is down to $99, a steep cut from the ~~$447~~ regular price. PluginDrop has tracked this bundle across 6 observations since September 2026, and $99 sits right at the lowest point recorded. Grab it through [Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17344-Roland-Vintage-Keys-Essentials-Bundle?a_aid=69cb95abe1763&chan=art&data1=roland-vintage-keys-essentials-bundle-1ffb88&utm_source=plugindrop&utm_medium=article&utm_campaign=roland-vintage-keys-essentials-bundle-1ffb88) before pricing resets.
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale

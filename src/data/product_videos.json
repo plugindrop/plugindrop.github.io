@@ -63,13 +63,6 @@
     "source": "pb_page",
     "official": false
   },
-  "AmpliTube 5": {
-    "video_id": "PqNCiwh0Mpk",
-    "title": "IK Multimedia Amplitube 5 - Is This The Best Guitar AmpSim?",
-    "channel": "The Studio Rats",
-    "score": 9,
-    "source": "yt_api_fill"
-  },
   "AmpliTube 5 MAX v2": {
     "video_id": "FX6FY6ymGZs",
     "title": "AmpliTube 5 Max V2 | Factory Sound | IK Multimedia",
@@ -99,12 +92,19 @@
     "source": "yt_api_fill",
     "official": false
   },
+  "Arturia Analog Lab Intro": {
+    "video_id": "3xTdlEBiy-k",
+    "title": "Tutorials | Analog Lab Play - Overview",
+    "channel": "Arturia",
+    "source": "pb_page",
+    "official": true
+  },
   "Arturia Analog Lab Pro": {
-    "video_id": "8gaoY7W13zY",
-    "title": "Arturia Analog Lab Pro Presets",
-    "channel": "muzykujkropkacom",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "1vipVcO3a0s",
+    "title": "Tutorials | Analog Lab V - Overview",
+    "channel": "Arturia",
+    "source": "pb_page",
+    "official": true
   },
   "Arturia Augmented STRINGS": {
     "video_id": "cMeoG8v7FYY",
@@ -114,11 +114,11 @@
     "official": true
   },
   "Arturia CS-80 V4": {
-    "video_id": "ut3uIWrTSVI",
-    "title": "Arturia CS-80 V4 | No Talking |",
-    "channel": "DKS SYNTH LAB",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "6ChfqYb7xXM",
+    "title": "CS-80 V | Animoid Articulate Synthesizer | ARTURIA",
+    "channel": "Arturia",
+    "source": "pb_page",
+    "official": true
   },
   "Arturia FX Collection 6 Pro": {
     "video_id": "zuS2scnH4Pg",
@@ -128,11 +128,11 @@
     "official": true
   },
   "Arturia Jup-8 V": {
-    "video_id": "aKth4B3Qi2A",
-    "title": "Arturia Jup-8 V4: Demo and Tutorial",
-    "channel": "CatSynth TV",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "GlyVdJmbWKY",
+    "title": "Jupiter-8V by Arturia and Nori Ubukata",
+    "channel": "Arturia",
+    "source": "pb_page",
+    "official": true
   },
   "Arturia Mini V": {
     "video_id": "0zLx3Eiy1Tc",
@@ -150,11 +150,11 @@
     "official": true
   },
   "Arturia Piano V3": {
-    "video_id": "Y1XrdvPuZIU",
-    "title": "ARTURIA PIANO V3 - Amazing Factory Presets | 4K",
-    "channel": "Artur Sekura",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "IL7E9O8043Y",
+    "title": "Arturia Piano V Tutorial",
+    "channel": "Arturia",
+    "source": "pb_page",
+    "official": true
   },
   "Arturia Prophet-5 V": {
     "video_id": "vlthG5utYHA",
@@ -221,11 +221,11 @@
     "official": false
   },
   "Baby Audio Comeback Kid": {
-    "video_id": "I7cDWJgrZfw",
-    "title": "BABY AUDIO COMEBACK KID Delay Plugin | Tutorial & Demonstration",
-    "channel": "Ed Thorne | Mixing & Mastering",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "FORbQ1tjcxk",
+    "title": "Comeback Kid by Baby Audio | Analog Flavour Delay VST Plugin | Tutorial & Review of Main Features",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Baby Audio Complete Bundle": {
     "video_id": "MXoQfRAxocE",
@@ -242,11 +242,11 @@
     "official": true
   },
   "Baby Audio Grainferno": {
-    "video_id": "LxhjUk2ZlOI",
-    "title": "Grainferno - Baby Audio - Official Tutorial",
-    "channel": "Baby Audio",
-    "score": 11,
-    "source": "yt_api_fill"
+    "video_id": "MXoQfRAxocE",
+    "title": "3 Sounds You Wouldn’t Expect from a Granular Synth",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Baby Audio Humanoid": {
     "video_id": "RvLd6MCnShM",
@@ -263,11 +263,11 @@
     "official": true
   },
   "Baby Audio I Heart NY": {
-    "video_id": "Mw0MB6xchQc",
-    "title": "Baby Audio I Heart NY | Parallel Compressor | In Depth Review",
-    "channel": "Jimijaymes Productions",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "nkcK7N4ki1I",
+    "title": "I Heart NY by Baby Audio | True ‘New York style’ Parallel Compression",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Baby Audio IHNY-2": {
     "video_id": "-AGTprq6Ssg",
@@ -313,11 +313,11 @@
     "source": "yt_api_fill"
   },
   "Baby Audio Super VHS": {
-    "video_id": "3DCmpRXq8co",
-    "title": "Best retro plugin? Super VHS by Baby Audio",
-    "channel": "Baby Audio",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "thMNnmonujA",
+    "title": "Super VHS by Baby Audio | Vintage Lo-Fi Piano Lead Tutorial | Multi-Effect VST Plugin | Review",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Baby Audio TAIP": {
     "video_id": "-1MkHotfxwg",
@@ -419,11 +419,11 @@
     "official": false
   },
   "Cableguys ShaperBox 3": {
-    "video_id": "SCPWwVZD1XE",
-    "title": "25 Ways To Use Cableguys ShaperBox 3 (No Talking)",
-    "channel": "Cableguys",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "WJ5gi-Ov_0o",
+    "title": "Cableguys ShaperBox Bundle | Multi FX Tool Plugin Review",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Chain Pop Vol 1": {
     "video_id": "2Nxc97Dsnws",
@@ -1391,11 +1391,11 @@
     "source": "yt_api_fill"
   },
   "Heavyocity Damage 2": {
-    "video_id": "-VFDHhFapZI",
-    "title": "Damage 2 - Content Overview | Heavyocity",
-    "channel": "Heavyocity Media",
-    "score": 11,
-    "source": "yt_api_fill"
+    "video_id": "lvp0a_EF1vk",
+    "title": "Damage 2 by Heavyocity | Loop Designer Tutorial & Review of Key Features",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Heavyocity Gravity": {
     "video_id": "9lP05N2AR3k",
@@ -1512,13 +1512,6 @@
     "channel": "RolandChannel",
     "source": "pb_page",
     "official": false
-  },
-  "JV-1080": {
-    "video_id": "yUh3cqu8qts",
-    "title": "Roland JV-1080 Demo & Review",
-    "channel": "musictrackjp",
-    "score": 10,
-    "source": "yt_api_fill"
   },
   "Jura": {
     "video_id": "K8lbbhzvM28",
@@ -1870,20 +1863,6 @@
     "score": 9,
     "source": "yt_api_fill"
   },
-  "Minimal Audio Morph EQ": {
-    "video_id": "J5znU5e689s",
-    "title": "Morph EQ by Minimal Audio - Walkthrough",
-    "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
-  "Minimal Audio Poly Flanger": {
-    "video_id": "VyCHQHhxFfs",
-    "title": "Poly Flanger by Minimal Audio",
-    "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "Minimal Audio Rift 2.0": {
     "video_id": "Mcd9NLflwes",
     "title": "Hands on with Minimal Audio RIFT 2.0!",
@@ -1898,26 +1877,12 @@
     "source": "pb_page",
     "official": false
   },
-  "Minimal Audio Ripple Phaser": {
-    "video_id": "rXL6sQXHyJY",
-    "title": "Ripple Phaser by Minimal Audio",
-    "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "Minimal Audio Swarm Reverb": {
     "video_id": "jCPQ95Cx2i8",
     "title": "Swarm Reverb: Walkthrough",
     "channel": "Minimal Audio",
     "source": "pb_page",
     "official": false
-  },
-  "Minimal Audio Wave Shifter": {
-    "video_id": "P3ID1DCoKZw",
-    "title": "Wave Shifter by Minimal Audio",
-    "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
   },
   "Model 80 Five Voice Synthesizer": {
     "video_id": "ffD9MRCEppU",
@@ -2088,8 +2053,8 @@
     "official": true
   },
   "Native Instruments Massive XL": {
-    "video_id": "XAlSga0m4xQ",
-    "title": "Massive XL - What's new? | Native Instruments",
+    "video_id": "Clok_r58WeA",
+    "title": "Introducing Massive XL | Native Instruments",
     "channel": "Native Instruments",
     "source": "pb_page",
     "official": true
@@ -2626,11 +2591,11 @@
     "official": false
   },
   "SSL 4K B": {
-    "video_id": "X0G7oGdBJ4Y",
-    "title": "SSL 4K B Channel Strip plug-in and history of the SL 4000 B console with Chris Jenkins",
-    "channel": "Solid State Logic",
-    "score": 11,
-    "source": "yt_api_fill"
+    "video_id": "XDS_r_pPFFQ",
+    "title": "SSL 4K B: The \"Rare\" Analog Sound That Started It All",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "SSL Blitzer": {
     "video_id": "JwrWXTV2PL0",
@@ -2757,13 +2722,6 @@
     "channel": "Plugin Boutique",
     "source": "pb_page",
     "official": false
-  },
-  "Serum": {
-    "video_id": "fJTEjZUd2D4",
-    "title": "Serum 2 by Xfer Records - No talking demo",
-    "channel": "ADL-MusicLab",
-    "score": 8,
-    "source": "yt_api_fill"
   },
   "Serum 2": {
     "video_id": "3gjqON4gTQU",
@@ -3233,13 +3191,6 @@
     "channel": "RolandChannel",
     "source": "pb_page",
     "official": false
-  },
-  "TR-909": {
-    "video_id": "GGQtnke_-yQ",
-    "title": "Roland TR-909 Software Rhythm Composer Overview",
-    "channel": "RolandChannel",
-    "score": 12,
-    "source": "yt_api_fill"
   },
   "TRITON / TRITON Extreme": {
     "video_id": "u67Rf3YpgDo",
@@ -4105,13 +4056,6 @@
     "source": "pb_page",
     "official": true
   },
-  "Waves Mercury Bundle": {
-    "video_id": "eCHkyLi9MOU",
-    "title": "Mercury Bundle by Waves",
-    "channel": "WavesUniverse",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "Waves Platinum Bundle": {
     "video_id": "-XuHbj_63cY",
     "title": "Producing Rap Vocals: 4 Beginner Tips",
@@ -4468,13 +4412,6 @@
     "source": "yt_api_fill",
     "official": true
   },
-  "u-he Repro": {
-    "video_id": "hjcsG9iXx7I",
-    "title": "U-HE REPRO DEMO - Orchestral Manoeuvres In The Dark",
-    "channel": "Woody Piano Shack",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "u-he Satin": {
     "video_id": "jZ_06w0zTu8",
     "title": "u-he Satin Basics, Part 1: Studio",
@@ -4494,13 +4431,6 @@
     "title": "Zebra Motions Bundle - +337 Immersive sounds for U-He Zebra Legacy and Zebra HZ - Preset Showcase 1",
     "channel": "Ocean Swift / Faxi Nadu",
     "score": 8,
-    "source": "yt_api_fill"
-  },
-  "u-he Zebralette 3": {
-    "video_id": "W_J50lR3X1w",
-    "title": "u-he Zebralette 3 (Free) - Demo by Crazik",
-    "channel": "cra zik",
-    "score": 10,
     "source": "yt_api_fill"
   }
 }
