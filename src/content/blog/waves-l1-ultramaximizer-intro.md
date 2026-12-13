@@ -16,6 +16,11 @@ officialUrl: "https://www.waves.com/"
 
 **TL;DR:** L1 Ultramaximizer is a limiter built to control peaks and raise the average level of audio files. True peak limiting handles inter-sample clipping, which matters for anyone preparing masters for streaming services. It responds quickly and without overshoot, and look-ahead gives it an attack time that reacts instantly to incoming peaks. Auto release adjusts the limiter's response as the dynamics of the material change, so there's less manual tweaking involved. For final digital resolution, IDR dithering and a range of noise shaping options help when bouncing down to lower bit depths. This plugin suits mastering engineers and mixers who need to bring up loudness while keeping peaks under control, as well as anyone exporting finished tracks for streaming platforms where true peak limits apply. It works equally well as a final stage on a mix bus or a master chain, for producers who want straightforward, dependable level control without added complexity.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/hAbJYhrGF3U" title="How to Use the Waves L1 and L2 Ultramaximizer Plugins" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## L1 Ultramaximizer core purpose and controls
 <!-- role:intro -->
 <!-- pick:Waves L1 Ultramaximizer -->

@@ -132344,6 +132344,30 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2022-07-04",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2022-09-27",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-12-16",
+          "regular": 98.67,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-02-24",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/output-analog-strings.jpg",

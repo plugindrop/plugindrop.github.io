@@ -17,6 +17,11 @@ officialUrl: "https://www.arturia.com/"
 
 **TL;DR:** Analog Lab Intro gives you 500 fine-tuned presets drawn from V Collection instruments, all sitting inside a simple interface that's easy to move around in. The library covers both vintage and modern tones, so you can browse without worrying about which original instrument each sound came from. Beyond just playing presets, you can build keyboard splits, layer two presets into one patch, and shape sounds further with performance-ready effects. That combination makes it a good fit for producers, performers, sound designers, and anyone who likes the character of classic synths but wants quick access without digging through several separate instruments.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/f-PNYdu2Dwo" title="Trying to like Arturia (Analog Lab Intro)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## Analog Lab Intro, what it does and how it plays
 <!-- role:intro -->
 <!-- pick:Arturia Analog Lab Intro -->
