@@ -383,6 +383,13 @@
     "source": "pb_page",
     "official": false
   },
+  "Bloom Mura Masa": {
+    "video_id": "OSI3RDdo20U",
+    "title": "Bloom Mura Masa - Curve Your Sound",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
   "Bloom Vocal Aether": {
     "video_id": "O1YH7-XgAZ4",
     "title": "Bloom Vocal Aether - Effortless Vocals Plugin - From Excite Audio",
@@ -433,11 +440,11 @@
     "official": false
   },
   "Carbon Electra 2": {
-    "video_id": "Go8Dd9N0LFc",
-    "title": "Carbon ELECTRA 2 | The BEST Presets Demo (No Talking) @scalermusic",
-    "channel": "Davide Puxeddu",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "QRg6qQNzLEU",
+    "title": "What is Wave Terrain Synthesis?",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Chain Pop Vol 1": {
     "video_id": "2Nxc97Dsnws",
@@ -449,6 +456,13 @@
   "Chandler Limited Curve Bender Mastering EQ": {
     "video_id": "GTHcqLGyuBQ",
     "title": "Introducing Chandler Limited® Curve Bender Native – Softube",
+    "channel": "SoftubeStudios",
+    "source": "pb_page",
+    "official": false
+  },
+  "Chandler Limited Zener Limiter": {
+    "video_id": "7uVqH5-xqvs",
+    "title": "Chandler Limited® Zener Limiter with Joe Chiccarelli – Softube",
     "channel": "SoftubeStudios",
     "source": "pb_page",
     "official": false
@@ -1214,6 +1228,13 @@
     "source": "pb_page",
     "official": true
   },
+  "Evolve Dark Matter": {
+    "video_id": "m_BSBd7vpfg",
+    "title": "this synth is dark....",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
   "Evolve Elastic Lite": {
     "video_id": "APnJR6VaXYw",
     "title": "The Sound of the Future | Evolve Elastic",
@@ -1682,11 +1703,11 @@
     "official": true
   },
   "Kilohearts Snap Heap": {
-    "video_id": "7No8ZX4S160",
-    "title": "Sound Design Snacks 81 – Snap Heap's Secret Weapon #phaseplant #sounddesign #kilohearts #snapheap",
-    "channel": "Kilohearts",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "1HR1jk0ScP4",
+    "title": "How To Use Snap Heap with Dom Kane - Demo",
+    "channel": "Sonic Academy",
+    "source": "pb_page",
+    "official": false
   },
   "Klanghelm SDRR": {
     "video_id": "j1nNbQAXhYI",
@@ -1905,9 +1926,23 @@
     "score": 9,
     "source": "yt_api_fill"
   },
+  "Minimal Audio Evoke": {
+    "video_id": "e3gh9ROAFQw",
+    "title": "Evoke by Minimal Audio",
+    "channel": "Minimal Audio",
+    "source": "pb_page",
+    "official": false
+  },
   "Minimal Audio Flex Chorus": {
     "video_id": "NZFNDpm4wTU",
     "title": "Flex Chorus by Minimal Audio",
+    "channel": "Minimal Audio",
+    "source": "pb_page",
+    "official": false
+  },
+  "Minimal Audio Formant": {
+    "video_id": "bMdo0BxeHGg",
+    "title": "Formant — Free Plugin by Minimal Audio",
     "channel": "Minimal Audio",
     "source": "pb_page",
     "official": false
@@ -1953,6 +1988,13 @@
     "channel": "ARTFX",
     "score": 9,
     "source": "yt_api_fill"
+  },
+  "Minimal Audio Rift Feedback Lite": {
+    "video_id": "J6OuY4YDvMU",
+    "title": "Rift Feedback Lite | FREE Plugin by Minimal Audio",
+    "channel": "Minimal Audio",
+    "source": "pb_page",
+    "official": false
   },
   "Minimal Audio Rift Filter Lite": {
     "video_id": "aZjrqddeml4",
@@ -2923,6 +2965,13 @@
     "source": "pb_page",
     "official": false
   },
+  "Sonible entropy:EQ": {
+    "video_id": "5mWcVhqVK-A",
+    "title": "frei:raum - entropy EQ",
+    "channel": "sonible",
+    "source": "pb_page",
+    "official": true
+  },
   "Sonible prime vocal": {
     "video_id": "bmIsT7YgaTc",
     "title": "prime:vocal by sonible – the intelligent vocal enhancer",
@@ -2930,12 +2979,33 @@
     "source": "pb_page",
     "official": true
   },
+  "Sonible proximity:EQ": {
+    "video_id": "FBvDWzumMUQ",
+    "title": "Free Plugin | proximity:EQ+ by Sonible",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
   "Sonible smart chain": {
     "video_id": "GPF0SxiCxGc",
     "title": "smart:chain by sonible | The intelligent channel-strip",
     "channel": "sonible",
     "source": "pb_page",
     "official": true
+  },
+  "Sonible smart deess": {
+    "video_id": "869yhz5jaow",
+    "title": "Precision Vocal Polishing with smart:deess",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
+  "Sonible smart gate": {
+    "video_id": "2wrp9rg_Now",
+    "title": "The smartest Gate in Audio Production",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Sonible smart:EQ 4": {
     "video_id": "2qHs-GtVra8",
@@ -2947,6 +3017,20 @@
   "Sonible smart:comp 3": {
     "video_id": "Njz1bvcKYcg",
     "title": "Intelligent Dynamics with smart:comp 3",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
+  "Sonible smart:limit": {
+    "video_id": "LTcK48NtW7s",
+    "title": "Mastering Limiting with smart:limit",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
+  "Sonible smart:reverb 2": {
+    "video_id": "vMn5vnsUtGQ",
+    "title": "Redefining Space with smart:reverb 2",
     "channel": "Plugin Boutique",
     "source": "pb_page",
     "official": false
@@ -3126,6 +3210,13 @@
     "source": "pb_page",
     "official": true
   },
+  "Space Replicator": {
+    "video_id": "dvZWYwrQt0g",
+    "title": "LEWITT Space Replicator - 2.0 update - What's new",
+    "channel": "LEWITT",
+    "source": "pb_page",
+    "official": false
+  },
   "Speakers": {
     "video_id": "-B-WS1xN0I0",
     "title": "Speakers Overview - Microphone and Speaker Simulation Plugin",
@@ -3233,6 +3324,13 @@
     "source": "pb_page",
     "official": false
   },
+  "Summit Audio Grand Channel": {
+    "video_id": "g0hh4tBmdxY",
+    "title": "(Drums) How to Mix Punchy Drum Using Softube Plugins | A Bigger Sound",
+    "channel": "Puremix",
+    "source": "pb_page",
+    "official": false
+  },
   "Super 8": {
     "video_id": "iIgASqUja_o",
     "title": "Introducing SUPER 8 | Native Instruments",
@@ -3298,16 +3396,30 @@
     "official": false
   },
   "TR-909": {
-    "video_id": "nCItDb88JdA",
-    "title": "Roland TR-909 - Sound Demo & Features HD",
-    "channel": "BB Squelch",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "GGQtnke_-yQ",
+    "title": "Roland TR-909 Software Rhythm Composer Overview",
+    "channel": "RolandChannel",
+    "source": "pb_page",
+    "official": false
+  },
+  "TRINITY": {
+    "video_id": "-fPucWPCoMM",
+    "title": "KORG Collection 6 is HERE!",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "TRITON / TRITON Extreme": {
     "video_id": "u67Rf3YpgDo",
     "title": "The KORG TRITON Extreme Experience",
     "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
+  "Tape Echoes": {
+    "video_id": "1IDuhx4LT20",
+    "title": "Introducing Tape Echoes – Softube",
+    "channel": "SoftubeStudios",
     "source": "pb_page",
     "official": false
   },
