@@ -200,11 +200,11 @@
     "source": "yt_api_fill"
   },
   "AudioThing Springs": {
-    "video_id": "sAuU9XFTGpM",
-    "title": "iOS - AudioThing Springs Reverb - Tutorial and Demo",
-    "channel": "SoundForMore MusicTech Tutorials",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "lg9Rq0IZvxo",
+    "title": "Springs Overview - Spring Reverb + Baxandall EQ Plugin (VST, AU, AAX)",
+    "channel": "AudioThing",
+    "source": "pb_page",
+    "official": false
   },
   "AudioThing Type A": {
     "video_id": "STd8cgMkNjU",
@@ -214,11 +214,11 @@
     "source": "yt_api_fill"
   },
   "BEAM 2.0": {
-    "video_id": "t0ndQfWEJ5E",
-    "title": "BEAM 2.0 - Creative Modular Effects Playground - Full Walkthrough & Demo - PC & Mac",
-    "channel": "The Sound Test Room",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "Mr5RBwJr2d8",
+    "title": "The Future of Audio Plugins | BEAM",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "BFD 3.5": {
     "video_id": "BfjYCIJ5fdI",
@@ -313,11 +313,11 @@
     "official": true
   },
   "Baby Audio SubCulture": {
-    "video_id": "nFFESpv3IoM",
-    "title": "SubCulture - Baby Audio - Official Tutorial",
-    "channel": "Baby Audio",
-    "score": 11,
-    "source": "yt_api_fill"
+    "video_id": "t0XeX8ZNb_Y",
+    "title": "Complete Processing Suite for DEEP Bass",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Baby Audio Super VHS": {
     "video_id": "thMNnmonujA",
@@ -341,11 +341,11 @@
     "official": true
   },
   "Baby Audio Transit 2": {
-    "video_id": "yYNSbjCvxMU",
-    "title": "Transit 2 Sound Examples - Modes, Effect Modules and Presets - Baby Audio",
-    "channel": "Baby Audio",
-    "score": 11,
-    "source": "yt_api_fill"
+    "video_id": "um_Z-51nGP4",
+    "title": "My new plugin does ridiculous things (Transit 2 w/ Baby Audio)",
+    "channel": "ANDREW HUANG",
+    "source": "pb_page",
+    "official": false
   },
   "Bismuth": {
     "video_id": "m9WeRiTalvI",
@@ -439,6 +439,13 @@
     "score": 8,
     "source": "yt_api_fill"
   },
+  "Chandler Limited Curve Bender Mastering EQ": {
+    "video_id": "GTHcqLGyuBQ",
+    "title": "Introducing Chandler Limited® Curve Bender Native – Softube",
+    "channel": "SoftubeStudios",
+    "source": "pb_page",
+    "official": false
+  },
   "Cherry Audio Atomika": {
     "video_id": "Hs6qnoiShFg",
     "title": "Cherry Audio | Atomika Synthesizer",
@@ -497,11 +504,11 @@
     "official": true
   },
   "Cherry Audio Dreamsynth": {
-    "video_id": "aRycGp5Y664",
-    "title": "Dreamsynth | Cherry Audio",
+    "video_id": "4TLUC1qA-5A",
+    "title": "Dreams Come True",
     "channel": "Cherry Audio",
-    "score": 10,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": true
   },
   "Cherry Audio Eight Voice": {
     "video_id": "XpK5utIhIqQ",
@@ -713,11 +720,11 @@
     "official": false
   },
   "Cherry Audio Surrealistic MG 1 Plus Synthesizer": {
-    "video_id": "ancycEaaBeE",
-    "title": "Free VST - Cherry Audio Surrealistic MG-1 Plus Synthesizer",
-    "channel": "HRS Courses",
-    "score": 9,
-    "source": "yt_api_fill"
+    "video_id": "azILHiWceJ4",
+    "title": "Surrealistic MG-1 Plus | Cherry Audio",
+    "channel": "Cherry Audio",
+    "source": "pb_page",
+    "official": true
   },
   "Cherry Audio Synthesizer Expander Module": {
     "video_id": "8TpAzeWpS3I",
@@ -747,12 +754,26 @@
     "source": "pb_page",
     "official": true
   },
+  "Cherry Audio Voltage Modular Nucleus": {
+    "video_id": "g5yeH3Sc9zA",
+    "title": "Voltage Modular 2 | Updates & Overview",
+    "channel": "Cherry Audio",
+    "source": "pb_page",
+    "official": true
+  },
   "Cherry Audio Wurlybird 140B": {
     "video_id": "gkuUwfeQDKA",
     "title": "Wurlybird 140B Electric Piano | Cherry Audio",
     "channel": "Cherry Audio",
     "score": 10,
     "source": "yt_api_fill",
+    "official": true
+  },
+  "Cherry Audio Year One Collection": {
+    "video_id": "lsksoXe6Kww",
+    "title": "Voltage Modular Synthesizer",
+    "channel": "Cherry Audio",
+    "source": "pb_page",
     "official": true
   },
   "Cherry Audio Yellowjacket": {
@@ -781,6 +802,13 @@
     "video_id": "YChjYgpwVsg",
     "title": "Continuum: Quick Introduction",
     "channel": "United Plugins",
+    "source": "pb_page",
+    "official": false
+  },
+  "D-50": {
+    "video_id": "KmlBVUMUmCU",
+    "title": "Roland Cloud Software D-50 Linear Synthesizer",
+    "channel": "Roland Cloud",
     "source": "pb_page",
     "official": false
   },
@@ -919,11 +947,11 @@
     "official": false
   },
   "Eventide Blackhole": {
-    "video_id": "5dFgkAzFwew",
-    "title": "Eventide Blackhole® Immersive Plug-in: Overview & Demo",
-    "channel": "Eventide Audio",
-    "score": 12,
-    "source": "yt_api_fill"
+    "video_id": "u-iAl5xirsQ",
+    "title": "TMT | Spring Reverb Effect with Blackhole by Eventide",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Eventide Blackhole Immersive": {
     "video_id": "5dFgkAzFwew",
@@ -934,11 +962,11 @@
     "official": true
   },
   "Eventide CrushStation": {
-    "video_id": "oKRRC8o5kPw",
-    "title": "Eventide CrushStation Plug-in for Desktop & iOS",
-    "channel": "Eventide Audio",
-    "score": 11,
-    "source": "yt_api_fill"
+    "video_id": "z1Lc1jPzXYs",
+    "title": "Eventide Is Crushing It With CrushStation - A Brand New Distortion Overdrive Plug-In",
+    "channel": "Production Expert",
+    "source": "pb_page",
+    "official": false
   },
   "Eventide Crystals": {
     "video_id": "jMXjxPD8kIQ",
@@ -964,11 +992,11 @@
     "official": true
   },
   "Eventide EQ45": {
-    "video_id": "JcJt0ko_yDY",
-    "title": "Eventide EQ65 and EQ45 plugins",
+    "video_id": "KJq8qhr3jME",
+    "title": "EQ45 Overview & Demo (Parametric 4-band Equalizer VST Plugin)",
     "channel": "Eventide Audio",
-    "score": 10,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": true
   },
   "Eventide EQ65": {
     "video_id": "JcJt0ko_yDY",
@@ -979,11 +1007,11 @@
     "official": true
   },
   "Eventide H3000 Band Delays Mk II": {
-    "video_id": "nLpUhXQQydc",
-    "title": "Eventide - H3000 Band Delays Mk II - Demo",
-    "channel": "felice music labs",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "aoq3lWJMMGc",
+    "title": "H3000 Band Delays Mk II Overview & Tutorial",
+    "channel": "Eventide Audio",
+    "source": "pb_page",
+    "official": true
   },
   "Eventide H3000 Factory": {
     "video_id": "DXSDyCeZPpU",
@@ -1001,11 +1029,11 @@
     "official": true
   },
   "Eventide H910 Harmonizer": {
-    "video_id": "977Sri5EcCE",
-    "title": "History of the Eventide H910 Harmonizer®",
+    "video_id": "baYzTX4tjbM",
+    "title": "H910 Harmonizer® Plug-in Preset Demo",
     "channel": "Eventide Audio",
-    "score": 11,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": true
   },
   "Eventide H949 Harmonizer": {
     "video_id": "CGizvwbDi98",
@@ -1073,12 +1101,26 @@
     "source": "yt_api_fill",
     "official": true
   },
+  "Eventide Physion Mk II": {
+    "video_id": "ES9EOeHhbNo",
+    "title": "Physion Mk II Musical Examples",
+    "channel": "Eventide Audio",
+    "source": "pb_page",
+    "official": true
+  },
   "Eventide Precision Time Align": {
     "video_id": "jO_aaeuSZfQ",
     "title": "Eventide Precision Time Align Plugin",
     "channel": "Eventide Audio",
     "source": "pb_page",
     "official": true
+  },
+  "Eventide Quadravox": {
+    "video_id": "_XbZ47601F4",
+    "title": "Quadravox Pitch Shifter By Eventide - Setting Up Easy Vocal Harmonies",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Eventide Rotary Mod": {
     "video_id": "-UUTXD3-1Zw",
@@ -1088,11 +1130,11 @@
     "official": true
   },
   "Eventide SP2016 Reverb": {
-    "video_id": "7tGVASqP42A",
-    "title": "Eventide SP2016 Reverb Position Control Demo",
+    "video_id": "3JH6-wbLWc4",
+    "title": "Introducing the SP2016 Reverb Time Machine for your D.A.W.",
     "channel": "Eventide Audio",
-    "score": 12,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": true
   },
   "Eventide ShimmerVerb": {
     "video_id": "T9MCwivHN10",
@@ -1116,11 +1158,11 @@
     "source": "yt_api_fill"
   },
   "Eventide Spring": {
-    "video_id": "clSFLe9z8Lo",
-    "title": "Eventide Spring Reverb Plug-in Overview for AUv3, VST, AU, AAX",
-    "channel": "Eventide Audio",
-    "score": 12,
-    "source": "yt_api_fill"
+    "video_id": "ktTD7rGeXK0",
+    "title": "NEW Reverb VST Plugin NAMM 2020 | Spring by Eventide | New Plugins at NAMM 2020",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Eventide TriceraChorus": {
     "video_id": "kiPE_BcEuo8",
@@ -1131,18 +1173,18 @@
     "official": true
   },
   "Eventide Tverb": {
-    "video_id": "4xP7onNavdw",
-    "title": "Eventide Tverb Plug-In Presets Demo: Piano, Drums, Flute & Vocals",
+    "video_id": "e54DrVmvsOU",
+    "title": "Tony Visconti Introduces Tverb (OLD VIDEO)",
     "channel": "Eventide Audio",
-    "score": 12,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": true
   },
   "Eventide UltraChannel": {
-    "video_id": "-fBPYACO7UU",
-    "title": "Eventide UltraChannel Overview",
-    "channel": "Eventide Audio",
-    "score": 12,
-    "source": "yt_api_fill"
+    "video_id": "XCn7oXf8G9k",
+    "title": "Eventide Ultra Channel Plug-in Review",
+    "channel": "Production Expert",
+    "source": "pb_page",
+    "official": false
   },
   "Eventide UltraReverb": {
     "video_id": "KeVi2FikcDw",
@@ -1159,11 +1201,11 @@
     "official": false
   },
   "Eventide Undulator": {
-    "video_id": "wHtRI0H6PSI",
-    "title": "Eventide Undulator Plug-in: Audio Presets Demo",
+    "video_id": "0bI_HYIf2mk",
+    "title": "Introducing New Undulator Plug-in for Desktop & iOS",
     "channel": "Eventide Audio",
-    "score": 12,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": true
   },
   "Evolve Elastic Lite": {
     "video_id": "APnJR6VaXYw",
@@ -1293,11 +1335,11 @@
     "official": true
   },
   "FabFilter Saturn 2": {
-    "video_id": "LYwY8VTR1eE",
-    "title": "Introduction to FabFilter Saturn 2",
-    "channel": "FabFilter",
-    "score": 13,
-    "source": "yt_api_fill"
+    "video_id": "IQGvbj3aOjU",
+    "title": "Saturn 2 by Fabfilter | Everything You Need to Know | All New Features Explained",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "FabFilter Simplon": {
     "video_id": "A4EDBkCjGnw",
@@ -1349,25 +1391,25 @@
     "official": false
   },
   "GForce M-Tron Pro IV": {
-    "video_id": "1nYRk7joNC0",
-    "title": "GForce M-Tron Pro IV Mini Demos",
-    "channel": "GForce Software",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "VLAFAxxCxJw",
+    "title": "M-Tron Pro IV by Gforce Software - Mellotron M400 Tape-based Keyboard Emulation",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "GForce Oddity3": {
-    "video_id": "Vb7e5GYy50U",
-    "title": "GForce Oddity3 Tutorial",
+    "video_id": "6y5LeImYJo0",
+    "title": "Introducing Oddity 3",
     "channel": "GForce Software",
-    "score": 9,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": false
   },
   "GForce impOSCar3": {
-    "video_id": "t97u-tfjmuA",
-    "title": "GForce impOSCar3 Mini Demos",
-    "channel": "GForce Software",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "1objVd7fqx0",
+    "title": "impOSCar3 by GForce Software | Based on legendary British hardware synth OSCar",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Glow": {
     "video_id": "jqtF39osDtc",
@@ -1377,11 +1419,11 @@
     "official": false
   },
   "H9 Plug-in Series Bundle": {
-    "video_id": "RT1nOeFPPeQ",
-    "title": "H9 Plug-in Series Bundle Tips: Chaining ShimmerVerb & MicroPitch",
+    "video_id": "jxZFIU0mcR0",
+    "title": "Meet the H9 Plug-in Series",
     "channel": "Eventide Audio",
-    "score": 11,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": false
   },
   "HEAVY 2": {
     "video_id": "M5EbrJguqd4",
@@ -1391,11 +1433,11 @@
     "official": false
   },
   "Heavyocity Ascend": {
-    "video_id": "1I8-u60NN70",
-    "title": "\"Trusty Companion\" by Adam Hanley | ASCEND Demo | Heavyocity",
-    "channel": "Heavyocity Media",
-    "score": 11,
-    "source": "yt_api_fill"
+    "video_id": "HLy4ta8xaGQ",
+    "title": "Introducing Ascend by Heavyocity | Concert D Grand Piano Kontakt Instrument",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Heavyocity Damage 2": {
     "video_id": "lvp0a_EF1vk",
@@ -1584,25 +1626,32 @@
     "official": true
   },
   "Kilohearts Disperser": {
-    "video_id": "8EoHkVodHSE",
-    "title": "Disperser by Kilohearts – Magic All-Pass Filter",
+    "video_id": "5uuDfgDTjn4",
+    "title": "The Wet Touch of Disperser",
     "channel": "Kilohearts",
-    "score": 10,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": true
   },
   "Kilohearts Faturator": {
-    "video_id": "viMMyYSBWSE",
-    "title": "Kilohearts Faturator & Convolver | Metal Demo",
-    "channel": "Michael Macasiano",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "iejUFE-dctk",
+    "title": "Quick review: Faturator by kiloHearts",
+    "channel": "Kuzami",
+    "source": "pb_page",
+    "official": false
+  },
+  "Kilohearts Filter Table": {
+    "video_id": "NO0rrbcvHHU",
+    "title": "Filter Table – Wavetable Powered Filtering",
+    "channel": "Kilohearts",
+    "source": "pb_page",
+    "official": true
   },
   "Kilohearts Multipass": {
-    "video_id": "JH7QqEH6up8",
-    "title": "Kilohearts Multipass – Band-Splitting Multi-Effect Plugin",
-    "channel": "Kilohearts",
-    "score": 11,
-    "source": "yt_api_fill"
+    "video_id": "qgL8T8aIlmI",
+    "title": "Pitch Tracking for Audio FX is JUST BETTER! - Ft. Kilohearts Ecosystem",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Kilohearts Phase Plant": {
     "video_id": "ebbyTL6lWNg",
