@@ -142056,6 +142056,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2026-12-15",
+          "sale": 150.0,
+          "regular": 250.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/pick-5-bundle-vps-avenger-expansions.jpg",
@@ -149428,6 +149437,24 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2024-11-06",
+          "regular": 229.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-01-05",
+          "regular": 114.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-05-24",
+          "regular": 94.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/reveal-sound-spire.jpg",
@@ -151511,6 +151538,24 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2024-06-13",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-02-08",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-03-06",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/ssl-native-x-comp.jpg",
@@ -152431,6 +152476,18 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2022-03-10",
+          "regular": 173.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-10-02",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/ssl-native-x-echo.jpg",
@@ -152741,6 +152798,24 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2022-11-08",
+          "regular": 159.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-06-13",
+          "regular": 189.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-09-05",
+          "regular": 159.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/ssl-native-x-phase.jpg",
@@ -153370,6 +153445,12 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2025-07-09",
+          "regular": 119.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/ssl-native-x-valvecomp.jpg",
@@ -284163,6 +284244,27 @@
       "image": "/images/plugin-prices/trinity.jpg",
       "image_lg": "/images/plugin-prices/trinity-lg.jpg",
       "image_lg_width": 625
+    },
+    "Airspace": {
+      "pb_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/14865-Airspace",
+      "history": [],
+      "article_slug": "airspace-5c5bc0"
+    },
+    "Arturia Mix VOCALS": {
+      "pb_url": "/product/2-Effects/54-Vocal-Processing/18555-Mix-VOCALS",
+      "typical_regular": null,
+      "typical_sale": null,
+      "all_time_low": null,
+      "notes": "Auto-discovered 2026-12-15",
+      "history": []
+    },
+    "Native Instruments Homage": {
+      "pb_url": "/product/1-Instruments/55-Kontakt-Instrument/15886-Homage",
+      "typical_regular": null,
+      "typical_sale": null,
+      "all_time_low": null,
+      "notes": "Auto-discovered 2026-12-15",
+      "history": []
     }
   }
 }

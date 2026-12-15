@@ -14718,5 +14718,80 @@
     "maker_quote": "The multi/poly includes envelope curvature presets for the Mono/Poly, MS-20, \"Mini,\" \"Pro,\" ARP Odyssey, and more.",
     "maker_quote_source_url": "https://www.pluginboutique.com/product/1-Instruments/4-Synth/14507-multi-poly-native",
     "maker_quote_retrieved": "2026-12-15"
+  },
+  "Airspace": {
+    "pbProductId": "14865",
+    "brand": null,
+    "product": "Airspace",
+    "category": null,
+    "tagline": "Convolution reverb and stereo delay for immersive sonic spaces",
+    "source_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/14865-Airspace",
+    "retrieved": "2026-12-16",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/14865-Airspace",
+    "tagline_source_quote": "Combines convolution reverb & stereo delay effects for powerful spatial processing",
+    "tagline_checked": "2026-12-16",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 1,
+    "maker_quote": "Airspace shines in its versatility, effortlessly transforming raw audio into immersive, textured environments.",
+    "maker_quote_source_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/14865-Airspace",
+    "maker_quote_retrieved": "2026-12-16"
+  },
+  "Arturia Mix VOCALS": {
+    "pbProductId": "18555",
+    "brand": null,
+    "product": "Arturia Mix VOCALS",
+    "category": null,
+    "tagline": "Full vocal chain with 70 presets for pitch correction and compression",
+    "source_url": "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/18555-Mix-VOCALS",
+    "retrieved": "2026-12-16",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/18555-Mix-VOCALS",
+    "tagline_source_quote": "denoise, pitch correction, compression, de-essing, EQ, resonance control",
+    "tagline_checked": "2026-12-16",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 2,
+    "maker_quote": null,
+    "maker_quote_source_url": null,
+    "maker_quote_retrieved": null
+  },
+  "Native Instruments Homage": {
+    "pbProductId": "15886",
+    "brand": null,
+    "product": "Native Instruments Homage",
+    "category": null,
+    "tagline": "Lo-fi hip hop presets with warped melodics and distorted textures",
+    "source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15886-Homage",
+    "retrieved": "2026-12-16",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15886-Homage",
+    "tagline_source_quote": "warped melodics and distorted textures",
+    "tagline_checked": "2026-12-16",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 1,
+    "maker_quote": "Homage was created in collaboration with MSXII Sound Design.",
+    "maker_quote_source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15886-Homage",
+    "maker_quote_retrieved": "2026-12-16"
   }
 }
