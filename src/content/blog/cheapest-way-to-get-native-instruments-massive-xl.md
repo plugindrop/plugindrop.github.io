@@ -18,7 +18,7 @@ We track Native Instruments Massive XL's price history directly, so this is what
 | Typical sale (recurring) | $99 | Achievable on a normal sale cycle |
 | All-time low (rare) | $99 | Lowest price we have ever recorded |
 
-[Check the current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Massive%20XL&a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-native-instruments-massive-xl).
+[Check the current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/18071-Massive-XL?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-native-instruments-massive-xl).
 
 ## Data source
 

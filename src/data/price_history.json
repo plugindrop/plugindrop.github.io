@@ -286535,7 +286535,10 @@
       ],
       "article_slug": "airspace-5c5bc0",
       "all_time_low": 59.0,
-      "typical_sale": 59.0
+      "typical_sale": 59.0,
+      "image": "/images/plugin-prices/airspace.jpg",
+      "image_lg": "/images/plugin-prices/airspace-lg.jpg",
+      "image_lg_width": 625
     },
     "Arturia Mix VOCALS": {
       "pb_url": "/product/2-Effects/54-Vocal-Processing/18555-Mix-VOCALS",
@@ -286572,7 +286575,10 @@
           "cur": "USD",
           "until": "2026-12-31"
         }
-      ]
+      ],
+      "image": "/images/plugin-prices/native-instruments-homage.jpg",
+      "image_lg": "/images/plugin-prices/native-instruments-homage-lg.jpg",
+      "image_lg_width": 625
     }
   }
 }
