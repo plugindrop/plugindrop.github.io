@@ -56,6 +56,20 @@
     "source": "pb_page",
     "official": false
   },
+  "Airspace": {
+    "video_id": "h97yUlOhIbc",
+    "title": "Plugin Trailer | Airspace - A Hybrid Reverb & Delay VST & AU Plugin",
+    "channel": "ModeAudio",
+    "source": "pb_page",
+    "official": false
+  },
+  "Ample Guitar M Lite II": {
+    "video_id": "rky282TCYx4",
+    "title": "This Guitar VST Shouldn't be FREE after this Huge Update!!",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
   "Ample Sound Ample Guitar M": {
     "video_id": "JsEqF3907a0",
     "title": "Ample Guitar v4 Preview",
@@ -64,18 +78,18 @@
     "official": false
   },
   "AmpliTube 5": {
-    "video_id": "PqNCiwh0Mpk",
-    "title": "IK Multimedia Amplitube 5 - Is This The Best Guitar AmpSim?",
-    "channel": "The Studio Rats",
-    "score": 9,
-    "source": "yt_api_fill"
+    "video_id": "GiPGEtVOgRA",
+    "title": "AmpliTube 5 - Overview",
+    "channel": "ikmultimedia",
+    "source": "pb_page",
+    "official": false
   },
   "AmpliTube 5 MAX v2": {
-    "video_id": "FX6FY6ymGZs",
-    "title": "AmpliTube 5 Max V2 | Factory Sound | IK Multimedia",
-    "channel": "Musical Software Hardware",
-    "score": 9,
-    "source": "yt_api_fill"
+    "video_id": "NZoEFakbH2w",
+    "title": "AmpliTube 5 - One giant leap for ampkind",
+    "channel": "ikmultimedia",
+    "source": "pb_page",
+    "official": false
   },
   "Analog Polysynth Collection": {
     "video_id": "fFFxeG6-r7M",
@@ -179,11 +193,11 @@
     "official": false
   },
   "Arturia V Collection 11 Pro": {
-    "video_id": "Gc8IgOVXCcw",
-    "title": "ARTURIA V COLLECTION 11 PRO DX-7 #demo",
-    "channel": "elz production",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "Yt_Y0ZYpHlk",
+    "title": "KORG MS-20 V | Primal Black Monolith | ARTURIA",
+    "channel": "Arturia",
+    "source": "pb_page",
+    "official": true
   },
   "Atoms": {
     "video_id": "NP_OUP9nQCo",
@@ -915,6 +929,13 @@
     "video_id": "AhMav-wz6yo",
     "title": "E1 by WondaGurl",
     "channel": "Music Marketing TV",
+    "source": "pb_page",
+    "official": false
+  },
+  "ENGL Ampthology Vol 1": {
+    "video_id": "XNwXh1S8BD0",
+    "title": "IK Releases TONEX ENGL Ampthology Volume 1 - Aggressive. Precise. Unmistakably ENGL",
+    "channel": "ikmultimedia",
     "source": "pb_page",
     "official": false
   },
@@ -1871,11 +1892,11 @@
     "official": false
   },
   "Melody Sauce 3": {
-    "video_id": "UZ75QWLOpak",
-    "title": "EVAbeat / Melody Sauce 3 レビュー 最新の作曲支援プラグインの使い方と、実践的な活用法",
-    "channel": "DAW LESSON",
-    "score": 9,
-    "source": "yt_api_fill"
+    "video_id": "282Ym24eajI",
+    "title": "Melody Sauce 3.1 Walkthrough — Melodies, Chords & Bass in Your DAW",
+    "channel": "EVAbeat",
+    "source": "pb_page",
+    "official": false
   },
   "Melody Sauce 3 Upgrade from Melody Sauce 1 2": {
     "video_id": "282Ym24eajI",
@@ -1913,18 +1934,18 @@
     "official": false
   },
   "Minimal Audio Cluster Delay": {
-    "video_id": "3ktk_SrJKKs",
-    "title": "Minimal Audio - Cluster Delay No Talking Demo",
-    "channel": "felice music labs",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "icfmojTXL-Q",
+    "title": "Cluster Delay by Minimal Audio",
+    "channel": "Minimal Audio",
+    "source": "pb_page",
+    "official": false
   },
   "Minimal Audio Current 2 0": {
-    "video_id": "aL7cM1vvR44",
-    "title": "シンセ＋サンプラー＋コード/スケール機能＋数万円するエフェクター搭載= minimal audio CURRENT 2 0",
-    "channel": "beesic",
-    "score": 9,
-    "source": "yt_api_fill"
+    "video_id": "d9XpkWxr-Og",
+    "title": "New Features in Current 2.0!",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Minimal Audio Evoke": {
     "video_id": "e3gh9ROAFQw",
@@ -1962,32 +1983,32 @@
     "official": false
   },
   "Minimal Audio Memory Rites": {
-    "video_id": "_8HOHFCbG6Q",
-    "title": "EPROM x Minimal Audio - Memory Rites out now.",
+    "video_id": "pnOck5tcc-U",
+    "title": "Minimal Audio x EPROM - Memory Rites",
     "channel": "Minimal Audio",
-    "score": 9,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": false
   },
   "Minimal Audio Morph EQ": {
-    "video_id": "J5znU5e689s",
-    "title": "Morph EQ by Minimal Audio - Walkthrough",
+    "video_id": "e9SeQcXEsbI",
+    "title": "Morph EQ by Minimal Audio",
     "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": false
   },
   "Minimal Audio Poly Flanger": {
     "video_id": "VyCHQHhxFfs",
     "title": "Poly Flanger by Minimal Audio",
     "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": false
   },
   "Minimal Audio Rift 2.0": {
-    "video_id": "Mcd9NLflwes",
-    "title": "Hands on with Minimal Audio RIFT 2.0!",
-    "channel": "ARTFX",
-    "score": 9,
-    "source": "yt_api_fill"
+    "video_id": "4OZr-qt8s_Q",
+    "title": "20 Minutes with Rift by Minimal Audio | Cutting-Edge Hybrid Distortion VST Plugin",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Minimal Audio Rift Feedback Lite": {
     "video_id": "J6OuY4YDvMU",
@@ -2007,8 +2028,8 @@
     "video_id": "rXL6sQXHyJY",
     "title": "Ripple Phaser by Minimal Audio",
     "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": false
   },
   "Minimal Audio Swarm Reverb": {
     "video_id": "jCPQ95Cx2i8",
@@ -2021,8 +2042,8 @@
     "video_id": "P3ID1DCoKZw",
     "title": "Wave Shifter by Minimal Audio",
     "channel": "Minimal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": false
   },
   "Model 80 Five Voice Synthesizer": {
     "video_id": "ffD9MRCEppU",
@@ -2384,11 +2405,11 @@
     "official": true
   },
   "Output Thermal": {
-    "video_id": "hlAejcgYSY4",
-    "title": "THERMAL by Output | Interactive Distortion FX Plugin | Quick Overview",
-    "channel": "Output",
-    "score": 11,
-    "source": "yt_api_fill"
+    "video_id": "xGY19I5K6Jk",
+    "title": "Thermal by Output | New Distortion & Saturation VST Plugin | Tutorial & Review of Key Features",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Ozone 12 Advanced Update from any previous version of Ozone Advanced": {
     "video_id": "UtH5djPb0Sc",
@@ -2448,11 +2469,11 @@
     "official": false
   },
   "Pigments 7": {
-    "video_id": "Z2xHGMlAyL4",
-    "title": "Pigments 7 | Sound Design Synthesizer | ARTURIA",
+    "video_id": "ZKBNaiKanfQ",
+    "title": "What's New? | Pigments 7",
     "channel": "Arturia",
-    "score": 13,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": false
   },
   "Pitch 'N Time Pro": {
     "video_id": "IxgKY4NyRis",
@@ -2469,11 +2490,11 @@
     "official": false
   },
   "Playbeat 4": {
-    "video_id": "OMh-rYZKQhQ",
-    "title": "PLAYBEAT 4 by Audiomodern | Complete Overview",
+    "video_id": "PEDILBSPqJU",
+    "title": "🚀 Playbeat Update: New FX Section",
     "channel": "Audiomodern",
-    "score": 8,
-    "source": "yt_api_fill"
+    "source": "pb_page",
+    "official": false
   },
   "Plugin Alliance Lindell 80 Series": {
     "video_id": "g2Wg-djHTKk",
@@ -3939,11 +3960,11 @@
     "official": false
   },
   "UAD dbx 160 Compressor Limiter": {
-    "video_id": "--FV2XoQ6WU",
-    "title": "Understanding UAD dbx 160 Compressor/Limiter",
-    "channel": "amagrasmusic",
-    "score": 9,
-    "source": "yt_api_fill"
+    "video_id": "LIri7OUyN0s",
+    "title": "Punch Up Your Mixes With the dbx 160 Compressor | UAD Quick Tips",
+    "channel": "Universal Audio",
+    "source": "pb_page",
+    "official": true
   },
   "UFX REVERB Version 2": {
     "video_id": "ZkSiDKaETlg",
@@ -4211,11 +4232,11 @@
     "source": "yt_api_fill"
   },
   "Waves API 2500": {
-    "video_id": "kECueq-GMEI",
-    "title": "Waves API 2500 - Drum Bus",
-    "channel": "3rdStoreyChemist",
-    "score": 9,
-    "source": "yt_api_fill"
+    "video_id": "JakA6c8DVqE",
+    "title": "Compressing Live Drums with the API 2500 Plugin – In-Depth Tutorial",
+    "channel": "Waves Audio",
+    "source": "pb_page",
+    "official": true
   },
   "Waves Abbey Road Reverb Plates": {
     "video_id": "Uf9mZ9U0s5o",
@@ -4232,18 +4253,18 @@
     "official": true
   },
   "Waves CLA-2A": {
-    "video_id": "eKlmyeDTVnw",
-    "title": "Waves cla-2a on Acoustic Guitar (Plugin Demo/Tutorial)",
-    "channel": "Nathan Gold Mixing",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "EoOOfgo4NSs",
+    "title": "CLA Tips & Tricks",
+    "channel": "Waves Audio",
+    "source": "pb_page",
+    "official": true
   },
   "Waves CLA-76": {
-    "video_id": "2mF7A3J6plU",
-    "title": "Waves CLA-76 Tutorial for Vocals | LV1 Plugin Demo",
-    "channel": "Drew Brashler",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "EoOOfgo4NSs",
+    "title": "CLA Tips & Tricks",
+    "channel": "Waves Audio",
+    "source": "pb_page",
+    "official": true
   },
   "Waves Gold Bundle": {
     "video_id": "2s3yU14xpJ8",
@@ -4302,11 +4323,11 @@
     "official": true
   },
   "Waves Renaissance Reverb": {
-    "video_id": "cAd_Qaa4Irk",
-    "title": "Waves Renaissance Reverb overview",
-    "channel": "Czar",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "wX370672nmc",
+    "title": "Reverb Mixing Tips: Sculpting with Waves R-Verb",
+    "channel": "Waves Audio",
+    "source": "pb_page",
+    "official": true
   },
   "Waves Renaissance Vox": {
     "video_id": "sWJwyKdF-kI",
@@ -4355,6 +4376,13 @@
     "video_id": "JIHt14UMBBw",
     "title": "Weiss MM-1 Mastering Maximizer plug-in - Softube",
     "channel": "SoftubeStudios",
+    "source": "pb_page",
+    "official": false
+  },
+  "X-DynEQ": {
+    "video_id": "x_Q-8TRv4nY",
+    "title": "The \"Lazy\" Pro Mixer Trick: Tempo-Derived Dynamic EQ",
+    "channel": "Plugin Boutique",
     "source": "pb_page",
     "official": false
   },
@@ -4607,6 +4635,13 @@
     "source": "yt_api_fill",
     "official": false
   },
+  "u he Diva Free Ambient Depths Expansion": {
+    "video_id": "argBwTHDDVI",
+    "title": "u-he Diva - Introduction to Diva",
+    "channel": "DivaSoundDesign",
+    "source": "pb_page",
+    "official": false
+  },
   "u-he Bazille": {
     "video_id": "raxOQm03giA",
     "title": "u-he Bazille - modular synthesizer plugin (VST, AU, AAX)",
@@ -4622,18 +4657,32 @@
     "source": "yt_api_fill"
   },
   "u-he Diva": {
-    "video_id": "LeSAuSUayFE",
-    "title": "u-he Diva Virtual Analog Synth Plug-in Demo",
-    "channel": "Sweetwater",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "DSucjvpY7hs",
+    "title": "Diva by U-he | Chord Patch Tutorial | Summer Song Starter P.3",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
+  },
+  "u-he Filterscape": {
+    "video_id": "GkoSM5R6Puw",
+    "title": "Filterscape 1.5 – The Creative Multi-Talent",
+    "channel": "u-he",
+    "source": "pb_page",
+    "official": true
   },
   "u-he Hive 2": {
-    "video_id": "BETuhiZGZFE",
-    "title": "U-he | HIVE v2.1.1 | Presets Preview (No Talking)",
-    "channel": "Simon Le Grec",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "dJtf3JmwnjI",
+    "title": "Hive 2.1 Update: What's New?",
+    "channel": "u-he",
+    "source": "pb_page",
+    "official": true
+  },
+  "u-he MFM2": {
+    "video_id": "9PmaJXczeEc",
+    "title": "MFM2.5 – The Creative Power Delay",
+    "channel": "u-he",
+    "source": "pb_page",
+    "official": true
   },
   "u-he Presswerk": {
     "video_id": "OwZqKc_j7qA",
@@ -4644,11 +4693,11 @@
     "official": true
   },
   "u-he Repro": {
-    "video_id": "WFrv-7D38kY",
-    "title": "U-He RePro-1 demo by Roikat (with other VSTs)",
-    "channel": "Roikat",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "sdxFiw9OAqw",
+    "title": "Repro-1 by U-he | Melody Lead Patch Tutorial | Summer Song Starter P.2",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "u-he Satin": {
     "video_id": "jZ_06w0zTu8",
@@ -4657,12 +4706,26 @@
     "source": "pb_page",
     "official": true
   },
+  "u-he Twangstr m": {
+    "video_id": "CGhrGxpmqPA",
+    "title": "Twangström: Spring Reverberator - Out Now!",
+    "channel": "u-he",
+    "source": "pb_page",
+    "official": true
+  },
   "u-he Uhbik 2": {
-    "video_id": "uBmO99l1jE4",
-    "title": "u-he Uhbik 2.0 Creative FX Plug-ins On A Mix",
-    "channel": "sonicstate",
-    "score": 9,
-    "source": "yt_api_fill"
+    "video_id": "_Ys5NP_KgZw",
+    "title": "Uhbik 2.0 – Creative FX Processing and Sound Design",
+    "channel": "u-he",
+    "source": "pb_page",
+    "official": true
+  },
+  "u-he Zebra 3": {
+    "video_id": "drXZP3fcy1w",
+    "title": "Zebra 3 – Out now!",
+    "channel": "u-he",
+    "source": "pb_page",
+    "official": true
   },
   "u-he Zebra Legacy": {
     "video_id": "DUtyLH3AJdY",
@@ -4672,10 +4735,10 @@
     "source": "yt_api_fill"
   },
   "u-he Zebralette 3": {
-    "video_id": "W_J50lR3X1w",
-    "title": "u-he Zebralette 3 (Free) - Demo by Crazik",
-    "channel": "cra zik",
-    "score": 10,
-    "source": "yt_api_fill"
+    "video_id": "kcjZVWkNEA4",
+    "title": "Zebralette 3 – Docked from the Mothership",
+    "channel": "u-he",
+    "source": "pb_page",
+    "official": true
   }
 }

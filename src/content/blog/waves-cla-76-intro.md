@@ -16,6 +16,11 @@ officialUrl: "https://www.waves.com/"
 
 **TL;DR:** CLA-76 is a compressor and limiter plugin that models two classic tonal colors, labeled Blacky and Bluey, so you can pick the character that fits the track. Attack and release times track drum dynamics closely, and a super fast attack keeps transients under control even when the compression gets heavy. The ALL ratio mode delivers a more aggressive, explosive compression sound, while modeled preamp distortion adds extra edge when pushed. A leveling amp design gives vocals steady, consistent control without constant manual rides. It suits mixers working on drums that need tightly tracked dynamics, vocals that need to sit evenly in a mix, and anyone moving between studio and live sound work who wants a dependable, aggressive compression tool on hand.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/etDqxndjV70" title="Waves CLA EPIC Review &amp; Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## CLA-76: What It Does And How You Set It
 <!-- role:intro -->
 <!-- pick:Waves CLA-76 -->
