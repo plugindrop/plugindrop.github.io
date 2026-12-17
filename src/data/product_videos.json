@@ -1940,12 +1940,26 @@
     "source": "pb_page",
     "official": false
   },
+  "Minimal Audio Current 2": {
+    "video_id": "bFYqiq533iU",
+    "title": "Minimal Audio Current 2.0 | What's New And The Things I Wish They'd Added",
+    "channel": "Alex Reid",
+    "score": 9,
+    "source": "yt_api_fill"
+  },
   "Minimal Audio Current 2 0": {
     "video_id": "d9XpkWxr-Og",
     "title": "New Features in Current 2.0!",
     "channel": "Plugin Boutique",
     "source": "pb_page",
     "official": false
+  },
+  "Minimal Audio Current Essential Bundle": {
+    "video_id": "phdIWX4FJA4",
+    "title": "Minimal Audio - Current Essential Bundle - Favorite Presets Demo",
+    "channel": "felice music labs",
+    "score": 8,
+    "source": "yt_api_fill"
   },
   "Minimal Audio Evoke": {
     "video_id": "e3gh9ROAFQw",
@@ -3076,6 +3090,13 @@
     "channel": "Universal Audio",
     "source": "pb_page",
     "official": false
+  },
+  "Sonnox Oxford Inflator": {
+    "video_id": "rm8_IXn0jZQ",
+    "title": "Sonnox® Oxford Inflator Plug-In Demo",
+    "channel": "Universal Audio",
+    "score": 8,
+    "source": "yt_api_fill"
   },
   "Sonnox Oxford SuprEsser": {
     "video_id": "F_gC2Hlw5no",
