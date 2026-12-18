@@ -70,7 +70,7 @@ For boom bap producers who want acoustic drum realism without spending hours edi
 
 **Best for:** Boom bap producers who want live acoustic drum realism with minimal sample preparation.
 
-[→ Get Addictive Drums 2 on Plugin Boutique](https://www.pluginboutique.com/search?q=Addictive+Drums+2&a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-hip-hop)
+[→ Get Addictive Drums 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18589-Addictive-Drums-2?a_aid=69cb95abe1763&chan=art&data1=best-vst-plugins-hip-hop)
 
 ---
 

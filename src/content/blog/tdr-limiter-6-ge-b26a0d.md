@@ -15,7 +15,7 @@ saleExpiry: "2027-01-17"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** TDR Limiter 6 GE is down to $29, a steep drop from its ~~$60~~ regular price. That matches the $29 lowest price tracked across 23 observations since November 20, 2026. Check it out at [Plugin Boutique](https://www.pluginboutique.com/search?q=TDR+Limiter+6+GE&a_aid=69cb95abe1763&chan=art&data1=tdr-limiter-6-ge-b26a0d&utm_source=plugindrop&utm_medium=article&utm_campaign=tdr-limiter-6-ge-b26a0d).
+**TL;DR:** TDR Limiter 6 GE is down to $29, a steep drop from its ~~$60~~ regular price. That matches the $29 lowest price tracked across 23 observations since November 20, 2026. Check it out at [Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/4654-TDR-Limiter-6-GE?a_aid=69cb95abe1763&chan=art&data1=tdr-limiter-6-ge-b26a0d&utm_source=plugindrop&utm_medium=article&utm_campaign=tdr-limiter-6-ge-b26a0d).
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
