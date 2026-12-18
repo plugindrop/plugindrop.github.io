@@ -1,80 +1,89 @@
 ---
-title: "52% Off TDR Limiter 6 GE — Peak Limiting for Mixes (was $60)"
-description: "TDR Limiter 6 GE is 52% off its regular $60 price at Plugin Boutique right now. It's a limiter plugin built for transparent peak control on a mix bus or..."
-pubDate: "2026-11-19T12:17:29Z"
-tags: ["sale", "vst-plugin", "effects", "compressor", "music-production"]
+title: "TDR Limiter 6 GE 52% Off"
+description: "TDR Limiter 6 GE is down to $29, a steep drop from its $60 regular price. That matches the $29 lowest price tracked across 23 observations since November..."
+pubDate: "2026-12-18T00:57:34Z"
+tags: ["sale", "music-production"]
 affiliate: "https://www.pluginboutique.com/search?q=TDR+Limiter+6+GE&a_aid=69cb95abe1763&chan=art&data1=tdr-limiter-6-ge-b26a0d&utm_source=plugindrop&utm_medium=article&utm_campaign=tdr-limiter-6-ge-b26a0d"
 heroImage: "/images/tdr-limiter-6-ge-b26a0d.jpg"
 score: 10.00
-rawScore: 11.03
+rawScore: 10.56
 productKey: "TDR Limiter 6 GE"
 dealPrice: "$29.00"
 originalPrice: "$60.00"
 discount: "52% OFF"
-saleExpiry: "2026-12-19"
+saleExpiry: "2027-01-17"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** TDR Limiter 6 GE is 52% off its regular ~~$60~~ price at Plugin Boutique right now. It's a limiter plugin built for transparent peak control on a mix bus or master chain, running as VST3, VST, AU, and AAX on Mac and Windows. [Check the current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/4654-TDR-Limiter-6-GE?a_aid=69cb95abe1763&chan=art&data1=tdr-limiter-6-ge-b26a0d&utm_source=plugindrop&utm_medium=article&utm_campaign=tdr-limiter-6-ge-b26a0d).
+**TL;DR:** TDR Limiter 6 GE is down to $29, a steep drop from its ~~$60~~ regular price. That matches the $29 lowest price tracked across 23 observations since November 20, 2026. Check it out at [Plugin Boutique](https://www.pluginboutique.com/search?q=TDR+Limiter+6+GE&a_aid=69cb95abe1763&chan=art&data1=tdr-limiter-6-ge-b26a0d&utm_source=plugindrop&utm_medium=article&utm_campaign=tdr-limiter-6-ge-b26a0d).
+
+<!-- deal-context-sale-windows:start -->
+## Last three times this went on sale
+- 2026-12-14 → 2026-12-16: as low as $29
+- 2026-12-07 → 2026-12-12: as low as $29
+- 2026-12-03 → 2026-12-05: as low as $29
+<!-- deal-context-sale-windows:end -->
 
 <div class="video-embed">
-<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Da_djzbfNPw" title="52% Off TDR Limiter 6 GE — Peak Limiting for Mixes (was $60) — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/yv7p161z4ew" title="TDR Limiter 6 GE 52% Off — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 
 ## What you actually get
 
-TDR Limiter 6 GE is a limiter, the kind producers reach for when a mix or master needs its peaks controlled without pumping or obvious distortion. According to the product listing, it runs as VST3, VST, AU, and AAX, so it slots into most major DAWs on both Mac and Windows. The GE designation points to a paid, extended edition of the TDR Limiter line, aimed at producers who want more control than a stock limiter offers.
+TDR Limiter 6 GE is a limiter plugin from Tokyo Dawn Labs, sold through Plugin Boutique's effects and limiter catalog. It's available in VST3, VST, AU, and AAX formats, covering most major DAWs on both platforms. On Mac it requires macOS 10.9 or above and runs in 64-bit mode only; on Windows it supports Win XP or above with 32-bit or 64-bit VST/VST3 and 64-bit AAX.
 
 ## Where it fits in a session
 
-- **Final mix bus:** catching transient peaks before they hit a mastering engineer or a distribution limiter.
-- **Mastering chain:** as the last-stage limiter before loudness normalization on streaming platforms.
-- **Bus processing:** on drum buses or submixes where you need peak control without squashing dynamics.
-- **Client deliverables:** keeping a consistent ceiling across stems or versions of a track.
-
-A limiter like this is almost always the last processor in a chain, after EQ and compression have already shaped the tone and dynamics.
+A limiter like this typically sits at the very end of the signal chain, after EQ and compression, to control final output loudness. That makes it a natural fit on a mastering chain, a mix bus, or a stem bus where you need to catch peaks without squashing transients. It also works on individual tracks — vocals or drum busses — where you want tighter control before the signal hits the master.
 
 ## Pricing and deal details
 
-TDR Limiter 6 GE regularly runs $60. At 52% off, this is a meaningful cut from that baseline for a limiting plugin.
+The current price is $29, down from a regular price of $60. PluginDrop has tracked this listing since November 20, 2026, across 23 observations, and $29 is the lowest price recorded in that window. The $29 figure also matches the typical sale price, so this isn't a one-off flash discount — it's the price point this plugin tends to land on during sales. Check the product page for current pricing before checkout, since storefront prices can shift.
 
 ## Skip it if
 
-- You already own a limiter you trust for the same final-stage role; duplicate limiters in a chain rarely add value.
-- You're running a 32-bit-only Windows AAX host — AAX here is 64-bit only, so a 32-bit AAX setup isn't listed among the supported configurations.
-- You're on an older 32-bit Mac system; the Mac build is 64-bit only and won't run on 32-bit systems.
-- You need a format outside VST3, VST, AU, or AAX — anything else isn't listed among the formats.
+- You're running a 32-bit Mac system — the Mac build is 64-bit only and won't launch on older setups.
+- You specifically need a 32-bit AAX build; that configuration is not listed among the formats.
+- You already own a limiter you're satisfied with for mastering and bus duties, since the core function here overlaps with tools many producers already have in their chain.
+- You're not working in any of the four listed host formats (VST3, VST, AU, AAX), which would rule out compatibility with your DAW.
 
 <!-- deal-context-formats:start -->
 ## Formats and system requirements
 - Formats: VST3, VST, AU, AAX
 - Mac requirements: macOS 10.9 or above; VST, AU, AAX (64-bit only); Important Note: The Mac version of this software is 64-bit only and will not function on 32-bit systems.; Mac
 - Windows requirements: Win XP or above; VST, VST3 (32-bit / 64-bit); AAX (64-bit only)
-- Source: pluginboutique.com product page, retrieved 2026-11-19
+- Source: pluginboutique.com product page, retrieved 2026-12-18
 <!-- deal-context-formats:end -->
+
+<!-- deal-context-video:start -->
+## Hear it before you buy
+
+<iframe src="https://www.youtube.com/embed/I4DPPsQAU2A" title="TDR Limiter 6 GE — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+*Introduction to TDR Limiter 6 GE*
+<!-- deal-context-video:end -->
 
 ## FAQ
 
-**Q: What is TDR Limiter 6 GE used for?**
-A: It's a limiter plugin for controlling peak levels, typically used at the end of a mix bus or mastering chain to set a final loudness ceiling.
+**Q: What does TDR Limiter 6 GE do?**
+A: It's a limiter plugin intended for final-stage loudness control, commonly used on mix busses and mastering chains to manage peaks and overall level.
 
-**Q: Is TDR Limiter 6 GE meant for mixing, mastering, or both?**
-A: Limiters like this are used in both contexts — on individual buses during mixing and as the final stage of a mastering chain.
+**Q: How much is the current discount?**
+A: It's priced at $29, down from a regular $60, which matches the $29 lowest price tracked over 23 observations.
 
-**Q: How big is the current discount on TDR Limiter 6 GE?**
-A: It's 52% off the regular $60 price at Plugin Boutique.
+**Q: Will TDR Limiter 6 GE run on an older Windows machine?**
+A: Yes — the listing supports Win XP or above, with 32-bit or 64-bit VST/VST3 and a 64-bit AAX build.
 
-**Q: Where can I buy TDR Limiter 6 GE at the discounted price?**
-A: It's on sale at Plugin Boutique.
+**Q: Is this deal available anywhere besides Plugin Boutique?**
+A: This specific $29 pricing is tracked at Plugin Boutique.
 
 ## Should you buy now?
 
-At 52% off its $60 regular price, this is a straightforward discount on a limiter you'd otherwise pay full price for. If limiting is a gap in your current chain, or your existing limiter is showing its age, the math favors buying now rather than waiting on a deeper cut that isn't guaranteed. If you're not actively missing a limiter in your workflow, there's no urgency beyond the sale itself.
+The verdict here is BUY NOW. The current $29 price sits within 5% of the $29 lowest price tracked across 23 observations, so waiting for a deeper discount hasn't historically paid off for this title. If loudness management at the end of your chain is on your list, this is the price point to act on rather than wait around for something lower.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 
 ## Related Guides
 
-- [Best Compressor Plugins 2026](/posts/best-compressor-plugins-2026/)
 - [Best Plugin Bundle Deals in 2026](/posts/best-plugin-bundle-deals/)
