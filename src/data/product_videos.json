@@ -1370,11 +1370,11 @@
     "official": true
   },
   "FabFilter Pro-Q 4": {
-    "video_id": "IXWkViqU2K8",
-    "title": "Introduction to FabFilter Pro-Q 4",
-    "channel": "FabFilter",
-    "score": 13,
-    "source": "yt_api_fill"
+    "video_id": "I5oyKXSkHeI",
+    "title": "Pro-Q 4 by FabFilter - Whats New & Improved",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "FabFilter Pro-R 2": {
     "video_id": "BuIXvKKtVSw",

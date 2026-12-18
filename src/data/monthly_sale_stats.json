@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "source": "price_history.json",
   "methodology_url": "/how-we-track-prices/",
   "min_month": "2026-07",
@@ -10,12 +10,12 @@
       "month": "2026-12",
       "label": "December 2026",
       "is_current": true,
-      "generated_at": "2026-12-17",
-      "observations": 8169,
-      "products_tracked": 639,
+      "generated_at": "2026-12-18",
+      "observations": 8675,
+      "products_tracked": 640,
       "products_on_sale": 516,
-      "on_sale_pct": 80.8,
-      "avg_discount_pct": 55.4,
+      "on_sale_pct": 80.6,
+      "avg_discount_pct": 55.5,
       "median_discount_pct": 51.0,
       "discount_buckets": {
         "1-19": 2,
@@ -314,9 +314,9 @@
         },
         {
           "category": "Compressor",
-          "tracked": 14,
+          "tracked": 15,
           "on_sale": 14,
-          "on_sale_pct": 100.0,
+          "on_sale_pct": 93.3,
           "avg_discount_pct": 59.9
         },
         {
@@ -505,9 +505,9 @@
         },
         {
           "category": "Softube",
-          "tracked": 5,
+          "tracked": 6,
           "on_sale": 4,
-          "on_sale_pct": 80.0,
+          "on_sale_pct": 66.7,
           "avg_discount_pct": 66.8
         },
         {
@@ -536,7 +536,7 @@
           "tracked": 3,
           "on_sale": 3,
           "on_sale_pct": 100.0,
-          "avg_discount_pct": 50.7
+          "avg_discount_pct": 51.3
         },
         {
           "category": "GForce",
@@ -611,16 +611,16 @@
       ],
       "vs_previous_month": {
         "month": "2026-11",
-        "on_sale_pct_delta": -2.5,
-        "avg_discount_pct_delta": -1.0,
-        "products_tracked_delta": 18
+        "on_sale_pct_delta": -2.7,
+        "avg_discount_pct_delta": -0.9,
+        "products_tracked_delta": 19
       }
     },
     {
       "month": "2026-11",
       "label": "November 2026",
       "is_current": false,
-      "generated_at": "2026-12-17",
+      "generated_at": "2026-12-18",
       "observations": 9948,
       "products_tracked": 621,
       "products_on_sale": 517,
@@ -633,7 +633,7 @@
         "40-59": 235,
         "60+": 206
       },
-      "all_time_low_hits": 447,
+      "all_time_low_hits": 446,
       "deepest_discounts": [
         {
           "name": "Thenatan Full Bundle",
@@ -1230,7 +1230,7 @@
       "month": "2026-10",
       "label": "October 2026",
       "is_current": false,
-      "generated_at": "2026-12-17",
+      "generated_at": "2026-12-18",
       "observations": 3527,
       "products_tracked": 526,
       "products_on_sale": 263,
@@ -1840,7 +1840,7 @@
       "month": "2026-09",
       "label": "September 2026",
       "is_current": false,
-      "generated_at": "2026-12-17",
+      "generated_at": "2026-12-18",
       "observations": 3561,
       "products_tracked": 503,
       "products_on_sale": 271,
@@ -1853,7 +1853,7 @@
         "40-59": 86,
         "60+": 132
       },
-      "all_time_low_hits": 170,
+      "all_time_low_hits": 169,
       "deepest_discounts": [
         {
           "name": "TOTAL VI MAX 2",
@@ -2464,7 +2464,7 @@
       "month": "2026-08",
       "label": "August 2026",
       "is_current": false,
-      "generated_at": "2026-12-17",
+      "generated_at": "2026-12-18",
       "observations": 3569,
       "products_tracked": 420,
       "products_on_sale": 255,
@@ -3053,7 +3053,7 @@
       "month": "2026-07",
       "label": "July 2026",
       "is_current": false,
-      "generated_at": "2026-12-17",
+      "generated_at": "2026-12-18",
       "observations": 1963,
       "products_tracked": 285,
       "products_on_sale": 140,
