@@ -2348,6 +2348,27 @@
     "source": "pb_page",
     "official": false
   },
+  "Newfangled Audio Generate": {
+    "video_id": "83T45IdpFso",
+    "title": "Newfangled Audio Generate Overview",
+    "channel": "Newfangled Audio",
+    "score": 10,
+    "source": "yt_api_fill"
+  },
+  "Newfangled Audio Punctuate": {
+    "video_id": "GmQt8GpI0ak",
+    "title": "Newfangled Audio Punctuate - Transient Modulator Presets Demo",
+    "channel": "Eventide Audio",
+    "score": 8,
+    "source": "yt_api_fill"
+  },
+  "Newfangled Audio Saturate": {
+    "video_id": "X_XIVDWJCik",
+    "title": "Newfangled Audio Saturate Audio Demo",
+    "channel": "Newfangled Audio",
+    "score": 10,
+    "source": "yt_api_fill"
+  },
   "Notes": {
     "video_id": "NSZhwEmA13M",
     "title": "Chord Ideas To Start Songs | What’s New in Notes",
@@ -2891,6 +2912,13 @@
     "source": "pb_page",
     "official": false
   },
+  "Scaler EQ": {
+    "video_id": "nxZVmRUoyKw",
+    "title": "Scaler EQ | Exclusively on Plugin Boutique",
+    "channel": "Plugin Boutique",
+    "score": 11,
+    "source": "yt_api_fill"
+  },
   "Scaler EQ Pro": {
     "video_id": "R1POkxuidbw",
     "title": "Play Your EQ in Real Time??",
@@ -3007,6 +3035,20 @@
     "source": "pb_page",
     "official": false
   },
+  "Softube Trident A-Range": {
+    "video_id": "ojDAXCA5kPk",
+    "title": "Softube | TRIDENT A-Range EQ | Sounds Like This (No Talking)",
+    "channel": "Sounds Like This",
+    "score": 8,
+    "source": "yt_api_fill"
+  },
+  "Softube Weiss DS1-MK3": {
+    "video_id": "o91Wr5eo5PE",
+    "title": "Weiss DS1-MK3 Walkthrough – Softube",
+    "channel": "SoftubeStudios",
+    "score": 8,
+    "source": "yt_api_fill"
+  },
   "Solid State Logic SSL Fusion Bundle": {
     "video_id": "JeM5q486Uss",
     "title": "How to Get the \"Expensive\" Analog Sound",
@@ -3102,6 +3144,13 @@
     "video_id": "rm8_IXn0jZQ",
     "title": "Sonnox® Oxford Inflator Plug-In Demo",
     "channel": "Universal Audio",
+    "score": 8,
+    "source": "yt_api_fill"
+  },
+  "Sonnox Oxford Limiter": {
+    "video_id": "eQipAgtP2do",
+    "title": "Sonnox Quick Tips #8 - Enhancing mixes with the Oxford Limiter",
+    "channel": "Sonnox Plugins",
     "score": 8,
     "source": "yt_api_fill"
   },
