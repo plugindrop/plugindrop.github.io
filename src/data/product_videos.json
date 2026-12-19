@@ -1611,13 +1611,6 @@
     "source": "pb_page",
     "official": false
   },
-  "JV-1080": {
-    "video_id": "yUh3cqu8qts",
-    "title": "Roland JV-1080 Demo & Review",
-    "channel": "musictrackjp",
-    "score": 10,
-    "source": "yt_api_fill"
-  },
   "Jura": {
     "video_id": "K8lbbhzvM28",
     "title": "Introducing AIR: Jura The Synth Of 82",
@@ -2940,13 +2933,6 @@
     "source": "pb_page",
     "official": false
   },
-  "Serum": {
-    "video_id": "fJTEjZUd2D4",
-    "title": "Serum 2 by Xfer Records - No talking demo",
-    "channel": "ADL-MusicLab",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "Serum 2": {
     "video_id": "3gjqON4gTQU",
     "title": "Dubstep Serum 2 Presets Demo",
@@ -3039,13 +3025,6 @@
     "video_id": "ojDAXCA5kPk",
     "title": "Softube | TRIDENT A-Range EQ | Sounds Like This (No Talking)",
     "channel": "Sounds Like This",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
-  "Softube Weiss DS1-MK3": {
-    "video_id": "o91Wr5eo5PE",
-    "title": "Weiss DS1-MK3 Walkthrough – Softube",
-    "channel": "SoftubeStudios",
     "score": 8,
     "source": "yt_api_fill"
   },
@@ -3144,13 +3123,6 @@
     "video_id": "rm8_IXn0jZQ",
     "title": "Sonnox® Oxford Inflator Plug-In Demo",
     "channel": "Universal Audio",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
-  "Sonnox Oxford Limiter": {
-    "video_id": "eQipAgtP2do",
-    "title": "Sonnox Quick Tips #8 - Enhancing mixes with the Oxford Limiter",
-    "channel": "Sonnox Plugins",
     "score": 8,
     "source": "yt_api_fill"
   },
@@ -4385,13 +4357,6 @@
     "source": "pb_page",
     "official": true
   },
-  "Waves Mercury Bundle": {
-    "video_id": "eCHkyLi9MOU",
-    "title": "Mercury Bundle by Waves",
-    "channel": "WavesUniverse",
-    "score": 8,
-    "source": "yt_api_fill"
-  },
   "Waves Platinum Bundle": {
     "video_id": "-XuHbj_63cY",
     "title": "Producing Rap Vocals: 4 Beginner Tips",
@@ -4478,11 +4443,11 @@
     "official": false
   },
   "XLN Audio DS 10 Drum Shaper": {
-    "video_id": "8vv20mJmvNA",
-    "title": "XLN Audio DS 10 Drum Shaper VST/AU plugin in action",
-    "channel": "Computer Music",
-    "score": 9,
-    "source": "yt_api_fill"
+    "video_id": "gUlk5zVoRn8",
+    "title": "DS-10 Drum Shaper - Transient Shaper for Drums",
+    "channel": "XLN Audio",
+    "source": "pb_page",
+    "official": false
   },
   "XLN Audio Life": {
     "video_id": "7BBDyP7LBH0",

@@ -744,6 +744,27 @@
       "product": "PanMan",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Qmillion",
+      "person_source": "h1",
+      "role": "producer",
+      "claim_type": "manufacturer_artist_page",
+      "quote": "Mixing No Filter by Will Gittens, on the drums, Decapitator gives me that grit and control at the same time. The Mix knob let me be precise about the balance of dirt/clean. For movement, PanMan is circulating keyboard parts in the background for excitement. It’s the little things that make mixes special, and Soundtoys gives you a broad range of colors to paint with.",
+      "source_url": "https://www.soundtoys.com/artist/qmillion/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-20",
+      "verification": {
+        "person_found": true,
+        "role_found": true,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "PanMan",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1857": [
@@ -811,6 +832,27 @@
       "product": "Radiator",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Ariel Borujow",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "“Some of my go-to plug-ins that I use on ALL mixes are Decapitator, Devil-Loc Deluxe, Radiator, and EchoBoy. This song was no exception. On lead vocalist Naomi Almquist, I used Decapitator on the “E” setting for its richness, as well as a touch of Devil-Loc Deluxe in parallel setting where the mix knob was sitting at 1 to add a bit of crunch. This gave the vocals that bit of extra lift in the mix I was looking for. For the main synth, which plays throughout the verses, I used the Decapitator on the “E” setting. The drive was set so the needle sat at around “0”. The added harmonics really helped accentuate the picking sound on the synth and the overall detail of the sound. Following the Decapitator, I used a touch of Radiator on the “Clean” setting, which has been quite helpful in fattening up soft synths. Combined with the EchoBoy set to a very short slap delay, I was able to widen the synth track a bit more. One of the features I find useful when using EchoBoy is the width knob. Here I was able to push the delays out a bit more in the stereo field. Soundtoys has helped me to achieve “In-The-Box” what I was used to when mixing on analog desks. The beauty of it is that you are not tied down to just one overall sound, as combining different plug-ins can really enrich all of your tracks as well as the creative mixing experience.”",
+      "source_url": "https://www.soundtoys.com/artist/ariel-borujow/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-20",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "ambiguous_speaker",
+      "product": "Radiator",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1800": [
@@ -832,6 +874,29 @@
       "status": "rejected",
       "reject_reason": "other_attribution",
       "product": "FilterFreak",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    }
+  ],
+  "1803": [
+    {
+      "person": "Ariel Borujow",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "“Some of my go-to plug-ins that I use on ALL mixes are Decapitator, Devil-Loc Deluxe, Radiator, and EchoBoy. This song was no exception. On lead vocalist Naomi Almquist, I used Decapitator on the “E” setting for its richness, as well as a touch of Devil-Loc Deluxe in parallel setting where the mix knob was sitting at 1 to add a bit of crunch. This gave the vocals that bit of extra lift in the mix I was looking for. For the main synth, which plays throughout the verses, I used the Decapitator on the “E” setting. The drive was set so the needle sat at around “0”. The added harmonics really helped accentuate the picking sound on the synth and the overall detail of the sound. Following the Decapitator, I used a touch of Radiator on the “Clean” setting, which has been quite helpful in fattening up soft synths. Combined with the EchoBoy set to a very short slap delay, I was able to widen the synth track a bit more. One of the features I find useful when using EchoBoy is the width knob. Here I was able to push the delays out a bit more in the stereo field. Soundtoys has helped me to achieve “In-The-Box” what I was used to when mixing on analog desks. The beauty of it is that you are not tied down to just one overall sound, as combining different plug-ins can really enrich all of your tracks as well as the creative mixing experience.”",
+      "source_url": "https://www.soundtoys.com/artist/ariel-borujow/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2026-12-20",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": false
+      },
+      "status": "rejected",
+      "reject_reason": "ambiguous_speaker",
+      "product": "Devil-Loc Deluxe",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
     }
