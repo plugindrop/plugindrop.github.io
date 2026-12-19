@@ -3402,6 +3402,12 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-19",
+          "regular": 799,
+          "sale": 100,
+          "source": "auto_check"
         }
       ],
       "category": "Bundle",
@@ -3433,30 +3439,6 @@
       "all_time_low": 60,
       "notes": "Waves Platinum list price is ~$1999 but almost always on deep sale ($77-$199). PB 14th Anniversary: £99. July 2025: $199. ATL ~$77 (recurring flash sales).",
       "history": [
-        {
-          "date": "2026-08-29",
-          "sale": 99.99,
-          "regular": 1999.0,
-          "source": "pb_deals_poll"
-        },
-        {
-          "date": "2026-08-30",
-          "sale": 99.99,
-          "regular": 1999.0,
-          "source": "pb_deals_poll"
-        },
-        {
-          "date": "2026-08-31",
-          "sale": 99.99,
-          "regular": 1999.0,
-          "source": "pb_deals_poll"
-        },
-        {
-          "date": "2026-09-01",
-          "sale": 99.99,
-          "regular": 1999.0,
-          "source": "pb_deals_poll"
-        },
         {
           "date": "2026-09-01",
           "regular": 1999.0,
@@ -3932,6 +3914,12 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-19",
+          "regular": 1999,
+          "sale": 130,
+          "source": "auto_check"
         }
       ],
       "category": "Bundle",
