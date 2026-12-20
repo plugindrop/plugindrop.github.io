@@ -1611,6 +1611,13 @@
     "source": "pb_page",
     "official": false
   },
+  "JV-1080": {
+    "video_id": "yUh3cqu8qts",
+    "title": "Roland JV-1080 Demo & Review",
+    "channel": "musictrackjp",
+    "score": 10,
+    "source": "yt_api_fill"
+  },
   "Jura": {
     "video_id": "K8lbbhzvM28",
     "title": "Introducing AIR: Jura The Synth Of 82",
@@ -2933,6 +2940,13 @@
     "source": "pb_page",
     "official": false
   },
+  "Serum": {
+    "video_id": "fJTEjZUd2D4",
+    "title": "Serum 2 by Xfer Records - No talking demo",
+    "channel": "ADL-MusicLab",
+    "score": 8,
+    "source": "yt_api_fill"
+  },
   "Serum 2": {
     "video_id": "3gjqON4gTQU",
     "title": "Dubstep Serum 2 Presets Demo",
@@ -3025,6 +3039,13 @@
     "video_id": "ojDAXCA5kPk",
     "title": "Softube | TRIDENT A-Range EQ | Sounds Like This (No Talking)",
     "channel": "Sounds Like This",
+    "score": 8,
+    "source": "yt_api_fill"
+  },
+  "Softube Weiss DS1-MK3": {
+    "video_id": "o91Wr5eo5PE",
+    "title": "Weiss DS1-MK3 Walkthrough – Softube",
+    "channel": "SoftubeStudios",
     "score": 8,
     "source": "yt_api_fill"
   },
@@ -4357,6 +4378,13 @@
     "source": "pb_page",
     "official": true
   },
+  "Waves Mercury Bundle": {
+    "video_id": "eCHkyLi9MOU",
+    "title": "Mercury Bundle by Waves",
+    "channel": "WavesUniverse",
+    "score": 8,
+    "source": "yt_api_fill"
+  },
   "Waves Platinum Bundle": {
     "video_id": "-XuHbj_63cY",
     "title": "Producing Rap Vocals: 4 Beginner Tips",
@@ -4676,6 +4704,13 @@
     "score": 9,
     "source": "yt_api_fill"
   },
+  "oeksound Spiff": {
+    "video_id": "wvpBH5uaXU4",
+    "title": "oeksound spiff - DEMO-2",
+    "channel": "RockoNCompany",
+    "score": 8,
+    "source": "yt_api_fill"
+  },
   "reFX Nexus 5": {
     "video_id": "lWtzrGcwETg",
     "title": "refx Nexus 5 - new additional 1177 factory presets - walkthrough with Bartek",
@@ -4690,6 +4725,13 @@
     "channel": "DivaSoundDesign",
     "source": "pb_page",
     "official": false
+  },
+  "u-he ACE": {
+    "video_id": "tHUOLQAYDCw",
+    "title": "U-he | Ace v1.4.2 | Presets Preview (No Talking)",
+    "channel": "Simon Le Grec",
+    "score": 8,
+    "source": "yt_api_fill"
   },
   "u-he Bazille": {
     "video_id": "raxOQm03giA",
