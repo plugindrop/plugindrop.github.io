@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "source": "price_history.json",
   "methodology_url": "/how-we-track-prices/",
   "min_month": "2026-07",
@@ -10,12 +10,12 @@
       "month": "2026-12",
       "label": "December 2026",
       "is_current": true,
-      "generated_at": "2026-12-20",
-      "observations": 9667,
+      "generated_at": "2026-12-21",
+      "observations": 10185,
       "products_tracked": 640,
       "products_on_sale": 524,
       "on_sale_pct": 81.9,
-      "avg_discount_pct": 55.4,
+      "avg_discount_pct": 55.5,
       "median_discount_pct": 51.0,
       "discount_buckets": {
         "1-19": 2,
@@ -403,7 +403,7 @@
           "tracked": 63,
           "on_sale": 62,
           "on_sale_pct": 98.4,
-          "avg_discount_pct": 63.7
+          "avg_discount_pct": 63.9
         },
         {
           "category": "Cherry Audio",
@@ -612,7 +612,7 @@
       "vs_previous_month": {
         "month": "2026-11",
         "on_sale_pct_delta": -1.4,
-        "avg_discount_pct_delta": -1.0,
+        "avg_discount_pct_delta": -0.9,
         "products_tracked_delta": 19
       }
     },
@@ -620,7 +620,7 @@
       "month": "2026-11",
       "label": "November 2026",
       "is_current": false,
-      "generated_at": "2026-12-20",
+      "generated_at": "2026-12-21",
       "observations": 9948,
       "products_tracked": 621,
       "products_on_sale": 517,
@@ -633,7 +633,7 @@
         "40-59": 235,
         "60+": 206
       },
-      "all_time_low_hits": 445,
+      "all_time_low_hits": 444,
       "deepest_discounts": [
         {
           "name": "Thenatan Full Bundle",
@@ -1230,7 +1230,7 @@
       "month": "2026-10",
       "label": "October 2026",
       "is_current": false,
-      "generated_at": "2026-12-20",
+      "generated_at": "2026-12-21",
       "observations": 3527,
       "products_tracked": 526,
       "products_on_sale": 263,
@@ -1840,7 +1840,7 @@
       "month": "2026-09",
       "label": "September 2026",
       "is_current": false,
-      "generated_at": "2026-12-20",
+      "generated_at": "2026-12-21",
       "observations": 3560,
       "products_tracked": 503,
       "products_on_sale": 271,
@@ -2464,7 +2464,7 @@
       "month": "2026-08",
       "label": "August 2026",
       "is_current": false,
-      "generated_at": "2026-12-20",
+      "generated_at": "2026-12-21",
       "observations": 3566,
       "products_tracked": 419,
       "products_on_sale": 254,
@@ -3053,7 +3053,7 @@
       "month": "2026-07",
       "label": "July 2026",
       "is_current": false,
-      "generated_at": "2026-12-20",
+      "generated_at": "2026-12-21",
       "observations": 1963,
       "products_tracked": 285,
       "products_on_sale": 140,
