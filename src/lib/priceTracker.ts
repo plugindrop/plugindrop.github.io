@@ -2,6 +2,12 @@ import priceData from '../data/price_history.json';
 import { inferCategory } from './categoryInference.mjs';
 import { dealScoreNumeric, isSearchUrl, sparklinePoints } from './priceUtils';
 import { isPricePageIndexable, slugifyProduct } from './indexPolicy.mjs';
+import { listPriceTrust, healthMap, healthOf, isDealRemoved } from './dealTrust.mjs';
+import { discountFloor } from './dealDisplay.mjs';
+
+// deal_health.json is written by the backend and may not exist yet.
+const healthFiles = import.meta.glob('../data/deal_health.json', { eager: true }) as Record<string, { default: unknown }>;
+const health = healthMap(Object.values(healthFiles)[0]?.default ?? null);
 
 interface HistoryEntry {
   date: string;
@@ -35,7 +41,7 @@ const plugins = data.plugins ?? {};
 
 function pctOff(sale: number | null, regular: number | null): number {
   if (sale === null || regular === null || regular <= 0 || sale >= regular) return 0;
-  return Math.round((1 - sale / regular) * 100);
+  return discountFloor(regular, sale);
 }
 
 export const CATEGORIES = [
@@ -137,6 +143,9 @@ interface Row {
   regular: number | null;
   currentIsSale: boolean;
   off: number;
+  trust: string;
+  health: string | null;
+  removed: boolean;
   dealScore: ReturnType<typeof dealScoreNumeric>;
   pts: string | null;
   lowestDate: string | null;
@@ -147,7 +156,10 @@ interface Row {
 function buildRow(name: string, bundle: BundleData, isBundleSection: boolean): Row {
   const latest = bundle.history.at(-1);
   const regular = (latest?.reg_src === 'typical' ? bundle.typical_regular : latest?.regular) ?? null;
-  const sale = latest?.sale ?? null;
+  const status = healthOf(health, name);
+  const removed = isDealRemoved(status); // sale over or store link dead: show the regular price only
+  const sale = removed ? null : (latest?.sale ?? null);
+  const trust = listPriceTrust(bundle, regular ?? 0);
   const developer = detectDeveloper(name, bundle.notes);
   return {
     name,
@@ -159,12 +171,15 @@ function buildRow(name: string, bundle: BundleData, isBundleSection: boolean): R
     current: sale ?? regular,
     regular,
     currentIsSale: sale !== null,
-    off: pctOff(sale, regular),
+    off: trust === 'ok' ? pctOff(sale, regular) : 0, // a big % only for a list price we can back up
+    trust,
+    health: status,
+    removed,
     dealScore: dealScoreNumeric(bundle),
     pts: sparklinePoints(bundle.history),
     lowestDate: findLowestDate(bundle),
     searchText: `${name} ${developer ?? ''} ${bundle.notes ?? ''}`.toLowerCase(),
-    ends: [...bundle.history].reverse().find((h) => h.until && h.until >= last_updated)?.until ?? null,
+    ends: removed ? null : [...bundle.history].reverse().find((h) => h.until && h.until >= last_updated)?.until ?? null,
   };
 }
 

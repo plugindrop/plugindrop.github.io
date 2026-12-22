@@ -8,7 +8,7 @@ import DealCard from '../../components/DealCard.astro';
 import GuideCard from '../../components/GuideCard.astro';
 import priceData from '../../data/price_history.json';
 import copy from '../../data/deal_copy.json';
-import videos from '../../data/product_videos.json';
+import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
 import { siteStats } from '../../lib/siteStats.mjs';
 import { inferCategory } from '../../lib/categoryInference.mjs';

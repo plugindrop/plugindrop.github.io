@@ -2,6 +2,7 @@ import { MEASURED_SOURCES } from './siteStats.mjs';
 import { listSaleEpisodes } from './indexPolicy.mjs';
 import { listPriceChanges } from './priceInsights.mjs';
 import { formatPrice } from './priceUtils.ts';
+import { discountFloor } from './dealDisplay.mjs';
 
 export const BF_CHECK_ENABLED = false;
 const DAY_MS = 86400000;
@@ -61,7 +62,7 @@ function l2(rows, latest, currentStart, flags) {
     return null;
   }
   const a = window.filter((row) => finite(row.sale)).length, b = window.length;
-  const K = Math.round((1 - p / R) * 100), N = Math.round((1 - p / med) * 100);
+  const K = discountFloor(R, p), N = discountFloor(med, p);
   const d1 = window[0].date, d2 = window.at(-1).date;
   if (a / b >= 0.5 && K - N >= 10) {
     const ending = N <= 0 ? "Today's price is not below that median."

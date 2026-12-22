@@ -1,4 +1,5 @@
 import { isPricePageIndexable } from './indexPolicy.mjs';
+import { discountFloor } from './dealDisplay.mjs';
 
 const productPath = (url) => /^\/?(?:https:\/\/www\.pluginboutique\.com\/)?product\/\d+[-/]/i.test(url ?? '');
 
@@ -12,7 +13,7 @@ export function freeToPaid(slug, map, prices, now = new Date()) {
   const recent = latest && (now - new Date(latest.date)) / 86400000 <= 14 && (now - new Date(latest.date)) >= 0;
   const regular = recent ? latest.regular : null;
   const current = recent ? latest.sale ?? regular : null;
-  const pct = recent && latest.sale != null && regular > latest.sale ? Math.round((1 - latest.sale / regular) * 100) : null;
+  const pct = recent && latest.sale != null && regular > latest.sale ? discountFloor(regular, latest.sale) : null;
   return { slug, name, entry, freeReference: selection.free_reference, category: selection.category,
     heading: `If you need more than ${selection.free_reference}`,
     body: recent && current != null ? `${name} is a paid ${selection.category} plugin. Tracked price: $${current}${regular != null ? ` (regular $${regular})` : ''}, checked ${new Date(latest.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}.${pct != null ? ` ${pct}% off right now.` : ''}` : `${name} is a paid ${selection.category} plugin.`,

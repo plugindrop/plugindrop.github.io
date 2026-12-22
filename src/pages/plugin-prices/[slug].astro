@@ -32,7 +32,11 @@ import { discountCheck } from '../../lib/discountCheck.mjs';
 import manifestRaw from '../../data/programmatic_pages.json';
 import { categoryForProduct } from '../../lib/categoryInference.mjs';
 import { pdAttr } from '../../lib/interestTaxonomy.mjs';
-import productVideosRaw from '../../data/product_videos.json';
+import { visibleVideos as productVideosRaw } from '../../data/visible_videos';
+import ProductVideo from '../../components/ProductVideo.astro';
+import { videoBuyModel, sale_until } from '../../lib/videoBuy.mjs';
+import { priceUnconfirmedNames } from '../../lib/dealTrust.mjs';
+import { ownChecks } from '../../lib/dealSignals.mjs';
 import { latestCheckedDate, formatCheckedDate, dealScoreNumeric, isSearchUrl, pbLink, currentPriceOf, regularPriceOf, formatPrice } from '../../lib/priceUtils';
 import { isPricePageIndexable, slugifyProduct } from '../../lib/indexPolicy.mjs';
 import { uniquePricePaths } from '../../lib/uniquePricePaths.mjs';
@@ -40,6 +44,7 @@ import { comparablePrices, lowestSeen } from '../../lib/priceBasis.mjs';
 import { buildPageFacts, buildDecisionAnswers, buildResearchNote, buildCoverageLine, summarizeVerdict, alertTarget, sameCategoryPeers } from '../../lib/priceInsights.mjs';
 import { measuredPriceChecks, saleShare, episodeRows, saleGaps, categoryDepthRank, freshness, distanceFromLow } from '../../lib/pricePageEvidence.mjs';
 import { getCollection } from 'astro:content';
+import { discountFloor } from '../../lib/dealDisplay.mjs';
 
 interface HistoryEntry {
   date: string;
@@ -128,9 +133,10 @@ const { slug } = Astro.params;
 
 // Verified demo video for this product (built by build_product_videos.py from
 // already-audited article embeds; only high-confidence matches are included).
-interface ProductVideo { video_id: string; title: string; channel: string; official?: boolean; source?: string }
-const productVideos = productVideosRaw as Record<string, ProductVideo>;
-const demoVideo: ProductVideo | null = productVideos[name] ?? null;
+interface DemoVideo { video_id: string; title: string; channel: string; official?: boolean; source?: string }
+const productVideos = productVideosRaw as Record<string, DemoVideo>;
+// visibleVideos already dropped unfit videos (src/data/video_overrides.json) and corrected `official`.
+const demoVideo: DemoVideo | null = productVideos[name] ?? null;
 
 // --- Price helpers -----------------------------------------------------
 // "Current" price is the latest tracked snapshot (falling back to typical
@@ -148,7 +154,7 @@ function isOnSale(e: EntryData): boolean {
 }
 function pctOff(sale: number | null, regular: number | null): number {
   if (sale === null || regular === null || regular <= 0 || sale >= regular) return 0;
-  return Math.round((1 - sale / regular) * 100);
+  return discountFloor(regular, sale);
 }
 const category = entry.category ?? (kind === 'bundle' ? 'Plugin Bundle' : 'Plugin');
 const hubCategory = categoryForProduct(name, entry, kind === 'bundle');
@@ -178,6 +184,9 @@ const buildDate = new Date().toISOString().slice(0, 10);
 const { fresh, lastCheck } = freshness(entry, buildDate);
 // Sticky bar: same "recorded" honesty as the hero, in a short form (e.g. "Dec 2").
 const stickyAsOf = !verifiedLive && lastCheck && /^\d{4}-\d{2}-\d{2}/.test(lastCheck) ? new Date(`${lastCheck.slice(0, 10)}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }) : null;
+// Price block shown beside the video: only a live-verified price is presented as a deal.
+const videoBuy = videoBuyModel({ current, regular, onSale, verifiedLive, until: sale_until(ownChecks(entry).filter((row: any) => row.source === 'auto_check').at(-1)?.until, Date.now()), lastCheck, searchOnly: isSearchUrl(entry.pb_url), priceUnconfirmed: priceUnconfirmedNames(Object.values(import.meta.glob('../../data/deal_health.json', { eager: true, import: 'default' }))[0] ?? null).has(name) });
+const videoBuyHref = pbLink(entry.pb_url, 'chan=trk', { medium: 'tracker', campaign: 'plugin-prices', data1: slug, placement: 'pp-video' });
 const discount = DISCOUNT_CHECK_ENABLED && verifiedLive ? discountCheck(entry, { buildDate }) : null;
 const headline = `${name.replace(/^Universal Audio UAD\s+/i, 'Universal Audio ').replace(/^Solid State Logic SSL\s+/i, 'Solid State Logic ')} price history`.slice(0, 70).trimEnd();
 const productImage = resolveCardImage({ entry, siblings: Object.values({ ...priceData.bundles, ...priceData.plugins }).filter(other => other.pb_url === entry.pb_url) });
@@ -401,7 +410,7 @@ const alertEpisode = facts.sales.find(sale => sale.low === alertTargetPrice);
 const peers = sameCategoryPeers(entry, name, indexableEntries, categoryForProduct);
 const peerDeals = peers.map(peer => {
   const peerRegular = regularPriceOf(peer.entry);
-  return toCardModel({ name: peer.name, entry: peer.entry, kind: 'tracker', post: null, current: peer.price, regular: peerRegular ?? peer.price, off: peerRegular && peerRegular > peer.price ? Math.round((1 - peer.price / peerRegular) * 100) : 0, score: 0 }, { entries: { ...data.plugins, ...data.bundles }, priceData: data, now: Date.now(), videos: productVideos, copy: dealCopy, facts: pluginFacts, source: 'tracker' });
+  return toCardModel({ name: peer.name, entry: peer.entry, kind: 'tracker', post: null, current: peer.price, regular: peerRegular ?? peer.price, off: peerRegular && peerRegular > peer.price ? discountFloor(peerRegular, peer.price) : 0, score: 0 }, { entries: { ...data.plugins, ...data.bundles }, priceData: data, now: Date.now(), videos: {}, copy: dealCopy, facts: pluginFacts, source: 'tracker' });
 });
 
 // --- Meta / JSON-LD -----------------------------------------------------------
@@ -938,11 +947,9 @@ const faqLD = {
       {AT_A_GLANCE_ENABLED && content && <AtAGlance content={content} verdict={verdictCopy} peers={savedPeers} />}
       {content && <ProductOverview content={content} tagline={tagline} makerQuote={makerQuote} name={name} brand={productBrand} />}
       {salePost && <p class="page-section"><a href={`/posts/${salePost.slug}/`}>Read the full write-up: {salePost.title} &rarr;</a></p>}
-      {content && (content.prose?.sound || demoVideo || content.sound?.some((item: any) => cleanEvidence(item.evidence)) || content.lineage?.some((item: any) => cleanEvidence(item.evidence))) && <section class="page-section about-product content-depth" data-content-block="sound"><h2 class="section-title">{content.prose?.sound ? `What ${name} sounds like` : demoVideo ? `${name} demo video` : 'From the product page'}</h2>
+      {content && (content.prose?.sound || demoVideo || content.sound?.some((item: any) => cleanEvidence(item.evidence)) || content.lineage?.some((item: any) => cleanEvidence(item.evidence))) && <section class="page-section about-product content-depth" data-content-block="sound"><h2 class="section-title">{content.prose?.sound ? `What ${name} sounds like` : demoVideo ? `${name} video` : 'From the product page'}</h2>
         {content.prose?.sound && <p>{content.prose.sound}</p>}
-        {demoVideo && <div class="demo-section" data-video-official={String(demoVideo.official === true)} data-video-id={demoVideo.video_id} data-video-title={demoVideo.title}>
-          <div id="demo-block" data-video-id={demoVideo.video_id} data-video-official={String(demoVideo.official === true)}><button id="demo-btn" type="button" data-video-id={demoVideo.video_id} title={`Play ${demoVideo.title}`} aria-label={`Play ${demoVideo.title}`}><img src={`https://i.ytimg.com/vi/${demoVideo.video_id}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="270" /><span class="demo-play" aria-hidden="true">▶</span></button></div><p class="demo-caption">{demoVideo.title}</p>
-        </div>}
+        {demoVideo && <ProductVideo video={demoVideo} name={name} slug={slug} position="sound-section" buy={videoBuy} href={videoBuyHref} />}
         {(() => { const quote = content.sound?.find((item: any) => cleanEvidence(item.evidence) && item.term && item.evidence?.toLowerCase().includes(item.term.toLowerCase()))?.evidence || content.lineage?.find((item: any) => cleanEvidence(item.evidence))?.evidence; return quote && <div class="maker-quote-small"><span>From the product page</span><q>{quote}</q> <a href={pbLink(content.source_url, 'chan=trk', { data1: slug, placement: 'source' })} rel="nofollow noopener sponsored" target="_blank">Source</a></div>; })()}
       </section>}
       {content && (content.prose?.audience || content.uses?.filter((item: any) => item.label && item.evidence).length >= 2) && <section class="page-section content-depth" data-content-block="uses"><h2 class="section-title">Who {name} suits</h2><p>{content.prose?.audience || `Works for: ${content.uses.filter((item: any) => item.label && item.evidence).map((item: any) => item.label).join(' · ')}`}</p></section>}
@@ -962,13 +969,7 @@ const faqLD = {
 
       {!content && (demoVideo || (makerQuote && makerAttribution && copyLine.kind !== 'maker')) && <section class="page-section about-product" aria-labelledby="about-product-title">
         <h2 class="section-title" id="about-product-title">About {name}</h2>
-        {demoVideo && <div class="demo-section" data-video-official={String(demoVideo.official === true)} data-video-id={demoVideo.video_id} data-video-title={demoVideo.title}>
-          <h3>Demo video</h3>
-          <div id="demo-block" data-video-id={demoVideo.video_id} data-video-official={String(demoVideo.official === true)}>
-            <button id="demo-btn" type="button" data-video-id={demoVideo.video_id} title={`Play ${demoVideo.title}`} aria-label={`Play ${demoVideo.title}`}><img src={`https://i.ytimg.com/vi/${demoVideo.video_id}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="270" /><span class="demo-play" aria-hidden="true">▶</span></button>
-          </div>
-          <p class="demo-caption">{demoVideo.title}</p>
-        </div>}
+        {demoVideo && <ProductVideo video={demoVideo} name={name} slug={slug} position="about-section" heading="Video" buy={videoBuy} href={videoBuyHref} />}
         {makerQuote && makerAttribution && copyLine.kind !== 'maker' && <div class="maker-quote-small" data-maker-quote><span>From the product page</span><q cite={makerQuote.source_url}>{makerQuote.quote}</q> <a href={pbLink(makerQuote.source_url, 'chan=trk', { data1: slug, placement: 'source' })} rel="nofollow noopener sponsored" target="_blank">Source</a></div>}
       </section>}
 
@@ -1251,27 +1252,37 @@ const faqLD = {
     </main>
     <div class="sticky-buy" data-sticky-buy hidden><span class="sticky-name">{name}</span><strong>{formatPrice(current)}</strong>{stickyAsOf && <span class="sticky-asof">recorded {stickyAsOf}</span>}<a href={pbLink(entry.pb_url, 'chan=trk', { medium: 'tracker', campaign: 'plugin-prices', data1: slug, placement: 'pp-sticky' })} class="cta-primary" target="_blank" rel="noopener sponsored" data-slug={slug}>{isSearchUrl(entry.pb_url) ? 'Find current price' : 'Check current price'}</a></div>
     <Footer />
-    <script src="/js/pip-preview.js" defer></script>
     <script is:inline>
-      // Demo button
+      // Product video: load the player on click, report video_open / video_to_buy_click to GA4.
       (function() {
-        var demoBtn = document.getElementById('demo-btn');
-        var demoBlock = document.getElementById('demo-block');
-        if (!demoBtn || !demoBlock) return;
-        var videoId = demoBlock.dataset.videoId;
-        if (!videoId) return;
-        demoBtn.addEventListener('click', function() {
-          demoBlock.style.display = 'none';
-          var wrap = document.createElement('div');
-          wrap.style.cssText = 'margin:0.75rem 0 1rem;aspect-ratio:16/9;';
-          var iframe = document.createElement('iframe');
-          iframe.src = 'https://www.youtube-nocookie.com/embed/' + videoId + '?rel=0';
-          iframe.style.cssText = 'width:100%;height:100%;border:0;';
-          iframe.setAttribute('allowfullscreen', '');
-          iframe.setAttribute('loading', 'lazy');
-          iframe.setAttribute('title', (document.querySelector('h1')?.textContent || 'Product') + ' demo');
-          wrap.appendChild(iframe);
-          demoBlock.parentNode.insertBefore(wrap, demoBlock.nextSibling);
+        var blocks = document.querySelectorAll('[data-product-video]');
+        function track(name, block, extra) {
+          try {
+            var data = { product_name: block.dataset.productName, slug: block.dataset.slug, video_id: block.dataset.videoId, video_position: block.dataset.videoPosition, publisher_video: block.dataset.videoOfficial === 'true' };
+            for (var k in extra) data[k] = extra[k];
+            if (typeof gtag === 'function') gtag('event', name, data);
+            else { window.dataLayer = window.dataLayer || []; (function() { window.dataLayer.push(arguments); })('event', name, data); }
+          } catch (e) { /* noop */ }
+        }
+        blocks.forEach(function(block) {
+          var btn = block.querySelector('[data-video-play]');
+          var frame = block.querySelector('[data-video-frame]');
+          var videoId = block.dataset.videoId;
+          if (!btn || !frame || !/^[\w-]{11}$/.test(videoId || '')) return;
+          var opened = false;
+          btn.addEventListener('click', function() {
+            var iframe = document.createElement('iframe');
+            iframe.src = 'https://www.youtube-nocookie.com/embed/' + videoId + '?rel=0&autoplay=1';
+            iframe.allow = 'autoplay; encrypted-media; picture-in-picture';
+            iframe.allowFullscreen = true;
+            iframe.title = (block.dataset.productName || 'Product') + ' video';
+            frame.replaceChildren(iframe);
+            iframe.focus();
+            opened = true;
+            track('video_open', block, {});
+          });
+          var cta = block.querySelector('[data-video-buy-cta]');
+          if (cta) cta.addEventListener('click', function() { track('video_to_buy_click', block, { video_opened: opened, link_location: 'video_buy' }); });
         });
       })();
 
@@ -1384,11 +1395,6 @@ const faqLD = {
   .alternatives-list .new-deal-card .card-copy-line,.alternatives-list .new-deal-card .formats-line,.alternatives-list .new-deal-card .support-chip,.alternatives-list .new-deal-card .desktop-card-meta{display:none}
   .about-product{border:1px solid var(--border);background:var(--bg-card);padding:1.25rem}
   .about-product h3{font:700 1.1rem var(--font-display);margin:1rem 0 .65rem}
-  .demo-section{max-width:720px}
-  .demo-section button{position:relative;display:block;width:100%;padding:0;border:0;background:#000;cursor:pointer;aspect-ratio:16/9;overflow:hidden}
-  .demo-section button img{display:block;width:100%;height:100%;object-fit:cover}
-  .demo-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:4rem;height:4rem;border-radius:50%;background:var(--accent);color:#fff;font-size:1.7rem}
-  .demo-caption{font-size:.9rem;line-height:1.5;margin:.6rem 0}
   .maker-quote blockquote{margin:.5rem 0;padding:1rem 1.2rem;border-left:3px solid var(--accent);line-height:1.6}
   .maker-quote footer{margin-top:.65rem;font-size:.85rem;color:var(--text-secondary)}
   .maker-quote-small{margin-top:1rem;padding:.65rem .85rem;border-left:2px solid var(--border);font-size:.85rem;line-height:1.5;color:var(--text-secondary)}

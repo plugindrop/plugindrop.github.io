@@ -13,7 +13,7 @@ import { getCollection } from 'astro:content';
 import manifestRaw from '../../data/programmatic_pages.json';
 import priceData from '../../data/price_history.json';
 import dealCopy from '../../data/deal_copy.json';
-import videos from '../../data/product_videos.json';
+import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
 import { indexablePricePagePaths } from '../../lib/indexPolicy.mjs';
 import {

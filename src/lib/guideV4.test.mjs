@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isGuideV4, splitGuideV4, resolvePick, priceTableRow } from './guideV4.mjs';
+import { isGuideV4, splitGuideV4, resolvePick, priceTableRow, sponsorPluginBoutiqueLinks } from './guideV4.mjs';
 
 test('marker and roles parse only guide v4', () => {
   const raw = '<!-- guide:v4 kind=roundup -->\n## Pick\n<!-- role:pick -->\n<!-- pick:Plugin A -->';
@@ -27,4 +27,12 @@ test('free fact resolves without price history', () => {
   const pick = resolvePick('Free Compressor', data);
   assert.equal(pick.freeFact.official_url, 'https://example.org/free');
   assert.equal(priceTableRow(pick).current, 'Free');
+});
+
+test('PB links in guide bodies get target=_blank and rel="noopener sponsored" without duplicating', () => {
+  const html = '<a href="https://www.pluginboutique.com/product/1">a</a><a href="https://www.pluginboutique.com/product/2" rel="noopener" target="_blank">b</a><a href="https://example.com/x">c</a>';
+  const out = sponsorPluginBoutiqueLinks(html);
+  assert.match(out, /<a href="https:\/\/www\.pluginboutique\.com\/product\/1" target="_blank" rel="noopener sponsored">/);
+  assert.match(out, /rel="noopener sponsored" target="_blank">b/);
+  assert.match(out, /<a href="https:\/\/example\.com\/x">c/);
 });

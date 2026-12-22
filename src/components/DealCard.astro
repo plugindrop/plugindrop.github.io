@@ -1,108 +1,153 @@
 ---
 import { formatPrice } from '../lib/priceUtils';
-const { deal, variant = 'grid', eager = false, deferImage = false } = Astro.props;
+import { priceParts, shortDate } from '../lib/dealDisplay.mjs';
+// variant: 'grid' (alias 'tile', the default price-plate tile) | 'compact' (96px thumb row) | 'row' (72px thumb row + small buy link)
+const { deal, variant: requested = 'grid', eager = false, deferImage = false, demo = true } = Astro.props;
+const lean = requested === 'tile'; // the home tile shows name + one evidence line only; every other page keeps the maker/tagline copy
+const variant = requested === 'grid' ? 'tile' : requested;
+const tile = variant === 'tile';
 const external = /^https?:/.test(deal.href);
+const image = deal.image ?? {};
+const badge = deal.badge ?? { kind: 'none', text: '' };
+const price = priceParts(deal.current);
+const struck = badge.kind === 'pct' && deal.regular > deal.current;
+const art = image.edge ? `--edge:${image.edge}` : undefined;
+const backdrop = image.backdrop && image.src ? `${art ? `${art};` : ''}--bd:url(${image.src})` : art;
 ---
-<article class:list={['new-deal-card', `variant-${variant}`, deal.image.kind === 'typographic' && 'is-typographic']} data-deal-card data-product-key={deal.key} data-brand={deal.brand} data-image-kind={deal.image.kind} data-rarity={deal.rarity?.type} data-urgency={deal.urgency?.type} data-filter={deal.filters.join(' ')} data-video-id={deal.video?.id} data-video-official={deal.video ? String(deal.video.official === true) : undefined} data-video-title={deal.video?.title} data-formats={variant === "spotlight" ? deal.formats : undefined}>
-  <a class="card-main" href={deal.href} target={external ? '_blank' : undefined} rel={external ? 'noopener sponsored' : undefined} aria-label={deal.headline}>
-    <div class="card-art">
-      {deal.image.src ? deferImage ? <span class="deferred-art" data-image-src={deal.image.src}></span> : <img src={variant === 'spotlight' && deal.image.large ? deal.image.large : deal.image.src} style={variant === 'spotlight' && deal.image.largeContain ? 'object-fit: contain' : undefined} alt="" width="640" height="400" loading={eager ? 'eager' : 'lazy'} decoding="async" /> : null}
-      <div class="type-art" hidden={!!deal.image.src}>{deal.brand && <small>{deal.brand}</small>}<strong>{deal.product}</strong><span>{deal.category}</span></div>
-      <span class="category-tag">{deal.category}</span>
-      {deal.video && <span class="demo-tag" aria-label="Demo video" title={deal.video.title}>▶</span>}
-      {variant !== 'ended' && deal.off > 0 && <span class:list={['off-tag', deal.offTone === 'muted' && 'is-muted']} title={deal.offTone === 'muted' ? `vs list price ${formatPrice(deal.regular)}. We've seen it at ${formatPrice(deal.ownLow.low)} (${deal.ownLow.month})` : undefined}>-{deal.off}%</span>}
+<article class:list={['new-deal-card', `variant-${variant}`, image.kind === 'typographic' && 'is-typographic']} data-deal-card data-product-key={deal.key} data-brand={deal.brand} data-image-kind={image.kind} data-trust={deal.trust} data-rarity={deal.rarity?.type} data-urgency={deal.urgency?.type} data-filter={deal.filters.join(' ')} data-end={deal.until ?? undefined} data-video-id={demo ? deal.video?.id : undefined} data-video-official={demo && deal.video ? String(deal.video.official === true) : undefined} data-video-title={demo ? deal.video?.title : undefined}>
+  <a class="card-main" href={deal.href} target={external ? '_blank' : undefined} rel={external ? 'noopener sponsored' : undefined} aria-label={`${deal.key}, ${formatPrice(deal.current)}`}>
+    <div class="card-art" data-fit={image.fit} data-backdrop={image.backdrop ? '' : undefined} style={backdrop}>
+      {image.src ? (deferImage ? <span class="deferred-art" data-image-src={image.src}></span> : <img src={image.src} alt="" width={image.w ?? 400} height={image.h ?? 300} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" />) : null}
+      <div class="type-art" hidden={!!image.src}>{deal.brand && <small>{deal.brand}</small>}<strong>{deal.product}</strong></div>
+      {demo && deal.video && <span class="demo-tag" aria-label="Demo video" title={deal.video.title}>▶</span>}
+      {deal.until && <span class="dl" data-days>Ends {shortDate(deal.until)}</span>}
+      {!tile && badge.kind === 'pct' && <span class="off-tag">{badge.text}</span>}
     </div>
     <div class="card-copy">
-      {variant === 'ended' ? <div class="signal-row"><span class="signal ended-tag">Sale ended {deal.endedDate ?? ''}</span></div> : (deal.urgency || deal.rarity) && <div class="signal-row">{deal.urgency && <span class="signal urgency">{deal.urgency.text}</span>}{deal.rarity && <span class="signal rarity" title={deal.rarity.full}>{deal.rarity.text}<span class="sr-only">: {deal.rarity.full}</span></span>}</div>}
-      {deal.copyLine?.kind === 'tagline' && <p class="card-copy-line" data-copy-kind="tagline">{deal.copyLine.text}</p>}
-      {deal.copyLine?.kind === 'maker' && deal.copyLine.attribution && <p class="card-copy-line" data-copy-kind="maker_quote"><q cite={deal.copyLine.cite}>{deal.copyLine.text}</q><span class="copy-attribution">— {deal.copyLine.attribution}</span></p>}
-      {deal.brand && <span class="desktop-brand-label">{deal.brand}</span>}
-      <h3 class:list={[variant === 'spotlight' && !deal.copyLine?.text && 'spotlight-name-heading']}>{deal.brand ? <><span class="name-brand">{deal.brand}{' '}</span><strong>{deal.product}</strong></> : <strong>{deal.product}</strong>}</h3>
-      {variant !== 'ended' && <p class="desktop-card-meta"><span>{deal.brand}</span>{deal.until && <span>Ends {new Date(`${deal.until}T00:00:00Z`).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})}</span>}</p>}
-      <p class="price">{variant === 'ended' && <span>Last sale price</span>}<strong>{formatPrice(deal.current)}</strong>{variant !== 'ended' && deal.regular != null && <s>{formatPrice(deal.regular)}</s>}{variant === 'spotlight' && deal.regular != null && deal.current != null && deal.regular > deal.current && <span class="desktop-save">Save {formatPrice(deal.regular - deal.current)}</span>}</p>
-      {(variant === 'spotlight' || variant === 'row' || variant === 'grid') && deal.formats && <p class="formats-line" title={deal.formatsSource}>{deal.formats}</p>}{deal.chips[0] && <p class="support-chip">{deal.chips[0]}</p>}{variant === 'spotlight' && deal.chips[1] && <p class="support-chip">{deal.chips[1]}</p>}{variant === 'spotlight' && deal.presetCount && <p class="support-chip">{deal.presetCount} presets</p>}
+      <h3 class="card-name">{deal.key}</h3>
+      {!lean && deal.copyLine?.kind === 'tagline' && <p class="card-copy-line" data-copy-kind="tagline">{deal.copyLine.text}</p>}
+      {!lean && deal.copyLine?.kind === 'maker' && deal.copyLine.attribution && <p class="card-copy-line" data-copy-kind="maker_quote"><q cite={deal.copyLine.cite}>{deal.copyLine.text}</q><span class="copy-attribution">— {deal.copyLine.attribution}</span></p>}
+      {tile && deal.evidence && <p class="card-evidence support-chip">{deal.evidence}</p>}
+      {!lean && tile && deal.formats && <p class="formats-line" title={deal.formatsSource}>{deal.formats}</p>}
+      {!tile && <p class="card-price"><strong>{formatPrice(deal.current)}</strong>{struck && <s>{formatPrice(deal.regular)}</s>}{badge.kind === 'list' && <span class="list-tag">{badge.text}</span>}{badge.kind === 'usually' && <span class="list-tag">Usually on sale</span>}</p>}
     </div>
   </a>
-  <a class="card-cta" aria-label={variant === 'row' ? `Get ${deal.key} for ${formatPrice(deal.current)}` : undefined} href={deal.ctaHref} target="_blank" rel="noopener sponsored">{variant === 'row' ? formatPrice(deal.current) : variant === 'ended' ? 'Check current price' : `Get it for ${formatPrice(deal.current)}`} <span aria-hidden="true">→</span></a>
-  {variant === 'spotlight' && deal.href.startsWith('/plugin-prices/') && <a class="history-link" href={deal.href}>See price history →</a>}
+  <a class="card-cta" href={deal.ctaHref} target="_blank" rel="noopener sponsored" aria-label={`Get ${deal.key} for ${formatPrice(deal.current)}`} data-buy>
+    <span class="plate-ended">Sale ended</span>
+    <span class="plate-l">{tile && badge.kind === 'pct' && <span class="off-tag">{badge.text}</span>}{tile && badge.kind === 'list' && <span class="list-tag">{badge.text}</span>}{tile && badge.kind === 'usually' && <span class="list-tag">Usually on sale</span>}{tile && struck && <s>{formatPrice(deal.regular)}</s>}</span>
+    <span class="plate-r"><strong class="pn">{price.whole}{price.cents && <sup>{price.cents}</sup>}</strong><span class="by" aria-hidden="true"><span class="by-word">Buy </span>→</span></span>
+  </a>
 </article>
-<style>
-  .new-deal-card{min-width:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--border);background:var(--bg-card);border-radius:var(--radius);box-shadow:var(--box-shadow)}
-  .new-deal-card:hover{border-color:var(--accent-border-hover);transform:translateY(-2px);transition:transform .18s,border-color .18s}
-  .card-main{min-width:0;flex:1;color:inherit;text-decoration:none}.card-art{position:relative;aspect-ratio:16/10;background:#161a1a;overflow:hidden}.card-art img[hidden]{display:none}.card-art img{display:block;width:100%;height:100%;object-fit:contain}.category-tag,.demo-tag,.off-tag{position:absolute;font-family:var(--font-mono);font-weight:800}.category-tag{top:.55rem;left:.55rem;padding:.25rem .42rem;background:#b8463f;color:#fff;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase}.demo-tag{top:.5rem;right:.5rem;color:white;background:#171916a8;border-radius:100%;padding:.35rem .5rem;font-size:.7rem}.off-tag{right:0;bottom:0;padding:.18rem .55rem;background:#b8463f;color:#fff;font-size:clamp(1.3rem,2.6vw,2rem);letter-spacing:-.06em}.type-art[hidden]{display:none}.type-art{display:flex;flex-direction:column;justify-content:center;gap:.5rem;height:100%;padding:1.4rem;background:linear-gradient(135deg,#2b2928,#142b2b);color:var(--text-secondary)}.type-art small,.type-art span{font:700 .65rem var(--font-mono);text-transform:uppercase;letter-spacing:.1em}.type-art strong{font:500 clamp(1rem,2vw,1.7rem) var(--font-display);line-height:1.1;color:var(--text-primary)}.is-typographic .off-tag{font-size:1.25rem}
-  .card-copy{padding:.85rem .9rem .55rem}.signal-row{display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:.5rem}.signal{font:700 .6rem var(--font-mono);padding:.2rem .35rem;background:var(--sale-bg);color:var(--sale-text)}.signal.rarity{background:var(--accent-muted);color:var(--accent)}.ended-tag{background:var(--bg-highest);color:var(--text-muted)}.tagline{margin:0 0 .25rem;color:var(--text-secondary);font-size:.8rem;line-height:1.3}.card-copy h3{margin:0;color:var(--text-primary);font-size:.98rem;line-height:1.3;font-weight:500;overflow-wrap:anywhere}.card-copy h3 strong{font-weight:750}.price{display:flex;align-items:baseline;gap:.55rem;flex-wrap:wrap;margin:.55rem 0 .2rem}.price span{color:var(--text-muted);font-size:.7rem}.price strong{font:800 1.25rem var(--font-body);color:var(--text-primary)}.price s{color:var(--text-muted);font-size:.78rem}.support-chip{display:inline-block;margin:.25rem .25rem 0 0;padding:.15rem .3rem;color:var(--text-muted);background:var(--bg-low);font-size:.66rem}.card-cta{display:flex;justify-content:space-between;margin:.2rem .9rem .9rem;padding:.55rem .65rem;background:var(--accent);color:var(--bg-base);font-size:.75rem;font-weight:800;text-decoration:none}.card-cta:hover{background:var(--accent-light);color:var(--bg-base)}.history-link{margin:-.5rem .9rem .9rem;font-size:.7rem}
-  .card-copy-line{margin:0 0 .35rem;color:var(--text-primary);font-size:.9rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.card-copy-line q{quotes:'“' '”'}.off-tag.is-muted{background:var(--bg-highest);color:var(--text-secondary)}
-  .variant-spotlight{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}.variant-spotlight .card-main{display:contents}.variant-spotlight .card-art{grid-row:1/4;aspect-ratio:auto;height:100%;min-height:0;align-self:stretch}.variant-spotlight .card-art img{object-fit:cover}.formats-line{margin:.25rem 0;font:.67rem var(--font-mono);color:var(--text-muted)}.variant-spotlight .card-copy{padding:1.5rem}.variant-spotlight h3{font:600 clamp(1.45rem,2.5vw,2.2rem)/1.13 var(--font-display)}.variant-spotlight .price strong{font-size:1.7rem}.variant-spotlight .card-cta{align-self:end;margin:0 1.5rem 1rem}.variant-spotlight .history-link{margin:-.5rem 1.5rem 1rem}.variant-compact{display:grid;grid-template-columns:96px minmax(0,1fr)}.variant-compact .card-main{display:contents}.variant-compact .card-art{grid-row:1/3;aspect-ratio:1}.variant-compact .card-copy{padding:.45rem .65rem}.variant-compact .card-copy h3{font-size:.78rem}.variant-compact .price{margin:.25rem 0 0}.variant-compact .price strong{font-size:.85rem}.variant-compact .off-tag{font-size:.8rem}.variant-compact .category-tag,.variant-compact .signal-row,.variant-compact .support-chip,.variant-compact .card-cta{display:none}
-  @media(max-width:680px){.variant-spotlight{display:grid;grid-template-columns:40% minmax(0,1fr)}.variant-spotlight .card-main{display:contents}.variant-spotlight .card-art{grid-row:1/3;aspect-ratio:auto;width:100%;min-width:0;height:100%;min-height:120px;overflow:hidden}.variant-spotlight .card-copy{padding:.55rem}.variant-spotlight .card-copy-line{font-size:1rem}.variant-spotlight .card-copy h3{font-size:.9rem}.variant-spotlight .price strong{font-size:1.2rem}.variant-spotlight .card-cta{grid-column:1/-1;margin:0 .55rem .55rem;min-height:40px;align-items:center}.variant-spotlight .history-link{grid-column:1/-1;margin:0 .55rem .55rem}.variant-grid .card-copy{padding:.6rem}.variant-grid .card-copy h3{font-size:.79rem;line-height:1.25}.variant-grid .price strong{font-size:.95rem}.variant-grid .signal{font-size:.55rem}.variant-grid .card-cta,.variant-grid .support-chip{display:none}.variant-grid .off-tag{font-size:1.2rem}.variant-grid .category-tag{font-size:.53rem}.variant-grid .card-art{aspect-ratio:1.15}.variant-grid .card-copy{min-height:100px}}
-  .variant-spotlight .card-copy-line{font:600 clamp(1.45rem,2.5vw,2.2rem)/1.13 var(--font-display)}.variant-spotlight h3{font:500 1.1rem/1.3 var(--font-body)}.variant-spotlight h3.spotlight-name-heading{font:600 clamp(1.45rem,2.5vw,2.2rem)/1.13 var(--font-display)}.card-copy-line[data-copy-kind="maker_quote"]{display:block;-webkit-line-clamp:unset;overflow:visible}.copy-attribution{display:block;margin-top:.2rem;font:500 .72rem/1.3 var(--font-body)}.variant-compact .card-copy-line,.variant-row .card-copy-line{-webkit-line-clamp:1}.variant-row{display:grid;grid-template-columns:64px minmax(0,1fr)}.variant-row .card-main{display:contents}.variant-row .card-art{grid-row:1/3;aspect-ratio:1}.variant-row .card-copy{padding:.35rem .55rem}.variant-row .card-copy h3{font-size:.85rem}.variant-row .price{margin:.2rem 0 0}.variant-row .price strong{font-size:.9rem}.variant-row .off-tag{font-size:.8rem}.variant-row .category-tag,.variant-row .support-chip,.variant-row .signal-row .rarity{display:none}.variant-row .card-cta{display:inline-flex;width:auto;justify-self:end;align-self:center;grid-column:2;margin:.1rem .5rem .35rem;padding:.2rem .4rem;background:transparent;color:var(--accent)}@media(max-width:680px){.variant-row .card-cta{display:none}}.variant-compact .card-copy-line{font-size:.78rem}
-</style>
-<script>const showDealArtFallback=(img: HTMLImageElement)=>{if(!img.closest('[data-deal-card] .card-art'))return;img.hidden=true;const fallback=img.parentElement?.querySelector<HTMLElement>('.type-art');if(fallback)fallback.hidden=false};document.addEventListener('error',event=>{if(event.target instanceof HTMLImageElement)showDealArtFallback(event.target)},true);document.querySelectorAll<HTMLImageElement>('[data-deal-card] .card-art img').forEach(img=>{if(img.complete&&!img.naturalWidth)showDealArtFallback(img)});</script>
 <style is:global>
-  @media(max-width:680px){
-    .hot-grid .variant-row .card-copy,.brand-cluster .variant-row .card-copy{display:flex;flex-direction:column;justify-content:center;min-width:0}
-    .hot-grid .variant-row .card-copy h3,.brand-cluster .variant-row .card-copy h3{order:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .hot-grid .variant-row .card-copy-line,.hot-grid .variant-row .card-copy-line[data-copy-kind="maker_quote"],.brand-cluster .variant-row .card-copy-line,.brand-cluster .variant-row .card-copy-line[data-copy-kind="maker_quote"]{display:block;flex:none;order:1;max-width:100%;height:1.2em;max-height:1.2em;margin:.1rem 0 0;color:var(--text-secondary);font:400 .8rem/1.2 var(--font-body);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;-webkit-line-clamp:unset}
-    .hot-grid .variant-row .card-copy-line q,.brand-cluster .variant-row .card-copy-line q{display:inline;white-space:nowrap}
-    .hot-grid .variant-row .copy-attribution,.brand-cluster .variant-row .copy-attribution{display:none}
-    .hot-grid .variant-row .price,.brand-cluster .variant-row .price{order:2;margin:.1rem 0 0;padding:0}
+  /* One card system. Tokens only (global.css :root); the card's own width decides the layout (container query). */
+  .new-deal-card{container:deal / inline-size;position:relative;min-width:0;display:flex;flex-direction:column}
+  .new-deal-card .card-main{display:contents;color:inherit;text-decoration:none}
+  .new-deal-card .card-art{position:relative;order:1;aspect-ratio:4 / 3;overflow:hidden;border-radius:var(--radius) var(--radius) 0 0;background:var(--edge, var(--bg-card))}
+  .new-deal-card .card-art img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s ease}
+  .new-deal-card .card-art[data-fit="contain"] img{object-fit:contain}
+  .new-deal-card .card-art[data-backdrop]::before{content:'';position:absolute;inset:calc(var(--sp-6) * -1);background:var(--bd) center / cover;filter:blur(24px) brightness(.8)}
+  .new-deal-card .card-art img[hidden],.new-deal-card .type-art[hidden]{display:none}
+  .new-deal-card:hover .card-art[data-fit="cover"] img{transform:scale(1.03)}
+  .new-deal-card .type-art{display:flex;flex-direction:column;justify-content:center;gap:var(--sp-2);height:100%;padding:var(--sp-4);background:var(--bg-card);color:var(--text-secondary)}
+  .new-deal-card .type-art small{font-size:var(--fs-xs)}
+  .new-deal-card .type-art strong{font-size:var(--fs-lg);line-height:1.2;color:var(--text-primary)}
+  .new-deal-card .card-copy{order:3;min-width:0;padding-top:var(--sp-2)}
+  .new-deal-card .card-name{margin:0;font:600 var(--fs-md) / 1.3 var(--font-body);color:var(--text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .new-deal-card .card-evidence{margin:0;font-size:var(--fs-sm);line-height:1.4;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .new-deal-card .card-copy-line{margin:var(--sp-1) 0 0;font-size:var(--fs-sm);line-height:1.4;color:var(--text-secondary);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .new-deal-card .card-copy-line q{quotes:'\201C' '\201D'}
+  .new-deal-card .copy-attribution{display:block;font-size:var(--fs-xs);color:var(--text-muted)}
+  .new-deal-card .formats-line{margin:var(--sp-1) 0 0;font-size:var(--fs-xs);line-height:1.4;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .variant-compact .card-copy-line,.variant-row .card-copy-line{-webkit-line-clamp:1}
+  .variant-compact .formats-line,.variant-row .formats-line{display:none}
+  .new-deal-card .dl{position:absolute;z-index:2;left:var(--sp-2);bottom:var(--sp-2);padding:0 6px;border:1px solid var(--c-warn);border-radius:var(--radius-sm);background:var(--bg-base);color:var(--c-warn);font-size:var(--fs-sm);font-weight:700;line-height:22px;white-space:nowrap}
+  .new-deal-card[data-state="last"] .dl{background:var(--c-warn);color:var(--c-deal-ink)}
+  .new-deal-card[data-state="ended"] .dl{border-color:var(--text-muted);color:var(--text-secondary)}
+  .new-deal-card .demo-tag{position:absolute;z-index:2;top:0;right:0;display:grid;place-items:center;width:44px;height:44px;color:var(--text-primary);font-size:var(--fs-sm)}
+  .new-deal-card .off-tag{display:inline-block;padding:var(--sp-1) var(--sp-2);border-radius:var(--radius-sm);background:var(--sale);color:var(--c-deal-ink);font-size:var(--fs-lg);font-weight:800;line-height:1;letter-spacing:-.01em;white-space:nowrap}
+  .new-deal-card .list-tag{font-size:var(--fs-sm);font-weight:600;line-height:1.2;color:var(--text-muted)}
+
+  /* Price plate = the buy button */
+  .new-deal-card .card-cta{order:2;display:flex;align-items:center;justify-content:space-between;gap:var(--sp-2);min-height:64px;padding:0 var(--sp-4);border-radius:0 0 var(--radius) var(--radius);background:var(--bg-card);color:var(--text-primary);text-decoration:none;transition:background .15s ease,color .15s ease}
+  .new-deal-card .card-cta:hover,.new-deal-card .card-cta:focus-visible{background:var(--accent);color:var(--c-buy-ink)}
+  .new-deal-card .card-cta:focus-visible{outline:2px solid var(--text-primary);outline-offset:2px}
+  .new-deal-card .card-main:focus-visible .card-art{outline:2px solid var(--text-primary);outline-offset:2px}
+  .new-deal-card .plate-l{display:flex;align-items:center;gap:var(--sp-2);min-width:0}
+  .new-deal-card .plate-l s{font-size:var(--fs-md);color:var(--text-muted);white-space:nowrap}
+  .new-deal-card .plate-r{display:flex;align-items:center;gap:var(--sp-2);flex:none}
+  .new-deal-card .pn{font-size:var(--fs-xl);font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .new-deal-card .pn sup{position:relative;top:.15em;margin-left:1px;font-size:var(--fs-md);font-weight:700;letter-spacing:0;vertical-align:top}
+  .new-deal-card .by{font-size:var(--fs-sm);font-weight:700;white-space:nowrap}
+  .new-deal-card .by-word{display:inline-block;max-width:0;overflow:hidden;vertical-align:bottom;opacity:0;transition:max-width .15s ease,opacity .15s ease}
+  .new-deal-card .card-cta:hover .by-word,.new-deal-card .card-cta:focus-visible .by-word{max-width:var(--sp-12);opacity:1}
+  .new-deal-card .card-cta:hover .plate-l s,.new-deal-card .card-cta:hover .list-tag,.new-deal-card .card-cta:focus-visible .plate-l s,.new-deal-card .card-cta:focus-visible .list-tag{color:var(--c-buy-ink)}
+  .new-deal-card .plate-ended{display:none;font-size:var(--fs-md);font-weight:700;color:var(--text-muted)}
+
+  /* Narrow tiles (two columns on phones): keep the badge and the price, drop the strike-through */
+  @container deal (max-width: 239px){
+    .new-deal-card .card-cta{min-height:56px;padding:0 var(--sp-2)}
+    .new-deal-card .by{display:none}
+    .new-deal-card .plate-l{gap:var(--sp-1)}
+    .new-deal-card .plate-l s{font-size:var(--fs-sm)}
+    .new-deal-card .off-tag{font-size:var(--fs-xs);padding:var(--sp-1) 6px}
+    .new-deal-card .list-tag{font-size:var(--fs-xs);white-space:normal;line-height:1.2}
+    .new-deal-card .card-name{font-size:var(--fs-sm)}
+    .new-deal-card .pn sup{font-size:var(--fs-xs)}
   }
+
+  /* Ended at view time (the page is static, the date is checked in the browser) */
+  .new-deal-card[data-state="ended"] .card-art img,.new-deal-card[data-state="ended"] .card-name{opacity:.5}
+  .new-deal-card[data-state="ended"] .card-cta{background:var(--bg-card);color:var(--text-muted);cursor:default}
+  .new-deal-card[data-state="ended"] .plate-l,.new-deal-card[data-state="ended"] .plate-r{display:none}
+  .new-deal-card[data-state="ended"] .plate-ended{display:block}
+
+  /* Horizontal rows: compact (96px thumb) and row (72px thumb) */
+  .variant-compact,.variant-row{display:grid;grid-template-columns:var(--thumb) minmax(0,1fr);align-items:center;background:var(--bg-card);border-radius:var(--radius)}
+  .variant-compact{--thumb:96px}
+  .variant-row{--thumb:72px}
+  .variant-compact .card-art,.variant-row .card-art{grid-row:1 / 3;align-self:stretch;aspect-ratio:auto;min-height:var(--sp-12);border-radius:var(--radius) 0 0 var(--radius)}
+  .variant-compact .card-copy,.variant-row .card-copy{grid-column:2;padding:var(--sp-2)}
+  .variant-compact .card-name,.variant-row .card-name{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;font-size:var(--fs-sm)}
+  .new-deal-card .card-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--sp-1) var(--sp-2);margin:var(--sp-1) 0 0}
+  .new-deal-card .card-price strong{font-size:var(--fs-md);font-weight:800}
+  .new-deal-card .card-price s{font-size:var(--fs-xs);color:var(--text-muted)}
+  .variant-compact .dl,.variant-row .dl,.variant-compact .demo-tag,.variant-row .demo-tag{display:none}
+  .variant-compact .off-tag,.variant-row .off-tag{position:absolute;z-index:2;left:0;top:0;border-radius:var(--radius) 0 var(--radius-sm) 0;font-size:var(--fs-xs);padding:var(--sp-1) 6px}
+  .variant-compact .card-cta{display:none}
+  .variant-row .card-cta{grid-column:2;justify-self:end;min-height:44px;margin:0 var(--sp-2) var(--sp-2);padding:0 var(--sp-2);border-radius:var(--radius-sm)}
+  .variant-row .plate-l,.variant-row .pn{display:none}
+  .variant-row .by-word{max-width:none;opacity:1}
+  .variant-row .list-tag{font-family:var(--font-body)}
+  @media (prefers-reduced-motion:reduce){.new-deal-card .card-art img,.new-deal-card .card-cta,.new-deal-card .by-word{transition:none}.new-deal-card:hover .card-art[data-fit="cover"] img{transform:none}}
 </style>
-<style is:global>
-  .desktop-brand-label,.desktop-card-meta,.desktop-save,.variant-row .formats-line,.variant-grid .formats-line{display:none}
-  @media(max-width:680px){.variant-row .formats-line,.variant-grid .formats-line{display:none}}
-  @media(min-width:681px){
-    .home-main .new-deal-card{border-radius:2px;box-shadow:none;transition:transform .18s ease,border-color .18s ease}
-    .home-main .new-deal-card:hover{border-color:var(--accent);transform:translateY(-2px)}
-    main.home-main .variant-spotlight.variant-spotlight{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);height:min(440px,calc(100vh - 160px));min-height:350px}
-    main.home-main .variant-spotlight.variant-spotlight .card-art{grid-row:1/4;background:#111918;max-height:440px}
-    main.home-main .variant-spotlight.variant-spotlight .card-art img{object-fit:contain!important}
-    main.home-main .variant-spotlight.variant-spotlight .card-copy{display:flex;flex-direction:column;align-items:flex-start;padding:1.4rem 1.6rem .4rem}
-    main.home-main .variant-spotlight.variant-spotlight .desktop-brand-label{display:block;order:0;margin:.35rem 0 .3rem;color:var(--accent);font:700 .72rem var(--font-mono);letter-spacing:.12em;text-transform:uppercase}
-    main.home-main .variant-spotlight.variant-spotlight .card-copy h3{order:1;margin:0;font:600 clamp(2rem,3vw,2.4rem)/1.06 var(--font-display)}
-    main.home-main .variant-spotlight.variant-spotlight .name-brand{display:none}
-    main.home-main .variant-spotlight.variant-spotlight .card-copy-line{order:2;margin:.8rem 0 .35rem;color:var(--text-secondary);font:italic 400 1rem/1.45 var(--font-display);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
-    main.home-main .variant-spotlight.variant-spotlight .card-copy-line[data-copy-kind="maker_quote"]{display:block;overflow:visible}
-    main.home-main .variant-spotlight.variant-spotlight .card-copy-line[data-copy-kind="maker_quote"] q{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
-    main.home-main .variant-spotlight.variant-spotlight .copy-attribution{font:400 .8rem/1.3 var(--font-body)}
-    main.home-main .variant-spotlight.variant-spotlight .signal-row{order:3;margin:.45rem 0}
-    main.home-main .variant-spotlight.variant-spotlight .formats-line{order:4;font-size:.72rem}
-    main.home-main .variant-spotlight.variant-spotlight .support-chip{order:5;font-size:.72rem}
-    main.home-main .variant-spotlight.variant-spotlight .price{order:6;margin:auto 0 .45rem;gap:.75rem}
-    main.home-main .variant-spotlight.variant-spotlight .price strong{font-size:2rem;color:var(--accent)}
-    main.home-main .variant-spotlight.variant-spotlight .price s{font-size:.85rem}
-    main.home-main .variant-spotlight.variant-spotlight .desktop-save{display:inline;color:var(--sale-text);font:600 .8rem var(--font-body)}
-    main.home-main .variant-spotlight.variant-spotlight .card-cta{margin:0 1.6rem .65rem;justify-content:center;font-size:.85rem}
-    main.home-main .variant-spotlight.variant-spotlight .history-link{margin:0 1.6rem 1rem;font-size:.8rem}
-    .hot-grid .variant-row{display:grid;grid-template-columns:112px minmax(0,1fr);min-height:0;height:100%}
-    .hot-grid .variant-row .card-art{grid-row:1/3;width:112px;height:70px;aspect-ratio:16/10;align-self:center;margin-left:.6rem}
-    .hot-grid .variant-row .card-art img{object-fit:cover}
-    .hot-grid .variant-row{position:relative}.hot-grid .variant-row .card-art{position:static}
-    .hot-grid .variant-row .card-copy{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:.4rem .65rem .4rem 1.2rem}
-    .hot-grid .variant-row .desktop-brand-label{display:block;font:700 .72rem var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-    .hot-grid .variant-row .name-brand,.hot-grid .variant-row .signal-row,.hot-grid .variant-row .desktop-card-meta,.hot-grid .variant-row .card-cta{display:none}
-    .hot-grid .variant-row h3{font-size:1rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .hot-grid .variant-row .price{margin:.2rem 0 0;justify-content:flex-end}
-    .hot-grid .variant-row .price strong{font-size:1rem}
-    .hot-grid .variant-row .price s{font-size:.8rem}
-    .hot-grid .variant-row .off-tag{top:.35rem;right:.35rem;bottom:auto;font-size:.72rem;letter-spacing:0}
-    .home-deal-rail .variant-row,.sale-grid .variant-grid{display:flex;flex-direction:column;height:100%}
-    .home-deal-rail .variant-row .card-main,.sale-grid .variant-grid .card-main{display:flex;flex-direction:column;flex:1}
-    .home-deal-rail .variant-row .card-art,.sale-grid .variant-grid .card-art{width:100%;aspect-ratio:16/10;flex:none}
-    .home-deal-rail .variant-row .card-art img,.sale-grid .variant-grid .card-art img{object-fit:cover}
-    .home-deal-rail .variant-row .off-tag,.sale-grid .variant-grid .off-tag{top:.5rem;right:.5rem;bottom:auto;font-size:.8rem;letter-spacing:0}
-    .home-deal-rail .variant-row .card-copy,.sale-grid .variant-grid .card-copy{display:flex;flex-direction:column;flex:1;padding:.7rem .8rem .25rem;min-height:0}
-    .home-deal-rail .variant-row .desktop-card-meta,.sale-grid .variant-grid .desktop-card-meta{display:flex;order:0;justify-content:space-between;gap:.3rem;width:100%;margin:0 0 .45rem;color:var(--text-muted);font:500 .72rem var(--font-mono);text-transform:uppercase}
-    .home-deal-rail .variant-row .desktop-card-meta span:last-child,.sale-grid .variant-grid .desktop-card-meta span:last-child{white-space:nowrap}
-    .home-deal-rail .variant-row .card-copy h3,.sale-grid .variant-grid .card-copy h3{order:1;min-height:0;font:600 1.05rem/1.25 var(--font-body);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-    .home-deal-rail .variant-row .name-brand,.sale-grid .variant-grid .name-brand{display:none}
-    .home-deal-rail .variant-row .formats-line,.sale-grid .variant-grid .formats-line{display:block;order:2;margin:.35rem 0 0;font:.72rem var(--font-mono);color:var(--text-muted)}
-    .home-deal-rail .variant-row .signal-row,.sale-grid .variant-grid .signal-row,.home-deal-rail .variant-row .support-chip,.sale-grid .variant-grid .support-chip{display:none}
-    .home-deal-rail .variant-row .price,.sale-grid .variant-grid .price{order:4;margin:auto 0 0;padding:.75rem 0 .65rem;max-width:60%;gap:.3rem}
-    .home-deal-rail .variant-row .price strong,.sale-grid .variant-grid .price strong{font-size:1.1rem}
-    .home-deal-rail .variant-row .price s,.sale-grid .variant-grid .price s{font-size:.8rem}
-    .home-deal-rail .variant-row .card-cta,.sale-grid .variant-grid .card-cta{position:relative;align-self:flex-end;display:block;width:auto;margin:-2.7rem .8rem .7rem;padding:.45rem .7rem;border:1px solid var(--accent);background:transparent;color:var(--accent);font-size:0;line-height:1.2}
-    .home-deal-rail .variant-row .card-cta::before,.sale-grid .variant-grid .card-cta::before{content:'Get deal';font:700 .8rem var(--font-body)}
-    .home-deal-rail .variant-row .card-cta span,.sale-grid .variant-grid .card-cta span{font-size:.8rem}
-    .home-deal-rail .variant-row .card-cta:hover,.sale-grid .variant-grid .card-cta:hover{background:var(--accent);color:var(--bg-base)}
-  }
-</style>
+<script>
+  import { daysLeft, daysLeftLabel, localIsoDate } from '../lib/dealDisplay.mjs';
+  const showDealArtFallback = (img: HTMLImageElement) => { if (!img.closest('[data-deal-card] .card-art')) return; img.hidden = true; const fallback = img.parentElement?.querySelector<HTMLElement>('.type-art'); if (fallback) fallback.hidden = false; };
+  document.addEventListener('error', event => { if (event.target instanceof HTMLImageElement) showDealArtFallback(event.target); }, true);
+  document.querySelectorAll<HTMLImageElement>('[data-deal-card] .card-art img').forEach(img => { if (img.complete && !img.naturalWidth) showDealArtFallback(img); });
+
+  // The page is built once and may be served for days. Re-check every sale end date against the viewer's own date.
+  const asked = new URLSearchParams(location.search).get('now');
+  const today = /^\d{4}-\d{2}-\d{2}$/.test(asked ?? '') ? (asked as string) : localIsoDate();
+  document.querySelectorAll<HTMLElement>('[data-end]').forEach(el => {
+    const left = daysLeft(el.dataset.end, today);
+    if (left == null) return;
+    el.dataset.left = String(left);
+    el.dataset.state = left < 0 ? 'ended' : left === 0 ? 'last' : 'live';
+    el.querySelectorAll<HTMLElement>('[data-days]').forEach(chip => { chip.textContent = daysLeftLabel(left); });
+    el.querySelectorAll<HTMLElement>('[data-days-extra]').forEach(extra => { extra.textContent = ` \u00b7 ${daysLeftLabel(left)}`; extra.hidden = false; });
+    if (left < 0) el.querySelectorAll<HTMLAnchorElement>('.card-cta,[data-buy]').forEach(buy => { buy.removeAttribute('href'); buy.setAttribute('aria-disabled', 'true'); buy.tabIndex = -1; });
+  });
+  // Headline count: recount from the end dates baked into the page.
+  document.querySelectorAll<HTMLElement>('[data-ends]').forEach(h => {
+    const counts: Record<string, number> = JSON.parse(h.dataset.ends ?? '{}');
+    const live = Object.entries(counts).reduce((sum, [end, n]) => sum + (end === '' || end >= today ? n : 0), 0);
+    const out = h.querySelector('[data-live-count]'); if (out) out.textContent = String(live);
+  });
+  // Home hero: show the first candidate whose sale is still running.
+  document.querySelectorAll<HTMLElement>('[data-heroset]').forEach(set => {
+    const slides = [...set.querySelectorAll<HTMLElement>(':scope > [data-hero]')];
+    const live = slides.find(s => s.dataset.state !== 'ended');
+    slides.forEach(s => { s.hidden = s !== live; });
+  });
+</script>

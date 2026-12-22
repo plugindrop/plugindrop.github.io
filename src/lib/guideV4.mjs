@@ -1,6 +1,7 @@
 import { comparisonPriceFacts } from './priceInsights.mjs';
 import { priceStatTiles } from './priceStats.mjs';
 import { isPricePageIndexable, slugifyProduct } from './indexPolicy.mjs';
+import { discountFloor } from './dealDisplay.mjs';
 
 const marker = /^<!-- guide:v4 kind=(roundup|review|vs|guide|report) -->/;
 const heading = /<h2\b[^>]*\bid="([^"]+)"[^>]*>[\s\S]*?<\/h2>/gi;
@@ -9,11 +10,13 @@ const clean = value => value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 export function sponsorPluginBoutiqueLinks(html) {
   return html.replace(/<a\b[^>]*>/gi, tag => {
     if (!/\bhref=["']https?:\/\/(?:www\.)?pluginboutique\.com(?:[\/?:#]|["'])/i.test(tag)) return tag;
-    if (/\brel=["'][^"']*["']/i.test(tag)) {
-      return tag.replace(/\brel=(["'])([^"']*)\1/i, (_, quote, rel) =>
-        `rel=${quote}${[...new Set([...rel.split(/\s+/).filter(Boolean), 'sponsored'])].join(' ')}${quote}`);
+    // Affiliate links always open a new tab without opener access (also true before client JS runs).
+    let out = /\btarget=/i.test(tag) ? tag : tag.replace(/>$/, ' target="_blank">');
+    if (/\brel=["'][^"']*["']/i.test(out)) {
+      return out.replace(/\brel=(["'])([^"']*)\1/i, (_, quote, rel) =>
+        `rel=${quote}${[...new Set([...rel.split(/\s+/).filter(Boolean), 'noopener', 'sponsored'])].join(' ')}${quote}`);
     }
-    return tag.replace(/>$/, ' rel="sponsored">');
+    return out.replace(/>$/, ' rel="noopener sponsored">');
   });
 }
 
@@ -77,6 +80,6 @@ export function priceTableRow(pick) {
   return { name: pick.name, pricePath: pick.pricePath, type: free ? 'Free' : 'Paid',
     current: free ? 'Free' : money(facts?.today), regular: free ? 'Free' : money(facts?.regular),
     off: Number.isFinite(facts?.today) && Number.isFinite(facts?.regular) && facts.regular > facts.today
-      ? `${Math.round((1 - facts.today / facts.regular) * 100)}%` : '—',
+      ? `${discountFloor(facts.regular, facts.today)}%` : '—',
     low: free ? 'Free' : low };
 }

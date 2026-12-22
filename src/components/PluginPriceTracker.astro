@@ -415,7 +415,7 @@ const pageLD = {
                           )}
                         </td>
                         <td>
-                          {row.off > 0 ? <span class="off-badge">-{row.off}%</span> : <span class="off-none">—</span>}
+                          {row.off > 0 ? <span class="off-badge">-{row.off}%</span> : row.trust === 'always_on_sale' && row.currentIsSale ? <span class="off-none" title="Its list price is rarely paid, so no percentage is shown">Usually on sale</span> : <span class="off-none">—</span>}
                         </td>
                         <td class="mono">
                           {row.dealScore.verdict === 'none' ? (
@@ -466,6 +466,7 @@ const pageLD = {
                           )}
                         </td>
                         <td>
+                          {row.removed ? null : (
                           <a
                             href={pbLink(row.bundle.pb_url, 'chan=trk', { campaign: 'plugin-prices-index', data1: row.slug, placement: 'pp-index' })}
                             class="cta-btn-sm"
@@ -474,7 +475,8 @@ const pageLD = {
                           >
                             Get deal
                           </a>
-                          <span class="ends-label">{row.ends ? `Ends ${row.ends}` : 'End date unavailable'}</span>
+                          )}
+                          <span class="ends-label">{row.removed ? (row.health === 'ended' ? 'Sale ended' : 'Offer unavailable') : row.ends ? `Ends ${row.ends}` : 'End date unavailable'}</span>
                         </td>
                       </tr>
                     ))}

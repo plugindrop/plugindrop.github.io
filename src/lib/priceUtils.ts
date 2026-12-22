@@ -4,6 +4,7 @@
  * plugin-prices/[slug].astro, brands/[brand].astro).
  */
 import { latestTrackerRow, lowestSeen } from './priceBasis.mjs';
+import { discountFloor } from './dealDisplay.mjs';
 
 export const AFF = "a_aid=69cb95abe1763";
 
@@ -139,7 +140,7 @@ export function formatCheckedDate(d: Date): string {
 
 export function pctOff(current: number | null, regular: number | null): number {
   if (current === null || regular === null || regular <= 0 || current >= regular) return 0;
-  return Math.round((1 - current / regular) * 100);
+  return discountFloor(regular, current);
 }
 
 // Builds an SVG polyline points-string from an entry's history (sale price

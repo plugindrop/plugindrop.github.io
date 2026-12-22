@@ -20,7 +20,7 @@ const trackedCta = traffic && !officialOnly && /^https:\/\/(?:www\.)?pluginbouti
   {officialOnly && officialUrl && <p><a href={officialUrl} rel="noopener">Official site</a></p>}
   {officialOnly && trafficBrand && <p><a href={`/brands/${trafficBrand}/`}>More from this brand</a></p>}
   {traffic && !officialOnly && primary?.pricePath && <p><a href={primary.pricePath}>Price history</a></p>}
-  {trackedCta && <p><a href={trackedCta} rel="noopener sponsored">View product</a></p>}
+  {trackedCta && <p><a href={trackedCta} target="_blank" rel="noopener sponsored">View product</a></p>}
   <slot name="footer" />
 </div></div>
 <style>.v4-layout{max-width:960px;margin:0 auto;padding:0 16px;box-sizing:border-box}.v4-read{overflow-wrap:anywhere;max-width:none;font-size:1.125rem;line-height:1.75}.jump{display:flex;gap:.5rem;overflow-x:auto;white-space:nowrap;margin:1rem 0}.jump a{flex:none;padding:.4rem .6rem;border:1px solid var(--border)}.first-video iframe{width:100%;aspect-ratio:16/9;border:0}.v4-read :global(img){max-width:100%;height:auto}@media(max-width:699px){.v4-layout{padding:0 12px}}</style>

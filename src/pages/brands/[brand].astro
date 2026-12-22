@@ -6,7 +6,7 @@ import DealCard from '../../components/DealCard.astro';
 import { SITE_TITLE } from '../../consts';
 import priceData from '../../data/price_history.json';
 import dealCopy from '../../data/deal_copy.json';
-import videos from '../../data/product_videos.json';
+import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
 import { siteStats, brandStats, MEASURED_SOURCES } from '../../lib/siteStats.mjs';
 const { trackingSince } = siteStats(priceData);
@@ -16,6 +16,7 @@ import { detectBrand } from '../../lib/brands.mjs';
 import { countIndexableBrandProducts } from '../../lib/brandIndexability.mjs';
 import { brandTrends } from '../../lib/priceTrends.mjs';
 import { productEvidenceRows } from '../../lib/hubPriceFacts.mjs';
+import { discountFloor } from '../../lib/dealDisplay.mjs';
 
 // --- Shared types ------------------------------------------------------------
 interface HistoryEntry {
@@ -128,7 +129,7 @@ function isOnSale(e: EntryData): boolean {
 }
 function pctOff(sale: number | null, regular: number | null): number {
   if (sale === null || regular === null || regular <= 0 || sale >= regular) return 0;
-  return Math.round((1 - sale / regular) * 100);
+  return discountFloor(regular, sale);
 }
 interface Row {
   name: string;

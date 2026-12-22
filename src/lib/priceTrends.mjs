@@ -3,6 +3,7 @@ import { slugifyProduct } from './indexPolicy.mjs';
 import { MIN_CHECKS_FOR_NO_SALE_CLAIM } from './priceInsights.mjs';
 import { comparableHistory, listSaleEpisodes, OBSERVED_SOURCES } from './indexPolicy.mjs';
 import { categoryForProduct } from './categoryInference.mjs';
+import { discountFloor } from './dealDisplay.mjs';
 
 export const sourceKind = (source) => source === 'wayback' ? 'archived'
   : /^(research|plugindeals\.net)/.test(source ?? '') ? 'estimated'
@@ -20,7 +21,7 @@ export function productsOf(data) {
 function summarize(rows) {
   const dates = rows.map(x => x.row.date).filter(Boolean).sort();
   const sales = rows.filter(x => Number.isFinite(x.row.sale) && x.row.sale >= 0 && Number.isFinite(x.row.regular) && x.row.regular > x.row.sale);
-  const discounts = sales.map(x => Math.round((1 - x.row.sale / x.row.regular) * 100)).sort((a, b) => a - b);
+  const discounts = sales.map(x => discountFloor(x.row.regular, x.row.sale)).sort((a, b) => a - b);
   const mid = Math.floor(discounts.length / 2);
   return {
     checks: rows.length, sales: [...new Set(rows.map(x => x.product.slug))].reduce((count, slug) => count + listSaleEpisodes({ history: rows.filter(x => x.product.slug === slug).map(x => x.row) }).length, 0), first: dates[0] ?? null, last: dates.at(-1) ?? null,

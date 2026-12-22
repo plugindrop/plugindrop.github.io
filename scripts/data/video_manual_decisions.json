@@ -1,0 +1,46 @@
+{
+ "Cherry Audio GX 80 Synthesizer": {
+  "decision": "show",
+  "reason": "same product as GX-80 video"
+ },
+ "Arturia Analog Lab Intro": {
+  "decision": "hide",
+  "reason": "video is for Analog Lab Play, edition unclear"
+ },
+ "Arturia Analog Lab Pro": {
+  "decision": "hide",
+  "reason": "video is for Analog Lab V (older edition)"
+ },
+ "Soundtoys Effect Rack": {
+  "decision": "hide",
+  "reason": "video covers only Crystallizer"
+ },
+ "Waves Renaissance Vox": {
+  "decision": "hide",
+  "reason": "generic mixing tutorial"
+ },
+ "Cableguys ShaperBox 3": {
+  "decision": "hide",
+  "reason": "8-year-old ShaperBox 1 era review"
+ },
+ "Minimal Audio Rift 2.0": {
+  "decision": "hide",
+  "reason": "video predates Rift 2.0"
+ },
+ "SSL Native Channel Strip 2": {
+  "decision": "hide",
+  "reason": "8-year-old audio-examples video, version unclear"
+ },
+ "Ample Sound Ample Guitar M": {
+  "decision": "hide",
+  "reason": "video is Ample Guitar v4 preview, product mismatch"
+ },
+ "E1": {
+  "decision": "hide",
+  "reason": "one-token product name; video is an unrelated marketing channel upload"
+ },
+ "M1": {
+  "decision": "show",
+  "reason": "video 'The KORG M1 Experience' matches the KORG M1 plugin"
+ }
+}

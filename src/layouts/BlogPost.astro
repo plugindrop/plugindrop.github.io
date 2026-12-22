@@ -48,7 +48,7 @@ import { composeHeadline, composeSeoTitle } from '../lib/headline.mjs';
 import { validatedTagline } from '../lib/dealCopy.mjs';
 import dealCopy from '../data/deal_copy.json';
 import pluginFacts from '../data/plugin_facts.json';
-import productVideos from '../data/product_videos.json';
+import { visibleVideos as productVideos, cardVideos } from '../data/visible_videos';
 import productContent from '../data/product_content.json';
 import freePluginFacts from '../data/free_plugin_facts.json';
 import articleAliases from '../data/article_tracker_aliases.json';
@@ -58,9 +58,13 @@ import { discountCheck } from '../lib/discountCheck.mjs';
 import { toCardModel } from '../lib/homeDeals.mjs';
 import { isPricePageIndexable, slugifyProduct } from '../lib/indexPolicy.mjs';
 import { dealsBoxLinks } from '../lib/dealsBoxLinks.mjs';
+import ArticleTopDeals from '../components/ArticleTopDeals.astro';
+import { topDealsBox } from '../lib/articleTopDeals.mjs';
+import { priceUnconfirmedNames } from '../lib/dealTrust.mjs';
 import { SITE_TITLE } from '../consts';
 import priceDataRaw from '../data/price_history.json';
 import { type PriceEntry, formatPrice, pbLink, regularPriceOf } from '../lib/priceUtils';
+import { discountFloor } from '../lib/dealDisplay.mjs';
 import {
 	findTrackerEntryForPost,
 	buildFactBox,
@@ -190,7 +194,7 @@ const _alternativeCandidates = Object.entries(_allTrackerEntries)
 const _alternatives = _isSingleProductDeal && _trackerMatch
 	? sameCategoryPeers(_trackerMatch.entry, _trackerMatch.name, _alternativeCandidates, categoryForProduct).map((peer) => {
 		const regular = regularPriceOf(peer.entry);
-		return toCardModel({ name: peer.name, entry: peer.entry, kind: 'tracker', post: null, current: peer.price, regular: regular ?? peer.price, off: regular && regular > peer.price ? Math.round((1 - peer.price / regular) * 100) : 0, score: 0 }, { entries: _allTrackerEntries, priceData, now: Date.now(), videos: productVideos, copy: dealCopy, facts: pluginFacts, source: 'article' });
+		return toCardModel({ name: peer.name, entry: peer.entry, kind: 'tracker', post: null, current: peer.price, regular: regular ?? peer.price, off: regular && regular > peer.price ? discountFloor(regular, peer.price) : 0, score: 0 }, { entries: _allTrackerEntries, priceData, now: Date.now(), videos: cardVideos, copy: dealCopy, facts: pluginFacts, source: 'article' });
 	}) : [];
 // The tracker's own observation wins over stale frontmatter: if the last
 // actual store check found the sale ended but saleExpiry hasn't caught up
@@ -384,9 +388,17 @@ const _computedDiscount = (() => {
 	const orig = parseFloat(originalPrice.replace(/[^0-9.]/g, ''));
 	const deal = parseFloat(_numericPrice);
 	if (!orig || !deal || orig <= deal) return null;
-	return `${Math.round((1 - deal / orig) * 100)}% OFF`;
+	return `${discountFloor(orig, deal)}% OFF`;
 })();
 const _displayDiscount = _computedDiscount;
+// Top-of-article price box (CRO 2026-12-23): guide picks, or catalog products for legacy
+// articles that have no deal box of their own. null => nothing is rendered.
+const _hasLegacyDealBox = _showProductCta && Boolean(affiliate) && Boolean(dealPrice || discount || saleExpired || saleLapsed);
+const _topDealPicks = _traffic || !_displayFacts ? [] : _guideParsed ? _guidePicks
+	: (_v4Parsed || _hasLegacyDealBox ? [] : _catalogProducts.map((name) => resolvePick(name, _guideData)).filter(Boolean));
+const _healthFiles = import.meta.glob('../data/deal_health.json', { eager: true, import: 'default' }); // may not exist
+const _topDeals = topDealsBox(_topDealPicks, Date.now(), { unconfirmed: priceUnconfirmedNames(Object.values(_healthFiles)[0] ?? null) });
+const _topDealLead = _topDeals?.deals[0] ?? null;
 const productLD = (!_traffic && affiliate && dealPrice && !saleExpired && !saleLapsed && !_trackerSaysEnded && !_isFreePrice && _numericPrice && _numericPrice !== '0') ? {
 	"@context": "https://schema.org",
 	"@type": "Product",
@@ -529,7 +541,7 @@ const saleCandidates = Object.entries(_allTrackerEntries)
 const saleCards = saleCandidates.slice(0, 3).map(({ name, entry }) => {
 	const current = comparisonPriceFacts(entry)?.today ?? 0;
 	const regular = regularPriceOf(entry) ?? current;
-	return toCardModel({ name, entry, kind: 'tracker', post: null, current, regular, off: pctOff(current, regular), score: 0 }, { entries: _allTrackerEntries, priceData, now: Date.now(), videos: productVideos, copy: dealCopy, facts: pluginFacts, source: 'article' });
+	return toCardModel({ name, entry, kind: 'tracker', post: null, current, regular, off: pctOff(current, regular), score: 0 }, { entries: _allTrackerEntries, priceData, now: Date.now(), videos: cardVideos, copy: dealCopy, facts: pluginFacts, source: 'article' });
 });
 const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards.length === 3;
 ---
@@ -1026,6 +1038,13 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 			main#main-content{width:100%;max-width:none;margin:0}
 			.content-layout{display:grid;grid-template-columns:220px minmax(0,700px);gap:2rem;max-width:calc(220px + 700px + 4rem);margin:0 auto;padding:0 1rem}
 			.content-layout .prose{grid-column:2;grid-row:1;width:100%;max-width:700px;box-sizing:border-box;padding:1rem 0 3rem;font-size:1.0625rem;line-height:1.7}
+			.sticky-cta[data-reveal] { visibility: hidden; opacity: 0; transform: translateY(100%); pointer-events: none; }
+			.sticky-cta[data-reveal].is-revealed { visibility: visible; opacity: 1; transform: none; pointer-events: auto; }
+			.sticky-cta[data-reveal] .sticky-title { font-size: 0.8125rem; }
+			@media (prefers-reduced-motion: no-preference) {
+				.sticky-cta[data-reveal] { transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s linear 0.2s; }
+				.sticky-cta[data-reveal].is-revealed { transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s; }
+			}
 			.content-layout .toc-rail-wrap{grid-column:1;grid-row:1;width:220px;position:sticky;top:72px;align-self:start;max-height:calc(100vh - 80px);overflow:auto}
 			.content-layout .toc-rail{position:static;max-height:none}
 			.content-layout .hero-image{width:100%;max-width:none;box-sizing:border-box;margin:0 0 1.2rem;padding:0;aspect-ratio:21/9;max-height:320px;overflow:hidden;border-radius:var(--radius)}
@@ -1136,10 +1155,10 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 				// Track affiliate link clicks in GA4
 				// 本文中の a_aid 付きリンク、deal-cta-btn、sticky-cta も含めて全て計測
 				const AFFILIATE_HOSTS = ['pluginboutique.com','splice.com','adsrsounds.com','loopmasters.com','sweetwater.com','thomann.de','waves.com','beatport.com','djcity.com','pluginfox.com','unison.audio','udemy.com'];
-				document.querySelectorAll('.deal-cta-btn, .sticky-cta a, .prose a[href^="http"]').forEach(link => {
+				document.querySelectorAll('.deal-cta-btn, .sticky-cta a, .top-deals a, .prose a[href^="http"]').forEach(link => {
 					const href = link.getAttribute('href') || '';
 					const isAffiliate = href.includes('a_aid=') || href.includes('?ref=') || href.includes('?affid=') || AFFILIATE_HOSTS.some(h => href.includes(h));
-					if (!isAffiliate && !link.classList.contains('deal-cta-btn') && !link.closest('.sticky-cta')) return;
+					if (!isAffiliate && !link.classList.contains('deal-cta-btn') && !link.closest('.sticky-cta') && !link.closest('.top-deals')) return;
 					link.addEventListener('click', () => {
 						if (typeof gtag !== 'undefined') {
 							gtag('event', 'affiliate_click', {
@@ -1147,11 +1166,27 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 								link_text: link.textContent?.trim().slice(0, 80),
 								page_title: document.title,
 								link_location: link.classList.contains('deal-cta-btn') ? 'cta_box' :
-								               link.closest('.sticky-cta') ? 'sticky_cta' : 'body',
+								               link.closest('.sticky-cta') ? 'sticky_cta' :
+								               link.closest('.top-deals') ? 'article_top' : 'body',
 							});
 						}
 					});
 				});
+				// Lead-product sticky bar: appears once, after the reader scrolled past half the page.
+				const leadBar = document.querySelector('.sticky-cta[data-reveal="late"]');
+				if (leadBar) {
+					const link = leadBar.querySelector('a');
+					const reveal = () => {
+						const max = document.documentElement.scrollHeight - window.innerHeight;
+						if (max > 0 && window.scrollY / max >= 0.5) {
+							leadBar.classList.add('is-revealed');
+							link?.removeAttribute('tabindex');
+							window.removeEventListener('scroll', reveal);
+						}
+					};
+					window.addEventListener('scroll', reveal, { passive: true });
+					reveal();
+				}
 				// Sticky CTA dismiss (persisted per session)
 				const stickyCta = document.getElementById('sticky-cta');
 				const stickyClose = document.getElementById('sticky-cta-close');
@@ -1238,7 +1273,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 			<article>
 				{_guideParsed ? (
 					<GuideV4Body parsed={_guideParsed} traffic={_traffic} officialOnly={_trafficOfficial} officialUrl={officialUrl} trafficBrand={_trafficBrandPage} picks={_guidePicks} candidates={_alternativeCandidates} lastUpdated={priceData.last_updated} slug={currentSlug} writtenDate={(updatedDate ?? pubDate).toISOString().slice(0, 10)}>
-						<Fragment slot="header"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/posts/">Guides</a><span class="sep">/</span><span>{_composedTitle}</span></nav><div class="article-header"><h1>{_composedTitle}</h1><div class="meta"><span class="author-byline">By <a href="/about/" rel="author">SignalDrop</a></span><span class="date"><FormattedDate date={pubDate} /></span><span class="reading-time">{readingTime}</span></div></div>{!_traffic && (_showFactsTable || _showPlanTable || _showLegacyFactCard) && <details id="compare-table" class="quick-facts" open><summary>Quick facts</summary>{_showPlanTable ? <PlanTable vendorProducts={_currentVendorIds} kind={_catalog?.kind as 'comparison' | 'review'} /> : _showLegacyFactCard ? <LegacyFactCard vendorProduct={_legacyId!} /> : _compareModel.mode === 'table' ? <FactsTable model={_compareModel} /> : <VerifiedFactsList model={_compareModel} />}</details>}</Fragment>
+						<Fragment slot="header"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/posts/">Guides</a><span class="sep">/</span><span>{_composedTitle}</span></nav><div class="article-header"><h1>{_composedTitle}</h1><div class="meta"><span class="author-byline">By <a href="/about/" rel="author">SignalDrop</a></span><span class="date"><FormattedDate date={pubDate} /></span><span class="reading-time">{readingTime}</span></div></div>{_topDeals && <ArticleTopDeals box={_topDeals} slug={currentSlug} />}{!_traffic && (_showFactsTable || _showPlanTable || _showLegacyFactCard) && <details id="compare-table" class="quick-facts" open><summary>Quick facts</summary>{_showPlanTable ? <PlanTable vendorProducts={_currentVendorIds} kind={_catalog?.kind as 'comparison' | 'review'} /> : _showLegacyFactCard ? <LegacyFactCard vendorProduct={_legacyId!} /> : _compareModel.mode === 'table' ? <FactsTable model={_compareModel} /> : <VerifiedFactsList model={_compareModel} />}</details>}</Fragment>
 						<Fragment slot="footer">
 							{freePaidModel && <FreeToPaidCta model={freePaidModel} />}
 							<AuthorBox />
@@ -1349,7 +1384,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 							)}
 						</div>
 						</div>
-						{_dealTagline && <p class="deal-why">What it is: The manufacturer describes this product as “{_dealCopyRecord.tagline_source_quote}” <a href={pbLink(_dealCopyRecord.tagline_source_url, 'chan=art', { data1: currentSlug, placement: 'source' })} rel="noopener sponsored">Source</a></p>}
+						{_dealTagline && <p class="deal-why">What it is: The manufacturer describes this product as “{_dealCopyRecord.tagline_source_quote}” <a href={pbLink(_dealCopyRecord.tagline_source_url, 'chan=art', { data1: currentSlug, placement: 'source' })} target="_blank" rel="noopener sponsored">Source</a></p>}
 						{_rarity && !_discountCheck?.lines.some(line => line.key === 'L1') && <p class="deal-why">{_rarity.full}.</p>}
 						{_discountCheck ? (
 							<div class="deal-discount-check">
@@ -1359,6 +1394,8 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 						) : _historyChips.length > 0 && <div class="deal-history-chips">{_historyChips.map(chip => <span>{chip}</span>)}</div>}
 						</>
 					)}
+
+					{_topDeals && <ArticleTopDeals box={_topDeals} slug={currentSlug} />}
 
 					<!-- ON SALE NOW banner for when-does articles -->
 					{onSaleNow && (
@@ -1470,6 +1507,14 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 				<span class="sticky-title">{_dealState !== 'live' ? _composedTitle : (dealPrice ? `${_isFreePrice ? 'FREE' : dealPrice} — ${_composedTitle}` : _composedTitle)}</span>
 				<a href={_ctaHref} class="deal-cta-btn sticky-cta-link" target="_blank" rel="noopener sponsored" data-slug={currentSlug}>
 					{_ctaShortLabel}
+				</a>
+				<button class="sticky-cta-close" id="sticky-cta-close" aria-label="Dismiss">✕</button>
+			</div>
+		) : _topDealLead ? (
+			<div class="sticky-cta sticky-cta-guide sticky-cta-lead" id="sticky-cta" data-reveal="late">
+				<span class="sticky-title">{_topDealLead.name} {formatPrice(_topDealLead.current)}{_topDealLead.off !== null ? ` (-${_topDealLead.off}%)` : ''}</span>
+				<a href={pbLink(_topDealLead.pbUrl, 'chan=art', { medium: 'sticky', campaign: currentSlug, data1: `${currentSlug}-sticky-top`, placement: 'sticky-top' })} class="deal-cta-btn sticky-cta-link" target="_blank" rel="noopener sponsored" tabindex="-1">
+					{_topDealLead.off !== null ? 'Get deal' : 'View price'} →
 				</a>
 				<button class="sticky-cta-close" id="sticky-cta-close" aria-label="Dismiss">✕</button>
 			</div>

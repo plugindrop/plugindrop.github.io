@@ -1,4 +1,5 @@
 import { MIN_SALE_EPISODES, listSaleEpisodes } from './indexPolicy.mjs';
+import { discountFloor } from './dealDisplay.mjs';
 
 const ownSources = new Set(['auto_check', 'live_check', 'pb_deals_poll']);
 const money = (value) => `$${Number(value).toFixed(2)}`;
@@ -17,7 +18,7 @@ export function priceRecord(entry) {
   const saleRows = previous ? checks.filter((row) => row.date >= previous.start && row.date <= previous.end && finite(row.sale)) : [];
   const low = saleRows.length ? Math.min(...saleRows.map((row) => row.sale)) : null;
   const regular = saleRows.find((row) => finite(row.regular))?.regular ?? null;
-  const depth = finite(low) && finite(regular) && regular > low ? Math.round((1 - low / regular) * 100) : null;
+  const depth = finite(low) && finite(regular) && regular > low ? discountFloor(regular, low) : null;
   const returned = previous ? checks.find((row) => row.date > previous.end && row.source === 'pb_deals_poll' && !finite(row.sale) && finite(row.regular)) : null;
   const lows = checks.filter((row) => finite(row.sale)).map((row) => row.sale);
   return {

@@ -13,6 +13,8 @@ import { taglineForProduct, makerQuoteForProduct } from './dealCopy.mjs';
 import { cardCopyLine } from './cardCopy.mjs';
 import { staticRedirects } from '../data/plugin_price_redirects.mjs';
 import { displayPresetCount, formatsLine } from './pluginFacts.mjs';
+import { listPriceTrust, trustStats, healthOf, isDealRemoved } from './dealTrust.mjs';
+import { discountFloor, badgeFor, evidenceLine } from './dealDisplay.mjs';
 
 export function aboveUsualState(entry, current, now) { const low = ownLowBefore(entry, now); return low ? { above: current > low.low + 0.01, ...low } : null; }
 
@@ -83,7 +85,7 @@ export function cardTarget(deal, priceData, source = 'home', section, contentDat
   return pbLink(untagged(deal.entry.pb_url), `chan=${channel[0]}`, { medium: channel[1], campaign: channel[2], data1: sectionData1(deal.name, section), placement: { brand: 'brand-card', posts: 'posts-card' }[source] ?? 'home-card' });
 }
 
-export function toCardModel(deal, { entries, priceData, now, videos = {}, copy = {}, facts = {}, source = 'home', section }) {
+export function toCardModel(deal, { entries, priceData, now, videos = {}, copy = {}, facts = {}, source = 'home', section, health = null }) {
   const id = pbProductId(deal.entry.pb_url);
   const siblings = Object.values(entries).filter(entry => entry !== deal.entry && pbProductId(entry.pb_url) === id);
   const brand = deal.brand ?? detectBrand(deal.name, deal.entry.notes);
@@ -101,11 +103,19 @@ export function toCardModel(deal, { entries, priceData, now, videos = {}, copy =
   const aboveState = aboveUsualState(deal.entry, deal.current, now);
   const aboveUsual = aboveState?.above ?? false;
   const cardUrgency = aboveUsual ? null : urgency;
+  const status = healthOf(health, deal.name);
+  const trust = listPriceTrust(deal.entry, deal.regular);
+  const stats = trustStats(deal.entry);
+  const off = deal.regular > 0 ? discountFloor(deal.regular, deal.current) : deal.off; // floored like Plugin Boutique
   const videoRecord = videos[deal.name];
   const video = videoRecord?.video_id || videoRecord?.id ? { id: videoRecord.video_id ?? videoRecord.id, official: videoRecord.official === true, title: videoRecord.title ?? '', channel: videoRecord.channel ?? '' } : null;
-  return { key: deal.name, brand, product, category, tagline, formats: formatsLine(facts[deal.name]), presetCount: displayPresetCount(facts[deal.name]), formatsSource: facts[deal.name]?.source_url && facts[deal.name]?.retrieved_on ? `${facts[deal.name].source_url} (retrieved ${facts[deal.name].retrieved_on})` : undefined, copyLine: cardCopyLine({ tagline, makerQuote: makerQuoteForProduct(deal.name, copy), brand }), headline: aboveUsual ? `${brand ? `${brand} ` : ''}${product}: above its previous low` : composeHeadline({ brand, product, category, tagline, off: deal.off, state: 'live' }), off: deal.off, offTone: aboveUsual ? 'muted' : 'strong', current: deal.current, regular: deal.regular, until, urgency: cardUrgency, rarity: aboveUsual ? null : rarity, aboveUsual, ownLow: aboveUsual ? aboveState : null, chips: aboveUsual ? [`Was $${Number.isInteger(aboveState.low) ? aboveState.low : aboveState.low.toFixed(2)} on sale in ${aboveState.month}`] : deal.kind === 'tracker' ? supportChips(deal.entry, now, 2) : [], image, href: cardTarget(deal, priceData, source, section), ctaHref, video, filters: [category.toLowerCase(), ...(cardUrgency ? ['ending'] : []), ...(rarity?.type === 'new-low' && !aboveUsual ? ['new-low'] : []), ...(deal.current < 50 ? ['under-50'] : []), ...(deal.current < 20 ? ['under-20'] : []), ...(video ? ['has-demo'] : []), ...(category === 'Bundle' ? ['bundles'] : [])], score: deal.score, tier: tierOf(brand) };
+  const card = { key: deal.name, brand, product, category, tagline, formats: formatsLine(facts[deal.name]), presetCount: displayPresetCount(facts[deal.name]), formatsSource: facts[deal.name]?.source_url && facts[deal.name]?.retrieved_on ? `${facts[deal.name].source_url} (retrieved ${facts[deal.name].retrieved_on})` : undefined, copyLine: cardCopyLine({ tagline, makerQuote: makerQuoteForProduct(deal.name, copy), brand }), headline: aboveUsual ? `${brand ? `${brand} ` : ''}${product}: above its previous low` : composeHeadline({ brand, product, category, tagline, off: deal.off, state: 'live' }), off, trust, health: status, saleShare: stats.saleShare, fullPriceChecks: stats.fullPriceChecks, observedRegular: stats.observedRegular, offTone: aboveUsual ? 'muted' : 'strong', current: deal.current, regular: deal.regular, until, urgency: cardUrgency, rarity: aboveUsual ? null : rarity, aboveUsual, ownLow: aboveUsual ? aboveState : null, chips: aboveUsual ? [`Was $${Number.isInteger(aboveState.low) ? aboveState.low : aboveState.low.toFixed(2)} on sale in ${aboveState.month}`] : deal.kind === 'tracker' ? supportChips(deal.entry, now, 2) : [], image, href: cardTarget(deal, priceData, source, section), ctaHref, video, filters: [category.toLowerCase(), ...(cardUrgency ? ['ending'] : []), ...(rarity?.type === 'new-low' && !aboveUsual ? ['new-low'] : []), ...(deal.current < 50 ? ['under-50'] : []), ...(deal.current < 20 ? ['under-20'] : []), ...(video ? ['has-demo'] : []), ...(category === 'Bundle' ? ['bundles'] : [])], score: deal.score, tier: tierOf(brand) };
+  card.badge = badgeFor({ trust, regular: deal.regular, current: deal.current });
+  card.evidence = evidenceLine(card);
+  return card;
 }
 
+export { isDealRemoved };
 export function pickSpotlight(cards) { const eligible = cards.filter(c => !c.aboveUsual); const preferred = eligible.filter(c => c.image.kind !== 'typographic' && ['S', 'A'].includes(c.tier) && (c.rarity || c.off >= 50)); const group = preferred.length ? preferred : eligible.filter(c => c.image.kind !== 'typographic'); const first = group[0] ?? eligible[0]; const tierRank = tier => ({ S: 0, A: 1, B: 2, C: 3 })[tier] ?? 4; return group.find(c => c.copyLine?.text && tierRank(c.tier) <= tierRank(first?.tier)) ?? first ?? null; }
 export function orderForVariety(cards) {
   const ordered = [];

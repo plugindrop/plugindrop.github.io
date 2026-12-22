@@ -1,0 +1,57 @@
+---
+// One product video on a price page: click-to-load player (no YouTube request until play),
+// with price / discount / expiry and the buy button right beside it.
+import { formatPrice } from '../lib/priceUtils';
+const { video, name, slug, position = 'price-page', buy, href, heading = null } = Astro.props;
+const hasPrice = typeof buy.current === 'number' && buy.current > 0;
+const untilLabel = buy.until ? new Date(`${buy.until}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }) : null;
+const asOfLabel = buy.asOf && /^\d{4}-\d{2}-\d{2}/.test(buy.asOf) ? new Date(`${buy.asOf.slice(0, 10)}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }) : null;
+---
+<figure class="pv" data-product-video data-slug={slug} data-product-name={name} data-video-position={position} data-video-id={video.video_id} data-video-title={video.title} data-video-official={String(video.official === true)}>
+  {heading && <h3 class="pv-heading">{heading}</h3>}
+  <div class="pv-frame" data-video-frame>
+    <button type="button" class="pv-play" data-video-play aria-label={`Play video: ${video.title}`}>
+      <img src={`https://i.ytimg.com/vi/${video.video_id}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="270" />
+      <span class="pv-icon" aria-hidden="true">▶</span>
+    </button>
+  </div>
+  <figcaption class="pv-caption">
+    <span class="pv-title">{video.title}</span>
+    <span class="pv-by">{video.channel}</span>
+    {video.official === true && <span class="pv-badge" data-video-publisher>Publisher video</span>}
+  </figcaption>
+  <div class="pv-buy" data-video-buy>
+    <div class="pv-price">
+      {hasPrice && <strong>{formatPrice(buy.current)}</strong>}
+      {buy.regular !== null && <s>{formatPrice(buy.regular)}</s>}
+      {buy.off > 0 && <span class="pv-off">-{buy.off}%</span>}
+      {untilLabel && <span class="pv-until">Sale ends {untilLabel}</span>}
+      {hasPrice && buy.mode === 'recorded' && <span class="pv-until">{asOfLabel ? `Price recorded ${asOfLabel}` : 'Recorded price'}</span>}
+    </div>
+    <a class="pv-cta" href={href} target="_blank" rel="noopener sponsored" data-slug={slug} data-video-buy-cta>{buy.ctaLabel}</a>
+  </div>
+</figure>
+<style is:global>
+  .pv{margin:0 0 1rem;max-width:720px}
+  .pv-heading{font:700 1.1rem var(--font-display);margin:1rem 0 .65rem}
+  .pv-frame{aspect-ratio:16/9;background:#000;position:relative}
+  .pv-frame iframe{display:block;width:100%;height:100%;border:0}
+  .pv-play{position:relative;display:block;width:100%;height:100%;min-height:44px;padding:0;border:0;background:#000;cursor:pointer;overflow:hidden}
+  .pv-play img{display:block;width:100%;height:100%;object-fit:cover}
+  .pv-play:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .pv-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:4rem;height:4rem;border-radius:50%;background:var(--accent);color:#0b0e0d;font-size:1.7rem}
+  .pv-play:hover .pv-icon{background:var(--accent-light)}
+  .pv-caption{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;font-size:.9rem;line-height:1.45;margin:.6rem 0}
+  .pv-by{color:var(--text-muted);font-size:.82rem}
+  .pv-badge{padding:.1rem .4rem;border:1px solid var(--border);color:var(--text-secondary);font-size:.72rem}
+  .pv-buy{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem;padding:.75rem .9rem;border:1px solid var(--border);background:var(--bg-card)}
+  .pv-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem}
+  .pv-price strong{font-size:1.35rem}
+  .pv-price s{color:var(--text-muted)}
+  .pv-off{color:var(--accent);font-weight:700}
+  .pv-until{color:var(--text-secondary);font-size:.85rem}
+  .pv-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.6rem 1.2rem;background:var(--accent);color:#0b0e0d;font-weight:700;font-size:.92rem;text-decoration:none}
+  .pv-cta:hover{background:var(--accent-light)}
+  .pv-cta:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  @media(max-width:680px){.pv-buy{flex-direction:column;align-items:stretch}.pv-cta{width:100%}}
+</style>

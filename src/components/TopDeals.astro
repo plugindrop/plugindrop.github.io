@@ -1,7 +1,7 @@
 ---
 import priceData from '../data/price_history.json';
 import dealCopy from '../data/deal_copy.json';
-import videos from '../data/product_videos.json';
+import { cardVideos as videos } from '../data/visible_videos';
 import { buildDealPool, toCardModel } from '../lib/homeDeals.mjs';
 import DealCard from './DealCard.astro';
 const entries = { ...priceData.bundles, ...priceData.plugins };

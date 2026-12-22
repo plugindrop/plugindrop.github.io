@@ -2,6 +2,7 @@ import { comparableHistory, listSaleEpisodes, isPricePageIndexable } from './ind
 import { dealState } from './articleDeal.mjs';
 import { DEFAULT_AUDIT_INDEX, OBSERVED_SOURCES, confirmedSaleOf, isStandardCents, latestTrackerRow, pbPathOf, sourceKindOf } from './priceBasis.mjs';
 import { currentPriceOf, formatPrice, dealScore } from './priceUtils.ts';
+import { discountFloor } from './dealDisplay.mjs';
 
 const observed = new Set(OBSERVED_SOURCES);
 const rows = (e) => Array.isArray(e?.history) ? e.history : [];
@@ -13,7 +14,7 @@ const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 const joinList = (a) => a.length <= 1 ? (a[0] ?? '') : `${a.slice(0, -1).join(', ')} and ${a.at(-1)}`;
 const nums = (a) => a.length <= 4 ? joinList(a.map(String)) : `${Math.min(...a)} to ${Math.max(...a)}`;
 const ym = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
-const pct = (lo, hi) => Math.round((1 - lo / hi) * 100);
+const pct = (lo, hi) => discountFloor(hi, lo);
 const range = (a) => ym(a.first) === ym(a.last) ? `from ${ym(a.first)}` : `from ${ym(a.first)} to ${ym(a.last)}`;
 
 export function sameCategoryPeers(entry, name, candidates, resolveCategory = (n, e, bundle) => e?.category) {

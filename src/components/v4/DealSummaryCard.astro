@@ -2,10 +2,11 @@
 import { verdictLabel } from '../../lib/verdict.mjs';
 import { priceStatTiles } from '../../lib/priceStats.mjs';
 import { regularPriceOf, currentPriceOf, formatPrice } from '../../lib/priceUtils.ts';
+import { discountFloor } from '../../lib/dealDisplay.mjs';
 const { entry, name, image, state, href, pricePath, expiry } = Astro.props;
 const current = currentPriceOf(entry), regular = regularPriceOf(entry);
 const label = state === 'live' ? verdictLabel(entry) : state === 'ended' ? 'ENDED' : 'NOT CONFIRMED';
-const off = current != null && regular != null && regular > current ? Math.round((1 - current / regular) * 100) : 0;
+const off = current != null && regular != null && regular > current ? discountFloor(regular, current) : 0;
 const lowest = priceStatTiles(entry).find(tile => tile.label === "Lowest we've tracked")?.value;
 ---
 <section class="summary" aria-label="Current price summary">

@@ -10,7 +10,7 @@ import { SITE_TITLE } from '../../consts';
 import manifestRaw from '../../data/programmatic_pages.json';
 import priceData from '../../data/price_history.json';
 import copy from '../../data/deal_copy.json';
-import videos from '../../data/product_videos.json';
+import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
 import { siteStats } from '../../lib/siteStats.mjs';
 import { rowsFor, sortRows, type ProgrammaticManifest, type ProgrammaticPriceData } from '../../lib/programmaticUtils';

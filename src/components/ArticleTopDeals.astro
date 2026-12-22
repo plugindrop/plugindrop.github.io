@@ -1,0 +1,57 @@
+---
+// Compact "current price" box shown near the top of an article (CRO 2026-12-23).
+// `box` comes from topDealsBox() — rendered only when at least one product has a
+// confirmed, fresh price, so there is never an empty frame (no layout shift).
+import { pbLink } from '../lib/priceUtils';
+const { box, slug = '' } = Astro.props;
+const fmt = (n: number) => `$${Number.isInteger(n) ? n : n.toFixed(2)}`;
+const shortDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+const deals = (box?.deals ?? []).map((deal: any) => ({
+	...deal,
+	href: pbLink(deal.pbUrl, 'chan=art', { medium: 'article-top', campaign: slug, data1: `${slug}-article-top`, placement: 'article-top' }),
+}));
+const newest = deals.map((d: any) => d.checked).sort().at(-1);
+---
+{deals.length > 0 && (
+	<aside class="top-deals" aria-label="Current prices for products in this guide" data-top-deals>
+		<p class="top-deals-title">{box.hasLive ? 'Picks from this guide on sale now' : 'Current prices for picks in this guide'}</p>
+		<ul class="top-deals-list">
+			{deals.map((deal: any) => (
+				<li class="top-deals-item">
+					<div class="top-deals-info">
+						<span class="top-deals-name">{deal.name}</span>
+						<span class="top-deals-meta">
+							<strong class="top-deals-price">{fmt(deal.current)}</strong>
+							{deal.off !== null && <>
+								<s class="top-deals-was">{fmt(deal.regular)}</s>
+								<span class="top-deals-off">-{deal.off}%</span>
+								{deal.until && <span class="top-deals-until">ends {shortDate(deal.until)}</span>}
+							</>}
+						</span>
+					</div>
+					<a class="top-deals-btn" href={deal.href} target="_blank" rel="noopener sponsored" data-top-deal-link>{deal.off !== null ? 'Get deal' : 'View price'}<span aria-hidden="true"> →</span><span class="sr-only"> for {deal.name}</span></a>
+				</li>
+			))}
+		</ul>
+		<p class="top-deals-note">Checked {shortDate(newest)}. Buy links are affiliate links; the final price is shown at checkout.</p>
+	</aside>
+)}
+<style>
+	.top-deals { margin: 1rem 0 1.25rem; padding: 0.75rem 0.875rem; background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--sale); border-radius: var(--radius); font-size: 1rem; line-height: 1.4; }
+	.top-deals-title { margin: 0 0 0.5rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-muted); }
+	.top-deals-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+	.top-deals-item { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 0.5rem; border-top: 1px solid var(--border-light); }
+	.top-deals-item:first-child { padding-top: 0; border-top: 0; }
+	.top-deals-info { min-width: 0; display: grid; gap: 0.125rem; }
+	.top-deals-name { color: var(--text-primary); font-weight: 600; overflow-wrap: anywhere; }
+	.top-deals-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.5rem; font-size: 0.9375rem; color: var(--text-secondary); }
+	.top-deals-price { color: var(--text-primary); font-size: 1.0625rem; }
+	.top-deals-was { color: var(--text-muted); }
+	.top-deals-off { color: var(--sale-text); background: var(--sale-bg); padding: 0 0.375rem; border-radius: var(--radius-sm); font-weight: 700; font-size: 0.8125rem; }
+	.top-deals-until { font-size: 0.8125rem; color: var(--text-muted); }
+	.top-deals-btn { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; background: var(--accent); color: var(--bg-base); font-weight: 700; font-size: 0.9375rem; text-decoration: none; border-radius: var(--radius); white-space: nowrap; }
+	.top-deals-btn:hover { background: var(--accent-light); }
+	.top-deals-btn:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
+	.top-deals-note { margin: 0.5rem 0 0; font-size: 0.8125rem; color: var(--text-muted); }
+	.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+</style>

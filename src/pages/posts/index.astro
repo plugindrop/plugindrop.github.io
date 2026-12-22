@@ -13,7 +13,7 @@ import { composeHeadline } from '../../lib/headline.mjs';
 import { detectBrand } from '../../lib/brands.mjs';
 import { resolveCardImage, buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
 import DealCard from '../../components/DealCard.astro';
-import videos from '../../data/product_videos.json';
+import { cardVideos as videos } from '../../data/visible_videos';
 import copy from '../../data/deal_copy.json';
 import facts from '../../data/plugin_facts.json';
 import { stripMarkdownEmphasis } from '../../lib/textUtils';
@@ -22,6 +22,7 @@ import Footer from '../../components/Footer.astro';
 import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../../consts';
+import { discountFloor } from '../../lib/dealDisplay.mjs';
 
 const trackerEntries = { ...(priceDataRaw.bundles ?? {}), ...(priceDataRaw.plugins ?? {}) };
 function displayFor(post: any) {
@@ -33,7 +34,7 @@ function displayFor(post: any) {
   const product = brand && match.name.toLowerCase().startsWith(brand.toLowerCase() + ' ') ? match.name.slice(brand.length).trim() : match.name;
   const tagline = taglineForProduct(match.name, dealCopy);
   const latest = [...(match.entry.history ?? [])].filter(row => ['auto_check','live_check'].includes(row.source)).sort((a,b) => a.date.localeCompare(b.date)).at(-1);
-  const off = latest?.sale != null && latest?.regular > latest.sale ? Math.round((1-latest.sale/latest.regular)*100) : 0;
+  const off = latest?.sale != null && latest?.regular > latest.sale ? discountFloor(latest.regular, latest.sale) : 0;
   return { title: composeHeadline({ brand, product, tagline, off, state: dealState(match.entry, Date.now()) }), image: resolveCardImage({ post, entry: match.entry }).src, deal };
 }
 const posts = (await getCollection('blog'))

@@ -5,7 +5,7 @@ import Header from '../../components/Header.astro';
 import DealCard from '../../components/DealCard.astro';
 import priceData from '../../data/price_history.json';
 import copy from '../../data/deal_copy.json';
-import videos from '../../data/product_videos.json';
+import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
 import { siteStats, brandStats } from '../../lib/siteStats.mjs';
 const { trackingSince } = siteStats(priceData);

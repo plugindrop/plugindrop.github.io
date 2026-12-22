@@ -25,8 +25,8 @@ test('alternatives affiliate channels follow page context', () => {
     assert.ok(checked > 0, folder + ' has alternative links');
   }
 });
-test('home chips have counts and spotlight formats include source', () => {
+test('home category links carry counts; non-home cards keep sourced formats lines', () => {
   const html = source('../dist/index.html');
-  assert.match(html, /category-tiles--chips[\s\S]*?<strong[^>]*>Synths \d+<\/strong>/);
-  assert.match(html, /class="formats-line" title="https:\/\/[^"]+retrieved \d{4}-\d\d-\d\d/);
+  assert.match(html, /class="link-chips"[\s\S]*?Synths <span>\d+<\/span>/);
+  assert.match(source('../src/components/DealCard.astro'), /class="formats-line" title=\{deal\.formatsSource\}/);
 });

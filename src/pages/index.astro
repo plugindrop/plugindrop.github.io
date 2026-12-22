@@ -4,81 +4,68 @@ import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import DealCard from '../components/DealCard.astro';
-import CategoryTiles from '../components/CategoryTiles.astro';
-import BrandTiles from '../components/BrandTiles.astro';
-import FreeCard from '../components/FreeCard.astro';
-import GuideCard from '../components/GuideCard.astro';
+import HomeHero from '../components/HomeHero.astro';
 import HomeFilters from '../components/HomeFilters.astro';
 import { gridOrderAttrs } from '../lib/homeSort.mjs';
-import { SITE_TITLE, SITE_DESCRIPTION, ENABLE_PIP_PREVIEW } from '../consts';
+import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 import priceData from '../data/price_history.json';
 import freeFacts from '../data/free_plugin_facts.json';
-import videos from '../data/product_videos.json';
 import copy from '../data/deal_copy.json';
 import facts from '../data/plugin_facts.json';
+import { formatPrice } from '../lib/priceUtils';
 import { brandStats, siteStats } from '../lib/siteStats.mjs';
-import { bfPhase, pickBfCards, BF_WINDOW, BF_HUB_PATH, BF_DEVELOPERS_PATH } from '../lib/bfWindow.mjs';
-import { buildDealPool, toCardModel, pickSpotlight, orderForVariety, endingSoon, brandSaleClusters, categoryTiles, brandTiles, allocateSections, capGridExtra } from '../lib/homeDeals.mjs';
+import { bfPhase, pickBfCards, BF_WINDOW, BF_HUB_PATH, BF_DEVELOPERS_PATH, jstDate } from '../lib/bfWindow.mjs';
+import { buildDealPool, toCardModel, orderForVariety, categoryTiles, brandTiles, capGridExtra } from '../lib/homeDeals.mjs';
+import { healthMap, isDealRemoved, priceUnconfirmedNames } from '../lib/dealTrust.mjs';
+import { pickHeroes } from '../lib/dealDisplay.mjs';
+import { enrichCardImage, heroStage } from '../lib/cardImage.mjs';
 
-const now = Date.now();
+// deal_health.json is written by the backend and may not exist yet.
+const healthFiles = import.meta.glob('../data/deal_health.json', { eager: true });
+const healthJson = Object.values(healthFiles)[0]?.default ?? null;
+const health = healthMap(healthJson);
+const priceUnconfirmed = priceUnconfirmedNames(healthJson); // store price differs from our history: not listed
+
+const now = process.env.PD_BUILD_NOW ? Date.parse(process.env.PD_BUILD_NOW) : Date.now(); // PD_BUILD_NOW only for date-shift tests
+const todayIso = jstDate(now);
 const entries = { ...priceData.bundles, ...priceData.plugins };
 const posts = (await getCollection('blog')).filter(p => !p.data.draft && !p.data.noindex && p.data.pubDate.valueOf() <= now);
 const pool = buildDealPool(entries, posts, now);
-const cards = pool.map(deal => toCardModel(deal, { entries, priceData, now, videos, copy, facts })).filter(card => !/^https?:\/\//.test(card.href)).sort((a, b) => (a.image.kind === 'typographic') - (b.image.kind === 'typographic')); // store-direct cards excluded (CI check_card_bodies)
-const spotlight = pickSpotlight(cards);
-const hotCandidates = cards.filter(c => !c.aboveUsual && c.key !== spotlight?.key && c.image.kind !== 'typographic');
-const hot = [...hotCandidates.filter(c => c.tagline?.trim()), ...hotCandidates.filter(c => !c.tagline?.trim())].filter((c, i, a) => !c.brand || a.findIndex(x => x.brand === c.brand) === i).slice(0, 4);
-const featured = new Set([spotlight?.key, ...hot.map(c => c.key)]);
-const clusters = brandSaleClusters(cards.filter(c => !featured.has(c.key)), entries).map(cluster => ({ ...cluster, cards: cluster.cards.slice(0, Math.floor(cluster.cards.length / 4) * 4) })).filter(cluster => cluster.cards.length);
-const inClusters = new Set(clusters.flatMap(cluster => cluster.cards.map(card => card.key)));
-const soonCandidates = endingSoon(cards.filter(c => !featured.has(c.key) && !inClusters.has(c.key)));
-const soon = soonCandidates.slice(0, Math.floor(soonCandidates.length / 4) * 4);
-const reserved = new Set([...featured, ...inClusters, ...soon.map(c => c.key)]);
-const available = cards.filter(c => !reserved.has(c.key));
-const pictured = available.filter(c => c.image.kind !== 'typographic');
-const textOnly = available.filter(c => c.image.kind === 'typographic').slice(0, 4);
-const balanced = [...pictured, ...textOnly];
-const ordered = orderForVariety(balanced);
-const remaining = ordered;
-const sections = allocateSections({ spotlight, hot, clusters, soon, grid: remaining });
 const dealsByName = new Map(pool.map(deal => [deal.name, deal]));
-const withSection = (card, section) => card && toCardModel(dealsByName.get(card.key), { entries, priceData, now, videos, copy, facts, section });
-sections.spotlight = withSection(sections.spotlight, 'spotlight');
-sections.hot = sections.hot.map(card => withSection(card, 'hot'));
-sections.clusters = sections.clusters.map(cluster => ({ ...cluster, cards: cluster.cards.map(card => withSection(card, 'cluster')) }));
-sections.soon = sections.soon.map(card => withSection(card, 'soon'));
-sections.gridInitial = sections.gridInitial.map(card => withSection(card, 'grid'));
-sections.gridExtra = sections.gridExtra.map(card => withSection(card, 'grid'));
-const initialShortfall = Math.max(0, Math.min(12, sections.gridInitial.length + sections.gridExtra.length) - sections.gridInitial.length);
-if (initialShortfall && sections.soon.length >= initialShortfall) {
-  const moved = sections.soon.splice(-initialShortfall);
-  const allGrid = [...sections.gridInitial, ...sections.gridExtra];
-  const visible = [sections.spotlight, ...sections.hot, ...sections.clusters.flatMap(cluster => cluster.cards), ...sections.soon].filter(Boolean);
-  const brandCounts = new Map();
-  for (const card of visible) if (card.brand) brandCounts.set(card.brand, (brandCounts.get(card.brand) ?? 0) + 1);
-  const chosen = [], deferred = [], gridBrands = new Map();
-  for (const card of allGrid) {
-    const brand = card.brand;
-    if (chosen.length < 12 && (!brand || ((brandCounts.get(brand) ?? 0) < 8 && (gridBrands.get(brand) ?? 0) < 3))) {
-      chosen.push(card);
-      if (brand) { brandCounts.set(brand, (brandCounts.get(brand) ?? 0) + 1); gridBrands.set(brand, (gridBrands.get(brand) ?? 0) + 1); }
-    } else deferred.push(card);
-  }
-  sections.gridInitial = chosen;
-  sections.gridExtra = [...deferred, ...moved];
-}
-const bfPhaseNow = bfPhase(now);
-const bfCards = bfPhaseNow ? pickBfCards(cards).map(card => withSection(card, 'bf')) : [];
-const nonExtraCount = Number(!!sections.spotlight) + sections.hot.length + sections.clusters.reduce((sum, cluster) => sum + cluster.cards.length, 0) + sections.soon.length + sections.gridInitial.length + bfCards.length;
-sections.gridExtra = capGridExtra(sections.gridExtra, nonExtraCount, 110);
-const gridCards = [...sections.gridInitial, ...sections.gridExtra];
+const model = (deal, section) => toCardModel(deal, { entries, priceData, now, copy, facts, health, section });
+// Store-direct cards are excluded (CI check_card_bodies); ended / broken-link deals never reach the page.
+const cards = pool.map(deal => model(deal)).filter(card => !/^https?:\/\//.test(card.href) && !isDealRemoved(card.health) && !priceUnconfirmed.has(card.key) && !(card.until && card.until < todayIso)); // tracker end date already passed
+await Promise.all(cards.map(enrichCardImage));
+const heroPicks = pickHeroes(cards, { todayIso, limit: 3 });
+const heroSlides = heroPicks.map(card => model(dealsByName.get(card.key), 'spotlight'));
+const heroKeys = new Set(heroPicks.map(c => c.key));
+const nextBest = pickHeroes(cards.filter(c => !heroKeys.has(c.key)), { todayIso, limit: 3 });
+const heroStages = await Promise.all(heroSlides.map(card => heroStage(card.image)));
+const shown = new Set([...heroKeys, ...nextBest.map(c => c.key)]);
+
+// Listing order: trusted discounts first (brand-varied), then deals without a verified list price, then always-on-sale ones.
+const rest = cards.filter(c => !shown.has(c.key));
+const rank = c => (c.image.kind === 'typographic' ? 3 : 0) + (c.trust === 'ok' ? 0 : c.trust === 'unverified' ? 1 : 2);
+const ordered = [0, 1, 2, 3, 4, 5].flatMap(r => orderForVariety(rest.filter(c => rank(c) === r)));
+const withSection = card => model(dealsByName.get(card.key), 'grid');
+const INITIAL = 20;
+const gridCards = [...ordered.slice(0, INITIAL), ...capGridExtra(ordered.slice(INITIAL), INITIAL + heroSlides.length, 110)].map(withSection);
+await Promise.all(gridCards.map(enrichCardImage));
 const gridOrders = gridOrderAttrs(gridCards);
+const initialCount = Math.min(INITIAL, gridCards.length);
+const extraCount = gridCards.length - initialCount;
+
+const bfPhaseNow = bfPhase(now);
+const bfCards = bfPhaseNow ? pickBfCards(cards).map(card => model(dealsByName.get(card.key), 'bf')) : [];
 const categories = categoryTiles(cards);
 const brands = brandTiles(brandStats(priceData, { dealPool: pool }), entries);
 const topCategories = categories.slice().sort((a, b) => b.count - a.count).slice(0, 4).map(c => ({'Synths':'Synth','Reverb & Delay':'Reverb','Compression':'Compressor','EQ & Mixing':'EQ'}[c.label] ?? c.label));
 const stats = siteStats(priceData);
 const month = stats.trackingSince ? new Date(`${stats.trackingSince}T00:00:00Z`).toLocaleDateString('en-US',{month:'short',year:'numeric',timeZone:'UTC'}) : '';
 const checked = new Date(`${priceData.last_updated}T00:00:00Z`).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
+const endCounts = {};
+for (const c of cards) endCounts[c.until ?? ''] = (endCounts[c.until ?? ''] ?? 0) + 1; // lets the browser recount live deals on a stale static page
+const headline = { count: cards.length, checked, ends: JSON.stringify(endCounts) };
 const factProducts = Object.values(freeFacts.articles).flat();
 const freeImages = { 'Vital':'/images/heroes/vital.jpg', 'Surge XT':'/images/heroes/surge-xt.jpg', 'Dexed':'/images/heroes/dexed.jpg', 'LABS':'/images/heroes/spitfire-labs.jpg' };
 const freeItems = ['Vital','Surge XT','TAL-NoiseMaker','OB-Xd','Dexed','LABS'].map(name => { const fact = factProducts.find(f => f.name.toLowerCase() === name.toLowerCase() && /^https?:/.test(f.official_url ?? '')); const post = posts.find(p => p.data.title.toLowerCase().includes(name.toLowerCase()) && p.data.heroImage?.startsWith('/images/') && !p.data.aiImage); return fact ? { name, url:fact.official_url, image:freeImages[name] ?? post?.data.heroImage ?? null } : null; }).filter(Boolean).slice(0,4);
@@ -87,117 +74,54 @@ const guides = posts.filter(p => !p.data.noindex && (p.data.evergreen || p.data.
 <!doctype html>
 <html lang="en"><head><BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} /><script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'WebSite',name:'PluginDrop',url:'https://plugindrop.net',description:SITE_DESCRIPTION,potentialAction:{'@type':'SearchAction',target:{'@type':'EntryPoint',urlTemplate:'https://plugindrop.net/posts/?q={search_term_string}'},'query-input':'required name=search_term_string'}})} /></head>
 <body><a href="#main-content" class="sr-only">Skip to content</a><Header /><main id="main-content" class="home-main">
-  {bfCards.length > 0 && <section class="home-section home-deal-rail bf-home" data-bf-home data-bf-end={BF_WINDOW.end} aria-label="Black Friday and Cyber Monday deals"><div class="section-heading"><div><span class="eyebrow">{bfPhaseNow === 'cm' ? 'CYBER MONDAY' : 'BLACK FRIDAY'} · ENDING SOONEST</span><h2>{bfPhaseNow === 'cm' ? 'Cyber Monday' : 'Black Friday'} deals</h2></div><a href={BF_HUB_PATH}>All Black Friday deals →</a></div><div class="compact-rail">{bfCards.map(card => <DealCard deal={card} variant="row" />)}</div><p class="bf-sub"><a href={BF_DEVELOPERS_PATH}>Sales by developer →</a></p></section>}
-  <div class="home-intro"><div class="masthead-title"><span class="eyebrow">PLUGIN DEALS · LIVE PRICES</span><h1>On sale now</h1></div><p>{cards.length} deals tracked · prices checked {checked}</p></div>
-  {sections.spotlight && <section class="feature-section" aria-label="Featured deals"><div class="feature-main"><DealCard deal={sections.spotlight} variant="spotlight" eager /></div><div class="hot-block"><h2>Worth a look</h2><div class="hot-grid">{sections.hot.map(card => <DealCard deal={card} variant="row" />)}</div></div></section>}
-  <section class="home-section"><div class="section-heading"><div><span class="eyebrow">FIND YOUR SOUND</span><h2>What are you making?</h2></div><a href="/categories/">Browse categories →</a></div><CategoryTiles tiles={categories} chips /></section>
-  {sections.clusters.map(cluster => <section class="home-section brand-cluster home-deal-rail"><div class="section-heading"><div><span class="eyebrow">BRAND SALE<span class="desktop-sale-max"> · UP TO {cluster.summary.max}% OFF</span></span><h2 class="brand-title">{cluster.brand}</h2><p class="brand-meta">{cluster.summary.count} plugins &middot; {cluster.summary.min}&ndash;{cluster.summary.max}% off &middot; from ${cluster.summary.minPrice.toFixed(2)} &middot; ends {new Date(`${cluster.until}T00:00:00Z`).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})}</p><h2 class="brand-title-mobile">{cluster.brand} &middot; {cluster.summary.count} plugins &middot; {cluster.summary.min}&ndash;{cluster.summary.max}% off &middot; from ${cluster.summary.minPrice.toFixed(2)} &middot; ends {new Date(`${cluster.until}T00:00:00Z`).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})}</h2></div><a href={cluster.href}>View all {cluster.count} →</a></div><div class="compact-rail">{cluster.cards.map(card => <DealCard deal={card} variant="row" />)}<a class="cluster-more-row" href={cluster.href}>View all {cluster.count} →</a></div></section>)}
-  {sections.soon.length > 0 && <section class="home-section home-deal-rail"><div class="section-heading"><div><span class="eyebrow">TIME LIMITED</span><h2>Ending soon</h2></div></div><div class="compact-rail">{sections.soon.map(card => <DealCard deal={card} variant="row" />)}</div></section>}
-  <section class="home-section" id="deals"><div class="section-heading"><div><span class="eyebrow">CURRENT DEALS</span><h2><span class="desktop-all-title">All deals</span><span class="mobile-all-title">On sale now</span> <span>({cards.length})</span></h2></div><a href="/plugin-prices/">View all {cards.length} →</a></div><HomeFilters categories={topCategories} /><div id="sale-grid" class="sale-grid">{gridCards.map((card,i) => <div class="grid-item" data-order-off={gridOrders[card.key].off} data-order-until={gridOrders[card.key].until} data-order-price={gridOrders[card.key].price} data-order-low={gridOrders[card.key].low} data-extra={i>=sections.gridInitial.length?'true':undefined}><DealCard deal={card} deferImage={i>=sections.gridInitial.length} /></div>)}</div>{sections.gridExtra.length>0 && <button type="button" id="show-more-deals">Show {sections.gridExtra.length} more deals ↓</button>}{cards.length>gridCards.length && <p class="deals-overflow"><a href="/plugin-prices/">Browse all {cards.length} tracked deals in the price tracker →</a></p>}</section>
-  {freeItems.length>0 && <section class="home-section"><div class="section-heading"><div><span class="eyebrow">OFFICIAL DOWNLOADS</span><h2>Free plugins worth downloading</h2></div><a href="/free/">More free plugins →</a></div><div class="free-grid">{freeItems.map(item => <FreeCard item={item} />)}</div></section>}
-  {guides.length>0 && <section class="home-section"><div class="section-heading"><div><span class="eyebrow">READ & EXPLORE</span><h2>Guides</h2></div><a href="/posts/">All articles →</a></div><div class="guide-grid">{guides.map(post => <GuideCard post={post} />)}</div></section>}
-  <section class="home-section"><div class="section-heading"><div><span class="eyebrow">EXPLORE THE CATALOG</span><h2>Shop by brand</h2></div><a href="/brands/">All brands →</a></div><BrandTiles tiles={brands} /></section>
-  <p class="freshness"><span data-tracked-products={stats.trackedProducts}>{stats.trackedProducts}</span> products tracked since {month} · prices last checked {checked} · <a href="/how-we-track-prices/">How we track prices →</a></p>
-</main><Footer />{ENABLE_PIP_PREVIEW && <script is:inline src="/js/pip-preview.js"></script>}<script is:inline>const saleGrid=document.querySelector('#sale-grid');if(saleGrid&&window.matchMedia('(max-width: 680px)').matches)saleGrid.dataset.view='list';document.querySelectorAll('[data-deal-card] a[href*="pluginboutique.com"]').forEach(link=>link.addEventListener('click',()=>{if(typeof gtag==='undefined')return;const href=link.getAttribute('href')||'';const section=new URL(href).searchParams.get('data1')?.split('--').at(-1);if(!['spotlight','hot','cluster','soon','grid','bf'].includes(section))return;window.dataLayer=window.dataLayer||[];function gt(){window.dataLayer.push(arguments)}gt('event','affiliate_click',{link_url:href,link_text:link.textContent?.trim().slice(0,80),page_title:document.title,link_location:section})}));(function(){var h=document.querySelector('[data-bf-home]');if(h&&new Date(Date.now()+9*3600e3).toISOString().slice(0,10)>h.dataset.bfEnd)h.hidden=true})();document.querySelector('#show-more-deals')?.addEventListener('click',function(){document.querySelectorAll('#sale-grid [data-extra]').forEach(x=>(x.removeAttribute('data-extra'),x.querySelectorAll('[data-image-src]').forEach(holder=>{const img=document.createElement('img');img.src=holder.dataset.imageSrc;img.alt='';img.width=640;img.height=400;img.loading='lazy';img.decoding='async';holder.replaceWith(img)})));this.remove()})</script></body></html>
-<style>
-  .feature-section{align-items:stretch}.feature-main{display:flex}.feature-main :global(.new-deal-card){width:100%}
-  :global(html){overflow-x:clip}
-  :global(.home-main){max-width:1440px;margin:auto;padding:1.5rem 1.5rem 4rem;overflow:hidden}.home-intro{padding:.4rem 0 .7rem}.eyebrow{font:700 .67rem var(--font-mono);letter-spacing:.12em;color:var(--accent)}.home-intro h1{margin:.2rem 0;font:600 clamp(2.2rem,5vw,4rem)/1 var(--font-display);color:var(--text-primary)}.home-intro p{margin:.5rem 0 0;color:var(--text-secondary);font-size:.9rem}.feature-section{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:1rem}.feature-main,.hot-block{min-width:0}.hot-block h2{margin:0 0 .5rem;font:600 1.3rem var(--font-display)}.hot-block{display:flex;flex-direction:column}.hot-grid{flex:1;display:grid;grid-template-columns:1fr;grid-template-rows:repeat(4,minmax(0,1fr));gap:.5rem}.hot-grid :global(.card-copy){padding:.55rem}.hot-grid :global(.support-chip){display:none}.home-section{margin-top:2rem}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1rem;border-bottom:1px solid var(--border);padding-bottom:.65rem}.section-heading h2{margin:.15rem 0 0;font:600 clamp(1.5rem,2.5vw,2.2rem)/1.1 var(--font-display)}.section-heading h2 span{font:400 .85rem var(--font-body);color:var(--text-muted)}.section-heading>a{flex:none;font-size:.78rem}.compact-rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.55rem}.sale-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}.grid-item{min-width:0}.grid-item[data-extra]{display:none}.sale-grid[data-filtered="true"] .grid-item[data-extra]:not([hidden]){display:block}#show-more-deals[hidden]{display:none}#show-more-deals{display:block;margin:1.5rem auto 0;padding:.7rem 1.5rem;border:1px solid var(--accent);background:transparent;color:var(--accent);font:700 .8rem var(--font-mono);cursor:pointer}.free-grid,.guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}.freshness{margin:3rem 0 1.2rem;padding:1rem 0;border-top:1px solid var(--border);color:var(--text-muted);font:.73rem var(--font-mono)}
-  @media(max-width:1050px){.feature-section{grid-template-columns:1fr}.hot-grid{grid-template-columns:1fr;grid-template-rows:none}.compact-rail,.sale-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-  @media(max-width:680px){:global(.home-main){padding:1rem .7rem 3rem}.home-intro{padding:.5rem 0 1rem}.feature-section{display:block}.hot-block{margin-top:1.2rem}.hot-grid{display:grid;grid-template-columns:1fr;grid-template-rows:none;overflow:visible}.hot-grid :global(.new-deal-card){min-width:0}.home-section{margin-top:2.3rem}.section-heading{align-items:start}.section-heading h2{font-size:1.5rem}.section-heading>a{font-size:.68rem;text-align:right}.compact-rail{display:grid;grid-template-columns:1fr;overflow:visible}.compact-rail :global(.new-deal-card){min-width:0}.sale-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.free-grid{display:flex;overflow-x:auto}.free-grid :global(.free-card){min-width:65%}.guide-grid{grid-template-columns:1fr}.freshness{line-height:1.6}}
-</style>
-
-
+  {bfCards.length > 0 && <section class="home-section bf-home" data-bf-home data-bf-end={BF_WINDOW.end} aria-label="Black Friday and Cyber Monday deals"><div class="section-heading"><h2>{bfPhaseNow === 'cm' ? 'Cyber Monday' : 'Black Friday'} deals, ending soonest</h2><a href={BF_HUB_PATH}>All Black Friday deals →</a></div><div class="compact-rail">{bfCards.map(card => <DealCard deal={card} variant="row" demo={false} />)}</div><p class="bf-sub"><a href={BF_DEVELOPERS_PATH}>Sales by developer →</a></p></section>}
+  {heroSlides.length > 0 ? <HomeHero slides={heroSlides} stages={heroStages} next={nextBest} headline={headline} /> : <h1 class="hero-line home-hero-solo" data-ends={headline.ends}><span data-live-count>{headline.count}</span> plugin deals live right now. Prices last checked {headline.checked}.</h1>}
+  <section class="home-section" id="deals"><div class="section-heading"><h2>All deals <span>({cards.length})</span></h2><a href="/plugin-prices/">View all {cards.length} →</a></div><HomeFilters categories={topCategories} /><div id="sale-grid" class="sale-grid">{gridCards.map((card,i) => <div class="grid-item" data-order-off={gridOrders[card.key].off} data-order-until={gridOrders[card.key].until} data-order-price={gridOrders[card.key].price} data-order-low={gridOrders[card.key].low} data-extra={i>=initialCount?'true':undefined}><DealCard deal={card} variant="tile" demo={false} deferImage={i>=initialCount} eager={false} /></div>)}</div>{extraCount>0 && <button type="button" id="show-more-deals">Show {extraCount} more deals ↓</button>}{cards.length>gridCards.length+shown.size && <p class="deals-overflow"><a href="/plugin-prices/">Browse all {cards.length} tracked deals in the price tracker →</a></p>}</section>
+  <section class="home-section" aria-label="Browse by category"><div class="section-heading"><h2>What are you making?</h2><a href="/categories/">Browse categories →</a></div><div class="link-chips">{categories.map(t => <a href={t.href}>{t.label} <span>{t.count}</span></a>)}</div></section>
+  {freeItems.length>0 && <section class="home-section"><div class="section-heading"><h2>Free plugins worth downloading</h2><a href="/free/">More free plugins →</a></div><div class="free-grid">{freeItems.map(item => <a class="free-tile" href={item.url} target="_blank" rel="noopener">{item.image ? <img src={item.image} alt="" width="480" height="300" loading="lazy" decoding="async" /> : <span class="tile-ph" aria-hidden="true">{item.name}</span>}<span><strong>{item.name}</strong><small>Free download from the official site →</small></span></a>)}</div></section>}
+  {guides.length>0 && <section class="home-section"><div class="section-heading"><h2>Guides</h2><a href="/posts/">All articles →</a></div><div class="guide-grid">{guides.map(post => <a class="guide-tile" href={`/posts/${post.id}/`}><img src={post.data.heroImage} alt="" width="480" height="300" loading="lazy" decoding="async" /><span><strong>{post.data.title}</strong>{post.data.description && <small>{post.data.description}</small>}</span></a>)}</div></section>}
+  <section class="home-section"><div class="section-heading"><h2>Shop by brand</h2><a href="/brands/">All brands →</a></div><div class="link-chips">{brands.map(t => <a href={t.href}>{t.brand} <span>{t.count} on sale</span></a>)}</div></section>
+  <p class="freshness"><span data-tracked-products={stats.trackedProducts}>{stats.trackedProducts}</span> products tracked since {month}. Prices last checked {checked}. <a href="/how-we-track-prices/">How we track prices →</a></p>
+</main><Footer /><script is:inline>document.querySelectorAll('[data-deal-card] a[href*="pluginboutique.com"]').forEach(link=>link.addEventListener('click',()=>{if(typeof gtag==='undefined')return;const href=link.getAttribute('href')||'';const section=new URL(href).searchParams.get('data1')?.split('--').at(-1);if(!['spotlight','hot','cluster','soon','grid','bf'].includes(section))return;window.dataLayer=window.dataLayer||[];function gt(){window.dataLayer.push(arguments)}gt('event','affiliate_click',{link_url:href,link_text:link.textContent?.trim().slice(0,80),page_title:document.title,link_location:section})}));(function(){var h=document.querySelector('[data-bf-home]');if(h&&new Date(Date.now()+9*3600e3).toISOString().slice(0,10)>h.dataset.bfEnd)h.hidden=true})();document.querySelector('#show-more-deals')?.addEventListener('click',function(){document.querySelectorAll('#sale-grid [data-extra]').forEach(x=>(x.removeAttribute('data-extra'),x.querySelectorAll('[data-image-src]').forEach(holder=>{const img=document.createElement('img');img.src=holder.dataset.imageSrc;img.alt='';img.width=640;img.height=400;img.loading='lazy';img.decoding='async';holder.replaceWith(img)})));this.remove()})</script></body></html>
 <style is:global>
-  .brand-cluster .brand-title-mobile{display:none}
-  .brand-cluster .brand-meta{margin:.3rem 0 0;color:var(--text-muted);font:400 .85rem/1.4 var(--font-body)}
-  .desktop-sale-max,.desktop-all-title{display:none}
-  .mobile-all-title{font:inherit!important;color:inherit!important}
-  @media(min-width:681px){
-    .brand-cluster .section-heading h2.brand-title{font-size:1.6rem}
-    .home-deal-rail .compact-rail{display:grid;grid-template-columns:repeat(auto-fill,minmax(max(220px, (100% - 2.25rem)/4),1fr));grid-auto-rows:1fr;align-items:stretch;gap:.75rem}
-    .home-deal-rail:not(.brand-cluster) .compact-rail{grid-template-columns:repeat(auto-fit,minmax(max(220px, (100% - 2.25rem)/4),1fr))}
-    .home-deal-rail .variant-row{display:flex;flex-direction:column;height:100%}
-    .home-deal-rail .variant-row .card-main{display:flex;flex-direction:column;flex:1;min-width:0}
-    .home-deal-rail .variant-row .card-art{grid-row:auto;aspect-ratio:16/10;width:100%;flex:none}
-    .home-deal-rail .variant-row .card-art img{object-fit:cover}
-    .home-deal-rail .variant-row .card-copy{display:flex;flex-direction:column;flex:1;min-width:0;padding:.75rem .8rem .35rem}
-    .home-deal-rail .variant-row .card-copy h3{order:0;min-height:2.6em;font-size:1rem;line-height:1.3;font-weight:700;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-    .home-deal-rail .variant-row .signal-row{order:1;margin:.35rem 0 0}
-    .home-deal-rail .variant-row .card-copy-line{order:2;margin:.4rem 0 0;min-height:2.6em;font-size:.85rem;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-    .home-deal-rail .variant-row .card-copy-line[data-copy-kind="maker_quote"]{display:block;overflow:visible}
-    .home-deal-rail .variant-row .card-copy-line[data-copy-kind="maker_quote"] q{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-    .home-deal-rail .variant-row .copy-attribution{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.85rem}
-    .home-deal-rail .variant-row .price{order:3;margin:auto 0 0;padding-top:.7rem}
-    .home-deal-rail .variant-row .price strong{font-size:1.25rem}
-    .home-deal-rail .variant-row .price s{font-size:.85rem}
-    .home-deal-rail .variant-row .off-tag{font-size:1.1rem}
-    .home-deal-rail .variant-row .support-chip{display:none}
-    .home-deal-rail .variant-row .card-cta{display:flex;grid-column:auto;align-self:stretch;justify-content:center;margin:.3rem .8rem .8rem;padding:.55rem .65rem;background:var(--accent);color:var(--bg-base);font-size:.85rem}
-  }
-@media(max-width:680px){
-  .brand-cluster .brand-title,.brand-cluster .brand-meta{display:none}.brand-cluster .brand-title-mobile{display:block}
-  .home-intro{padding:.2rem 0 .55rem}.home-intro .eyebrow{display:none}.home-intro h1{font-size:1.6rem}.home-intro p{margin:.25rem 0 0;font-size:.78rem;white-space:nowrap}
-  .home-section{margin-top:1.4rem}.section-heading{margin-bottom:.55rem;padding-bottom:.4rem}.section-heading h2{font-size:1.25rem}.section-heading .eyebrow{font-size:.58rem}
-  .brand-cluster .section-heading h2{font-size:1.25rem;line-height:1.3}.brand-cluster .section-heading>a{align-self:end}
-  .brand-cluster .compact-rail{gap:.35rem}.brand-cluster .compact-rail>.new-deal-card:nth-child(n+4){display:none}
-  .brand-cluster .variant-row{min-height:64px;max-height:68px;overflow:hidden}.brand-cluster .variant-row .card-art{grid-row:1/2;height:64px}.brand-cluster .variant-row .card-copy{max-height:64px;overflow:hidden}.brand-cluster .variant-row .signal-row,.brand-cluster .variant-row .price s{display:none}.brand-cluster .variant-row h3{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
-  .hot-block{margin-top:.65rem}.hot-grid{gap:.35rem}.hot-grid .variant-row{max-height:72px;overflow:hidden}.hot-grid .variant-row .signal-row{display:none}
-  .category-tiles--chips{gap:.35rem}
-}
-</style>
-
-<style is:global>.bf-home{margin-top:0!important;margin-bottom:1.5rem}.bf-home[hidden]{display:none}.bf-home .bf-sub{margin:.7rem 0 0;font:.8rem var(--font-mono)}.cluster-more-row{display:none}.sale-grid[data-view="list"]{grid-template-columns:1fr}.sale-grid[data-view="list"] .variant-grid{display:grid;grid-template-columns:64px minmax(0,1fr)}.sale-grid[data-view="list"] .variant-grid .card-main{display:contents}.sale-grid[data-view="list"] .variant-grid .card-art{grid-row:1/3;aspect-ratio:1}.sale-grid[data-view="list"] .variant-grid .card-copy{min-height:0;padding:.35rem .55rem}.sale-grid[data-view="list"] .variant-grid .card-copy-line{-webkit-line-clamp:1}.sale-grid[data-view="list"] .variant-grid .card-copy h3{font-size:.85rem}.sale-grid[data-view="list"] .variant-grid .price{margin:.2rem 0 0}.sale-grid[data-view="list"] .variant-grid .price strong{font-size:.9rem}.sale-grid[data-view="list"] .variant-grid .off-tag{font-size:.8rem}.sale-grid[data-view="list"] .variant-grid .category-tag,.sale-grid[data-view="list"] .variant-grid .support-chip,.sale-grid[data-view="list"] .variant-grid .card-cta,.sale-grid[data-view="list"] .variant-grid .signal-row .rarity{display:none}</style>
-<style is:global>
-  @media(max-width:680px){
-    .home-main .category-tiles--chips.category-tiles--chips{display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;gap:.35rem;padding-bottom:.2rem}
-    .home-main .category-tiles--chips.category-tiles--chips .category-tile{flex:none;scroll-snap-align:start}
-    .brand-cluster .cluster-more-row{display:block;padding:.55rem .7rem;border:1px solid var(--border);color:var(--accent);font:700 .8rem var(--font-body);text-decoration:none}
-    .home-deal-rail:not(.brand-cluster) .compact-rail.compact-rail{display:flex;gap:.55rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;padding-bottom:.35rem}
-    .home-deal-rail:not(.brand-cluster) .compact-rail>.new-deal-card{flex:0 0 78%;scroll-snap-align:start;max-height:76px}
-    .home-main .sale-grid[data-view="list"] .variant-grid .card-copy h3{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .home-main .sale-grid[data-view="list"] .variant-grid .card-copy{max-height:72px;overflow:hidden}
-    .home-main .guide-grid.guide-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.55rem}
-    .home-main .guide-grid.guide-grid .guide-card{flex:0 0 82%;scroll-snap-align:start;min-height:130px}
-    .home-main .brand-tiles.brand-tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.55rem}
-    .home-main .brand-tiles.brand-tiles a{flex:0 0 34%;scroll-snap-align:start}
-    .brand-cluster .section-heading h2.brand-title-mobile{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden}
-    .home-main .free-grid .free-art{aspect-ratio:4/1}
-    .home-main .guide-grid.guide-grid .guide-card{max-height:110px;overflow:hidden}
-    .home-main .sale-grid[data-view="list"]{gap:.25rem}
-    .home-main .freshness{margin-top:1.4rem}
-  }
-  .desktop-sale-max{display:none}
-  @media(min-width:681px){
-    .home-main{padding-top:1rem}
-    main.home-main .home-intro.home-intro{display:flex;align-items:end;justify-content:space-between;gap:1rem;padding:.2rem 0 1rem;margin-bottom:.45rem;border-bottom:1px solid var(--border)}
-    main.home-main .home-intro.home-intro .eyebrow{font-size:.72rem}
-    main.home-main .home-intro.home-intro h1{margin:.24rem 0 0;font:600 1.6rem/1.1 var(--font-display)}
-    main.home-main .home-intro.home-intro p{margin:0 0 .12rem;text-align:right;font:.8rem var(--font-mono);white-space:nowrap}
-    .feature-section{grid-template-columns:minmax(0,1.5fr) minmax(310px,1fr);gap:1rem}
-    .hot-block{min-height:0}
-    .hot-block h2{font:600 1.35rem var(--font-display);padding:0 0 .4rem;border-bottom:1px solid var(--border)}
-    .hot-grid{grid-template-rows:repeat(4,minmax(0,1fr));gap:.45rem}
-    .home-section{margin-top:2.5rem}
-    .section-heading{padding-bottom:.65rem;margin-bottom:1rem;align-items:end}
-    .section-heading .eyebrow{font-size:.72rem}
-    .section-heading h2{font:600 1.8rem/1.1 var(--font-display)}
-    .desktop-all-title{display:inline;font:inherit!important;color:inherit!important}
-    .mobile-all-title{display:none}
-    .section-heading>a{font:.8rem var(--font-mono);color:var(--accent);text-decoration:none}
-    .section-heading>a:hover{text-decoration:underline}
-    .brand-cluster .brand-meta{font-size:.8rem}
-    .desktop-sale-max{display:inline}
-    .category-tiles--chips{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:.5rem;padding-bottom:.2rem}
-    .category-tiles--chips .category-tile{flex:none;border:1px solid var(--border);background:transparent;padding:.55rem .8rem}
-    .category-tiles--chips .category-tile strong{font:600 .8rem var(--font-mono)}
-    .category-tiles--chips .category-tile:hover{border-color:var(--accent);color:var(--accent)}
-    .home-deal-rail:not(.brand-cluster){border:1px solid var(--border);border-left:3px solid #a45251;padding:1rem;background:linear-gradient(90deg,rgba(164,82,81,.07),transparent 30%)}
-    .home-deal-rail:not(.brand-cluster) .section-heading{margin-bottom:.8rem}
-    .compact-rail,.sale-grid{gap:.75rem}
-    .home-deal-rail .variant-row .signal-row{display:none}
-    .home-deal-rail .variant-row .card-cta{align-self:flex-end;width:auto;margin:-2.7rem .8rem .7rem;padding:.45rem .7rem;border:1px solid var(--accent);background:transparent;color:var(--accent);font-size:0}
-    .home-deal-rail .variant-row .card-cta::before{content:'Get deal';font:700 .8rem var(--font-body)}
-  }
-  @media(min-width:681px) and (max-width:1050px){.feature-section{grid-template-columns:1fr}.hot-grid{grid-template-columns:1fr;grid-template-rows:repeat(4,80px)}}
+  html{overflow-x:clip}
+  .home-main{max-width:1440px;margin:auto;padding:var(--sp-5) var(--sp-5) var(--sp-12);overflow:hidden}
+  .home-hero-solo{margin:0 0 var(--sp-6)}
+  .home-section{margin-top:var(--sp-8)}
+  .section-heading{display:flex;align-items:end;justify-content:space-between;gap:var(--sp-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border)}
+  .section-heading h2{margin:0;font:600 var(--fs-xl) / 1.15 var(--font-display)}
+  .section-heading h2 span{font:400 var(--fs-md) var(--font-body);color:var(--text-muted)}
+  .section-heading>a{flex:none;display:inline-flex;align-items:center;min-height:44px;font-size:var(--fs-sm);text-align:right}
+  .compact-rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-2)}
+  .bf-sub{margin:var(--sp-2) 0 0;font-size:var(--fs-sm)}
+  .sale-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--sp-3)}
+  .grid-item{min-width:0}
+  .grid-item[data-extra]{display:none}
+  .sale-grid[data-filtered="true"] .grid-item[data-extra]:not([hidden]){display:block}
+  .grid-item[hidden]{display:none}
+  #show-more-deals{display:block;min-height:48px;margin:var(--sp-5) auto 0;padding:0 var(--sp-5);border:1px solid var(--accent);border-radius:var(--radius);background:transparent;color:var(--accent);font:700 var(--fs-md) var(--font-body);cursor:pointer}
+  #show-more-deals:hover{background:var(--accent);color:var(--c-buy-ink)}
+  #show-more-deals:focus-visible{outline:2px solid var(--text-primary);outline-offset:2px}
+  #show-more-deals[hidden]{display:none}
+  .deals-overflow{margin:var(--sp-3) 0 0;text-align:center;font-size:var(--fs-sm)}
+  .link-chips{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+  .link-chips a{display:inline-flex;align-items:center;gap:var(--sp-2);min-height:44px;padding:0 var(--sp-3);border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-card);color:var(--text-primary);font-size:var(--fs-sm);text-decoration:none}
+  .link-chips a:hover{border-color:var(--accent)}
+  .link-chips a:focus-visible{outline:2px solid var(--text-primary);outline-offset:2px}
+  .link-chips a span{color:var(--text-muted)}
+  .free-grid,.guide-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-3)}
+  .guide-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .free-tile,.guide-tile{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:var(--radius);background:var(--bg-card);color:var(--text-primary);text-decoration:none}
+  .free-tile img,.guide-tile img{display:block;width:100%;aspect-ratio:16 / 10;object-fit:cover}
+  .free-tile .tile-ph{display:grid;place-items:center;aspect-ratio:16 / 10;padding:var(--sp-3);background:var(--border);color:var(--accent);font:600 var(--fs-xl) var(--font-display)}
+  .free-tile span:not(.tile-ph),.guide-tile span{display:flex;flex-direction:column;gap:var(--sp-1);padding:var(--sp-3)}
+  .free-tile strong,.guide-tile strong{font-size:var(--fs-md);line-height:1.3}
+  .free-tile small,.guide-tile small{font-size:var(--fs-sm);line-height:1.4;color:var(--text-muted)}
+  .guide-tile small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .free-tile:hover,.guide-tile:hover{background:var(--border)}
+  .free-tile:focus-visible,.guide-tile:focus-visible{outline:2px solid var(--text-primary);outline-offset:2px}
+  .freshness{margin:var(--sp-8) 0 var(--sp-3);padding:var(--sp-3) 0;border-top:1px solid var(--border);color:var(--text-muted);font-size:var(--fs-sm);line-height:1.6}
+  @media(max-width:1280px){.sale-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.free-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:1024px){.sale-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.compact-rail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:680px){.home-main{padding:var(--sp-3) var(--sp-2) var(--sp-8)}.sale-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-2)}.compact-rail{grid-template-columns:1fr}.guide-grid,.free-grid{grid-template-columns:1fr}.section-heading{align-items:start;flex-wrap:wrap}.section-heading h2{font-size:var(--fs-lg)}}
 </style>

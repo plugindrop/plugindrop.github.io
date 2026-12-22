@@ -9,33 +9,40 @@ test('home density counts cards, copy, images and initially visible cards', () =
   assert.equal(m.M1, 2); assert.equal(m.M2, 1); assert.equal(m.M3, 2); assert.equal(m.M4, 1);
   assert.equal(m.M5, 2); assert.equal(m.M6, 3); assert.equal(m.M12.maxBrandShare, null);
 });
-test('home exposes view buttons and a responsive list initializer', () => {
+test('home has one trusted hero, a 5-column tile grid and no view toggle or video buttons', () => {
   const filters = readFileSync(new URL('../src/components/HomeFilters.astro', import.meta.url), 'utf8');
-  assert.match(filters, /data-view-choice="grid"/);
-  assert.match(filters, /data-view-choice="list"/);
+  assert.doesNotMatch(filters, /data-view-choice/);
   assert.match(filters, /aria-pressed/);
-  assert.match(filters, /matchMedia\('\(max-width: 680px\)'\)/);
-});
-test('home feature uses four rows, text category chips, and sourced formats', () => {
   const html = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
-  const hot = html.match(/class="hot-grid"[^>]*>([\s\S]*?)<\/div><\/div><\/section>/)?.[1] ?? '';
-  assert.equal((hot.match(/variant-row/g) ?? []).length, 4);
-  const categories = html.match(/class="category-tiles[^\"]*"[^>]*>([\s\S]*?)<\/div>/)?.[1] ?? '';
-  assert.equal((categories.match(/<img\b/g) ?? []).length, 0);
-  assert.match(html, /variant-spotlight[^>]*data-formats="[^"]+"/);
+  assert.equal((html.match(/<h1\b/g) ?? []).length, 1);
+  assert.match(html, /data-heroset/);
+  assert.ok((html.match(/class="hero-buy"/g) ?? []).length >= 1);
+  assert.doesNotMatch(html, /pip-preview/);
+  assert.doesNotMatch(html, /class="demo-tag"/);
+  assert.match(readFileSync(new URL('../src/pages/index.astro', import.meta.url), 'utf8'), /repeat\(5,minmax\(0,1fr\)\)/);
+});
+test('home tiles carry the price plate as the affiliate button and a days-left chip', () => {
+  const html = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
+  const items = [...html.matchAll(/<div class="grid-item"[^>]*>([\s\S]*?)<\/article><\/div>/g)].map(match => match[1]);
+  assert.ok(items.length > 0);
+  for (const item of items) {
+    assert.match(item, /class="card-cta"[^>]*data-buy/);
+    assert.match(item, /rel="noopener sponsored"/);
+  }
+  assert.ok(items.some(item => /data-days/.test(item)));
+});
+test('a percentage badge only appears on trusted list prices', () => {
+  const html = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
+  for (const m of html.matchAll(/<article[^>]*data-trust="(\w+)"[^>]*>([\s\S]*?)<\/article>/g)) {
+    if (m[1] !== 'ok') assert.doesNotMatch(m[2], /class="off-tag"|class="hero-off"/);
+  }
 });
 test('every sale grid item has four order attributes', () => {
   const html = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
   const items = [...html.matchAll(/<div class="grid-item"[^>]*>/g)].map(match => match[0]);
   assert.ok(items.length > 0);
-  assert.equal(items.filter(item => !item.includes('data-extra')).length, 12);
+  assert.equal(items.filter(item => !item.includes('data-extra')).length, Math.min(20, items.length));
   for (const item of items) for (const key of ['off', 'until', 'price', 'low']) assert.match(item, new RegExp(`data-order-${key}="\\d+"`));
-});
-test('has-demo filter matches video-bearing sale cards', () => {
-  const html = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
-  const items = [...html.matchAll(/<div class="grid-item"[^>]*>([\s\S]*?)<\/article><\/div>/g)].map(match => match[1]);
-  assert.ok(items.length > 0);
-  assert.equal(items.filter(item => /data-filter="[^"]*has-demo/.test(item)).length, items.filter(item => /data-video-id="[^"]+"/.test(item)).length);
 });
 test('sorting reveals every deal and restored sort is applied on init', () => {
   const filters = readFileSync(new URL('../src/components/HomeFilters.astro', import.meta.url), 'utf8');

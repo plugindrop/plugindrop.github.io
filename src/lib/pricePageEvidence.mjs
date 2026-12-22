@@ -2,6 +2,7 @@ import { MEASURED_SOURCES } from './siteStats.mjs';
 import { listSaleEpisodes } from './indexPolicy.mjs';
 import { categoryForProduct } from './categoryInference.mjs';
 import { lowestSeen } from './priceBasis.mjs';
+import { discountFloor } from './dealDisplay.mjs';
 
 export const MIN_CATEGORY_PEERS = 5;
 export const FRESH_DAYS = 7;
@@ -47,7 +48,7 @@ export function episodeRows(entry) {
   const depthOf = (episode) => {
     const depths = checks.filter((row) => row.date >= episode.start && row.date <= episode.end
       && finite(row.sale) && finite(row.regular) && row.regular > row.sale)
-      .map((row) => ({ depth: Math.round((1 - row.sale / row.regular) * 100), date: row.date }));
+      .map((row) => ({ depth: discountFloor(row.regular, row.sale), date: row.date }));
     return depths.reduce((best, row) => row.depth > (best?.depth ?? -1) ? row : best, null);
   };
   return episodes.map((episode, index) => {

@@ -1,0 +1,722 @@
+{
+ "ACE Studio 2 0 Artist Pro Lifetime License": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "AIR Legends Pack": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video"
+ },
+ "Addictive Drums 2 Classic Rock Collection": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "Addictive Drums 2 Custom Collection": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "Addictive Drums 2 Custom XL Collection": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "Addictive Drums 2 Custom XXL Collection": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "Ample Guitar M Lite II": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "Ample Sound Ample Guitar M": {
+  "hide": true,
+  "reason": "review: manual (video is Ample Guitar v4 preview, product mismatch)"
+ },
+ "AmpliTube 5 MAX v2": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "Arturia Analog Lab Intro": {
+  "hide": true,
+  "reason": "review: manual (video is for Analog Lab Play, edition unclear)"
+ },
+ "Arturia Analog Lab Pro": {
+  "hide": true,
+  "reason": "review: manual (video is for Analog Lab V (older edition))"
+ },
+ "Arturia Jup-8 V": {
+  "hide": true,
+  "reason": "review: low-overlap,older-than-15y"
+ },
+ "Arturia Piano V3": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "Arturia V Collection 11 Pro": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "BEAM 2.0": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "BFD 3.5": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "Baby Audio Complete Bundle": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Baby Audio Grainferno": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Baby Audio SubCulture": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Bismuth": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Cableguys ShaperBox 3": {
+  "hide": true,
+  "reason": "review: manual (8-year-old ShaperBox 1 era review)"
+ },
+ "Carbon Electra 2": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Cherry Audio Dreamsynth": {
+  "hide": true,
+  "reason": "review: product-not-in-title,low-overlap"
+ },
+ "Cherry Audio KR 55C Drum Machine": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "Cherry Audio P 10 Synthesizer": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "Cherry Audio Voltage Modular Core + Electro Drums": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video"
+ },
+ "Cherry Audio Voltage Modular Ignite": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "Cherry Audio Voltage Modular Nucleus": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "Cherry Audio Year One Collection": {
+  "hide": true,
+  "reason": "review: product-not-in-title,low-overlap"
+ },
+ "E1": {
+  "hide": true,
+  "reason": "review: manual (one-token product name; video is an unrelated marketing channel upload)"
+ },
+ "Empirical Labs EL8 Distressor Compressor": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "Essential Plugin Bundle": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Eventide EQ65": {
+  "hide": true,
+  "reason": "review: older-than-15y"
+ },
+ "Evolve Dark Matter": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "Evolve Elastic Lite": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "Excite Audio Bundle": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Excite Audio Bundle Crossgrade From Any Excite Audio Product": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "FabFilter Creative Bundle": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "FabFilter Mastering Bundle": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video"
+ },
+ "FabFilter Total Bundle": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video"
+ },
+ "INTENSITY 2": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "KORG Collection 6 Upgrade from KORG Collection 4": {
+  "hide": true,
+  "reason": "review: shared-video,upgrade-product-generic-video"
+ },
+ "Kilohearts Multipass": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "LX480 Essentials": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "LennarDigital Sylenth1": {
+  "hide": true,
+  "reason": "review: older-than-15y"
+ },
+ "Lines": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "MAutoAlign": {
+  "hide": true,
+  "reason": "review: older-than-15y"
+ },
+ "MC2000 Multi Band Compressor Native v7": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "MODO MAX": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "MRhythmizer": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Melody Sauce 3 Upgrade from Melody Sauce 1 2": {
+  "hide": true,
+  "reason": "review: shared-video,upgrade-product-generic-video"
+ },
+ "Melodyne 5 Assistant Upgrade from Melodyne Essential": {
+  "hide": true,
+  "reason": "review: upgrade-product-generic-video"
+ },
+ "Melodyne 5 Essential": {
+  "hide": true,
+  "reason": "unfit: negative-title"
+ },
+ "Melodyne 5 Studio Upgrade from Melodyne Essential": {
+  "hide": true,
+  "reason": "review: upgrade-product-generic-video"
+ },
+ "Minimal Audio Rift 2.0": {
+  "hide": true,
+  "reason": "review: manual (video predates Rift 2.0)"
+ },
+ "Motion Bundle Upgrade from any Motion product": {
+  "hide": true,
+  "reason": "review: upgrade-product-generic-video"
+ },
+ "Motion Fractal Upgrade from any Motion Lite": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Motion: Fractal": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Neutron 5 Crossgrade from any paid iZotope product": {
+  "hide": true,
+  "reason": "review: shared-video,upgrade-product-generic-video"
+ },
+ "Ozone 12 Advanced Update from any previous version of Ozone Advanced": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video,upgrade-product-generic-video"
+ },
+ "Platinum": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Playbeat 4": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "Plugin Alliance Lindell 80 Series": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "Plugin Alliance SPL Vitalizer": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "Plugin Alliance Shadow Hills Mastering Compressor": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "ProjectSAM True Strike 2": {
+  "hide": true,
+  "reason": "review: older-than-15y"
+ },
+ "Pulsar Vocal Studio": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "Pythor V2": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "RC-20 Retro Color v2": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video"
+ },
+ "RC-20 Retro Color v2 Upgrade": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video,upgrade-product-generic-video"
+ },
+ "Relab Development LX480 Complete": {
+  "hide": true,
+  "reason": "unfit: negative-title"
+ },
+ "Relooper": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Roland Vintage Keys Essentials Bundle": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video"
+ },
+ "SSL Blitzer": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "SSL Native Channel Strip 2": {
+  "hide": true,
+  "reason": "review: manual (8-year-old audio-examples video, version unclear)"
+ },
+ "SSL Native X-Comp": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "SSL Native X-EQ 2": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "SSL Native X-Echo": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "SSL Native X-Phase": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "SSL Native X-Saturator": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "SSL Native X-ValveComp": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "SSL X-Gate": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "SSL X-Limit": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "Scaler EQ Pro": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video"
+ },
+ "Scaler EQ Pro Upgrade": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video,upgrade-product-generic-video"
+ },
+ "Solid State Logic SSL Fusion Bundle": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Sonnox Oxford SuprEsser": {
+  "hide": true,
+  "reason": "review: older-than-15y"
+ },
+ "Sonnox Producer Power Bundle Oxford Inflator Oxford Limiter": {
+  "hide": true,
+  "reason": "review: low-overlap,older-than-15y"
+ },
+ "Sonnox Vocal Production Bundle Oxford Inflator Claro": {
+  "hide": true,
+  "reason": "review: low-overlap,older-than-15y"
+ },
+ "SoundID VoiceAI Perpetual License Key": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "Soundtoys Devil-Loc Deluxe": {
+  "hide": true,
+  "reason": "review: older-than-15y"
+ },
+ "Soundtoys Effect Rack": {
+  "hide": true,
+  "reason": "review: manual (video covers only Crystallizer)"
+ },
+ "Soundtoys PhaseMistress": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "Soundtoys Tremolator": {
+  "hide": true,
+  "reason": "review: low-overlap,older-than-15y"
+ },
+ "Summit Audio Grand Channel": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Synthesizer V Studio 2 Pro": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "TDR Special Filters Bundle": {
+  "hide": true,
+  "reason": "unfit: music-topic-channel,no-token-overlap"
+ },
+ "TONEX MAX": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "TRINITY": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Tokyo Dawn Labs TDR Nova GE": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "Total Studio 5 MAX": {
+  "hide": true,
+  "reason": "unfit: negative-title,no-token-overlap"
+ },
+ "UAD 1176 Classic Limiter Collection": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD A Type Multiband Dynamic Enhancer": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD API 2500 Bus Compressor": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD API Vision Channel Strip": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Anthem Analog Synthesizer": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Avalon VT 737 Tube Channel Strip": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Brigade Chorus Pedal": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Capitol Chambers": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Capitol Mastering Compressor": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Capitol Studios": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Cooper Time Cube Delay": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD EMT 250 Classic Electronic Reverb": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "UAD Electra 88 Vintage Keyboard Studio": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Emperical Labs FATSO Tape Simulator": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "UAD Enigmatic 82 Overdrive Special Amp": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Fairchild Tube Limiter Collection": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "UAD Galaxy Tape Echo": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Helios Type 69 Preamp and EQ Collection": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Hitsville EQ Collection": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Hitsville Reverb Chambers": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD LA-2A Collection": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD LUNA Studio": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Lexicon 224 Digital Reverb": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Little Labs Voice of God": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Manley Massive Passive": {
+  "hide": true,
+  "reason": "review: older-than-15y"
+ },
+ "UAD Manley VOXBOX Channel Strip": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Manley Vari Mu": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Mix Tape Pro": {
+  "hide": true,
+  "reason": "unfit: negative-title"
+ },
+ "UAD Moog Minimoog": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Native Classics Bundle": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video"
+ },
+ "UAD Native Pro Bundle": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "UAD Native Producer Bundle": {
+  "hide": true,
+  "reason": "review: product-not-in-title,low-overlap"
+ },
+ "UAD Native Studio Bundle": {
+  "hide": true,
+  "reason": "review: product-not-in-title,shared-video"
+ },
+ "UAD Neve 1073": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Ocean Way Studios Deluxe": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "UAD Opal Morphing Synth": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Oxide Tape Recorder": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Pultec Passive EQ Collection": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Ravel Grand Piano": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Ruby 63 Top Boost Amp": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD SSL 4000 E Channel Strip": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "UAD SSL 4000 G Bus Compressor": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "UAD Spark": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Studer A800 Tape Recorder": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Studio D Chorus": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Teletronix LA 2A Leveler Collection": {
+  "hide": true,
+  "reason": "review: shared-video"
+ },
+ "UAD Teletronix LA 3A Audio Leveler": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Topline Vocal Suite": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Topline Vocal Tune": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD UA 175B 176 Tube Compressor Collection": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD UA LA 6176 Signature Channel Strip": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "UAD Waterfall B3 Organ": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD Waterfall Rotary Speaker": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UAD dbx 160 Compressor Limiter": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "UJAM SELECT 5 Bundle": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "VPS Avenger 2": {
+  "hide": true,
+  "reason": "unfit: negative-title"
+ },
+ "Valhalla Delay": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "Valhalla Shimmer": {
+  "official": false,
+  "reason": "official flag not backed by channel-ID + product match"
+ },
+ "Virtual Pianist Bundle": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "WAVESTATION": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Waves CLA-2A": {
+  "hide": true,
+  "reason": "review: shared-video,older-than-15y"
+ },
+ "Waves CLA-76": {
+  "hide": true,
+  "reason": "review: shared-video,older-than-15y"
+ },
+ "Waves Gold Bundle": {
+  "hide": true,
+  "reason": "review: product-not-in-title,low-overlap"
+ },
+ "Waves Kramer Master Tape": {
+  "hide": true,
+  "reason": "review: older-than-15y"
+ },
+ "Waves Mercury Bundle": {
+  "hide": true,
+  "reason": "review: older-than-15y"
+ },
+ "Waves Platinum Bundle": {
+  "hide": true,
+  "reason": "review: product-not-in-title,low-overlap,shared-video"
+ },
+ "Waves PuigTec EQs": {
+  "hide": true,
+  "reason": "review: product-not-in-title,low-overlap"
+ },
+ "Waves Renaissance Vox": {
+  "hide": true,
+  "reason": "review: manual (generic mixing tutorial)"
+ },
+ "Waves Vocal Rider": {
+  "hide": true,
+  "reason": "review: older-than-15y"
+ },
+ "Wavesfactory Trackspacer": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "X-DynEQ": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "Xfer Cthulhu": {
+  "hide": true,
+  "reason": "unfit: short-video"
+ },
+ "dime[ms]": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "dime[tt]": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "iZotope FXEQ": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ },
+ "iZotope Ozone 12 Advanced": {
+  "hide": true,
+  "reason": "review: low-overlap,shared-video"
+ },
+ "iZotope RX 12 Standard": {
+  "hide": true,
+  "reason": "unfit: negative-title"
+ },
+ "iZotope Trash": {
+  "hide": true,
+  "reason": "unfit: no-token-overlap"
+ },
+ "u he Diva Free Ambient Depths Expansion": {
+  "hide": true,
+  "reason": "review: low-overlap"
+ }
+}
