@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "source": "price_history.json",
   "methodology_url": "/how-we-track-prices/",
   "min_month": "2026-07",
@@ -10,20 +10,20 @@
       "month": "2026-12",
       "label": "December 2026",
       "is_current": true,
-      "generated_at": "2026-12-21",
-      "observations": 10185,
-      "products_tracked": 640,
-      "products_on_sale": 524,
-      "on_sale_pct": 81.9,
+      "generated_at": "2026-12-22",
+      "observations": 10696,
+      "products_tracked": 641,
+      "products_on_sale": 527,
+      "on_sale_pct": 82.2,
       "avg_discount_pct": 55.5,
-      "median_discount_pct": 51.0,
+      "median_discount_pct": 51,
       "discount_buckets": {
         "1-19": 2,
-        "20-39": 80,
-        "40-59": 247,
-        "60+": 195
+        "20-39": 78,
+        "40-59": 251,
+        "60+": 196
       },
-      "all_time_low_hits": 424,
+      "all_time_low_hits": 426,
       "deepest_discounts": [
         {
           "name": "Thenatan Full Bundle",
@@ -286,17 +286,17 @@
       "by_category": [
         {
           "category": "Other",
-          "tracked": 491,
-          "on_sale": 399,
-          "on_sale_pct": 81.3,
+          "tracked": 492,
+          "on_sale": 401,
+          "on_sale_pct": 81.5,
           "avg_discount_pct": 55.8
         },
         {
           "category": "Synth",
           "tracked": 23,
-          "on_sale": 15,
-          "on_sale_pct": 65.2,
-          "avg_discount_pct": 48.2
+          "on_sale": 16,
+          "on_sale_pct": 69.6,
+          "avg_discount_pct": 47.3
         },
         {
           "category": "Effects",
@@ -310,7 +310,7 @@
           "tracked": 17,
           "on_sale": 16,
           "on_sale_pct": 94.1,
-          "avg_discount_pct": 48.4
+          "avg_discount_pct": 49.6
         },
         {
           "category": "Compressor",
@@ -352,7 +352,7 @@
           "tracked": 8,
           "on_sale": 8,
           "on_sale_pct": 100.0,
-          "avg_discount_pct": 60.5
+          "avg_discount_pct": 61.8
         },
         {
           "category": "Utility",
@@ -393,9 +393,9 @@
       "by_brand": [
         {
           "category": "Other",
-          "tracked": 272,
-          "on_sale": 232,
-          "on_sale_pct": 85.3,
+          "tracked": 273,
+          "on_sale": 234,
+          "on_sale_pct": 85.7,
           "avg_discount_pct": 56.7
         },
         {
@@ -471,8 +471,8 @@
         {
           "category": "u-he",
           "tracked": 11,
-          "on_sale": 1,
-          "on_sale_pct": 9.1,
+          "on_sale": 2,
+          "on_sale_pct": 18.2,
           "avg_discount_pct": 34
         },
         {
@@ -522,7 +522,7 @@
           "tracked": 5,
           "on_sale": 5,
           "on_sale_pct": 100.0,
-          "avg_discount_pct": 34
+          "avg_discount_pct": 40
         },
         {
           "category": "XLN Audio",
@@ -611,16 +611,16 @@
       ],
       "vs_previous_month": {
         "month": "2026-11",
-        "on_sale_pct_delta": -1.4,
+        "on_sale_pct_delta": -1.1,
         "avg_discount_pct_delta": -0.9,
-        "products_tracked_delta": 19
+        "products_tracked_delta": 20
       }
     },
     {
       "month": "2026-11",
       "label": "November 2026",
       "is_current": false,
-      "generated_at": "2026-12-21",
+      "generated_at": "2026-12-22",
       "observations": 9948,
       "products_tracked": 621,
       "products_on_sale": 517,
@@ -1230,7 +1230,7 @@
       "month": "2026-10",
       "label": "October 2026",
       "is_current": false,
-      "generated_at": "2026-12-21",
+      "generated_at": "2026-12-22",
       "observations": 3527,
       "products_tracked": 526,
       "products_on_sale": 263,
@@ -1243,7 +1243,7 @@
         "40-59": 91,
         "60+": 123
       },
-      "all_time_low_hits": 154,
+      "all_time_low_hits": 153,
       "deepest_discounts": [
         {
           "name": "TOTAL VI MAX 2",
@@ -1840,7 +1840,7 @@
       "month": "2026-09",
       "label": "September 2026",
       "is_current": false,
-      "generated_at": "2026-12-21",
+      "generated_at": "2026-12-22",
       "observations": 3560,
       "products_tracked": 503,
       "products_on_sale": 271,
@@ -2464,7 +2464,7 @@
       "month": "2026-08",
       "label": "August 2026",
       "is_current": false,
-      "generated_at": "2026-12-21",
+      "generated_at": "2026-12-22",
       "observations": 3566,
       "products_tracked": 419,
       "products_on_sale": 254,
@@ -2477,7 +2477,7 @@
         "40-59": 91,
         "60+": 93
       },
-      "all_time_low_hits": 125,
+      "all_time_low_hits": 124,
       "deepest_discounts": [
         {
           "name": "TOTAL VI MAX 2",
@@ -3053,7 +3053,7 @@
       "month": "2026-07",
       "label": "July 2026",
       "is_current": false,
-      "generated_at": "2026-12-21",
+      "generated_at": "2026-12-22",
       "observations": 1963,
       "products_tracked": 285,
       "products_on_sale": 140,
@@ -3066,7 +3066,7 @@
         "40-59": 52,
         "60+": 60
       },
-      "all_time_low_hits": 81,
+      "all_time_low_hits": 80,
       "deepest_discounts": [
         {
           "name": "CARBON",
