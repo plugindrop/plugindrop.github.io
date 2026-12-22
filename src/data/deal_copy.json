@@ -14818,5 +14818,80 @@
     "maker_quote": "Dialekt offers Rolls, Trig Conditions, and adjustable Tempo and Length per track.",
     "maker_quote_source_url": "https://www.pluginboutique.com/product/1-Instruments/6-Groovebox/14669-Dialekt",
     "maker_quote_retrieved": "2026-12-22"
+  },
+  "Native Instruments Electric Keys Reeds Duo": {
+    "pbProductId": "16680",
+    "brand": null,
+    "product": "Native Instruments Electric Keys Reeds Duo",
+    "category": null,
+    "tagline": "Two reed electric pianos with snappy attack and soulful warmth",
+    "source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/16680-Electric-Keys-Reeds-Duo",
+    "retrieved": "2026-12-23",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/16680-Electric-Keys-Reeds-Duo",
+    "tagline_source_quote": "loved for their snappy attack, expressive growl, and unmistakable warmth",
+    "tagline_checked": "2026-12-23",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 1,
+    "maker_quote": null,
+    "maker_quote_source_url": null,
+    "maker_quote_retrieved": null
+  },
+  "Native Instruments Scene Saguaro": {
+    "pbProductId": "18588",
+    "brand": null,
+    "product": "Native Instruments Scene Saguaro",
+    "category": null,
+    "tagline": "Blend drones, breathy flutes, and processed vocals via XY pad",
+    "source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/18588-Scene-Saguaro-",
+    "retrieved": "2026-12-23",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/18588-Scene-Saguaro-",
+    "tagline_source_quote": "heavy drones and breathy flutes alongside processed traditional instruments and vocals",
+    "tagline_checked": "2026-12-23",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 1,
+    "maker_quote": "Scene: Saguaro transports you to a civilisation built on sand, where ancient rituals meet advanced technologies.",
+    "maker_quote_source_url": "https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/18588-Scene-Saguaro-",
+    "maker_quote_retrieved": "2026-12-23"
+  },
+  "XLN Audio Addictive Drums 2": {
+    "pbProductId": "18589",
+    "brand": null,
+    "product": "XLN Audio Addictive Drums 2",
+    "category": null,
+    "tagline": "Full drum production studio with authentic kits and MIDI beats",
+    "source_url": "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18589-Addictive-Drums-2",
+    "retrieved": "2026-12-23",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18589-Addictive-Drums-2",
+    "tagline_source_quote": "Full drum production studio with authentic kits, built-in mixer, and studio effects",
+    "tagline_checked": "2026-12-23",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 1,
+    "maker_quote": "Addictive Drums delivers authentic drums that make any track sound great right away.",
+    "maker_quote_source_url": "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18589-Addictive-Drums-2",
+    "maker_quote_retrieved": "2026-12-23"
   }
 }
