@@ -126,9 +126,21 @@ const basisLine = (n, f) => f.basis.kind === 'page'
 const earlier = (f) => f.sales.slice(0, -1);
 const lowOf = (s) => Math.min(...s.map((x) => x.low));
 
-export function buildDecisionAnswers(name, f, availabilityAnswer, { buildDate } = {}) {
+// offerState (detailOfferModel().state): anything but 'buy' means the page may not state a price, %, or end date.
+// showPercent=false (list price not trusted: always_on_sale / unverified) drops every "% off" wording.
+const UNASSERTED = {
+  check: "The current price isn't confirmed — check the store page for today's price.",
+  ended: 'The sale has ended — check the store page for the current price.',
+  unavailable: "The store link is currently unavailable, so we can't confirm a current price.",
+};
+export function buildDecisionAnswers(name, f, availabilityAnswer, { buildDate, offerState = 'buy', showPercent = true } = {}) {
   const out = [];
   const add = (key, q, parts) => out.push({ key, q, a: parts.filter(Boolean).join(' ') });
+  if (offerState !== 'buy') {
+    add('price', `What is the current price of ${name}?`, [UNASSERTED[offerState] ?? UNASSERTED.check]);
+    add('availability', `Is ${name} available on Plugin Boutique?`, [availabilityAnswer]);
+    return out;
+  }
   if (f.state === 'on_sale') {
     const r = f.latestPriced, p = r.sale, e = earlier(f), m = lowOf(e);
     const stale = buildDate && (days(r.date, buildDate) < 0 || days(r.date, buildDate) > 7);
@@ -142,7 +154,7 @@ export function buildDecisionAnswers(name, f, availabilityAnswer, { buildDate } 
       const ep = [...e].reverse().find((s) => s.low === m);
       comparison = `That is ${diff(p, m)} above ${e.length === 1 ? 'the one earlier sale' : `the lowest of the ${e.length} earlier sales`} we tracked (${money(m)}, first seen ${ep.start}).`;
     }
-    const pctPart = finite(r.regular) && r.regular > p ? r.reg_src === 'page'
+    const pctPart = !showPercent ? '' : finite(r.regular) && r.regular > p ? r.reg_src === 'page'
       ? ` (${pct(p, r.regular)}% off ${money(r.regular)})`
       : ` (${pct(p, r.regular)}% below our reference list price of ${money(r.regular)})` : '';
     add('compare', stale ? `How did the ${money(p)} we last recorded compare with past prices for ${name}?` : `How does today's ${money(p)} compare with past prices for ${name}?`, [
@@ -164,8 +176,8 @@ export function buildDecisionAnswers(name, f, availabilityAnswer, { buildDate } 
   } else if (f.state === 'list') {
     const s = f.sales, lo = lowOf(s), hi = Math.max(...s.map((x) => x.low)), l = f.basis.value;
     const subject = s.length === 1 ? 'The one sale' : s.length === 2 ? 'Both sales' : `All ${s.length} sales`;
-    const sale = lo === hi ? `${subject} we tracked at Plugin Boutique went to ${money(lo)}${l > lo ? `, ${diff(l, lo)} less (${pct(lo, l)}% off).` : '.'}`
-      : `The ${s.length} sales we tracked at Plugin Boutique went to between ${money(lo)} and ${money(hi)}${l > hi ? `, ${diff(l, hi)} to ${diff(l, lo)} less (${pct(hi, l)}–${pct(lo, l)}% off).` : '.'}`;
+    const sale = lo === hi ? `${subject} we tracked at Plugin Boutique went to ${money(lo)}${l > lo ? `, ${diff(l, lo)} less${showPercent ? ` (${pct(lo, l)}% off)` : ''}.` : '.'}`
+      : `The ${s.length} sales we tracked at Plugin Boutique went to between ${money(lo)} and ${money(hi)}${l > hi ? `, ${diff(l, hi)} to ${diff(l, lo)} less${showPercent ? ` (${pct(hi, l)}–${pct(lo, l)}% off)` : ''}.` : '.'}`;
     add('discount', `How much cheaper does ${name} get on sale?`, [basisLine(name, f), sale, confirmedLine(f), archiveLine(f), unreadable(f)]);
     const last = s.at(-1), d = f.latestPriced.date, k = f.checks.filter((r) => r.date > last.end).length, b = f.breaks;
     let breakLine = null;

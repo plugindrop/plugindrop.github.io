@@ -7,6 +7,7 @@ import priceData from '../../data/price_history.json';
 import copy from '../../data/deal_copy.json';
 import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
+import { isListable } from '../../lib/dealHealthStore.ts';
 import { siteStats, brandStats } from '../../lib/siteStats.mjs';
 const { trackingSince } = siteStats(priceData);
 import { isBrandPageIndexable, slugifyProduct } from '../../lib/indexPolicy.mjs';
@@ -60,7 +61,7 @@ const cardEntries = { ...priceData.bundles, ...priceData.plugins };
 const cardNow = Date.now();
 const dealPool = buildDealPool(cardEntries, [], cardNow);
 const stats = brandStats(priceData, { now: cardNow, dealPool });
-const cards = dealPool.map(deal => toCardModel(deal, { entries: cardEntries, priceData, now: cardNow, videos, copy, source: 'brand' })).filter(card => !/^https?:\/\//.test(card.href)); // store-direct cards excluded (new products without own page)
+const cards = dealPool.map(deal => toCardModel(deal, { entries: cardEntries, priceData, now: cardNow, videos, copy, source: 'brand' })).filter(card => !/^https?:\/\//.test(card.href) && isListable(card.key)); // store-direct cards excluded (new products without own page)
 
 interface BrandSummary {
   brand: string;

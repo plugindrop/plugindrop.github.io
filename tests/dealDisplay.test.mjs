@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { discountFloor, daysLeft, daysLeftLabel, priceParts, money, badgeFor, pickHeroes, heroEligible, evidenceLine, heroEvidence, localIsoDate } from '../src/lib/dealDisplay.mjs';
+import { discountFloor, daysLeft, daysLeftLabel, priceParts, money, badgeFor, pickHeroes, heroEligible, evidenceLine, heroEvidence, utcIsoDate } from '../src/lib/dealDisplay.mjs';
 
 test('discountFloor floors like Plugin Boutique and survives float noise', () => {
   assert.equal(discountFloor(199, 39), 80);          // 80.4
@@ -24,7 +24,7 @@ test('daysLeft is calendar based and flags ended sales', () => {
   assert.equal(daysLeftLabel(0), 'Ends today');
   assert.equal(daysLeftLabel(-3), 'Ended');
   assert.equal(daysLeftLabel(null), '');
-  assert.equal(localIsoDate(new Date(2026, 0, 5)), '2026-01-05');
+  assert.equal(utcIsoDate(new Date('2026-01-05T23:30:00Z')), '2026-01-05');
 });
 
 test('price formatting keeps cents separate for the superscript', () => {

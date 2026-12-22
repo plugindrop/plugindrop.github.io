@@ -62,25 +62,59 @@ function* healthRows(json) {
   }
 }
 
-export function healthMap(json) {
+// A deal_health.json older than this is ignored (the 07:40/19:40 job may have stopped): nothing is excluded or highlighted from stale data.
+export const HEALTH_MAX_AGE_MS = 48 * 3600 * 1000;
+
+// json when it is fresh enough to trust, else null. A file with no generated_at (older writers) is still used; an unreadable timestamp is not.
+export function usableHealth(json, now = Date.now()) {
+  if (!json || typeof json !== 'object') return null;
+  if (!('generated_at' in json)) return json;
+  const at = Date.parse(json.generated_at);
+  return Number.isFinite(at) && now - at <= HEALTH_MAX_AGE_MS ? json : null;
+}
+
+export function healthMap(json, now = Date.now()) {
   const map = new Map();
-  for (const [name, value] of healthRows(json)) {
+  for (const [name, value] of healthRows(usableHealth(json, now))) {
     const status = typeof value === 'string' ? value : value?.status;
     if (typeof name === 'string' && HEALTH_VALUES.includes(status)) map.set(name, status);
   }
   return map;
 }
 
-// The store price differs from (or is missing in) our history: the sale price and end date cannot be stated.
-export const PRICE_MISMATCH_REASON = /differs from history|not yet in history/i;
-export const isPriceUnconfirmed = (row) => row?.status === 'unverified' && typeof row?.reason === 'string' && PRICE_MISMATCH_REASON.test(row.reason);
+// name -> full health record ({ status, pb_price, pb_regular, ... }); only for records that carry a valid status.
+export function healthRecords(json, now = Date.now()) {
+  const map = new Map();
+  for (const [name, value] of healthRows(usableHealth(json, now))) {
+    if (typeof name === 'string' && value && typeof value === 'object' && HEALTH_VALUES.includes(value.status)) map.set(name, value);
+  }
+  return map;
+}
 
-// Names whose price must not be asserted anywhere (home, article box, video button). Missing/odd json -> empty set.
-export function priceUnconfirmedNames(json) {
+// The store price differs from (or is missing in) our history: the sale price and end date cannot be stated.
+// Backend writes the structured `price_mismatch` flag; the reason-text pattern is only the fallback for files written before it existed.
+export const PRICE_MISMATCH_REASON = /differs from history|not yet in history/i;
+export const isPriceUnconfirmed = (row) => {
+  if (row?.status !== 'unverified') return false;
+  if (typeof row.price_mismatch === 'boolean') return row.price_mismatch;
+  return typeof row.reason === 'string' && PRICE_MISMATCH_REASON.test(row.reason);
+};
+
+// Names whose price must not be asserted anywhere (home, article box, video button). Missing/odd/stale json -> empty set.
+export function priceUnconfirmedNames(json, now = Date.now()) {
   const names = new Set();
-  for (const [name, value] of healthRows(json)) if (typeof name === 'string' && isPriceUnconfirmed(value)) names.add(name);
+  for (const [name, value] of healthRows(usableHealth(json, now))) if (typeof name === 'string' && isPriceUnconfirmed(value)) names.add(name);
   return names;
 }
 
 export const healthOf = (map, name) => map?.get?.(name) ?? null;
 export const isDealRemoved = (status) => status === 'ended' || status === 'link_broken';
+
+// One rule for every list of deal cards: why a product must not be listed as a live deal (null = list it).
+//   'removed'        sale ended or the store link is dead
+//   'price_mismatch' the store price differs from our history
+export function listingBlock(name, { status = null, unconfirmed = null } = {}) {
+  if (isDealRemoved(status)) return 'removed';
+  if (unconfirmed?.has?.(name)) return 'price_mismatch';
+  return null;
+}

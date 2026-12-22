@@ -149,4 +149,20 @@ import BfBand from './BfBand.astro';
 	@media (max-width: 480px) {
 		.nav-badge { display: none; }
 	}
+	/* Every link stays visible (no clipped "About"): wide screens never shrink the link row, mid widths tighten spacing, phones wrap it under the logo. */
+	@media (min-width: 801px) {
+		.nav-links { flex-shrink: 0; overflow: visible; }
+	}
+	@media (min-width: 801px) and (max-width: 1279px) {
+		header { padding: 0 1rem; }
+		nav { gap: .5rem; }
+		.freshness { display: none; }
+		.nav-links { gap: 0; }
+		.nav-links a { padding: .4rem .5rem; font-size: .84rem; }
+		.header-search { min-width: 110px; width: 130px; }
+	}
+	@media (max-width: 800px) {
+		.nav-links { flex: 1 1 100%; order: 3; flex-wrap: wrap; overflow: visible; }
+		.nav-links a { padding: .35rem .55rem; }
+	}
 </style>

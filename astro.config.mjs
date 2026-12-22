@@ -9,6 +9,8 @@ import rehypeExternalLinks from 'rehype-external-links';
 import rehypeProductLinks from './src/lib/rehypeProductLinks.mjs';
 import rehypeLinkPolicy from './src/lib/rehypeLinkPolicy.mjs';
 import rehypeIframeTitle from './src/lib/rehypeIframeTitle.mjs';
+import rehypeHiddenVideos from './src/lib/rehypeHiddenVideos.mjs';
+import { hiddenOnlyVideoIds } from './src/lib/productVideos.mjs';
 import { staticRedirects } from './src/data/plugin_price_redirects.mjs';
 import { noindexPricePagePaths } from './src/lib/indexPolicy.mjs';
 import yaml from 'js-yaml';
@@ -24,6 +26,9 @@ const SPONSORED_HOSTS = [
 ];
 
 const siteUrl = 'https://plugindrop.net';
+// Videos hidden by video_overrides.json are also removed from article bodies (embed removed, links unwrapped).
+const readJson = (rel) => JSON.parse(fs.readFileSync(new URL(rel, import.meta.url), 'utf8'));
+const hiddenVideoIds = hiddenOnlyVideoIds(readJson('./src/data/product_videos.json'), readJson('./src/data/video_overrides.json'));
 const distUrl = new URL('./dist/', import.meta.url);
 
 const expiredRedirectsPath = new URL('./src/data/expired_redirects.json', import.meta.url);
@@ -151,6 +156,7 @@ export default defineConfig({
 			rehypeProductLinks,
 			rehypeLinkPolicy,
 			rehypeIframeTitle,
+			[rehypeHiddenVideos, { ids: hiddenVideoIds }],
 			[rehypeExternalLinks, {
 				target: '_blank',
 				rel: (node) => {

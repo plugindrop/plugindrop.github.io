@@ -12,6 +12,7 @@ import priceData from '../../data/price_history.json';
 import copy from '../../data/deal_copy.json';
 import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
+import { isListable } from '../../lib/dealHealthStore.ts';
 import { siteStats } from '../../lib/siteStats.mjs';
 import { rowsFor, sortRows, type ProgrammaticManifest, type ProgrammaticPriceData } from '../../lib/programmaticUtils';
 
@@ -24,7 +25,7 @@ const categories = manifest.categories
 const crawlPriorityPosts = rotatePriorityPosts(eligiblePriorityPosts(await getCollection('blog')), 16);
 const entries = { ...priceData.bundles, ...priceData.plugins };
 const now = Date.now();
-const cards = buildDealPool(entries, [], now).map(deal => toCardModel(deal, { entries, priceData, now, videos, copy })).filter(card => !/^https?:\/\//.test(card.href));
+const cards = buildDealPool(entries, [], now).map(deal => toCardModel(deal, { entries, priceData, now, videos, copy })).filter(card => !/^https?:\/\//.test(card.href) && isListable(card.key));
 const stats = siteStats(priceData);
 
 const pageTitle = `Best Plugin Deals by Category — Live Price Verdicts | ${SITE_TITLE}`;

@@ -121,14 +121,13 @@ const backdrop = image.backdrop && image.src ? `${art ? `${art};` : ''}--bd:url(
   @media (prefers-reduced-motion:reduce){.new-deal-card .card-art img,.new-deal-card .card-cta,.new-deal-card .by-word{transition:none}.new-deal-card:hover .card-art[data-fit="cover"] img{transform:none}}
 </style>
 <script>
-  import { daysLeft, daysLeftLabel, localIsoDate } from '../lib/dealDisplay.mjs';
+  import { daysLeft, daysLeftLabel, resolveToday } from '../lib/dealDisplay.mjs';
   const showDealArtFallback = (img: HTMLImageElement) => { if (!img.closest('[data-deal-card] .card-art')) return; img.hidden = true; const fallback = img.parentElement?.querySelector<HTMLElement>('.type-art'); if (fallback) fallback.hidden = false; };
   document.addEventListener('error', event => { if (event.target instanceof HTMLImageElement) showDealArtFallback(event.target); }, true);
   document.querySelectorAll<HTMLImageElement>('[data-deal-card] .card-art img').forEach(img => { if (img.complete && !img.naturalWidth) showDealArtFallback(img); });
 
-  // The page is built once and may be served for days. Re-check every sale end date against the viewer's own date.
-  const asked = new URLSearchParams(location.search).get('now');
-  const today = /^\d{4}-\d{2}-\d{2}$/.test(asked ?? '') ? (asked as string) : localIsoDate();
+  // The page is built once and may be served for days. Re-check every sale end date against today's UTC date (same basis as the backend); ?now= works on local hosts only.
+  const today = resolveToday({ search: location.search, hostname: location.hostname });
   document.querySelectorAll<HTMLElement>('[data-end]').forEach(el => {
     const left = daysLeft(el.dataset.end, today);
     if (left == null) return;

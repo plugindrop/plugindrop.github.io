@@ -2,12 +2,11 @@ import priceData from '../data/price_history.json';
 import { inferCategory } from './categoryInference.mjs';
 import { dealScoreNumeric, isSearchUrl, sparklinePoints } from './priceUtils';
 import { isPricePageIndexable, slugifyProduct } from './indexPolicy.mjs';
-import { listPriceTrust, healthMap, healthOf, isDealRemoved } from './dealTrust.mjs';
+import { listPriceTrust, healthOf, isDealRemoved } from './dealTrust.mjs';
+import { healthStatuses as health } from './dealHealthStore.ts';
 import { discountFloor } from './dealDisplay.mjs';
 
-// deal_health.json is written by the backend and may not exist yet.
-const healthFiles = import.meta.glob('../data/deal_health.json', { eager: true }) as Record<string, { default: unknown }>;
-const health = healthMap(Object.values(healthFiles)[0]?.default ?? null);
+// deal_health.json (missing or older than 48h -> ignored) comes from the shared store.
 
 interface HistoryEntry {
   date: string;

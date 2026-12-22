@@ -35,7 +35,9 @@ import { pdAttr } from '../../lib/interestTaxonomy.mjs';
 import { visibleVideos as productVideosRaw } from '../../data/visible_videos';
 import ProductVideo from '../../components/ProductVideo.astro';
 import { videoBuyModel, sale_until } from '../../lib/videoBuy.mjs';
-import { priceUnconfirmedNames } from '../../lib/dealTrust.mjs';
+import { listPriceTrust } from '../../lib/dealTrust.mjs';
+import { statusOf, recordOf, priceUnconfirmed, isListable } from '../../lib/dealHealthStore.ts';
+import { detailOfferModel } from '../../lib/detailOffer.mjs';
 import { ownChecks } from '../../lib/dealSignals.mjs';
 import { latestCheckedDate, formatCheckedDate, dealScoreNumeric, isSearchUrl, pbLink, currentPriceOf, regularPriceOf, formatPrice } from '../../lib/priceUtils';
 import { isPricePageIndexable, slugifyProduct } from '../../lib/indexPolicy.mjs';
@@ -180,12 +182,14 @@ const savedPeers = content?.peers?.filter((peer: string) => Boolean((priceData a
 const showCompare = savedPeers.length >= 2;
 const notableKey = String(entry.pbProductId ?? entry.pb_url?.match(/\/(\d+)(?:-[^/]*)?\/?$/)?.[1] ?? name);
 const verifiedLive = dealState(entry, Date.now()) === 'live';
+// What this page may say about the offer: % only for a trusted list price; nothing asserted when the store price differs; no buy button when the sale ended or the link is dead.
+const offer = detailOfferModel({ trust: listPriceTrust(entry, regular ?? 0), status: statusOf(name), mismatch: priceUnconfirmed.has(name), verifiedLive, onSale, current, regular, healthRecord: recordOf(name), searchOnly: isSearchUrl(entry.pb_url) });
 const buildDate = new Date().toISOString().slice(0, 10);
 const { fresh, lastCheck } = freshness(entry, buildDate);
 // Sticky bar: same "recorded" honesty as the hero, in a short form (e.g. "Dec 2").
 const stickyAsOf = !verifiedLive && lastCheck && /^\d{4}-\d{2}-\d{2}/.test(lastCheck) ? new Date(`${lastCheck.slice(0, 10)}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }) : null;
 // Price block shown beside the video: only a live-verified price is presented as a deal.
-const videoBuy = videoBuyModel({ current, regular, onSale, verifiedLive, until: sale_until(ownChecks(entry).filter((row: any) => row.source === 'auto_check').at(-1)?.until, Date.now()), lastCheck, searchOnly: isSearchUrl(entry.pb_url), priceUnconfirmed: priceUnconfirmedNames(Object.values(import.meta.glob('../../data/deal_health.json', { eager: true, import: 'default' }))[0] ?? null).has(name) });
+const videoBuy = videoBuyModel({ current, regular, onSale, verifiedLive, until: sale_until(ownChecks(entry).filter((row: any) => row.source === 'auto_check').at(-1)?.until, Date.now()), lastCheck, searchOnly: isSearchUrl(entry.pb_url), priceUnconfirmed: priceUnconfirmed.has(name), trust: listPriceTrust(entry, regular ?? 0), status: statusOf(name), healthRecord: recordOf(name) });
 const videoBuyHref = pbLink(entry.pb_url, 'chan=trk', { medium: 'tracker', campaign: 'plugin-prices', data1: slug, placement: 'pp-video' });
 const discount = DISCOUNT_CHECK_ENABLED && verifiedLive ? discountCheck(entry, { buildDate }) : null;
 const headline = `${name.replace(/^Universal Audio UAD\s+/i, 'Universal Audio ').replace(/^Solid State Logic SSL\s+/i, 'Solid State Logic ')} price history`.slice(0, 70).trimEnd();
@@ -196,7 +200,7 @@ const facts = buildPageFacts(entry, { buildDate: data.last_updated });
 const seenLow = lowestSeen(entry);
 const lastSale = [...measuredRows].reverse().find(row => row.sale !== null);
 const statTiles = [
-  { label: fresh ? 'Current' : 'Last recorded', value: formatPrice(current), note: fresh ? '' : (lastCheck ?? '') },
+  { label: fresh || offer.state !== 'buy' ? 'Current' : 'Last recorded', value: offer.state === 'buy' ? formatPrice(current) : offer.price !== null ? formatPrice(offer.price) : 'Unconfirmed', note: offer.state === 'buy' ? (fresh ? '' : (lastCheck ?? '')) : offer.state === 'ended' ? 'regular price' : 'see store' },
   { label: 'Regular', value: formatPrice(regular), note: 'list price' },
   { label: 'Lowest tracked', value: formatPrice(seenLow?.price ?? null), note: '' },
   { label: 'Last sale', value: formatPrice(lastSale?.sale ?? null), note: lastSale?.date ?? '' },
@@ -384,18 +388,19 @@ const chartGeom = buildChartGeom(series, entry.typical_regular, seenLow?.price ?
 function faqAvailabilityAnswer(e: EntryData): string {
   if (!e.pb_url) return `We don't currently have a Plugin Boutique link for ${name}.`;
   if (isSearchUrl(e.pb_url)) return `We only have a Plugin Boutique search link for ${name}, not a verified product page.`;
+  if (offer.state !== 'buy') return `${name} is listed at Plugin Boutique; check the store page for the current price.`;
   return fresh ? `Yes — ${name} is sold through Plugin Boutique, currently listed around ${formatPrice(current)}${onSale ? ' (on sale)' : ''}.`
     : `Yes — ${name} was last recorded at ${formatPrice(current)} on ${lastCheck}.`;
 }
 
-const decisionAnswers = buildDecisionAnswers(name, facts, faqAvailabilityAnswer(entry), { buildDate });
+const decisionAnswers = buildDecisionAnswers(name, facts, faqAvailabilityAnswer(entry), { buildDate, offerState: offer.state, showPercent: listPriceTrust(entry, regular ?? 0) === 'ok' });
 const saleRows = [
   ...facts.sales.map((sale) => ({ ...sale, type: 'tracked', date: sale.end })),
   ...facts.confirmed.map((sale) => ({ ...sale, type: 'confirmed' })),
 ].sort((a, b) => b.date.localeCompare(a.date));
 const todayBasis = facts.state === 'on_sale' ? facts.latestPriced.sale : facts.latestPriced?.regular ?? null;
 function versusToday(price: number): string {
-  if (todayBasis === null) return '';
+  if (todayBasis === null || offer.state !== 'buy') return '';
   const delta = Math.round((price - todayBasis) * 100) / 100;
   return delta === 0 ? 'same' : delta < 0 ? `${formatPrice(-delta)} lower` : `${formatPrice(delta)} higher`;
 }
@@ -405,18 +410,18 @@ const share = saleShare(entry);
 const gaps = saleGaps(facts, buildDate);
 const rank = categoryDepthRank(name, entry, indexableEntries);
 const distance = distanceFromLow(entry, buildDate);
-const pageVerdict = priceVerdict({ name, facts, low: seenLow, rank, label: fableVerdict, buildDate, shownPrice: current });
+const pageVerdict = offer.state === 'buy' ? priceVerdict({ name, facts, low: seenLow, rank, label: fableVerdict, buildDate, shownPrice: current }) : { key: 'unconfirmed', text: `We are not drawing a buy-or-wait call for ${name} until its current store price is confirmed.` };
 const alertEpisode = facts.sales.find(sale => sale.low === alertTargetPrice);
 const peers = sameCategoryPeers(entry, name, indexableEntries, categoryForProduct);
-const peerDeals = peers.map(peer => {
+const peerDeals = peers.filter(peer => isListable(peer.name)).map(peer => {
   const peerRegular = regularPriceOf(peer.entry);
   return toCardModel({ name: peer.name, entry: peer.entry, kind: 'tracker', post: null, current: peer.price, regular: peerRegular ?? peer.price, off: peerRegular && peerRegular > peer.price ? discountFloor(peerRegular, peer.price) : 0, score: 0 }, { entries: { ...data.plugins, ...data.bundles }, priceData: data, now: Date.now(), videos: {}, copy: dealCopy, facts: pluginFacts, source: 'tracker' });
 });
 
 // --- Meta / JSON-LD -----------------------------------------------------------
 const pageTitle = composePricePageTitle(name, SITE_TITLE);
-const pageDescription = current !== null
-  ? `${name} price history: currently ${formatPrice(current)}${regular !== null && onSale ? ` (regular ${formatPrice(regular)})` : ''}${seenLow ? `, lowest seen at Plugin Boutique ${formatPrice(seenLow.price)}` : ''}. Every sale we tracked, with dates.`
+const pageDescription = current !== null && offer.state === 'buy'
+  ? `${name} price history: currently ${formatPrice(current)}${regular !== null && onSale && offer.pct > 0 ? ` (regular ${formatPrice(regular)})` : ''}${seenLow ? `, lowest seen at Plugin Boutique ${formatPrice(seenLow.price)}` : ''}. Every sale we tracked, with dates.`
   : `Price history and sale tracking for ${name} at Plugin Boutique — updated regularly.`;
 
 const productLD: Record<string, unknown> = {
@@ -436,7 +441,7 @@ const freshObs = (() => {
   const age = Date.now() - new Date(`${obs.date}T00:00:00Z`).getTime();
   return age >= 0 && age <= 7 * 86400000 ? (obs.sale ?? obs.regular) : null;
 })();
-const hasVerifiedOffer = freshObs !== null && entry.pb_url && !isSearchUrl(entry.pb_url);
+const hasVerifiedOffer = freshObs !== null && offer.state === 'buy' && entry.pb_url && !isSearchUrl(entry.pb_url);
 if (hasVerifiedOffer) {
   productLD.offers = {
     "@type": "Offer",
@@ -875,9 +880,9 @@ const faqLD = {
             <h1>{headline}</h1>
             {copyLine.kind === 'tagline' && <p class="product-tagline" data-copy-kind="tagline">{copyLine.text}</p>}
             {copyLine.kind === 'maker' && <p class="product-tagline" data-copy-kind="maker_quote"><q cite={copyLine.cite}>{copyLine.text}</q> — {copyLine.attribution}</p>}
-            <div class="price-row"><span class={onSale && verifiedLive ? 'price-current on-sale' : 'price-current'}>{formatPrice(current)}</span>{onSale && verifiedLive && regular !== null && <span class="price-regular-strike">{formatPrice(regular)}</span>}{onSale && verifiedLive && off > 0 && <span class="off-badge">-{off}%</span>}{!verifiedLive && lastCheck && <span class="price-asof">recorded {lastCheck}</span>}</div>
+            <div class="price-row">{offer.state === 'buy' ? <><span class={offer.strike !== null ? 'price-current on-sale' : 'price-current'}>{formatPrice(current)}</span>{offer.strike !== null && <span class="price-regular-strike">{formatPrice(offer.strike)}</span>}{offer.pct > 0 && <span class="off-badge">-{offer.pct}%</span>}{offer.note && <span class="price-asof" data-offer-note>{offer.note}</span>}{!verifiedLive && lastCheck && <span class="price-asof">recorded {lastCheck}</span>}</> : <>{offer.price !== null && <span class="price-current">{formatPrice(offer.price)}</span>}{offer.statusLabel && <span class="price-asof" data-offer-status>{offer.statusLabel}</span>}{offer.state === 'check' && <span class="price-asof">Price not confirmed</span>}</>}</div>
             <div class="product-signals">{rarity && <span data-rarity={rarity.type} title={rarity.full}>{rarity.text}</span>}{chips.map(chip => <span>{chip}</span>)}</div>
-            <div class="cta-row"><a href={pbLink(entry.pb_url, 'chan=trk', { medium: 'tracker', campaign: 'plugin-prices', data1: slug, placement: 'pp-hero' })} class="cta-primary" target="_blank" rel="noopener sponsored" data-slug={slug} data-hero-cta>{isSearchUrl(entry.pb_url) ? 'Find current price' : 'Check current price'}</a><a href="#price-history" class="cta-secondary">See full history</a></div>
+            <div class="cta-row">{offer.ctaLabel && <a href={pbLink(entry.pb_url, 'chan=trk', { medium: 'tracker', campaign: 'plugin-prices', data1: slug, placement: 'pp-hero' })} class="cta-primary" target="_blank" rel="noopener sponsored" data-slug={slug} data-hero-cta>{offer.ctaLabel}</a>}<a href="#price-history" class="cta-secondary">See full history</a></div>
             <p class="last-checked">{checkedLabel}</p>
           </div>
         </div>
@@ -886,7 +891,7 @@ const faqLD = {
       <PriceStatTiles tiles={statTiles} />
       <NotableUsers records={(notableUsers as Record<string, any[]>)[notableKey] ?? []} brand={productBrand ?? ''} />
 
-        {(() => {
+        {offer.state === 'buy' && (() => {
           const cls = fableVerdict === 'BUY NOW' ? 'buy-now' : fableVerdict === 'FAIR SALE' ? 'fair-sale' : fableVerdict === 'AVERAGE' ? 'average' : 'wait';
           return (
             <section class={`verdict-banner ${cls}${showVerdictAlert ? ' has-alert' : ''}`} aria-labelledby="verdict-word">
@@ -1250,7 +1255,7 @@ const faqLD = {
       )}
 
     </main>
-    <div class="sticky-buy" data-sticky-buy hidden><span class="sticky-name">{name}</span><strong>{formatPrice(current)}</strong>{stickyAsOf && <span class="sticky-asof">recorded {stickyAsOf}</span>}<a href={pbLink(entry.pb_url, 'chan=trk', { medium: 'tracker', campaign: 'plugin-prices', data1: slug, placement: 'pp-sticky' })} class="cta-primary" target="_blank" rel="noopener sponsored" data-slug={slug}>{isSearchUrl(entry.pb_url) ? 'Find current price' : 'Check current price'}</a></div>
+    {offer.ctaLabel && <div class="sticky-buy" data-sticky-buy hidden><span class="sticky-name">{name}</span>{offer.state === 'buy' && <strong>{formatPrice(current)}</strong>}{offer.state === 'buy' && stickyAsOf && <span class="sticky-asof">recorded {stickyAsOf}</span>}<a href={pbLink(entry.pb_url, 'chan=trk', { medium: 'tracker', campaign: 'plugin-prices', data1: slug, placement: 'pp-sticky' })} class="cta-primary" target="_blank" rel="noopener sponsored" data-slug={slug}>{offer.ctaLabel}</a></div>}
     <Footer />
     <script is:inline>
       // Product video: load the player on click, report video_open / video_to_buy_click to GA4.

@@ -30,6 +30,9 @@ import DealMath from '../components/DealMath.astro';
 import AlternativesRail from '../components/AlternativesRail.astro';
 import FreeToPaidCta from '../components/FreeToPaidCta.astro';
 import freeToPaidMap from '../data/free_to_paid_map.json';
+import productVideosRaw from '../data/product_videos.json';
+import videoOverrides from '../data/video_overrides.json';
+import { hiddenOnlyVideoIds } from '../lib/productVideos.mjs';
 import { freeToPaid } from '../lib/freeToPaid.mjs';
 import NotableUsers from '../components/NotableUsers.astro';
 import notableUsers from '../data/notable_users.json';
@@ -60,7 +63,7 @@ import { isPricePageIndexable, slugifyProduct } from '../lib/indexPolicy.mjs';
 import { dealsBoxLinks } from '../lib/dealsBoxLinks.mjs';
 import ArticleTopDeals from '../components/ArticleTopDeals.astro';
 import { topDealsBox } from '../lib/articleTopDeals.mjs';
-import { priceUnconfirmedNames } from '../lib/dealTrust.mjs';
+import { priceUnconfirmed as _priceUnconfirmed, isListable } from '../lib/dealHealthStore.ts';
 import { SITE_TITLE } from '../consts';
 import priceDataRaw from '../data/price_history.json';
 import { type PriceEntry, formatPrice, pbLink, regularPriceOf } from '../lib/priceUtils';
@@ -192,7 +195,7 @@ const _alternativeCandidates = Object.entries(_allTrackerEntries)
 	.filter(([, entry]) => isPricePageIndexable(entry))
 	.map(([name, entry]) => ({ name, entry, kind: _bundleNames.has(name) ? 'bundle' : 'plugin' }));
 const _alternatives = _isSingleProductDeal && _trackerMatch
-	? sameCategoryPeers(_trackerMatch.entry, _trackerMatch.name, _alternativeCandidates, categoryForProduct).map((peer) => {
+	? sameCategoryPeers(_trackerMatch.entry, _trackerMatch.name, _alternativeCandidates, categoryForProduct).filter((peer) => isListable(peer.name)).map((peer) => {
 		const regular = regularPriceOf(peer.entry);
 		return toCardModel({ name: peer.name, entry: peer.entry, kind: 'tracker', post: null, current: peer.price, regular: regular ?? peer.price, off: regular && regular > peer.price ? discountFloor(regular, peer.price) : 0, score: 0 }, { entries: _allTrackerEntries, priceData, now: Date.now(), videos: cardVideos, copy: dealCopy, facts: pluginFacts, source: 'article' });
 	}) : [];
@@ -396,8 +399,7 @@ const _displayDiscount = _computedDiscount;
 const _hasLegacyDealBox = _showProductCta && Boolean(affiliate) && Boolean(dealPrice || discount || saleExpired || saleLapsed);
 const _topDealPicks = _traffic || !_displayFacts ? [] : _guideParsed ? _guidePicks
 	: (_v4Parsed || _hasLegacyDealBox ? [] : _catalogProducts.map((name) => resolvePick(name, _guideData)).filter(Boolean));
-const _healthFiles = import.meta.glob('../data/deal_health.json', { eager: true, import: 'default' }); // may not exist
-const _topDeals = topDealsBox(_topDealPicks, Date.now(), { unconfirmed: priceUnconfirmedNames(Object.values(_healthFiles)[0] ?? null) });
+const _topDeals = topDealsBox(_topDealPicks, Date.now(), { unconfirmed: _priceUnconfirmed });
 const _topDealLead = _topDeals?.deals[0] ?? null;
 const productLD = (!_traffic && affiliate && dealPrice && !saleExpired && !saleLapsed && !_trackerSaysEnded && !_isFreePrice && _numericPrice && _numericPrice !== '0') ? {
 	"@context": "https://schema.org",
@@ -433,7 +435,9 @@ const productLD = (!_traffic && affiliate && dealPrice && !saleExpired && !saleL
 // the kind of fabricated claim this pass is removing from the article text.
 
 // VideoObject schema — extract first YouTube embed for video search results
-const _videoMatch = rawBody ? rawBody.match(/youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})/) : null;
+// Videos hidden by video_overrides.json are removed from the body (rehypeHiddenVideos), so they get no VideoObject either.
+const _hiddenVideoIds = hiddenOnlyVideoIds(productVideosRaw as any, videoOverrides as any);
+const _videoMatch = rawBody ? [...rawBody.matchAll(/youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})/g)].find((m) => !_hiddenVideoIds.has(m[1])) ?? null : null;
 const _videoId = _videoMatch ? _videoMatch[1] : null;
 const videoLD = _videoId ? {
 	"@context": "https://schema.org",
@@ -538,7 +542,7 @@ const saleCandidates = Object.entries(_allTrackerEntries)
 	.filter(([, entry]) => dealState(entry, Date.now()) === 'live')
 	.map(([name, entry]) => ({ name, entry, category: categoryForProduct(name, entry, _bundleNames.has(name)) }))
 	.sort((a, b) => Number(b.category === _catalogCategory) - Number(a.category === _catalogCategory) || Number((b.entry as any).score ?? 0) - Number((a.entry as any).score ?? 0));
-const saleCards = saleCandidates.slice(0, 3).map(({ name, entry }) => {
+const saleCards = saleCandidates.filter(({ name }) => isListable(name)).slice(0, 3).map(({ name, entry }) => {
 	const current = comparisonPriceFacts(entry)?.today ?? 0;
 	const regular = regularPriceOf(entry) ?? current;
 	return toCardModel({ name, entry, kind: 'tracker', post: null, current, regular, off: pctOff(current, regular), score: 0 }, { entries: _allTrackerEntries, priceData, now: Date.now(), videos: cardVideos, copy: dealCopy, facts: pluginFacts, source: 'article' });

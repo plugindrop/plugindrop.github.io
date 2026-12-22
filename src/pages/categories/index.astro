@@ -10,6 +10,7 @@ import priceData from '../../data/price_history.json';
 import copy from '../../data/deal_copy.json';
 import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
+import { isListable } from '../../lib/dealHealthStore.ts';
 import { siteStats } from '../../lib/siteStats.mjs';
 import { inferCategory } from '../../lib/categoryInference.mjs';
 import programmaticManifest from '../../data/programmatic_pages.json';
@@ -66,7 +67,7 @@ const categories = [...categoryCounts.entries()]
 const totalTracked = Object.keys(plugins).length + Object.keys(bundles).length;
 const entries = { ...bundles, ...plugins };
 const now = Date.now();
-const cards = buildDealPool(entries, [], now).map(deal => toCardModel(deal, { entries, priceData, now, videos, copy })).filter(card => !/^https?:\/\//.test(card.href)); // store-direct cards excluded (CI check_card_bodies)
+const cards = buildDealPool(entries, [], now).map(deal => toCardModel(deal, { entries, priceData, now, videos, copy })).filter(card => !/^https?:\/\//.test(card.href) && isListable(card.key)); // store-direct cards excluded (CI check_card_bodies)
 const cardFor = (name: string) => cards.filter(card => card.category === name && card.image.src).slice(0, 2);
 const stats = siteStats(priceData);
 

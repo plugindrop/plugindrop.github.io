@@ -16,15 +16,12 @@ import { formatPrice } from '../lib/priceUtils';
 import { brandStats, siteStats } from '../lib/siteStats.mjs';
 import { bfPhase, pickBfCards, BF_WINDOW, BF_HUB_PATH, BF_DEVELOPERS_PATH, jstDate } from '../lib/bfWindow.mjs';
 import { buildDealPool, toCardModel, orderForVariety, categoryTiles, brandTiles, capGridExtra } from '../lib/homeDeals.mjs';
-import { healthMap, isDealRemoved, priceUnconfirmedNames } from '../lib/dealTrust.mjs';
+import { isDealRemoved } from '../lib/dealTrust.mjs';
+import { healthStatuses as health, priceUnconfirmed } from '../lib/dealHealthStore.ts';
 import { pickHeroes } from '../lib/dealDisplay.mjs';
 import { enrichCardImage, heroStage } from '../lib/cardImage.mjs';
 
-// deal_health.json is written by the backend and may not exist yet.
-const healthFiles = import.meta.glob('../data/deal_health.json', { eager: true });
-const healthJson = Object.values(healthFiles)[0]?.default ?? null;
-const health = healthMap(healthJson);
-const priceUnconfirmed = priceUnconfirmedNames(healthJson); // store price differs from our history: not listed
+// deal_health.json (missing or older than 48h -> ignored) comes from the shared store: removed / price-mismatch deals are not listed.
 
 const now = process.env.PD_BUILD_NOW ? Date.parse(process.env.PD_BUILD_NOW) : Date.now(); // PD_BUILD_NOW only for date-shift tests
 const todayIso = jstDate(now);

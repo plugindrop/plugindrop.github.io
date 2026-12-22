@@ -12,6 +12,7 @@ import { taglineForProduct } from '../../lib/dealCopy.mjs';
 import { composeHeadline } from '../../lib/headline.mjs';
 import { detectBrand } from '../../lib/brands.mjs';
 import { resolveCardImage, buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
+import { isListable } from '../../lib/dealHealthStore.ts';
 import DealCard from '../../components/DealCard.astro';
 import { cardVideos as videos } from '../../data/visible_videos';
 import copy from '../../data/deal_copy.json';
@@ -45,7 +46,7 @@ const posts = (await getCollection('blog'))
 const _now = Date.now();
 const _pool = buildDealPool(trackerEntries, posts, _now);
 const _cards = _pool.map(deal => toCardModel(deal, { entries: trackerEntries, priceData: priceDataRaw, now: _now, videos, copy, facts, source: 'posts', section: 'posts' }))
-	.filter(card => !/^https?:\/\//.test(card.href) && !card.aboveUsual && card.image.kind !== 'typographic');
+	.filter(card => !/^https?:\/\//.test(card.href) && !card.aboveUsual && card.image.kind !== 'typographic' && isListable(card.key));
 const onSaleNow = _cards.filter((card, i, all) => !card.brand || all.findIndex(other => other.brand === card.brand) === i).slice(0, 8);
 
 const crawlPriorityPosts = eligiblePriorityPosts(posts).sort((a, b) => a.data.title.localeCompare(b.data.title));

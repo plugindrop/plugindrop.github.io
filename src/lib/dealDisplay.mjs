@@ -26,9 +26,17 @@ export function daysLeftLabel(days) {
   return days === 1 ? '1 day left' : `${days} days left`;
 }
 
-// Local calendar date of the viewer (the sale end is a date with no time, so the viewer's own date is the fair reference).
-export function localIsoDate(d = new Date()) {
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+// UTC calendar date. Sale ends are dates with no time and the backend (deal_health, article boxes, video block) all judge them in UTC, so the browser must too.
+export function utcIsoDate(d = new Date()) {
+  return d.toISOString().slice(0, 10);
+}
+
+const LOCAL_HOST = /^(localhost|127\.0\.0\.1|\[?::1\]?|[^/]+\.localhost)$/;
+
+// "Today" for end checks in the browser. `?now=YYYY-MM-DD` (date-shift testing) is honoured on local hosts only; on the live site it is ignored.
+export function resolveToday({ search = '', hostname = '', date = new Date() } = {}) {
+  const asked = new URLSearchParams(search).get('now');
+  return ISO.test(asked ?? '') && LOCAL_HOST.test(hostname) ? asked : utcIsoDate(date);
 }
 
 export function shortDate(iso) {

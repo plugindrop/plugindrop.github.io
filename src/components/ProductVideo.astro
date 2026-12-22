@@ -25,10 +25,12 @@ const asOfLabel = buy.asOf && /^\d{4}-\d{2}-\d{2}/.test(buy.asOf) ? new Date(`${
       {hasPrice && <strong>{formatPrice(buy.current)}</strong>}
       {buy.regular !== null && <s>{formatPrice(buy.regular)}</s>}
       {buy.off > 0 && <span class="pv-off">-{buy.off}%</span>}
+      {buy.note && <span class="pv-until" data-video-note>{buy.note}</span>}
+      {buy.statusLabel && <span class="pv-until" data-video-status>{buy.statusLabel}</span>}
       {untilLabel && <span class="pv-until">Sale ends {untilLabel}</span>}
-      {hasPrice && buy.mode === 'recorded' && <span class="pv-until">{asOfLabel ? `Price recorded ${asOfLabel}` : 'Recorded price'}</span>}
+      {hasPrice && buy.mode === 'recorded' && !buy.statusLabel && <span class="pv-until">{asOfLabel ? `Price recorded ${asOfLabel}` : 'Recorded price'}</span>}
     </div>
-    <a class="pv-cta" href={href} target="_blank" rel="noopener sponsored" data-slug={slug} data-video-buy-cta>{buy.ctaLabel}</a>
+    {buy.ctaLabel && <a class="pv-cta" href={href} target="_blank" rel="noopener sponsored" data-slug={slug} data-video-buy-cta>{buy.ctaLabel}</a>}
   </div>
 </figure>
 <style is:global>
