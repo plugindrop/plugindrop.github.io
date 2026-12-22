@@ -16,6 +16,11 @@ officialUrl: "https://www.soundtoys.com/"
 
 **TL;DR:** Devil-Loc Deluxe is a compression plugin based on the design of the Shure Level-Loc brick wall limiter, with a Darkness tone control, switchable fast and slow release times, and a mix knob added on top. The compression itself is extreme and gritty, capable of making drums sound huge and nasty, and it works just as well on driven lo-fi loops. Selectable fast and slow release times give you room to adjust how that compression behaves, and the Darkness control rolls off harsh highs for a darker, rounder tone. Because the mix knob lets you blend dry signal back in, the effect isn't limited to all-or-nothing use. It suits drums, room mics, vocals, and acoustic guitar, either pushed hard for a dramatic, crushed character or dialed back with the mix knob for smaller amounts of grit and sizzle. Producers and engineers working on rock, electronic, or lo-fi material, anyone who wants an aggressive compressed sound without complicated routing, would get the most use out of it.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/tJbQCzfd8mY" title="How to Crush It With Soundtoys Devil-Loc Deluxe" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## Devil-Loc Deluxe and what it is built to do
 <!-- role:intro -->
 <!-- pick:Soundtoys Devil-Loc Deluxe -->
