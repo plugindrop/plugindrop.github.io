@@ -186,7 +186,7 @@ export function noindexPricePagePaths(priceData) {
   const paths = [];
   for (const entries of [priceData?.plugins ?? {}, priceData?.bundles ?? {}]) {
     for (const [name, entry] of Object.entries(entries)) {
-      if (!isPricePageIndexable(entry)) {
+      if (isRedirectedName(name) || !isPricePageIndexable(entry)) {
         paths.push(`/plugin-prices/${slugifyProduct(name)}/`);
       }
     }
@@ -205,7 +205,7 @@ export function indexablePricePagePaths(priceData) {
   const paths = [];
   for (const entries of [priceData?.plugins ?? {}, priceData?.bundles ?? {}]) {
     for (const [name, entry] of Object.entries(entries)) {
-      if (isPricePageIndexable(entry)) {
+      if (!isRedirectedName(name) && isPricePageIndexable(entry)) {
         paths.push(`/plugin-prices/${slugifyProduct(name)}/`);
       }
     }
@@ -219,6 +219,8 @@ export function indexablePricePagePaths(priceData) {
  * @returns {boolean}
  */
 export function isProductNameIndexable(priceData, name) {
+  // Redirect-stub names are judged by name, not by entry identity: callers pass their own parsed copy of the price data.
+  if (isRedirectedName(name)) return false;
   const entry = priceData?.plugins?.[name] ?? priceData?.bundles?.[name];
   return entry !== undefined && isPricePageIndexable(entry);
 }
