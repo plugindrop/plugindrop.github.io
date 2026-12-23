@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "source": "price_history.json",
   "methodology_url": "/how-we-track-prices/",
   "min_month": "2026-07",
@@ -10,20 +10,20 @@
       "month": "2026-12",
       "label": "December 2026",
       "is_current": true,
-      "generated_at": "2026-12-22",
-      "observations": 10696,
-      "products_tracked": 641,
-      "products_on_sale": 527,
-      "on_sale_pct": 82.2,
+      "generated_at": "2026-12-23",
+      "observations": 11206,
+      "products_tracked": 644,
+      "products_on_sale": 531,
+      "on_sale_pct": 82.5,
       "avg_discount_pct": 55.5,
       "median_discount_pct": 51,
       "discount_buckets": {
         "1-19": 2,
-        "20-39": 78,
+        "20-39": 80,
         "40-59": 251,
-        "60+": 196
+        "60+": 198
       },
-      "all_time_low_hits": 426,
+      "all_time_low_hits": 430,
       "deepest_discounts": [
         {
           "name": "Thenatan Full Bundle",
@@ -286,10 +286,10 @@
       "by_category": [
         {
           "category": "Other",
-          "tracked": 492,
-          "on_sale": 401,
-          "on_sale_pct": 81.5,
-          "avg_discount_pct": 55.8
+          "tracked": 495,
+          "on_sale": 404,
+          "on_sale_pct": 81.6,
+          "avg_discount_pct": 55.7
         },
         {
           "category": "Synth",
@@ -336,9 +336,9 @@
         {
           "category": "Saturation",
           "tracked": 11,
-          "on_sale": 8,
-          "on_sale_pct": 72.7,
-          "avg_discount_pct": 61.1
+          "on_sale": 9,
+          "on_sale_pct": 81.8,
+          "avg_discount_pct": 62.8
         },
         {
           "category": "Bundle",
@@ -394,8 +394,8 @@
         {
           "category": "Other",
           "tracked": 273,
-          "on_sale": 234,
-          "on_sale_pct": 85.7,
+          "on_sale": 235,
+          "on_sale_pct": 86.1,
           "avg_discount_pct": 56.7
         },
         {
@@ -414,9 +414,9 @@
         },
         {
           "category": "Native Instruments",
-          "tracked": 37,
-          "on_sale": 36,
-          "on_sale_pct": 97.3,
+          "tracked": 39,
+          "on_sale": 37,
+          "on_sale_pct": 94.9,
           "avg_discount_pct": 49.8
         },
         {
@@ -506,9 +506,9 @@
         {
           "category": "Softube",
           "tracked": 6,
-          "on_sale": 4,
-          "on_sale_pct": 66.7,
-          "avg_discount_pct": 66.8
+          "on_sale": 5,
+          "on_sale_pct": 83.3,
+          "avg_discount_pct": 68.6
         },
         {
           "category": "Sonnox",
@@ -526,10 +526,10 @@
         },
         {
           "category": "XLN Audio",
-          "tracked": 4,
-          "on_sale": 4,
+          "tracked": 5,
+          "on_sale": 5,
           "on_sale_pct": 100.0,
-          "avg_discount_pct": 50
+          "avg_discount_pct": 47.2
         },
         {
           "category": "Excite Audio",
@@ -611,16 +611,16 @@
       ],
       "vs_previous_month": {
         "month": "2026-11",
-        "on_sale_pct_delta": -1.1,
+        "on_sale_pct_delta": -0.8,
         "avg_discount_pct_delta": -0.9,
-        "products_tracked_delta": 20
+        "products_tracked_delta": 23
       }
     },
     {
       "month": "2026-11",
       "label": "November 2026",
       "is_current": false,
-      "generated_at": "2026-12-22",
+      "generated_at": "2026-12-23",
       "observations": 9948,
       "products_tracked": 621,
       "products_on_sale": 517,
@@ -1230,7 +1230,7 @@
       "month": "2026-10",
       "label": "October 2026",
       "is_current": false,
-      "generated_at": "2026-12-22",
+      "generated_at": "2026-12-23",
       "observations": 3527,
       "products_tracked": 526,
       "products_on_sale": 263,
@@ -1840,7 +1840,7 @@
       "month": "2026-09",
       "label": "September 2026",
       "is_current": false,
-      "generated_at": "2026-12-22",
+      "generated_at": "2026-12-23",
       "observations": 3560,
       "products_tracked": 503,
       "products_on_sale": 271,
@@ -2464,7 +2464,7 @@
       "month": "2026-08",
       "label": "August 2026",
       "is_current": false,
-      "generated_at": "2026-12-22",
+      "generated_at": "2026-12-23",
       "observations": 3566,
       "products_tracked": 419,
       "products_on_sale": 254,
@@ -3053,7 +3053,7 @@
       "month": "2026-07",
       "label": "July 2026",
       "is_current": false,
-      "generated_at": "2026-12-22",
+      "generated_at": "2026-12-23",
       "observations": 1963,
       "products_tracked": 285,
       "products_on_sale": 140,
