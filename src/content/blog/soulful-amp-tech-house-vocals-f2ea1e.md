@@ -19,6 +19,9 @@ draft: false
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
+
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/0yAQQOeWISg" title="Variavision: Soulful &amp; Tech House Vocals | Tech House Samples &amp; Loops | Bingoshakerz" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 - 2026-11-11 → 2026-11-18: as low as $29
 <!-- deal-context-sale-windows:end -->
 

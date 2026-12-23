@@ -25,6 +25,8 @@ draft: false
 
 ## What you actually get
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/vC9N-6nXdNc" title="Raw Gemz EDM Rewind Vol 1 for Serum 2 | EDM, Progressive House, Trance, Main Room" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 EDM REWIND Vol.1 is a Serum 2 preset bank from Resonance Sound, built around festival-leaning EDM sound design. It's a preset pack rather than a standalone instrument, so you need Xfer Serum 2 installed before any of the patches load. The listing is positioned on ADSR Sounds under the store's presets category, aimed at producers working in mainstage and festival EDM styles rather than general-purpose sound design.
 
 ## Where it fits in a session

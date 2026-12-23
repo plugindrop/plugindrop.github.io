@@ -25,6 +25,9 @@ draft: false
 
 
 ## What you actually get
+
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/zjUAXSkJIBQ" title="Craft Deep, Emotional Garage Vibes | Emotional 2-Step &amp; Garage Vol 2 (633 Royalty Free Sounds)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Emotional 2 Step Garage Vol 2 is Black Octopus's follow-up pack built around 2-step garage production, pitched at producers after emotionally toned sounds for that genre. It's listed on ADSR Sounds as a new release rather than a reissue or part of a larger bundle. Beyond the genre focus and the Vol 2 billing, no specific sound count, format list, or file size is published on the listing.
 
 ## Where it fits in a session

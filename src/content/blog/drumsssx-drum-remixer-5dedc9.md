@@ -19,6 +19,9 @@ draft: false
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
+
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/iXtSTReZDqY" title="DrumsSSX Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 - 2026-11-29 → 2026-12-06: as low as $24
 - 2026-11-23 → 2026-11-27: as low as $24
 - 2026-11-12 → 2026-11-21: as low as $24

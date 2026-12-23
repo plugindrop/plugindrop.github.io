@@ -26,6 +26,8 @@ draft: false
 
 ## What you actually get
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/KjNYiyhf5GE" title="Datacode - FOCUS: Serum 2 Deep Melodic Techno (Serum 2 Presets)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 FOCUS is a preset bank built for Xfer's Serum 2, aimed squarely at deep melodic techno and progressive house production. The pack bundles patches designed around the genre's usual building blocks: plucked leads, rolling basslines, and atmospheric pads. Since this is a preset pack rather than a standalone instrument, you'll need your own copy of Serum 2 installed before any of these sounds will load.
 
 ## Where it fits in a session
