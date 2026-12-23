@@ -1,0 +1,17 @@
+{
+  "_note": "Top-of-article paid alternative for high-traffic free-plugin guides. reason = one fact from the Plugin Boutique listing (product_content.json), no comparison claims. First candidate that passes the live/price gates in src/lib/paidAlternative.mjs is shown; none passing = nothing rendered. best-free-choir-vst-plugins has no entry: the only paid choir product tracked (Spitfire Eric Whitacre Choir) has no Plugin Boutique product URL and is not health-verified.",
+  "best-free-plugins-fl-studio": { "free_reference": "Vital", "reviewed_on": "2026-12-24", "candidates": [
+    { "product": "u-he Hive 2", "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator." } ] },
+  "best-free-plugins-ableton": { "free_reference": "Vital", "reviewed_on": "2026-12-24", "candidates": [
+    { "product": "u-he Hive 2", "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator." } ] },
+  "best-free-synth-plugins": { "free_reference": "Vital", "reviewed_on": "2026-12-24", "candidates": [
+    { "product": "u-he Hive 2", "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator." } ] },
+  "best-free-strings-vst-plugins": { "free_reference": "the free strings in this guide", "reviewed_on": "2026-12-24", "candidates": [
+    { "product": "Native Instruments Action Strings 2", "reason": "Full-ensemble orchestral string sampling aimed at cinematic scoring." },
+    { "product": "Output Analog Strings", "reason": "Lists 500 presets, a dual-layer engine and dual arpeggiators." } ] },
+  "free-alternative-to-fabfilter-pro-q": { "free_reference": "the free EQs in this guide", "reviewed_on": "2026-12-24", "candidates": [
+    { "product": "Sonible smart:EQ 4", "reason": "Can set its EQ curve from a target profile (drums, bass, vocals) or a reference track you load." } ] },
+  "best-free-guitar-amp-vst": { "free_reference": "the free amp sims in this guide", "reviewed_on": "2026-12-24", "candidates": [
+    { "product": "Native Instruments Guitar Rig 7 Pro", "reason": "Lists guitar and bass amps, studio effects and pedals in one suite." },
+    { "product": "AmpliTube 5", "reason": "Lists up to 3 amps, 3 cabinets and 57 effects at once, and loading your own impulse responses." } ] }
+}

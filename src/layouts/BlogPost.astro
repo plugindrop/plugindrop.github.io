@@ -63,9 +63,12 @@ import { isPricePageIndexable, slugifyProduct } from '../lib/indexPolicy.mjs';
 import { dealsBoxLinks } from '../lib/dealsBoxLinks.mjs';
 import ArticleTopDeals from '../components/ArticleTopDeals.astro';
 import ArticleSalesHint from '../components/ArticleSalesHint.astro';
+import PaidAlternative from '../components/PaidAlternative.astro';
+import paidAlternativesMap from '../data/paid_alternatives.json';
+import { paidAlternative } from '../lib/paidAlternative.mjs';
 import { topDealsBox, salesHint } from '../lib/articleTopDeals.mjs';
 import { nyActive, NY_HUB_PATH } from '../lib/seasonHub.mjs';
-import { priceUnconfirmed as _priceUnconfirmed, isListable } from '../lib/dealHealthStore.ts';
+import { priceUnconfirmed as _priceUnconfirmed, isListable, statusOf as _healthStatusOf } from '../lib/dealHealthStore.ts';
 import { SITE_TITLE } from '../consts';
 import priceDataRaw from '../data/price_history.json';
 import { type PriceEntry, formatPrice, pbLink, regularPriceOf } from '../lib/priceUtils';
@@ -408,6 +411,7 @@ const _topDealPicks = _traffic || !_displayFacts ? [] : _guideParsed ? _guidePic
 const _topDeals = topDealsBox(_topDealPicks, Date.now(), { unconfirmed: _priceUnconfirmed });
 const _topDealLead = _topDeals?.deals[0] ?? null;
 const _salesHint = _guideParsed ? salesHint({ slug: currentSlug, picks: _topDealPicks, box: _topDeals, traffic: _traffic, hubActive: nyActive(Date.now()), hubPath: NY_HUB_PATH }) : null;
+const _paidAlt = _guideParsed && !_traffic ? paidAlternative(currentSlug, paidAlternativesMap, priceDataRaw, { now: Date.now(), statusOf: _healthStatusOf, unconfirmed: _priceUnconfirmed, excludeNames: _topDeals?.deals.map((d) => d.name) ?? [] }) : null;
 const productLD = (!_traffic && affiliate && dealPrice && !saleExpired && !saleLapsed && !_trackerSaysEnded && !_isFreePrice && _numericPrice && _numericPrice !== '0') ? {
 	"@context": "https://schema.org",
 	"@type": "Product",
@@ -1289,7 +1293,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 			<article>
 				{_guideParsed ? (
 					<GuideV4Body parsed={_guideParsed} traffic={_traffic} officialOnly={_trafficOfficial} officialUrl={officialUrl} trafficBrand={_trafficBrandPage} picks={_guidePicks} candidates={_alternativeCandidates} lastUpdated={priceData.last_updated} slug={currentSlug} writtenDate={(updatedDate ?? pubDate).toISOString().slice(0, 10)}>
-						<Fragment slot="header"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/posts/">Guides</a><span class="sep">/</span><span>{_composedTitle}</span></nav><div class="article-header"><h1>{_composedTitle}</h1><div class="meta"><span class="author-byline">By <a href="/about/" rel="author">SignalDrop</a></span><span class="date"><FormattedDate date={pubDate} /></span><span class="reading-time">{readingTime}</span></div></div>{_topDeals && <ArticleTopDeals box={_topDeals} slug={currentSlug} />}{!_topDeals && _salesHint && <ArticleSalesHint hint={_salesHint} />}{!_traffic && (_showFactsTable || _showPlanTable || _showLegacyFactCard) && <details id="compare-table" class="quick-facts" open><summary>Quick facts</summary>{_showPlanTable ? <PlanTable vendorProducts={_currentVendorIds} kind={_catalog?.kind as 'comparison' | 'review'} /> : _showLegacyFactCard ? <LegacyFactCard vendorProduct={_legacyId!} /> : _compareModel.mode === 'table' ? <FactsTable model={_compareModel} /> : <VerifiedFactsList model={_compareModel} />}</details>}</Fragment>
+						<Fragment slot="header"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/posts/">Guides</a><span class="sep">/</span><span>{_composedTitle}</span></nav><div class="article-header"><h1>{_composedTitle}</h1><div class="meta"><span class="author-byline">By <a href="/about/" rel="author">SignalDrop</a></span><span class="date"><FormattedDate date={pubDate} /></span><span class="reading-time">{readingTime}</span></div></div>{_topDeals && <ArticleTopDeals box={_topDeals} slug={currentSlug} />}{_paidAlt && <PaidAlternative model={_paidAlt} />}{!_topDeals && !_paidAlt && _salesHint && <ArticleSalesHint hint={_salesHint} />}{!_traffic && (_showFactsTable || _showPlanTable || _showLegacyFactCard) && <details id="compare-table" class="quick-facts" open><summary>Quick facts</summary>{_showPlanTable ? <PlanTable vendorProducts={_currentVendorIds} kind={_catalog?.kind as 'comparison' | 'review'} /> : _showLegacyFactCard ? <LegacyFactCard vendorProduct={_legacyId!} /> : _compareModel.mode === 'table' ? <FactsTable model={_compareModel} /> : <VerifiedFactsList model={_compareModel} />}</details>}</Fragment>
 						<Fragment slot="footer">
 							{freePaidModel && <FreeToPaidCta model={freePaidModel} />}
 							<AuthorBox />
