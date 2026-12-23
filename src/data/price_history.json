@@ -12836,6 +12836,15 @@
           "regular": 69,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 69.0,
+          "sale": 39.0,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/audiothing-outer-space-2.jpg",
@@ -31608,6 +31617,15 @@
           "regular": 699,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 849.0,
+          "sale": 699.0,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "list_price_trust": "unverified"
@@ -39395,7 +39413,7 @@
       "image": "/images/plugin-prices/cherry-audio-filtomika.jpg",
       "image_lg": "/images/plugin-prices/cherry-audio-filtomika-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "ok"
+      "list_price_trust": "always_on_sale"
     },
     "Cherry Audio GX-80": {
       "pb_url": "https://www.pluginboutique.com/product/1-Instruments/4-Synth/10001-GX-80-Synthesizer",
@@ -72621,7 +72639,7 @@
       "image": "/images/plugin-prices/eventide-h910-harmonizer.jpg",
       "image_lg": "/images/plugin-prices/eventide-h910-harmonizer-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "unverified"
+      "list_price_trust": "ok"
     },
     "Eventide H949 Harmonizer": {
       "pb_url": "/product/2-Effects/91-Harmonizer/7947-H949-Harmonizer",
@@ -114880,7 +114898,7 @@
       "image": "/images/plugin-prices/l4-ultramaximizer.jpg",
       "image_lg": "/images/plugin-prices/l4-ultramaximizer-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "ok"
+      "list_price_trust": "always_on_sale"
     },
     "LEGEND": {
       "pb_url": "/product/1-Instruments/64-Virtual-Instruments/11446-LEGEND",
@@ -161323,6 +161341,15 @@
           "regular": 329,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 299.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "list_price_trust": "unverified"
@@ -185023,6 +185050,15 @@
           "regular": 310,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 279.99,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "list_price_trust": "unverified"
@@ -186042,6 +186078,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 159.99,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "noindex": true,
@@ -186194,6 +186239,15 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "typical",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 269.99,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
           "cur": "USD"
         }
       ],
@@ -236090,6 +236144,15 @@
           "regular": 50,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 50.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "list_price_trust": "unverified"
@@ -236107,6 +236170,15 @@
           "regular": 50,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 50.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "list_price_trust": "unverified"
@@ -236123,6 +236195,15 @@
           "regular": 50,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 50.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "category": "Reverb",
@@ -236141,6 +236222,15 @@
           "regular": 50,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2026-12-22",
+          "regular": 50.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "list_price_trust": "unverified"
@@ -236158,6 +236248,15 @@
           "regular": 50,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2026-12-22",
+          "regular": 50.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "list_price_trust": "unverified"
@@ -236174,6 +236273,15 @@
           "regular": 50,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2026-12-22",
+          "regular": 50.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "category": "Reverb",
