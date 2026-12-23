@@ -80,6 +80,8 @@ export function pbLink(path: string, extraParams = '', ctx?: { medium?: string; 
   // Existing URL keys win, then the second argument, then inferred defaults.
   for (const [key, value] of extra) if (!url.searchParams.has(key)) url.searchParams.set(key, value);
   for (const [key, value] of values) if (!url.searchParams.has(key)) url.searchParams.set(key, value);
+  // An explicit data1 from the caller (the article / placement slug) beats a stale one stored in the source URL.
+  if (ctx?.data1) url.searchParams.set('data1', ctx.data1);
   return url.toString();
 }
 

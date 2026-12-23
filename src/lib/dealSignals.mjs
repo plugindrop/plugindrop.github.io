@@ -40,13 +40,15 @@ export function rarityTag(entry, now) {
   const first = rows[0].date;
   const current = eps[0].low;
   const previous = eps.slice(1).map(ep => ep.low);
-  if (previous.length && current < Math.min(...previous) - 0.01) return { type: 'new-low', text: 'New low', full: `Lowest price in ${span} days of tracking (since ${monthText(first)})` };
+  const bestPrior = eps.slice(1).reduce((best, ep) => (!best || ep.low < best.low ? ep : best), null);
+  const ref = bestPrior ? { low: bestPrior.low, month: monthText(bestPrior.start) } : null; // the earlier sale this one is measured against
+  if (previous.length && current < Math.min(...previous) - 0.01) return { type: 'new-low', text: 'New low', ref, full: `Lowest price in ${span} days of tracking (since ${monthText(first)})` };
   if (eps.length === 1) {
     const before = rows.filter(r => r.date < eps[0].start && r.sale == null);
     const months = Math.floor((dateMs(eps[0].start) - dateMs(first)) / DAY / 30);
     if (before.length >= 5 && dateMs(eps[0].start) - dateMs(first) >= 60 * DAY && months >= 2) return { type: 'first-sale', text: `First sale in ${months} months`, full: `First discount we've recorded in ${months} months of checks` };
   }
-  if (previous.length && current <= Math.min(...previous) + 0.01) return { type: 'matches-low', text: 'Matches lowest', full: `Matches the lowest price we've recorded since ${monthText(first)}` };
+  if (previous.length && current <= Math.min(...previous) + 0.01) return { type: 'matches-low', text: 'Matches lowest', ref, full: `Matches the lowest price we've recorded since ${monthText(first)}` };
   const typical = median(previous);
   if (eps.length >= 3 && typical !== null && current <= typical * 0.9) return { type: 'deeper-than-usual', text: 'Deeper than usual', full: `Lower than its usual sale price of ${money(typical)} since ${monthText(first)}` };
   return null;

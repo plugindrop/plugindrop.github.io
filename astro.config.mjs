@@ -18,6 +18,8 @@ import yaml from 'js-yaml';
 import { sitemapLastmod } from './src/lib/sitemapLastmod.mjs';
 import { publicTagCounts, isIndexableTagUrl } from './src/lib/tagIndexPolicy.mjs';
 import deadOfferSweep from './src/lib/deadOfferSweep.mjs';
+// Covers every build entry point (npm run build and the deploy's `npx astro build`): never build from a stale content store.
+if (process.argv.includes('build')) fs.rmSync(fileURLToPath(new URL('./node_modules/.astro/data-store.json', import.meta.url)), { force: true });
 
 // config.yaml の affiliate_links で "TEST" プレースホルダのドメイン（未承認・非収益）は含めない。
 // generator.py の承認済み判定（TESTプレースホルダなし＝承認済み）と揃える。

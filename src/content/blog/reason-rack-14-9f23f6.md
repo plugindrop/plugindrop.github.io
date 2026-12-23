@@ -63,7 +63,7 @@ If you don't do modular-style patching and just want a quick synth plugin, the C
 
 ## What producers say (with sources)
 
-A Reddit roundup of Reason Studios' Black Friday sale listed Reason Rack 14 at $133.33 alongside full Reason 14 and the Reason+ subscription, running through December 1. ([source](https://www.reddit.com/r/AudioProductionDeals/comments/1xiaf8w/reason_studios_black_friday_sale_reason_14_20033/))
+A Reddit roundup of Reason Studios' Black Friday sale listed Reason Rack 14 at $133.33 alongside full Reason 14 and the Reason+ subscription, in a Black Friday window that has since closed. ([source](https://www.reddit.com/r/AudioProductionDeals/comments/1xiaf8w/reason_studios_black_friday_sale_reason_14_20033/))
 
 An earlier community post flagged Reason Rack 14 at $149 as an exclusive sale, describing it as bringing Reason's instruments, effects, and modular workflow into any major DAW. ([source](https://www.reddit.com/r/AudioProductionDeals/comments/1wgk4il/reason_studio_reason_rack_14_plugin_that_brings/))
 

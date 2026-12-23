@@ -23,7 +23,9 @@ test('first sale is qualified by span and earlier regular checks', () => {
 test('new low, matching low and deeper discount use previous own episodes', () => {
   const history=[row('2026-06-01',40),row('2026-07-01',null),row('2026-07-15',40),row('2026-08-01',null),row('2026-10-17',30)];
   const entry={history}; assert.equal(rarityTag(entry,now).type,'new-low');
+  assert.deepEqual(rarityTag(entry,now).ref,{low:40,month:'Jul 2026'});
   history.at(-1).sale=40; assert.equal(rarityTag(entry,now).type,'matches-low');
+  assert.deepEqual(rarityTag(entry,now).ref,{low:40,month:'Jul 2026'});
   history[2].sale=60; history.at(-1).sale=44; assert.equal(rarityTag(entry,now).type,'deeper-than-usual');
   history[2].source='research'; assert.notEqual(rarityTag(entry,now)?.type,'deeper-than-usual');
 });

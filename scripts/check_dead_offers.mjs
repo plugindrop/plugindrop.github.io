@@ -1,4 +1,5 @@
-// CI check: no purchase link in dist may point at a product deal_health marks link_broken.
+// CI check: no purchase link in dist may point at a product deal_health marks link_broken or ended
+// (the one small "View at regular price" link on an ended product's own price page is the only allowed exception).
 // Skips with a warning when deal_health.json is missing or older than 48h (nothing to judge against).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -34,16 +35,18 @@ if (!fs.existsSync(distDir)) {
   } else {
     const prices = JSON.parse(fs.readFileSync(pricePath, 'utf8'));
     const statuses = new Map([...healthRecords(json)].map(([name, record]) => [name, record.status]));
-    const dead = deadProductIds({ ...prices.bundles, ...prices.plugins }, statuses);
+    const dead = deadProductIds({ ...prices.bundles, ...prices.plugins }, statuses, ['link_broken', 'ended']);
+    const broken = deadProductIds({ ...prices.bundles, ...prices.plugins }, statuses);
+    const endedIds = new Set([...dead].filter(id => !broken.has(id)));
     const hits = [];
     for (const file of listHtmlFiles(distDir)) {
-      const links = findDeadOfferLinks(fs.readFileSync(file, 'utf8'), dead);
+      const links = findDeadOfferLinks(fs.readFileSync(file, 'utf8'), dead, { endedIds });
       if (links.length) hits.push({ page: path.relative(distDir, file).replaceAll(path.sep, '/'), links });
     }
-    for (const { page, links } of hits) console.error(`FAIL: ${page} links to a link_broken offer: ${links[0]}${links.length > 1 ? ` (+${links.length - 1})` : ''}`);
+    for (const { page, links } of hits) console.error(`FAIL: ${page} links to an ended/link_broken offer: ${links[0]}${links.length > 1 ? ` (+${links.length - 1})` : ''}`);
     if (hits.length) {
-      console.error(`FAIL: ${hits.length} page(s) keep a purchase link to a link_broken product.`);
+      console.error(`FAIL: ${hits.length} page(s) keep a purchase link to an ended/link_broken product.`);
       process.exitCode = 1;
-    } else console.log(`PASS: no purchase links to ${dead.size} link_broken products across dist.`);
+    } else console.log(`PASS: no purchase links to ${dead.size} ended/link_broken products across dist.`);
   }
 }

@@ -327,7 +327,7 @@ A: The algorithmic picks — Valhalla Supermassive, TAL-Reverb-4, and OldSkoolVe
 
 "@type": "Answer",
 
-"text": "Yes, Valhalla Supermassive is fully free with no time limit, no reduced functionality, and no audio watermarking. Valhalla DSP releases it as a permanent free download with unrestricted commercial use.
+"text": "Yes, Valhalla Supermassive is fully free with no time limit, no reduced functionality, and no audio watermarking. Valhalla DSP releases it as a permanent free download with unrestricted commercial use."
 
 }
 

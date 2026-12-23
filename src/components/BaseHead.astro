@@ -5,6 +5,7 @@ import '@fontsource-variable/jetbrains-mono';
 import PersonalizationScript from './PersonalizationScript.astro';
 import { SITE_TITLE, SITE_TWITTER } from '../consts';
 import { stripMarkdownEmphasis } from '../lib/textUtils';
+import { fitTitle, fitDescription } from '../lib/seoText.mjs';
 import { resolveInternalFlag, tagPbHrefForInternal, resolveClickMeta } from '../lib/internalTraffic.mjs';
 import { pdClickKind, pdEventName, pdIsRepeat, pdGtagState, pdSafeParams, pdQueueRead, pdQueueAdd, pdReplayParams } from '../lib/clickQueue.mjs';
 
@@ -18,11 +19,12 @@ interface Props {
 }
 
 const canonicalURL = new URL(Astro.props.canonicalPath ?? Astro.url.pathname, Astro.site);
-const { title, description, image = '/images/default-og.jpg', ogType = 'website', noindex = false } = Astro.props;
+const { title: rawTitle, description, image = '/images/default-og.jpg', ogType = 'website', noindex = false } = Astro.props;
 const resolvedImage = new URL(image, Astro.site);
 // description は <meta> にプレーンテキストとして出力される場所なので、生Markdown記号が
 // 紛れ込んでいても表示に出ないよう保険でstripする（本来の除去は生成側で行う）
-const plainDescription = stripMarkdownEmphasis(description);
+const plainDescription = fitDescription(stripMarkdownEmphasis(description));
+const title = fitTitle(rawTitle);
 // Keep the tested helpers in the classic inline script so gtag runs before config.
 const internalTrafficScript = `${resolveInternalFlag.toString()}
 ${tagPbHrefForInternal.toString()}

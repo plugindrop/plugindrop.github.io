@@ -18,7 +18,7 @@ import { detectBrand } from '../../lib/brands.mjs';
 import { countIndexableBrandProducts } from '../../lib/brandIndexability.mjs';
 import { brandTrends } from '../../lib/priceTrends.mjs';
 import { productEvidenceRows } from '../../lib/hubPriceFacts.mjs';
-import { discountFloor } from '../../lib/dealDisplay.mjs';
+import { discountFloor, capRepeatedNotes } from '../../lib/dealDisplay.mjs';
 
 // --- Shared types ------------------------------------------------------------
 interface HistoryEntry {
@@ -228,7 +228,7 @@ const itemListLD = {
       main { max-width: 960px; margin: 0 auto; padding: 2rem 1rem 3rem; }
 
       .breadcrumb { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1.5rem; }
-      .breadcrumb a { color: var(--text-muted); text-decoration: none; }
+      .breadcrumb a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; color: var(--text-muted); text-decoration: none; }
       .breadcrumb a:hover { text-decoration: underline; }
       .breadcrumb .sep { margin: 0 0.4rem; }
 
@@ -246,7 +246,7 @@ const itemListLD = {
       }
       .sale-note-icon { flex-shrink: 0; font-size: 1.1rem; line-height: 1.4; }
       .sale-note-label {
-        font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em;
+        font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em;
         color: var(--text-muted); font-weight: 700; margin: 0 0 0.35rem;
       }
       .sale-note-text { color: var(--text-secondary); font-size: 0.92rem; line-height: 1.55; margin: 0; }
@@ -267,7 +267,7 @@ const itemListLD = {
       .ledger-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 0.85rem; }
       .ledger-table thead th {
         text-align: left; padding: 0.65rem 1rem; background: var(--bg-low);
-        color: var(--text-muted); font-size: 0.68rem; text-transform: uppercase;
+        color: var(--text-muted); font-size: 0.75rem; text-transform: uppercase;
         letter-spacing: 0.06em; font-weight: 700; white-space: nowrap;
         border-bottom: 1px solid var(--border);
       }
@@ -276,7 +276,7 @@ const itemListLD = {
       .ledger-table tbody tr:hover { background: var(--bg-card-hover); }
       .ledger-table tbody tr.is-sale td:first-child { box-shadow: inset 3px 0 0 var(--sale-text); }
       .ledger-table td { padding: 0.75rem 1rem; vertical-align: middle; color: var(--text-secondary); }
-      .ledger-table a.product-link { color: var(--text-primary); font-weight: 600; text-decoration: none; }
+      .ledger-table a.product-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--text-primary); font-weight: 600; text-decoration: none; }
       .ledger-table a.product-link:hover { color: var(--accent); text-decoration: underline; }
 
       .mono {
@@ -292,8 +292,8 @@ const itemListLD = {
         font-weight: 700; font-size: 0.75rem; white-space: nowrap;
       }
       .cta-btn {
-        display: inline-block; padding: 0.4rem 0.9rem; border-radius: 6px;
-        background: var(--accent); color: #0b0e0d; font-weight: 700; font-size: 0.78rem;
+        display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.4rem 0.9rem; border-radius: 6px;
+        background: var(--accent); color: #0b0e0d; font-weight: 700; font-size: 0.8125rem;
         text-decoration: none; white-space: nowrap; transition: background 0.15s;
       }
       .cta-btn:hover { background: var(--accent-light); }
@@ -329,7 +329,7 @@ const itemListLD = {
         )}
       </section>
 
-      {saleCards.length > 0 && <section aria-label={`${brand} products on sale`}><h2 class="section-title">{brand} on sale now</h2><div class="deal-grid">{saleCards.slice(0, 8).map(card => <DealCard deal={card} />)}</div></section>}
+      {saleCards.length > 0 && <section aria-label={`${brand} products on sale`}><h2 class="section-title">{brand} on sale now</h2><div class="deal-grid">{capRepeatedNotes(saleCards.slice(0, 8)).map(card => <DealCard deal={card} />)}</div></section>}
 
       {observationGroups.length > 0 && <section aria-label="Observed brand price history">
         <h2 class="section-title">{brand} price observations</h2>

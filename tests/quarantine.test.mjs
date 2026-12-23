@@ -59,6 +59,5 @@ test('quarantine scans rendered DealCard tagline markup', () => {
   assert.equal(hasBannedRenderedTagline(markup), true);
   assert.equal(hasBannedRenderedTagline('<p class="card-copy-line" data-copy-kind="maker_quote">Pristine plate reverb</p>'), false);
   const source = fs.readFileSync(new URL('../src/components/DealCard.astro', import.meta.url), 'utf8');
-  assert.match(source, /data-copy-kind="tagline"/);
-  assert.match(source, /data-copy-kind="maker_quote"/);
+  assert.match(source, /data-copy-kind=\{support\.source\}/);
 });

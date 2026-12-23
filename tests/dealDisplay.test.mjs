@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { discountFloor, daysLeft, daysLeftLabel, priceParts, money, badgeFor, pickHeroes, heroEligible, evidenceLine, heroEvidence, utcIsoDate } from '../src/lib/dealDisplay.mjs';
+import { discountFloor, daysLeft, daysLeftLabel, priceParts, money, badgeFor, pickHeroes, heroEligible, evidenceLine, rarityHolds, capRepeatedNotes, heroEvidence, utcIsoDate } from '../src/lib/dealDisplay.mjs';
 
 test('discountFloor floors like Plugin Boutique and survives float noise', () => {
   assert.equal(discountFloor(199, 39), 80);          // 80.4
@@ -70,7 +70,10 @@ test('pickHeroes prefers square pictures, then discount; expired ones drop out',
 
 test('evidence lines never overclaim', () => {
   assert.equal(evidenceLine(card({ rarity: { type: 'new-low' } })), "Lowest price we've recorded");
+  assert.equal(evidenceLine(card({ rarity: { type: 'new-low', ref: { low: 40, month: 'Jun 2026' } } })), 'Below its $40 low of Jun 2026');
+  assert.equal(evidenceLine(card({ current: 39.5, rarity: { type: 'matches-low', ref: { low: 39.5, month: 'Nov 2026' } } })), 'Same as its $39.50 low of Nov 2026');
   assert.equal(evidenceLine(card({ trust: 'always_on_sale', saleShare: 0.97 })), 'On sale in 97% of our checks');
+  assert.equal(evidenceLine(card({ trust: 'always_on_sale' })), '');
   assert.equal(evidenceLine(card({ trust: 'unverified' })), 'No full-price history yet');
   assert.equal(evidenceLine(card()), 'Ends Dec 31');
   assert.equal(evidenceLine(card({ aboveUsual: true, chips: ['Was $9 on sale in Oct 2026'] })), 'Was $9 on sale in Oct 2026');
@@ -84,4 +87,24 @@ test('pickHeroes judges the large picture shape and avoids dark-barred images', 
   const square = card('square', { w: 400, h: 300, largeW: 625, largeH: 625 }, 80);
   const barred = card('barred', { w: 400, h: 300, largeW: 625, largeH: 625, darkFrac: 0.3 }, 85);
   assert.deepEqual(pickHeroes([wide, barred, square], { todayIso: '2026-12-23', limit: 3 }).map(c => c.key), ['square', 'wide', 'barred']);
+});
+
+test('a price note that would repeat on a page is kept for the first two cards only', () => {
+  const cards = ['a', 'b', 'c', 'd'].map(key => card({ key, evidence: 'Was $19.99 on sale in Nov 2026' })).concat(card({ key: 'e', evidence: 'Ends Dec 31' }));
+  const out = capRepeatedNotes(cards);
+  assert.deepEqual(out.map(c => c.evidence), ['Was $19.99 on sale in Nov 2026', 'Was $19.99 on sale in Nov 2026', '', '', 'Ends Dec 31']);
+  assert.equal(cards[2].evidence, 'Was $19.99 on sale in Nov 2026'); // input untouched
+  assert.deepEqual(capRepeatedNotes(cards, 4).map(c => c.evidence).filter(Boolean).length, 5);
+});
+
+test('low-price evidence is dropped when the shown price contradicts it', () => {
+  // price equals the earlier low: "Below its $49 low" would be false
+  assert.equal(evidenceLine(card({ current: 49, until: null, rarity: { type: 'new-low', ref: { low: 49, month: 'Sep 2026' } } })), '');
+  // price above the earlier low cannot "match" it
+  assert.equal(evidenceLine(card({ current: 59, until: null, rarity: { type: 'matches-low', ref: { low: 49, month: 'Sep 2026' } } })), '');
+  assert.equal(evidenceLine(card({ current: 39, rarity: { type: 'new-low', ref: { low: 49, month: 'Sep 2026' } } })), 'Below its $49 low of Sep 2026');
+  assert.equal(evidenceLine(card({ current: 49, rarity: { type: 'matches-low', ref: { low: 49, month: 'Sep 2026' } } })), 'Same as its $49 low of Sep 2026');
+  assert.equal(rarityHolds({ type: 'new-low', ref: { low: 9, month: 'Oct 2026' } }, 9), false);
+  assert.equal(rarityHolds({ type: 'new-low', ref: { low: 9, month: 'Oct 2026' } }, 7), true);
+  assert.equal(rarityHolds({ type: 'deeper-than-usual' }, 9), true);
 });

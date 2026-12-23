@@ -3,7 +3,7 @@ import { badgeFor, discountFloor } from './dealDisplay.mjs';
 // What a price detail page may say about the current offer (hero, sticky bar, JSON-LD, meta). Pure; no I/O.
 //   buy          live, verified or recorded price; % and strike only for a trusted list price
 //   check        store price differs from our history: no price, no %, button reads "Check current price"
-//   ended        sale is over: no buy button; the store's current regular price is shown when known
+//   ended        sale is over: no sale/buy prompt; the regular price is shown when known with one small secondary "View at regular price" link
 //   unavailable  store link is dead: no buy button, no price
 export function detailOfferModel({ trust, status = null, mismatch = false, verifiedLive = false, onSale = false, current = null, regular = null, healthRecord = null, searchOnly = false }) {
   const ctaLabel = searchOnly ? 'Find current price' : 'Check current price';

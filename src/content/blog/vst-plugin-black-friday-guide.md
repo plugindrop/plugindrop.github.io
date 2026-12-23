@@ -82,7 +82,7 @@ Arturia runs aggressive Black Friday sales on their software lineup. In 2023, fl
 
 **Strategy:** Subscribe to Arturia's email list before November. Their sales start earlier than most brands, and email subscribers occasionally get early access or slightly deeper discounts. The individual instrument plug-ins at $75 are strong value, but the full V Collection is where the math gets interesting if you don't already own individual entries.
 
-**Verdict: 5/5 — one of the best annual deals if you want Arturia instruments.** $99 for Pigments or $75 for a vintage synth emulation is genuinely competitive pricing.
+**Verdict: one of the best annual deals if you want Arturia instruments.** $99 for Pigments or $75 for a vintage synth emulation is genuinely competitive pricing.
 
 ---
 
@@ -107,7 +107,7 @@ Diva dropped to $152 instead of $90. Not worth waiting for compared to 2023.
 
 **Strategy:** u-he doesn't telegraph what the discount will be until it's live. Watch `/plugin-prices/u-he-diva` and set a price alert — the 2023 drop was from $179 to $90 in a single day.
 
-**Verdict: 3/5 in typical years, 5/5 in deep-discount years.** Diva at $90 is one of the best synthesizer deals that exists. At $152, less so. Check before buying.
+**Verdict: a strong deal in deep-discount years, only fair in typical years.** Diva at $90 is one of the best synthesizer deals that exists. At $152, less so. Check before buying.
 
 ---
 
@@ -131,7 +131,7 @@ Native Instruments doesn't use the term Black Friday. They call their annual sal
 
 **Strategy:** If you already own a previous version of Komplete, check whether upgrade pricing is included — in 2024 it wasn't, only fresh purchases. The cheapest route to Komplete is often buying a hardware bundle that includes Select, then upgrading.
 
-**Verdict: 4/5 for full version buyers.** The Cyber Season window is huge, so there's no rush. But the upgrade exclusion is a meaningful limitation.
+**Verdict: good for full version buyers.** The Cyber Season window is huge, so there's no rush. But the upgrade exclusion is a meaningful limitation.
 
 ---
 
@@ -150,7 +150,7 @@ Spitfire runs a clean, consistent Black Friday sale with one differentiator: ema
 
 **Strategy:** Subscribe to Spitfire's email list at least 2 weeks before November. The extra 20% code comes via email and is typically time-limited to the first few days of the sale.
 
-**Verdict: 5/5 if you're on the email list. 3/5 if you're not.** The spread between subscriber and non-subscriber prices is the largest of any brand on this list.
+**Verdict: strong if you're on the email list, moderate if you're not.** The spread between subscriber and non-subscriber prices is the largest of any brand on this list.
 
 ---
 
@@ -165,7 +165,7 @@ Key caveats with Waves:
 - Identical discounts appear 3–4 times a year (BF, summer sale, end of year)
 - Bundle pricing is the real story — Platinum bundle hit $99–$199 in aggressive promos
 
-**Verdict: 3/5 as a BF-specific deal, because these prices appear regularly.** If you want Waves plugins, just wait for any sale, not specifically Black Friday.
+**Verdict: only a moderate BF-specific deal, because these prices appear regularly.** If you want Waves plugins, just wait for any sale, not specifically Black Friday.
 
 ---
 

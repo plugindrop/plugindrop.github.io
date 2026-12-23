@@ -1,5 +1,8 @@
 export function composeHeadline({ brand, product, tagline, off, state, category = 'plugin' }) {
-  const name = brand ? `${brand} ${product}` : product;
+  const base = brand ? `${brand} ${product}` : product;
+  // Without a tagline the title would be only company + product: add the product's own category word (never the generic ones).
+  const kind = !tagline && category && !/^(plugin|effects?|bundle)$/i.test(category) ? ` ${String(category).toLowerCase()}` : '';
+  const name = `${base}${kind}`;
   if (state === 'free') return tagline ? `${tagline}: ${name} is free` : `${name} is free`;
   if (state === 'live' && off > 0) return tagline ? `${tagline}: ${name} is ${off}% off` : `${name} is ${off}% off`;
   return tagline ? `${tagline}: ${name}: price history and last sale` : `${name}: price history and last sale`;
@@ -18,5 +21,8 @@ export function composeSeoTitle({ brand, product, off, state, until }) {
 }
 
 export function composePricePageTitle(name, siteTitle) {
-  return `${name} Price History & Sale Tracker | ${siteTitle}`;
+  const full = `${name} Price History & Sale Tracker | ${siteTitle}`;
+  if (full.length <= 70) return full;
+  const mid = `${name} Price History | ${siteTitle}`;
+  return mid.length <= 70 ? mid : `${name} Price History`;
 }

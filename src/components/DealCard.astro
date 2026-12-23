@@ -3,7 +3,8 @@ import { formatPrice } from '../lib/priceUtils';
 import { priceParts, shortDate } from '../lib/dealDisplay.mjs';
 // variant: 'grid' (alias 'tile', the default price-plate tile) | 'compact' (96px thumb row) | 'row' (72px thumb row + small buy link)
 const { deal, variant: requested = 'grid', eager = false, deferImage = false, demo = true } = Astro.props;
-const lean = requested === 'tile'; // the home tile shows name + one evidence line only; every other page keeps the maker/tagline copy
+const lean = requested === 'tile'; // the home tile has no formats line; every card (home, hub, brand, category, article) shares the kind chip + one-line description
+const support = deal.support;
 const variant = requested === 'grid' ? 'tile' : requested;
 const tile = variant === 'tile';
 const external = /^https?:/.test(deal.href);
@@ -17,7 +18,7 @@ const backdrop = image.backdrop && image.src ? `${art ? `${art};` : ''}--bd:url(
 <article class:list={['new-deal-card', `variant-${variant}`, image.kind === 'typographic' && 'is-typographic']} data-deal-card data-product-key={deal.key} data-brand={deal.brand} data-image-kind={image.kind} data-trust={deal.trust} data-rarity={deal.rarity?.type} data-urgency={deal.urgency?.type} data-filter={deal.filters.join(' ')} data-end={deal.until ?? undefined} data-video-id={demo ? deal.video?.id : undefined} data-video-official={demo && deal.video ? String(deal.video.official === true) : undefined} data-video-title={demo ? deal.video?.title : undefined}>
   <a class="card-main" href={deal.href} target={external ? '_blank' : undefined} rel={external ? 'noopener sponsored' : undefined} aria-label={`${deal.key}, ${formatPrice(deal.current)}`}>
     <div class="card-art" data-fit={image.fit} data-backdrop={image.backdrop ? '' : undefined} style={backdrop}>
-      {image.src ? (deferImage ? <span class="deferred-art" data-image-src={image.src}></span> : <img src={image.src} alt="" width={image.w ?? 400} height={image.h ?? 300} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" />) : null}
+      {image.src ? (deferImage ? <span class="deferred-art" data-image-src={image.src}></span> : <img src={image.src} alt={deal.key} width={image.w ?? 400} height={image.h ?? 300} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" />) : null}
       <div class="type-art" hidden={!!image.src}>{deal.brand && <small>{deal.brand}</small>}<strong>{deal.product}</strong></div>
       {demo && deal.video && <span class="demo-tag" aria-label="Demo video" title={deal.video.title}>▶</span>}
       {deal.until && <span class="dl" data-days>Ends {shortDate(deal.until)}</span>}
@@ -25,9 +26,9 @@ const backdrop = image.backdrop && image.src ? `${art ? `${art};` : ''}--bd:url(
     </div>
     <div class="card-copy">
       <h3 class="card-name">{deal.key}</h3>
-      {!lean && deal.copyLine?.kind === 'tagline' && <p class="card-copy-line" data-copy-kind="tagline">{deal.copyLine.text}</p>}
-      {!lean && deal.copyLine?.kind === 'maker' && deal.copyLine.attribution && <p class="card-copy-line" data-copy-kind="maker_quote"><q cite={deal.copyLine.cite}>{deal.copyLine.text}</q><span class="copy-attribution">— {deal.copyLine.attribution}</span></p>}
-      {tile && deal.evidence && <p class="card-evidence support-chip">{deal.evidence}</p>}
+      {support?.chip && <p class="kind-chip" title={support.gist ?? undefined} data-kind={support.chip}>{support.chip}</p>}
+      {support?.text && <p class="card-copy-line" data-copy-kind={support.source}>{support.text}</p>}
+      {tile && deal.evidence && support?.priceNote !== false && <p class="card-evidence support-chip">{deal.evidence}</p>}
       {!lean && tile && deal.formats && <p class="formats-line" title={deal.formatsSource}>{deal.formats}</p>}
       {!tile && <p class="card-price"><strong>{formatPrice(deal.current)}</strong>{struck && <s>{formatPrice(deal.regular)}</s>}{badge.kind === 'list' && <span class="list-tag">{badge.text}</span>}{badge.kind === 'usually' && <span class="list-tag">Usually on sale</span>}</p>}
     </div>
@@ -35,7 +36,7 @@ const backdrop = image.backdrop && image.src ? `${art ? `${art};` : ''}--bd:url(
   <a class="card-cta" href={deal.ctaHref} target="_blank" rel="noopener sponsored" aria-label={`Get ${deal.key} for ${formatPrice(deal.current)}`} data-buy>
     <span class="plate-ended">Sale ended</span>
     <span class="plate-l">{tile && badge.kind === 'pct' && <span class="off-tag">{badge.text}</span>}{tile && badge.kind === 'list' && <span class="list-tag">{badge.text}</span>}{tile && badge.kind === 'usually' && <span class="list-tag">Usually on sale</span>}{tile && struck && <s>{formatPrice(deal.regular)}</s>}</span>
-    <span class="plate-r"><strong class="pn">{price.whole}{price.cents && <sup>{price.cents}</sup>}</strong><span class="by" aria-hidden="true"><span class="by-word">Buy </span>→</span></span>
+    <span class="plate-r"><strong class="pn">{price.whole}{price.cents && <sup>{price.cents}</sup>}</strong><span class="by" aria-hidden="true">Buy</span></span>
   </a>
 </article>
 <style is:global>
@@ -52,13 +53,15 @@ const backdrop = image.backdrop && image.src ? `${art ? `${art};` : ''}--bd:url(
   .new-deal-card .type-art small{font-size:var(--fs-xs)}
   .new-deal-card .type-art strong{font-size:var(--fs-lg);line-height:1.2;color:var(--text-primary)}
   .new-deal-card .card-copy{order:3;min-width:0;padding-top:var(--sp-2)}
-  .new-deal-card .card-name{margin:0;font:600 var(--fs-md) / 1.3 var(--font-body);color:var(--text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .new-deal-card .card-evidence{margin:0;font-size:var(--fs-sm);line-height:1.4;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .new-deal-card .card-copy-line{margin:var(--sp-1) 0 0;font-size:var(--fs-sm);line-height:1.4;color:var(--text-secondary);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-  .new-deal-card .card-copy-line q{quotes:'\201C' '\201D'}
-  .new-deal-card .copy-attribution{display:block;font-size:var(--fs-xs);color:var(--text-muted)}
+  .new-deal-card .card-name{margin:0;font:600 var(--fs-md) / 24px var(--font-body);color:var(--text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* Reading order of a tile: name, what kind of plugin it is, what it does (two lines, space kept so rows align), then the small price note. */
+  .new-deal-card .kind-chip{margin:0;font-size:var(--fs-xs);font-weight:600;line-height:20px;color:var(--accent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .new-deal-card .card-copy-line{margin:0;min-height:40px;font-size:var(--fs-sm);line-height:20px;color:var(--text-secondary);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .new-deal-card .card-evidence{margin:var(--sp-1) 0 0;font-size:var(--fs-xs);line-height:16px;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  @container deal (max-width:239px){.new-deal-card .card-evidence{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
   .new-deal-card .formats-line{margin:var(--sp-1) 0 0;font-size:var(--fs-xs);line-height:1.4;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .variant-compact .card-copy-line,.variant-row .card-copy-line{-webkit-line-clamp:1}
+  .variant-compact .card-copy-line,.variant-row .card-copy-line{-webkit-line-clamp:1;min-height:0}
+  .variant-compact .kind-chip,.variant-row .kind-chip{line-height:16px}
   .variant-compact .formats-line,.variant-row .formats-line{display:none}
   .new-deal-card .dl{position:absolute;z-index:2;left:var(--sp-2);bottom:var(--sp-2);padding:0 6px;border:1px solid var(--c-warn);border-radius:var(--radius-sm);background:var(--bg-base);color:var(--c-warn);font-size:var(--fs-sm);font-weight:700;line-height:22px;white-space:nowrap}
   .new-deal-card[data-state="last"] .dl{background:var(--c-warn);color:var(--c-deal-ink)}
@@ -73,25 +76,27 @@ const backdrop = image.backdrop && image.src ? `${art ? `${art};` : ''}--bd:url(
   .new-deal-card .card-cta:focus-visible{outline:2px solid var(--text-primary);outline-offset:2px}
   .new-deal-card .card-main:focus-visible .card-art{outline:2px solid var(--text-primary);outline-offset:2px}
   .new-deal-card .plate-l{display:flex;align-items:center;gap:var(--sp-2);min-width:0}
-  .new-deal-card .plate-l s{font-size:var(--fs-md);color:var(--text-muted);white-space:nowrap}
+  .new-deal-card .plate-l s{font-size:var(--fs-sm);color:var(--text-muted);white-space:nowrap}
   .new-deal-card .plate-r{display:flex;align-items:center;gap:var(--sp-2);flex:none}
   .new-deal-card .pn{font-size:var(--fs-xl);font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
   .new-deal-card .pn sup{position:relative;top:.15em;margin-left:1px;font-size:var(--fs-md);font-weight:700;letter-spacing:0;vertical-align:top}
-  .new-deal-card .by{font-size:var(--fs-sm);font-weight:700;white-space:nowrap}
-  .new-deal-card .by-word{display:inline-block;max-width:0;overflow:hidden;vertical-align:bottom;opacity:0;transition:max-width .15s ease,opacity .15s ease}
-  .new-deal-card .card-cta:hover .by-word,.new-deal-card .card-cta:focus-visible .by-word{max-width:var(--sp-12);opacity:1}
+  /* The buy button: one filled pill, same word and shape on every card (no arrows) */
+  .new-deal-card .by{display:inline-flex;align-items:center;min-height:32px;padding:0 var(--sp-3);border-radius:var(--radius);background:var(--accent);color:var(--c-buy-ink);font-size:var(--fs-sm);font-weight:800;white-space:nowrap}
+  .new-deal-card .card-cta:hover .by,.new-deal-card .card-cta:focus-visible .by{background:var(--c-buy-ink);color:var(--accent)}
   .new-deal-card .card-cta:hover .plate-l s,.new-deal-card .card-cta:hover .list-tag,.new-deal-card .card-cta:focus-visible .plate-l s,.new-deal-card .card-cta:focus-visible .list-tag{color:var(--c-buy-ink)}
   .new-deal-card .plate-ended{display:none;font-size:var(--fs-md);font-weight:700;color:var(--text-muted)}
 
   /* Narrow tiles (two columns on phones): keep the badge and the price, drop the strike-through */
   @container deal (max-width: 239px){
     .new-deal-card .card-cta{min-height:56px;padding:0 var(--sp-2)}
-    .new-deal-card .by{display:none}
-    .new-deal-card .plate-l{gap:var(--sp-1)}
-    .new-deal-card .plate-l s{font-size:var(--fs-sm)}
+    .new-deal-card .by{min-height:28px;padding:0 var(--sp-2)}
+    .new-deal-card .plate-l s{display:none}
+    .new-deal-card .plate-l{gap:var(--sp-1);flex:1 1 0;overflow:hidden}
+    .new-deal-card .pn{font-size:var(--fs-lg)}
     .new-deal-card .off-tag{font-size:var(--fs-xs);padding:var(--sp-1) 6px}
     .new-deal-card .list-tag{font-size:var(--fs-xs);white-space:normal;line-height:1.2}
     .new-deal-card .card-name{font-size:var(--fs-sm)}
+    .new-deal-card .card-copy-line{min-height:48px;font-size:var(--fs-xs);line-height:16px;-webkit-line-clamp:3}
     .new-deal-card .pn sup{font-size:var(--fs-xs)}
   }
 
@@ -116,9 +121,8 @@ const backdrop = image.backdrop && image.src ? `${art ? `${art};` : ''}--bd:url(
   .variant-compact .card-cta{display:none}
   .variant-row .card-cta{grid-column:2;justify-self:end;min-height:44px;margin:0 var(--sp-2) var(--sp-2);padding:0 var(--sp-2);border-radius:var(--radius-sm)}
   .variant-row .plate-l,.variant-row .pn{display:none}
-  .variant-row .by-word{max-width:none;opacity:1}
   .variant-row .list-tag{font-family:var(--font-body)}
-  @media (prefers-reduced-motion:reduce){.new-deal-card .card-art img,.new-deal-card .card-cta,.new-deal-card .by-word{transition:none}.new-deal-card:hover .card-art[data-fit="cover"] img{transform:none}}
+  @media (prefers-reduced-motion:reduce){.new-deal-card .card-art img,.new-deal-card .card-cta{transition:none}.new-deal-card:hover .card-art[data-fit="cover"] img{transform:none}}
 </style>
 <script>
   import { daysLeft, daysLeftLabel, resolveToday } from '../lib/dealDisplay.mjs';

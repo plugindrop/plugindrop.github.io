@@ -5,19 +5,22 @@ import { regularPriceOf, currentPriceOf, formatPrice } from '../../lib/priceUtil
 import { discountFloor } from '../../lib/dealDisplay.mjs';
 const { entry, name, image, state, href, pricePath, expiry } = Astro.props;
 const current = currentPriceOf(entry), regular = regularPriceOf(entry);
-const label = state === 'live' ? verdictLabel(entry) : state === 'ended' ? 'ENDED' : 'NOT CONFIRMED';
-const off = current != null && regular != null && regular > current ? discountFloor(regular, current) : 0;
+const ended = state === 'ended';
+const label = state === 'live' ? verdictLabel(entry) : ended ? 'SALE ENDED' : 'NOT CONFIRMED';
+// An ended sale shows the regular price as plain text: no strike-through, no % off, no buy button.
+const shown = ended ? regular : current; // an ended sale's last price is never passed off as the regular price
+const off = !ended && current != null && regular != null && regular > current ? discountFloor(regular, current) : 0;
 const lowest = priceStatTiles(entry).find(tile => tile.label === "Lowest we've tracked")?.value;
 ---
 <section class="summary" aria-label="Current price summary">
   {image && <div class="art"><img src={image} alt={name} loading="eager" fetchpriority="high" /></div>}
   <div class="info">
     <span class="verdict">{label}</span>
-    <div class="price">{formatPrice(current)}</div>
+    {shown != null && <div class="price">{formatPrice(shown)}</div>}{ended && <p>{shown != null ? 'Regular price. The sale has ended.' : 'The sale has ended.'}</p>}
     <p>{regular != null && off > 0 && <><s>{formatPrice(regular)}</s> <strong>{off}% off</strong></>}</p>
-    {lowest && <p>{current != null && lowest === formatPrice(current) ? "Lowest we've tracked" : `Lowest we've tracked: ${lowest}`}</p>}
+    {lowest && <p>{!ended && current != null && lowest === formatPrice(current) ? "Lowest we've tracked" : `Lowest we've tracked: ${lowest}`}</p>}
     {state === 'live' && expiry && <p>Sale ends {expiry}</p>}
-    {href && <a class="buy" href={href} rel="noopener sponsored" target="_blank">{state === 'live' ? 'Check current deal' : 'Check current price'}</a>}
+    {href && !ended && <a class="buy" href={href} rel="noopener sponsored" target="_blank">{state === 'live' ? 'Check current deal' : 'Check current price'}</a>}
     {pricePath && <a class="history" href={pricePath}>Full price history →</a>}
   </div>
 </section>

@@ -9,7 +9,7 @@ const { trackedProducts } = siteStats(priceData);
 
 <div class="newsletter-wrap" id="subscribe">
   <div class="nl-magnet">
-    <span class="nl-gift">🔔</span>
+    <svg class="nl-gift" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9Z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
     <div class="nl-magnet-text">
       <p class="nl-headline"><strong>Price-drop alerts</strong></p>
       <p class="nl-sub">We track {trackedProducts} products. Get one email when something you want hits its lowest price.</p>
@@ -102,7 +102,7 @@ const { trackedProducts } = siteStats(priceData);
     margin-bottom: 0.25rem;
   }
   .nl-gift {
-    font-size: 1.6rem;
+    color: var(--accent);
     flex-shrink: 0;
     line-height: 1;
   }
@@ -128,7 +128,7 @@ const { trackedProducts } = siteStats(priceData);
   }
   .nl-fine {
     margin: 0;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--text-muted, #666);
   }
   .nl-form {
@@ -139,6 +139,7 @@ const { trackedProducts } = siteStats(priceData);
   }
   .nl-input {
     flex: 1;
+    min-height: 44px;
     padding: 0.5rem 0.75rem;
     border-radius: 6px;
     border: 1px solid var(--border, #333);
@@ -153,11 +154,12 @@ const { trackedProducts } = siteStats(priceData);
   }
   .nl-btn {
     padding: 0.5rem 1rem;
+    min-height: 44px;
     background: var(--accent, #7c3aed);
-    color: #fff;
+    color: var(--c-buy-ink, #0F1F1B);
     border: none;
     border-radius: 6px;
-    font-size: 0.85rem;
+    font-size: 0.875rem;
     font-weight: 600;
     cursor: pointer;
     white-space: nowrap;
@@ -181,10 +183,11 @@ const { trackedProducts } = siteStats(priceData);
     text-align: center;
     padding: 0;
     margin: 0 0 0.2rem;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--text-muted, #666);
   }
   .nl-interest {
+    min-height: 44px;
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;

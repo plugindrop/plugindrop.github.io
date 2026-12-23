@@ -70,6 +70,7 @@ import { SITE_TITLE } from '../consts';
 import priceDataRaw from '../data/price_history.json';
 import { type PriceEntry, formatPrice, pbLink, regularPriceOf } from '../lib/priceUtils';
 import { discountFloor } from '../lib/dealDisplay.mjs';
+import { describeImage } from '../lib/cardImage.mjs';
 import {
 	findTrackerEntryForPost,
 	buildFactBox,
@@ -92,6 +93,7 @@ type Props = CollectionEntry<'blog'>['data'] & { readingTime?: string; rawBody?:
 const { title, description, pubDate, updatedDate, heroImage, tags = [], affiliate, dealPrice, originalPrice, discount, saleExpiry, saleExpirySource, score, allTimeLow, evergreen, onSaleNow, bundleValue, noindex, priceTrack = [], productKey, track, trafficRevenue, trafficBrand, officialUrl, readingTime = '3 min read', rawBody = '', slug: currentSlug = '' } = Astro.props;
 const freePaidModel = freeToPaid(currentSlug, freeToPaidMap, priceDataRaw);
 const imageStr = typeof heroImage === 'string' ? heroImage : undefined;
+const heroDims = imageStr ? await describeImage(imageStr) : null;
 // PR-8 (2026-09-25): a fallback-guessed saleExpiry is not a real deadline —
 // only show the countdown / "Ends" date / priceValidUntil when it's trusted.
 const _hasTrustedExpiry = hasTrustedExpiry({ saleExpiry, saleExpirySource, pubDate });
@@ -199,7 +201,7 @@ const _alternativeCandidates = Object.entries(_allTrackerEntries)
 const _alternatives = _isSingleProductDeal && _trackerMatch
 	? sameCategoryPeers(_trackerMatch.entry, _trackerMatch.name, _alternativeCandidates, categoryForProduct).filter((peer) => isListable(peer.name)).map((peer) => {
 		const regular = regularPriceOf(peer.entry);
-		return toCardModel({ name: peer.name, entry: peer.entry, kind: 'tracker', post: null, current: peer.price, regular: regular ?? peer.price, off: regular && regular > peer.price ? discountFloor(regular, peer.price) : 0, score: 0 }, { entries: _allTrackerEntries, priceData, now: Date.now(), videos: cardVideos, copy: dealCopy, facts: pluginFacts, source: 'article' });
+		return toCardModel({ name: peer.name, entry: peer.entry, kind: 'tracker', post: null, current: peer.price, regular: regular ?? peer.price, off: regular && regular > peer.price ? discountFloor(regular, peer.price) : 0, score: 0 }, { entries: _allTrackerEntries, priceData, now: Date.now(), videos: cardVideos, copy: dealCopy, facts: pluginFacts, source: 'article', data1Base: currentSlug });
 	}) : [];
 // The tracker's own observation wins over stale frontmatter: if the last
 // actual store check found the sale ended but saleExpiry hasn't caught up
@@ -296,8 +298,8 @@ const _trafficBrandPage = _trafficOfficial && trafficBrand && Object.entries(_al
 	.filter(([name, entry]) => slugifyProduct(detectBrand(name, entry.notes) ?? '') === trafficBrand)
 	.length >= 2 ? trafficBrand : undefined;
 const faqRegex = isV4Article(rawBody) || isGuideV4(rawBody)
-  ? /(?:\*\*)?Q:\s*(.+?)(?:\*\*)?\s*\n+\s*A:\s*(.+?)(?=\n\s*(?:\*\*)?Q:|\n\s*##|\s*$)/gs
-  : /\*\*Q:\s*(.+?)\*\*\s*\nA:\s*(.+?)(?=\n\s*\*\*Q:|\n\s*##|\s*$)/gs;
+  ? /(?:\*\*)?Q:\s*(.+?)(?:\*\*)?\s*\n+\s*A:\s*(.+?)(?=\n\s*(?:\*\*)?Q:|\n\s*##|\n\s*<script|\s*$)/gs
+  : /\*\*Q:\s*(.+?)\*\*\s*\nA:\s*(.+?)(?=\n\s*\*\*Q:|\n\s*##|\n\s*<script|\s*$)/gs;
 let faqMatch;
 while ((faqMatch = faqRegex.exec(rawBody)) !== null) {
 	faqPairs.push({ q: faqMatch[1].trim(), a: faqMatch[2].trim() });
@@ -376,6 +378,8 @@ const _numericPrice = dealPrice ? dealPrice.replace(/[^0-9.]/g, '') : '';
 // CTA copy/href (PR-5) — never a store name, never a newly-built search URL.
 const _ctaState = (saleExpired || _trackerSaysEnded) ? 'ended' : saleLapsed ? 'unverified' : (_fact?.state ?? 'unknown');
 const _ctaPriceText = _isFreePrice ? null : (dealPrice || (_fact?.current != null ? formatPrice(_fact.current) : null));
+// An ended sale never gets a buy button or sticky bar (the regular price may still be stated as plain text).
+const _dealEnded = saleExpired || _trackerSaysEnded;
 const _ctaHref = buildCtaHref(_postForMatch, _trackerMatch, rawBody, currentSlug);
 const _ctaLabel = ctaLabel({ productName, priceText: _ctaPriceText, isFree: _isFreePrice, state: _ctaState });
 const _ctaShortLabel = ctaShortLabel({ priceText: _ctaPriceText, isFree: _isFreePrice, state: _ctaState });
@@ -548,7 +552,7 @@ const saleCandidates = Object.entries(_allTrackerEntries)
 const saleCards = saleCandidates.filter(({ name }) => isListable(name)).slice(0, 3).map(({ name, entry }) => {
 	const current = comparisonPriceFacts(entry)?.today ?? 0;
 	const regular = regularPriceOf(entry) ?? current;
-	return toCardModel({ name, entry, kind: 'tracker', post: null, current, regular, off: pctOff(current, regular), score: 0 }, { entries: _allTrackerEntries, priceData, now: Date.now(), videos: cardVideos, copy: dealCopy, facts: pluginFacts, source: 'article' });
+	return toCardModel({ name, entry, kind: 'tracker', post: null, current, regular, off: pctOff(current, regular), score: 0 }, { entries: _allTrackerEntries, priceData, now: Date.now(), videos: cardVideos, copy: dealCopy, facts: pluginFacts, source: 'article', data1Base: currentSlug });
 });
 const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards.length === 3;
 ---
@@ -581,6 +585,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 			.hero-image img {
 				display: block;
 				width: 100%;
+				height: auto;
 				max-height: 400px;
 				object-fit: cover;
 				border-radius: var(--radius);
@@ -749,6 +754,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 				border-radius: 4px;
 				border: 1px solid rgba(255, 180, 0, 0.2);
 			}
+			.deal-ended-label { margin: 0.5rem 0 0; font-weight: 700; color: var(--text-secondary); }
 			.deal-cta-btn.is-expired {
 				background: var(--bg-hover);
 				color: var(--text-secondary);
@@ -1337,20 +1343,20 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 						</div>
 					</div>
 
-					{imageStr && !_showProductCta && <div class="hero-image"><img src={imageStr} alt={title} loading="eager" fetchpriority="high" data-fallback="/images/default-placeholder.jpg" /></div>}
+					{imageStr && !_showProductCta && <div class="hero-image"><img src={imageStr} alt={title} width={heroDims?.w ?? 1200} height={heroDims?.h ?? 630} loading="eager" fetchpriority="high" data-fallback="/images/default-placeholder.jpg" /></div>}
 
 					{/* Deal CTA Box — product widget style */}
 					{_showProductCta && affiliate && (dealPrice || discount || saleExpired || saleLapsed) && (
 						<>
 						<div class="deal-top-grid">
-						{imageStr && <div class="hero-image deal-hero"><img src={imageStr} alt={_trackerMatch?.name ?? title} loading="eager" fetchpriority="high" data-fallback="/images/default-placeholder.jpg" />{_dealOff > 0 && <span class="deal-image-off">-{_dealOff}%</span>}</div>}
+						{imageStr && <div class="hero-image deal-hero"><img src={imageStr} alt={_trackerMatch?.name ?? title} width={heroDims?.w ?? 1200} height={heroDims?.h ?? 630} loading="eager" fetchpriority="high" data-fallback="/images/default-placeholder.jpg" />{_dealOff > 0 && <span class="deal-image-off">-{_dealOff}%</span>}</div>}
 						<div class={`deal-cta-box${saleExpired ? ' sale-expired' : saleLapsed ? ' sale-expired sale-lapsed' : ''}`}>
 							{(saleExpired || _trackerSaysEnded || saleLapsed) ? (
 								<>
-									<div class="deal-expired-notice">{saleLapsed && !_trackerSaysEnded ? 'Our estimated sale window for this deal has passed — check the current price below' : 'This sale has ended — check current price below'}</div>
-									<a href={_ctaHref} class="deal-cta-btn is-expired" target="_blank" rel="noopener sponsored">
-										{_ctaLabel}
-									</a>
+									<div class="deal-expired-notice">{saleLapsed && !_trackerSaysEnded ? 'Our estimated sale window for this deal has passed — check the current price below' : 'Sale ended — this discount is no longer available'}</div>
+									{_dealEnded
+										? <p class="deal-ended-label" data-sale-ended>Sale ended</p>
+										: <a href={_ctaHref} class="deal-cta-btn is-expired" target="_blank" rel="noopener sponsored">{_ctaLabel}</a>}
 								</>
 							) : (
 								<>
@@ -1512,7 +1518,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 		</main>
 
 		{/* Sticky CTA bar */}
-		{!_traffic && (_showProductCta && affiliate ? (
+		{!_traffic && (_showProductCta && affiliate ? (_dealEnded ? null : (
 			<div class="sticky-cta" id="sticky-cta">
 				<span class="sticky-title">{_dealState !== 'live' ? _composedTitle : (dealPrice ? `${_isFreePrice ? 'FREE' : dealPrice} — ${_composedTitle}` : _composedTitle)}</span>
 				<a href={_ctaHref} class="deal-cta-btn sticky-cta-link" target="_blank" rel="noopener sponsored" data-slug={currentSlug}>
@@ -1520,7 +1526,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 				</a>
 				<button class="sticky-cta-close" id="sticky-cta-close" aria-label="Dismiss">✕</button>
 			</div>
-		) : _topDealLead ? (
+		)) : _topDealLead ? (
 			<div class="sticky-cta sticky-cta-guide sticky-cta-lead" id="sticky-cta" data-reveal="late">
 				<span class="sticky-title">{_topDealLead.name} {formatPrice(_topDealLead.current)}{_topDealLead.off !== null ? ` (-${_topDealLead.off}%)` : ''}</span>
 				<a href={pbLink(_topDealLead.pbUrl, 'chan=art', { medium: 'sticky', campaign: currentSlug, data1: `${currentSlug}-sticky-top`, placement: 'sticky-top' })} class="deal-cta-btn sticky-cta-link" target="_blank" rel="noopener sponsored" tabindex="-1">

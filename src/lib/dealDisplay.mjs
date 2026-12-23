@@ -92,15 +92,40 @@ export function pickHeroes(cards, { todayIso, limit = 3 } = {}) {
     .map(x => x.card);
 }
 
+// A "new low" / "matches low" claim only holds while the price shown sits on the right side of the earlier sale it is measured against.
+export function rarityHolds(rarity, current, tol = 0.011) {
+  if (!rarity || !['new-low', 'matches-low'].includes(rarity.type)) return true;
+  const low = rarity.ref?.low;
+  if (!Number.isFinite(low) || !Number.isFinite(current)) return true;
+  return rarity.type === 'new-low' ? current < low - 0.01 : Math.abs(current - low) <= tol;
+}
+
 // One honest line under the price. Never a claim the data cannot back.
 export function evidenceLine(card) {
   if (card.aboveUsual && card.chips?.[0]) return card.chips[0];
-  if (card.trust === 'always_on_sale') return card.saleShare ? `On sale in ${Math.round(card.saleShare * 100)}% of our checks` : 'Usually on sale';
+  if (card.trust === 'always_on_sale') return card.saleShare ? `On sale in ${Math.round(card.saleShare * 100)}% of our checks` : ''; // the price plate already says Usually on sale
   if (card.trust !== 'ok') return 'No full-price history yet';
-  if (LOW_TYPES.has(card.rarity?.type)) return card.rarity.type === 'new-low' ? "Lowest price we've recorded" : "Matches our lowest recorded price";
+  if (LOW_TYPES.has(card.rarity?.type)) {
+    // Name the earlier sale it is measured against (amount and month) so no two products carry the same sentence by default.
+    const ref = card.rarity.ref;
+    if (!rarityHolds(card.rarity, card.current)) return card.until ? `Ends ${shortDate(card.until)}` : '';
+    if (ref && Number.isFinite(ref.low) && ref.month) return card.rarity.type === 'new-low' ? `Below its ${money(ref.low)} low of ${ref.month}` : `Same as its ${money(ref.low)} low of ${ref.month}`;
+    return card.rarity.type === 'new-low' ? "Lowest price we've recorded" : "Matches our lowest recorded price";
+  }
   if (card.rarity?.type === 'first-sale') return card.rarity.text;
   if (card.rarity?.type === 'deeper-than-usual') return 'Deeper than its usual sale';
   return card.until ? `Ends ${shortDate(card.until)}` : '';
+}
+
+// A price note only helps when it tells cards apart: past `max` repeats of the same sentence on one page the later cards go without it (the badge and price plate still state the deal).
+export function capRepeatedNotes(cards, max = 2) {
+  const seen = new Map();
+  return cards.map((card) => {
+    if (!card.evidence) return card;
+    const n = (seen.get(card.evidence) ?? 0) + 1;
+    seen.set(card.evidence, n);
+    return n > max ? { ...card, evidence: '' } : card;
+  });
 }
 
 // Detail line for the hero: the recorded low (if any), the regular price and how many full-price checks back it.

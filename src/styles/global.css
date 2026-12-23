@@ -11,7 +11,7 @@
 
 :root {
 	/* Home tokens: 7 type steps + hero, 8px spacing base */
-	--fs-xs: 13px; --fs-sm: 14px; --fs-md: 16px; --fs-lg: 20px; --fs-xl: 28px; --fs-2xl: 40px; --fs-hero: clamp(72px, 9vw, 128px);
+	--fs-xs: 13px; --fs-sm: 14px; --fs-md: 16px; --fs-lg: 20px; --fs-xl: 28px; --fs-2xl: 40px; --fs-hero: clamp(56px, 5vw, 72px);
 	--sp-1: 4px; --sp-2: 8px; --sp-3: 16px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-8: 48px; --sp-12: 64px; --sp-24: 96px;
 	--c-warn: #FF8A5C; --c-buy-ink: #0F1F1B; --c-deal-ink: #1B1917;
 	/* Fonts */
@@ -223,7 +223,7 @@ hr {
 	background: var(--tag-bg);
 	color: var(--tag-text);
 	border-radius: 2px;
-	font-size: 0.65rem;
+	font-size: 0.75rem;
 	font-weight: 700;
 	text-transform: uppercase;
 	letter-spacing: 0.08em;
@@ -517,7 +517,7 @@ hr {
 	text-decoration: line-through;
 }
 .card-price .price-discount {
-	font-size: 0.7rem;
+	font-size: 0.75rem;
 	font-weight: 800;
 	color: var(--sale-text);
 	background: var(--sale-bg);

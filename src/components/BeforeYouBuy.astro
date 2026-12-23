@@ -2,7 +2,7 @@
 import { pbLink } from '../lib/priceUtils.ts';
 import ProductFacts from './ProductFacts.astro';
 import { compatSummary, dedupeChecks } from '../lib/productContent.mjs';
-const { content, facts, name } = Astro.props;
+const { content, facts, name, linked = true } = Astro.props;
 const compat = compatSummary(content?.compat);
 const checks = dedupeChecks((content?.before_you_buy ?? []).filter(item => item?.text && item?.evidence), compat);
 const hasFacts = Boolean(facts?.formats?.length || facts?.mac_req || facts?.win_req || facts?.preset_count != null);
@@ -11,6 +11,6 @@ const hasFacts = Boolean(facts?.formats?.length || facts?.mac_req || facts?.win_
   <h2 class="section-title">{name} system requirements and licensing</h2>
   {checks.length > 0 && <ul>{checks.map(item => <li title={item.evidence}>{item.text}</li>)}</ul>}
   {compat && <p>{compat}</p>}
-  <ProductFacts facts={facts} />
-  {content?.source_url && <p class="section-sub">Source: <a href={pbLink(content.source_url, 'chan=trk', { data1: 'source', placement: 'source' })} rel="nofollow noopener sponsored" target="_blank">Plugin Boutique product page</a>{content.retrieved_on && `, retrieved ${content.retrieved_on}`}</p>}
+  <ProductFacts facts={facts} linked={linked} />
+  {content?.source_url && <p class="section-sub">Source: {linked ? <a href={pbLink(content.source_url, 'chan=trk', { data1: 'source', placement: 'source' })} rel="nofollow noopener sponsored" target="_blank">Product page</a> : 'product page'}{content.retrieved_on && `, retrieved ${content.retrieved_on}`}</p>}
 </section>}

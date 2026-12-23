@@ -11,10 +11,11 @@ import { ownChecks, ownLowBefore, rarityTag, urgencyTag, supportChips } from './
 import { composeHeadline } from './headline.mjs';
 import { taglineForProduct, makerQuoteForProduct } from './dealCopy.mjs';
 import { cardCopyLine } from './cardCopy.mjs';
+import { cardSupport, heroReasons } from './cardSupport.mjs';
 import { staticRedirects } from '../data/plugin_price_redirects.mjs';
 import { displayPresetCount, formatsLine } from './pluginFacts.mjs';
 import { listPriceTrust, trustStats, healthOf, isDealRemoved } from './dealTrust.mjs';
-import { discountFloor, badgeFor, evidenceLine } from './dealDisplay.mjs';
+import { discountFloor, badgeFor, evidenceLine, rarityHolds } from './dealDisplay.mjs';
 
 export function aboveUsualState(entry, current, now) { const low = ownLowBefore(entry, now); return low ? { above: current > low.low + 0.01, ...low } : null; }
 
@@ -73,7 +74,7 @@ function canonicalPricePath(priceData, name) {
   const canonical = Object.keys(all).find((n) => `/plugin-prices/${slugify(n)}/` === target);
   return canonical && isProductNameIndexable(priceData, canonical) ? target : null;
 }
-export function cardTarget(deal, priceData, source = 'home', section, contentData = productContent, rollout = contentRollout) {
+export function cardTarget(deal, priceData, source = 'home', section, contentData = productContent, rollout = contentRollout, data1Base = null) {
   const canonicalPath = deal.kind === 'tracker' ? canonicalPricePath(priceData, deal.name) : null;
   if (canonicalPath) return canonicalPath;
   const pricePage = deal.kind === 'tracker' && isProductNameIndexable(priceData, deal.name);
@@ -82,10 +83,10 @@ export function cardTarget(deal, priceData, source = 'home', section, contentDat
   if (postPage) return `/posts/${deal.post.id}/`;
   if (pricePage) return `/plugin-prices/${slugify(deal.name)}/`;
   const channel = cardChannel(source);
-  return pbLink(untagged(deal.entry.pb_url), `chan=${channel[0]}`, { medium: channel[1], campaign: channel[2], data1: sectionData1(deal.name, section), placement: { brand: 'brand-card', posts: 'posts-card', newyear: 'new-year-card' }[source] ?? 'home-card' });
+  return pbLink(untagged(deal.entry.pb_url), `chan=${channel[0]}`, { medium: channel[1], campaign: channel[2], data1: data1Base ? `${data1Base}${section ? `--${section}` : ''}` : sectionData1(deal.name, section), placement: { brand: 'brand-card', posts: 'posts-card', newyear: 'new-year-card' }[source] ?? 'home-card' });
 }
 
-export function toCardModel(deal, { entries, priceData, now, videos = {}, copy = {}, facts = {}, source = 'home', section, health = null }) {
+export function toCardModel(deal, { entries, priceData, now, videos = {}, copy = {}, facts = {}, source = 'home', section, health = null, data1Base = null }) {
   const id = pbProductId(deal.entry.pb_url);
   const siblings = Object.values(entries).filter(entry => entry !== deal.entry && pbProductId(entry.pb_url) === id);
   const brand = deal.brand ?? detectBrand(deal.name, deal.entry.notes);
@@ -95,10 +96,10 @@ export function toCardModel(deal, { entries, priceData, now, videos = {}, copy =
   const latest = ownChecks(deal.entry).filter(r => r.source === 'auto_check').at(-1);
   const until = /^\d{4}-\d{2}-\d{2}$/.test(latest?.until ?? '') && Date.parse(`${latest.until}T23:59:59Z`) >= now ? latest.until : null;
   const urgency = deal.kind === 'tracker' ? urgencyTag(deal.entry, now) : null;
-  const rarity = deal.kind === 'tracker' ? rarityTag(deal.entry, now) : null;
+  const rarity = deal.kind === 'tracker' ? (r => (rarityHolds(r, deal.current) ? r : null))(rarityTag(deal.entry, now)) : null;
   const image = resolveCardImage({ post: deal.post, entry: deal.entry, siblings });
   const channel = cardChannel(source);
-  const ctaHref = pbLink(untagged(deal.entry.pb_url), `chan=${channel[0]}`, { medium: channel[1], campaign: channel[2], data1: sectionData1(deal.name, section), placement: { brand: 'brand-card', posts: 'posts-card', newyear: 'new-year-card' }[source] ?? 'home-card' });
+  const ctaHref = pbLink(untagged(deal.entry.pb_url), `chan=${channel[0]}`, { medium: channel[1], campaign: channel[2], data1: data1Base ? `${data1Base}${section ? `--${section}` : ''}` : sectionData1(deal.name, section), placement: { brand: 'brand-card', posts: 'posts-card', newyear: 'new-year-card' }[source] ?? 'home-card' });
   const tagline = taglineForProduct(deal.name, copy);
   const aboveState = aboveUsualState(deal.entry, deal.current, now);
   const aboveUsual = aboveState?.above ?? false;
@@ -109,9 +110,11 @@ export function toCardModel(deal, { entries, priceData, now, videos = {}, copy =
   const off = deal.regular > 0 ? discountFloor(deal.regular, deal.current) : deal.off; // floored like Plugin Boutique
   const videoRecord = videos[deal.name];
   const video = videoRecord?.video_id || videoRecord?.id ? { id: videoRecord.video_id ?? videoRecord.id, official: videoRecord.official === true, title: videoRecord.title ?? '', channel: videoRecord.channel ?? '' } : null;
-  const card = { key: deal.name, brand, product, category, tagline, formats: formatsLine(facts[deal.name]), presetCount: displayPresetCount(facts[deal.name]), formatsSource: facts[deal.name]?.source_url && facts[deal.name]?.retrieved_on ? `${facts[deal.name].source_url} (retrieved ${facts[deal.name].retrieved_on})` : undefined, copyLine: cardCopyLine({ tagline, makerQuote: makerQuoteForProduct(deal.name, copy), brand }), headline: aboveUsual ? `${brand ? `${brand} ` : ''}${product}: above its previous low` : composeHeadline({ brand, product, category, tagline, off: deal.off, state: 'live' }), off, trust, health: status, saleShare: stats.saleShare, fullPriceChecks: stats.fullPriceChecks, observedRegular: stats.observedRegular, offTone: aboveUsual ? 'muted' : 'strong', current: deal.current, regular: deal.regular, until, urgency: cardUrgency, rarity: aboveUsual ? null : rarity, aboveUsual, ownLow: aboveUsual ? aboveState : null, chips: aboveUsual ? [`Was $${Number.isInteger(aboveState.low) ? aboveState.low : aboveState.low.toFixed(2)} on sale in ${aboveState.month}`] : deal.kind === 'tracker' ? supportChips(deal.entry, now, 2) : [], image, href: cardTarget(deal, priceData, source, section), ctaHref, video, filters: [category.toLowerCase(), ...(cardUrgency ? ['ending'] : []), ...(rarity?.type === 'new-low' && !aboveUsual ? ['new-low'] : []), ...(deal.current < 50 ? ['under-50'] : []), ...(deal.current < 20 ? ['under-20'] : []), ...(video ? ['has-demo'] : []), ...(category === 'Bundle' ? ['bundles'] : [])], score: deal.score, tier: tierOf(brand) };
+  const card = { key: deal.name, brand, product, category, tagline, formats: formatsLine(facts[deal.name]), presetCount: displayPresetCount(facts[deal.name]), formatsSource: facts[deal.name]?.source_url && facts[deal.name]?.retrieved_on ? `${facts[deal.name].source_url} (retrieved ${facts[deal.name].retrieved_on})` : undefined, copyLine: cardCopyLine({ tagline, makerQuote: makerQuoteForProduct(deal.name, copy), brand }), headline: aboveUsual ? `${brand ? `${brand} ` : ''}${product}: above its previous low` : composeHeadline({ brand, product, category, tagline, off: deal.off, state: 'live' }), off, trust, health: status, saleShare: stats.saleShare, fullPriceChecks: stats.fullPriceChecks, observedRegular: stats.observedRegular, offTone: aboveUsual ? 'muted' : 'strong', current: deal.current, regular: deal.regular, until, urgency: cardUrgency, rarity: aboveUsual ? null : rarity, aboveUsual, ownLow: aboveUsual ? aboveState : null, chips: aboveUsual ? [`Was $${Number.isInteger(aboveState.low) ? aboveState.low : aboveState.low.toFixed(2)} on sale in ${aboveState.month}`] : deal.kind === 'tracker' ? supportChips(deal.entry, now, 2) : [], image, href: cardTarget(deal, priceData, source, section, undefined, undefined, data1Base), ctaHref, video, filters: [category.toLowerCase(), ...(cardUrgency ? ['ending'] : []), ...(rarity?.type === 'new-low' && !aboveUsual ? ['new-low'] : []), ...(deal.current < 50 ? ['under-50'] : []), ...(deal.current < 20 ? ['under-20'] : []), ...(video ? ['has-demo'] : []), ...(category === 'Bundle' ? ['bundles'] : [])], score: deal.score, tier: tierOf(brand) };
   card.badge = badgeFor({ trust, regular: deal.regular, current: deal.current });
   card.evidence = evidenceLine(card);
+  card.support = cardSupport({ tagline, content: productContent[deal.name], pbUrl: deal.entry.pb_url, category, health: status });
+  card.reasons = heroReasons(card, { content: productContent[deal.name] });
   return card;
 }
 
