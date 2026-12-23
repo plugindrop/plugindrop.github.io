@@ -136,7 +136,7 @@ Serum's sound character is precise and clean by default. Bass patches require de
 
 **Best for:** EDM, dubstep, bass house, and trap producers who want a visual workflow and a wide choice of third-party presets and tutorials.
 
-[→ Get Serum](https://www.pluginboutique.com/search?q=Serum+%28Xfer+Records%29&a_aid=69cb95abe1763&chan=art&data1=best-bass-synth-vst-plugins)
+[→ Get Serum](https://xferrecords.com/products/serum-2)
 
 ---
 
