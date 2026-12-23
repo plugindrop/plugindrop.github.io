@@ -4542,6 +4542,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.0,
+          "sale": 99.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "all_time_low": 99.0,
@@ -4955,6 +4965,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 149.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": null,
           "source": "auto_check",
@@ -5514,6 +5533,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 249.0,
+          "sale": 49.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-10"
         }
       ],
       "image": "/images/plugin-prices/air-legends-pack.jpg",
@@ -6064,6 +6093,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 129.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 129.0,
           "sale": null,
           "source": "auto_check",
@@ -7443,6 +7481,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 299.99,
+          "sale": 99.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
         }
       ],
       "image": "/images/plugin-prices/amplitube-5-max-v2.jpg",
@@ -7975,6 +8023,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 299.0,
+          "sale": 199.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 299.0,
           "sale": 199.0,
           "source": "auto_check",
@@ -8999,6 +9057,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 499.0,
+          "sale": 399.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 499.0,
           "sale": 399.0,
           "source": "auto_check",
@@ -10546,6 +10614,15 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 149.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": null,
           "source": "auto_check",
@@ -12730,6 +12807,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/atoms.jpg",
@@ -13426,6 +13512,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 69.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/audiothing-springs.jpg",
@@ -13958,6 +14054,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 149.0,
+          "sale": 69.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": 69.0,
           "source": "auto_check",
@@ -14690,6 +14796,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 99.0,
           "sale": null,
           "source": "auto_check",
@@ -15598,6 +15713,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-10"
         }
       ],
       "image": "/images/plugin-prices/bfd-3-5.jpg",
@@ -16226,6 +16351,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 69.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 69.0,
           "sale": null,
           "source": "auto_check",
@@ -17261,6 +17395,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "category": "Reverb",
@@ -17917,6 +18060,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "category": null,
@@ -18531,6 +18683,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/baby-audio-humanoid.jpg",
@@ -19120,6 +19281,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 39.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/baby-audio-i-heart-ny.jpg",
@@ -19703,6 +19873,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 99.0,
           "sale": null,
           "source": "auto_check",
@@ -20724,6 +20903,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 69.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/baby-audio-parallel-aggressor.jpg",
@@ -21394,6 +21582,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "category": null,
@@ -21998,6 +22195,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 129.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 129.0,
           "sale": null,
           "source": "auto_check",
@@ -22806,6 +23012,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 69.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/baby-audio-super-vhs.jpg",
@@ -23410,6 +23625,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 99.0,
           "sale": null,
           "source": "auto_check",
@@ -24058,6 +24282,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 129.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 129.0,
           "sale": null,
           "source": "auto_check",
@@ -24761,6 +24994,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/baby-audio-transit-2.jpg",
@@ -25396,6 +25638,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 59.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 59.0,
           "sale": null,
           "source": "auto_check",
@@ -26227,6 +26478,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 59.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
         }
       ],
       "image": "/images/plugin-prices/bloom-bass-impulse.jpg",
@@ -26772,6 +27033,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 59.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 59.0,
           "sale": 39.0,
           "source": "auto_check",
@@ -27383,6 +27654,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 59.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
         }
       ],
       "image": "/images/plugin-prices/bloom-kshmr.jpg",
@@ -27913,6 +28194,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 59.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 59.0,
           "sale": 39.0,
           "source": "auto_check",
@@ -28497,6 +28788,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 59.99,
+          "sale": 19.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-10"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 59.99,
           "sale": 19.99,
           "source": "auto_check",
@@ -29719,6 +30020,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/carbon.jpg",
@@ -30770,6 +31080,16 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": 9.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-24"
         }
       ],
       "image": "/images/plugin-prices/cinedream.jpg",
@@ -31847,6 +32167,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 299.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/chandler-limited-curve-bender-mastering-eq.jpg",
@@ -32401,6 +32730,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-atomika.jpg",
@@ -32922,6 +33261,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": null,
           "source": "auto_check",
@@ -33546,6 +33894,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 29.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 29.0,
           "sale": null,
           "source": "auto_check",
@@ -34734,6 +35091,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 59.0,
+          "sale": 33.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
         }
       ],
       "category": null,
@@ -35439,6 +35806,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 29.0,
+          "sale": 16.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-dco-106.jpg",
@@ -36002,6 +36379,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 59.0,
+          "sale": 33.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 59.0,
           "sale": 33.0,
           "source": "auto_check",
@@ -36597,6 +36984,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": null,
           "source": "auto_check",
@@ -37219,6 +37615,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 39.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-eight-voice.jpg",
@@ -37825,6 +38230,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 59.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-elka-x.jpg",
@@ -38404,6 +38818,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 69.0,
+          "sale": 44.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-ensoniq-esq-1-synthesizer.jpg",
@@ -38949,6 +39373,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 19.0,
+          "sale": 9.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 19.0,
           "sale": 9.0,
           "source": "auto_check",
@@ -39752,6 +40186,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 69.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-gx-80.jpg",
@@ -40358,6 +40802,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 19.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-galactic-reverb.jpg",
@@ -40938,6 +41391,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-harmonia.jpg",
@@ -41476,6 +41938,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": 30.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 30.0,
           "source": "auto_check",
@@ -42095,6 +42567,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 29.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-lowdown.jpg",
@@ -42687,6 +43168,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 69.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 69.0,
           "sale": null,
           "source": "auto_check",
@@ -43311,6 +43801,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 59.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-mercury-6.jpg",
@@ -43884,6 +44383,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 69.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 69.0,
           "sale": 39.0,
           "source": "auto_check",
@@ -44532,6 +45041,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-mercury-4.jpg",
@@ -45114,6 +45632,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": null,
           "source": "auto_check",
@@ -45725,6 +46252,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 39.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-novachord-solovox.jpg",
@@ -46245,6 +46781,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 59.0,
+          "sale": 33.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 59.0,
           "sale": 33.0,
           "source": "auto_check",
@@ -46826,6 +47372,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-octave-cat.jpg",
@@ -47367,6 +47922,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 69.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 69.0,
           "sale": 39.0,
           "source": "auto_check",
@@ -47975,6 +48540,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": null,
           "source": "auto_check",
@@ -48642,6 +49216,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 29.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-ps-20.jpg",
@@ -49248,6 +49831,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 39.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-polymode.jpg",
@@ -49820,6 +50412,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -50460,6 +51062,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-quadra.jpg",
@@ -50998,6 +51610,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 59.0,
+          "sale": 33.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 59.0,
           "sale": 33.0,
           "source": "auto_check",
@@ -51601,6 +52223,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": null,
           "source": "auto_check",
@@ -52231,6 +52862,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 19.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 19.0,
           "sale": null,
           "source": "auto_check",
@@ -53500,6 +54140,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 69.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-trident-mk-iii-synthesizer.jpg",
@@ -54618,6 +55267,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 50.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-voltage-modular-ignite.jpg",
@@ -55547,6 +56205,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 39.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 39.0,
           "sale": null,
           "source": "auto_check",
@@ -56701,6 +57368,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": 33.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-yellowjacket.jpg",
@@ -57195,6 +57872,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": 39.2,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-11"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 39.2,
           "source": "auto_check",
@@ -58545,6 +59232,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 134.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/claro.jpg",
@@ -59164,6 +59860,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 79.0,
+          "sale": 15.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-01"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 79.0,
           "sale": 15.0,
           "source": "auto_check",
@@ -59957,6 +60663,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-21"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/d-50.jpg",
@@ -60947,6 +61662,16 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": 90.3,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-25"
         }
       ],
       "image": "/images/plugin-prices/db-30-drum-butter.jpg",
@@ -61460,6 +62185,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 119.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 119.0,
           "sale": null,
           "source": "auto_check",
@@ -62063,6 +62797,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 29.9,
+          "sale": 9.9,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 29.9,
           "sale": 9.9,
           "source": "auto_check",
@@ -62890,6 +63634,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 59.0,
+          "sale": 35.4,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-03"
         }
       ],
       "image": "/images/plugin-prices/decimort-2.jpg",
@@ -63574,6 +64328,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 499.0,
+          "sale": 399.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/drum-machine-collection.jpg",
@@ -64119,6 +64883,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 119.0,
+          "sale": 71.4,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-03"
         }
       ],
       "image": "/images/plugin-prices/drumazon-2.jpg",
@@ -64615,6 +65389,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 199.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": null,
           "source": "auto_check",
@@ -65232,6 +66015,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 129.0,
+          "sale": 99.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 129.0,
           "sale": 99.0,
           "source": "auto_check",
@@ -70646,6 +71439,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": 49.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-03"
         }
       ],
       "image": "/images/plugin-prices/eventide-h3000-band-delays-mk-ii.jpg",
@@ -71339,6 +72142,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": 75.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-03"
         }
       ],
       "category": "Effects",
@@ -71794,6 +72607,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/eventide-h910-harmonizer.jpg",
@@ -72230,6 +73052,15 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 149.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": null,
           "source": "auto_check",
@@ -72700,6 +73531,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/eventide-instant-flanger-mk-ii.jpg",
@@ -73164,6 +74004,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/eventide-instant-phaser-mk-ii.jpg",
@@ -73610,6 +74459,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/eventide-mangledverb.jpg",
@@ -73966,6 +74824,15 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 99.0,
           "sale": null,
           "source": "auto_check",
@@ -74407,6 +75274,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 199.0,
+          "sale": 99.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": 99.0,
           "source": "auto_check",
@@ -75302,6 +76179,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 99.0,
+          "sale": 49.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 99.0,
           "sale": 49.0,
           "source": "auto_check",
@@ -82629,6 +83516,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 59.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
         }
       ],
       "image": "/images/plugin-prices/excite-audio-bloom-drum-machine.jpg",
@@ -84185,6 +85082,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 799.0,
+          "sale": 359.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/excite-audio-bundle.jpg",
@@ -85612,6 +86519,16 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 799.0,
+          "sale": 279.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/excite-audio-bundle-crossgrade-from-any-excite-audio-product.jpg",
@@ -94018,6 +94935,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-15"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": 49.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-15"
         }
       ],
       "image": "/images/plugin-prices/fluid-chords-2.jpg",
@@ -94487,6 +95414,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 149.99,
+          "sale": 74.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-12"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.99,
           "sale": 74.99,
           "source": "auto_check",
@@ -94997,6 +95934,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-12"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 119.99,
+          "sale": 59.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-12"
         }
       ],
       "category": "Synth",
@@ -95487,6 +96434,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 119.99,
+          "sale": 59.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-12"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 119.99,
           "sale": 59.99,
           "source": "auto_check",
@@ -97074,6 +98031,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 119.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/heavy-2.jpg",
@@ -97526,6 +98492,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 149.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": null,
           "source": "auto_check",
@@ -98183,6 +99158,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 399.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/heavyocity-damage-2.jpg",
@@ -98734,6 +99718,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 549.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "category": "Instrument",
@@ -99221,6 +100214,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 149.0,
+          "sale": 69.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": 69.0,
           "source": "auto_check",
@@ -100276,6 +101279,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/iron-2.jpg",
@@ -100982,6 +101994,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.99,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/infiltrator-2.jpg",
@@ -101490,6 +102511,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 119.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 119.0,
           "sale": null,
           "source": "auto_check",
@@ -104193,6 +105223,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/jupiter-8.jpg",
@@ -104813,6 +105852,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/jv-1080.jpg",
@@ -104839,7 +105887,37 @@
           "source": "wayback"
         },
         {
+          "date": "2022-11-17",
+          "regular": 72.33,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-01-29",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-10-13",
+          "regular": 149.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-11-02",
+          "regular": 163.63,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
           "date": "2024-12-29",
+          "regular": 79.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-02-13",
           "regular": 79.0,
           "sale": null,
           "source": "wayback"
@@ -105080,36 +106158,6 @@
           "store": "plugin_boutique",
           "reg_src": "typical",
           "cur": "USD"
-        },
-        {
-          "date": "2022-11-17",
-          "regular": 72.33,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2023-01-29",
-          "regular": 99.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-10-13",
-          "regular": 149.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-11-02",
-          "regular": 163.63,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-02-13",
-          "regular": 79.0,
-          "sale": null,
-          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/knock.jpg",
@@ -106387,6 +107435,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-27"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 399.0,
+          "sale": 199.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-27"
         }
       ],
       "image": "/images/plugin-prices/korg-collection-6.jpg",
@@ -106987,6 +108045,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": 24.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 24.0,
           "source": "auto_check",
@@ -107631,6 +108699,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 99.0,
+          "sale": 49.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-11"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 99.0,
           "sale": 49.0,
           "source": "auto_check",
@@ -113787,6 +114865,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": 34.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-03"
         }
       ],
       "image": "/images/plugin-prices/l4-ultramaximizer.jpg",
@@ -114309,6 +115397,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 119.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 119.0,
           "sale": null,
           "source": "auto_check",
@@ -115485,6 +116582,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 139.0,
+          "sale": 69.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
         }
       ],
       "image": "/images/plugin-prices/lifeline-bundle.jpg",
@@ -116542,6 +117649,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 199.0,
+          "sale": 99.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-18"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": 99.0,
           "source": "auto_check",
@@ -117760,6 +118877,16 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.99,
+          "sale": 49.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-27"
         }
       ],
       "image": "/images/plugin-prices/m1.jpg",
@@ -118397,6 +119524,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 54.0,
+          "sale": 19.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-01"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 54.0,
           "sale": 19.0,
           "source": "auto_check",
@@ -119705,6 +120842,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 119.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/mellow-2.jpg",
@@ -120573,6 +121719,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.99,
+          "sale": 49.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
         }
       ],
       "image": "/images/plugin-prices/modo-bass-2.jpg",
@@ -121156,6 +122312,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 299.99,
+          "sale": 99.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 299.99,
           "sale": 99.99,
           "source": "auto_check",
@@ -123153,6 +124319,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": 79.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
         }
       ],
       "image": "/images/plugin-prices/melody-sauce-3.jpg",
@@ -123828,6 +125004,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 39.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
         }
       ],
       "image": "/images/plugin-prices/melody-sauce-3-upgrade-from-melody-sauce-1-2.jpg",
@@ -124428,6 +125614,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
         }
       ],
       "image": "/images/plugin-prices/minimal-audio-cluster-delay.jpg",
@@ -125014,6 +126210,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 199.0,
+          "sale": 119.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": 119.0,
           "source": "auto_check",
@@ -125865,6 +127071,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": 77.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
         }
       ],
       "category": null,
@@ -126435,6 +127651,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -127408,6 +128634,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
         }
       ],
       "image": "/images/plugin-prices/minimal-audio-fuse-compressor.jpg",
@@ -127977,6 +129213,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -128867,6 +130113,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-25"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": 79.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-25"
         }
       ],
       "category": null,
@@ -129374,6 +130630,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 29.0,
+          "sale": 17.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 29.0,
           "sale": 17.0,
           "source": "auto_check",
@@ -129999,6 +131265,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
         }
       ],
       "image": "/images/plugin-prices/minimal-audio-morph-eq.jpg",
@@ -130545,6 +131821,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -131353,6 +132639,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 129.0,
+          "sale": 77.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
         }
       ],
       "image": "/images/plugin-prices/minimal-audio-rift-2-0.jpg",
@@ -131709,6 +133005,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 0.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD",
+          "free": true
+        },
+        {
+          "date": "2026-12-23",
           "regular": 0.0,
           "sale": null,
           "source": "auto_check",
@@ -132303,6 +133609,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 29.0,
+          "sale": 17.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
         }
       ],
       "image": "/images/plugin-prices/minimal-audio-rift-filter-lite.jpg",
@@ -132884,6 +134200,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -133851,6 +135177,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
         }
       ],
       "image": "/images/plugin-prices/minimal-audio-swarm-reverb.jpg",
@@ -134419,6 +135755,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -135037,6 +136383,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 159.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 159.0,
           "sale": null,
           "source": "auto_check",
@@ -135837,6 +137192,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-10"
         }
       ],
       "image": "/images/plugin-prices/moog-mariana.jpg",
@@ -136402,6 +137767,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 79.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 79.0,
           "sale": 39.0,
           "source": "auto_check",
@@ -137544,6 +138919,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 299.0,
+          "sale": 149.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 299.0,
           "sale": 149.0,
           "source": "auto_check",
@@ -143257,6 +144642,54 @@
       "notes": "Regular $199 at NI & Plugin Boutique. Frequently discounted ~50-55%; typical sale $85-$100. ATL $85 recorded at Gear4Music (Sep 19, 2025), $88 at Thomann (Dec 11, 2024), per plugindeals.net price history.",
       "history": [
         {
+          "date": "2023-05-25",
+          "regular": 101.15,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-06-06",
+          "regular": 98.66,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-01-16",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-04-05",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-08-12",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-04-24",
+          "regular": 99.5,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-05-21",
+          "regular": 99.5,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-07-06",
+          "regular": 99.5,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
           "date": "2026-07-10",
           "regular": 199,
           "sale": null,
@@ -143465,54 +144898,6 @@
           "store": "plugin_boutique",
           "reg_src": "typical",
           "cur": "USD"
-        },
-        {
-          "date": "2023-05-25",
-          "regular": 101.15,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2023-06-06",
-          "regular": 98.66,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-01-16",
-          "regular": 199.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-04-05",
-          "regular": 199.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-08-12",
-          "regular": 199.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-04-24",
-          "regular": 99.5,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-05-21",
-          "regular": 99.5,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-07-06",
-          "regular": 99.5,
-          "sale": null,
-          "source": "wayback"
         }
       ],
       "category": "Synth",
@@ -149322,6 +150707,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 80.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/notes.jpg",
@@ -149874,6 +151268,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": 69.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/orange-vocoder-iv.jpg",
@@ -150394,6 +151798,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 119.99,
+          "sale": 59.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-12"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 119.99,
           "sale": 59.99,
           "source": "auto_check",
@@ -150929,6 +152343,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-12"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 119.99,
+          "sale": 59.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-12"
         }
       ],
       "image": "/images/plugin-prices/oberheim-tvs-pro.jpg",
@@ -151424,6 +152848,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 199.0,
+          "sale": 99.5,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": 99.5,
           "source": "auto_check",
@@ -153214,6 +154648,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": 74.5,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
         }
       ],
       "image": "/images/plugin-prices/output-movement.jpg",
@@ -154092,6 +155536,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": 74.5,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
         }
       ],
       "category": "Effects",
@@ -154750,6 +156204,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.0,
+          "sale": 99.5,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
         }
       ],
       "image": "/images/plugin-prices/output-signal.jpg",
@@ -155394,6 +156858,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 199.0,
+          "sale": 99.5,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": 99.5,
           "source": "auto_check",
@@ -156124,6 +157598,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": 74.5,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
         }
       ],
       "image": "/images/plugin-prices/output-thermal.jpg",
@@ -156817,6 +158301,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 119.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/phat-2.jpg",
@@ -157405,6 +158898,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 149.0,
+          "sale": 49.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": 49.0,
           "source": "auto_check",
@@ -158030,6 +159533,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 250.0,
+          "sale": 150.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-10"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 250.0,
           "sale": 150.0,
           "source": "auto_check",
@@ -158960,6 +160473,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/pigments-7.jpg",
@@ -159525,6 +161047,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 89.0,
+          "sale": 53.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
         }
       ],
       "image": "/images/plugin-prices/playbeat-4.jpg",
@@ -159575,16 +161107,16 @@
       "category": "EQ",
       "history": [
         {
-          "date": "2026-07-11",
-          "regular": 179,
-          "sale": null,
-          "source": "research"
-        },
-        {
           "date": "2024-03-04",
           "regular": 229.0,
           "sale": null,
           "source": "wayback"
+        },
+        {
+          "date": "2026-07-11",
+          "regular": 179,
+          "sale": null,
+          "source": "research"
         }
       ],
       "list_price_trust": "unverified"
@@ -160609,6 +162141,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 119.99,
+          "sale": 79.99,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-12"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 119.99,
           "sale": 79.99,
           "source": "auto_check",
@@ -161700,6 +163242,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 80.0,
+          "sale": 55.3,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-05"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 80.0,
           "sale": 55.3,
           "source": "auto_check",
@@ -173307,6 +174859,16 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": 69.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-03"
         }
       ],
       "image": "/images/plugin-prices/scaler-3.jpg",
@@ -174715,6 +176277,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 89.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 89.0,
           "sale": null,
           "source": "auto_check",
@@ -183818,6 +185389,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 270.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/sonnox-oxford-eq.jpg",
@@ -185039,6 +186619,15 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 244.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 244.0,
           "sale": null,
           "source": "auto_check",
@@ -191592,6 +193181,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "sale": 49.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/soundtoys-little-alterboy.jpg",
@@ -196349,6 +197947,15 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 449.0,
+          "sale": 269.0,
+          "source": "auto_check",
+          "store": "spitfire_audio",
+          "reg_src": "page",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 449.0,
           "sale": 269.0,
           "source": "auto_check",
@@ -208920,6 +210527,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": 99.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "category": null,
@@ -209308,6 +210925,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 149.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": 39.0,
           "source": "auto_check",
@@ -209781,6 +211408,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/uad-brigade-chorus-pedal.jpg",
@@ -210193,6 +211830,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.0,
+          "sale": 149.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/uad-capitol-chambers.jpg",
@@ -210562,6 +212209,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 199.0,
+          "sale": 149.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": 149.0,
           "source": "auto_check",
@@ -212796,6 +214453,36 @@
           "source": "wayback"
         },
         {
+          "date": "2024-09-20",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-01-30",
+          "regular": 39.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-02-20",
+          "regular": 199.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-03-05",
+          "regular": 108.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-04-07",
+          "regular": 39.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
           "date": "2026-07-17",
           "regular": 49.0,
           "sale": 29.0,
@@ -213151,36 +214838,6 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
-        },
-        {
-          "date": "2024-09-20",
-          "regular": 99.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-01-30",
-          "regular": 39.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-02-20",
-          "regular": 199.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-03-05",
-          "regular": 108.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-04-07",
-          "regular": 39.0,
-          "sale": null,
-          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/uad-galaxy-tape-echo.jpg",
@@ -220531,6 +222188,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/uad-opal-morphing-synth.jpg",
@@ -221231,6 +222898,12 @@
           "source": "wayback"
         },
         {
+          "date": "2024-08-15",
+          "regular": 149.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
           "date": "2024-09-05",
           "regular": 149.0,
           "sale": null,
@@ -221578,10 +223251,14 @@
           "until": "2026-12-31"
         },
         {
-          "date": "2024-08-15",
+          "date": "2026-12-23",
           "regular": 149.0,
-          "sale": null,
-          "source": "wayback"
+          "sale": 49.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/uad-pultec-passive-eq-collection.jpg",
@@ -221942,6 +223619,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/uad-ravel-grand-piano.jpg",
@@ -222245,6 +223932,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 149.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -222584,6 +224281,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 149.0,
+          "sale": 79.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": 79.0,
           "source": "auto_check",
@@ -224270,6 +225977,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/uad-studio-d-chorus.jpg",
@@ -224647,6 +226364,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 99.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 99.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -225050,6 +226777,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.0,
+          "sale": 99.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/uad-topline-vocal-suite.jpg",
@@ -225374,6 +227111,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-27"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": 59.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/uad-topline-vocal-tune.jpg",
@@ -225676,6 +227423,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 149.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -226000,6 +227757,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 99.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 99.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -226529,6 +228296,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 99.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 99.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -227225,6 +229002,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/uad-waterfall-rotary-speaker.jpg",
@@ -227579,6 +229366,16 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 149.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 149.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -250547,6 +252344,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 55.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/izotope-fxeq.jpg",
@@ -251009,6 +252815,15 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 199.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": null,
           "source": "auto_check",
@@ -251658,6 +253473,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 299.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "category": "Utility",
@@ -252093,6 +253917,15 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 499.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 499.0,
           "sale": null,
           "source": "auto_check",
@@ -254798,6 +256631,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 49.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/izotope-velvet.jpg",
@@ -255335,6 +257177,15 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 199.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": null,
           "source": "auto_check",
@@ -256174,6 +258025,15 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 167.42,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 167.42,
           "sale": null,
           "source": "auto_check",
@@ -260372,6 +262232,15 @@
         },
         {
           "date": "2026-12-20",
+          "regular": 69.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 69.0,
           "sale": null,
           "source": "auto_check",
@@ -265337,6 +267206,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 138.99,
+          "sale": 59.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 138.99,
           "sale": 59.0,
           "source": "auto_check",
@@ -270547,6 +272426,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 69.0,
+          "sale": 19.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 69.0,
           "sale": 19.0,
           "source": "auto_check",
@@ -291286,6 +293175,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 69.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-gx-80-synthesizer.jpg",
@@ -291702,6 +293601,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 29.0,
+          "sale": 16.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-29"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 29.0,
           "sale": 16.0,
           "source": "auto_check",
@@ -304451,6 +306360,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 29.0,
+          "sale": 19.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
         }
       ],
       "article_slug": "evolve-elastic-lite-327ffb",
@@ -308921,6 +310840,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 59.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/seqund.jpg",
@@ -309262,6 +311191,16 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 39.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 39.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -309727,6 +311666,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-07"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 149.0,
+          "sale": 89.4,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-07"
         }
       ],
       "image": "/images/plugin-prices/vocalign-7-standard.jpg",
@@ -310040,6 +311989,16 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 49.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 39.0,
           "source": "auto_check",
@@ -310382,6 +312341,16 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 49.0,
+          "sale": 29.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 49.0,
           "sale": 29.0,
           "source": "auto_check",
@@ -310742,6 +312711,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/rootone.jpg",
@@ -311053,6 +313031,16 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 99.0,
+          "sale": 69.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 99.0,
           "sale": 69.0,
           "source": "auto_check",
@@ -312416,6 +314404,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-08"
+        },
+        {
+          "date": "2026-12-23",
+          "sale": 29.0,
+          "regular": 60.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "article_slug": "tdr-limiter-6-ge-b26a0d",
@@ -318620,6 +320617,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 118.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/ohmicide-s.jpg",
@@ -318779,6 +320785,15 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 519.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 519.0,
           "sale": null,
           "source": "auto_check",
@@ -318954,6 +320969,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 299.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/ozone-12-advanced-update-from-any-previous-version-of-ozone-advanced.jpg",
@@ -319104,6 +321128,16 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 199.0,
+          "sale": 149.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": 149.0,
           "source": "auto_check",
@@ -319277,6 +321311,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": 49.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
         }
       ],
       "image": "/images/plugin-prices/native-instruments-electric-keys-timber-duo.jpg",
@@ -319419,6 +321463,15 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 69.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 69.0,
           "sale": null,
           "source": "auto_check",
@@ -319811,6 +321864,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/neutron-5-crossgrade-from-any-paid-izotope-product.jpg",
@@ -320070,6 +322132,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 599.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/mix-master-bundle-advanced.jpg",
@@ -320195,6 +322266,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-08"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 199.0,
+          "sale": 89.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-08"
         }
       ],
       "image": "/images/plugin-prices/pulsar-vocal-studio.jpg",
@@ -320310,6 +322391,15 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 199.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": null,
           "source": "auto_check",
@@ -320542,6 +322632,16 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 199.0,
+          "sale": 149.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 199.0,
           "sale": 149.0,
           "source": "auto_check",
@@ -320828,6 +322928,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/tape-echoes.jpg",
@@ -320911,6 +323020,16 @@
         },
         {
           "date": "2026-12-22",
+          "regular": 59.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 59.0,
           "sale": 39.0,
           "source": "auto_check",
@@ -321368,6 +323487,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-22"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 59.0,
+          "sale": 39.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-22"
         }
       ],
       "image": "/images/plugin-prices/bloom-mura-masa.jpg",
@@ -321453,6 +323582,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 299.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/summit-audio-grand-channel.jpg",
@@ -321532,6 +323670,15 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 299.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 299.0,
           "sale": null,
           "source": "auto_check",
@@ -321687,6 +323834,16 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 80.0,
+          "sale": 59.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2027-01-10"
         }
       ],
       "article_slug": "airspace-5c5bc0",
@@ -321748,6 +323905,15 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-23",
+          "regular": 99.0,
+          "sale": null,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "deal_only",
+          "cur": "USD"
         }
       ],
       "list_price_trust": "unverified"
@@ -321801,6 +323967,16 @@
         },
         {
           "date": "2026-12-21",
+          "regular": 47.0,
+          "sale": 24.0,
+          "source": "auto_check",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD",
+          "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-23",
           "regular": 47.0,
           "sale": 24.0,
           "source": "auto_check",

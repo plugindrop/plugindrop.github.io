@@ -162,6 +162,13 @@
     "source": "pb_page",
     "official": true
   },
+  "Arturia Mix VOCALS": {
+    "video_id": "LUScM2oXMzw",
+    "title": "Mix VOCALS | Overview Tutorial | ARTURIA",
+    "channel": "Arturia",
+    "score": 11,
+    "source": "yt_api_fill"
+  },
   "Arturia Piano V": {
     "video_id": "IL7E9O8043Y",
     "title": "Arturia Piano V Tutorial",
@@ -537,6 +544,13 @@
     "score": 10,
     "source": "yt_api_fill",
     "official": true
+  },
+  "Cherry Audio DW 8K Synthesizer": {
+    "video_id": "8zVGdLaWbjA",
+    "title": "Cherry Audio | DW-8K Synthesizer",
+    "channel": "Cherry Audio",
+    "score": 11,
+    "source": "yt_api_fill"
   },
   "Cherry Audio Dreamsynth": {
     "video_id": "4TLUC1qA-5A",
