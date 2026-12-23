@@ -3,7 +3,7 @@ title: "40% Off Shocking Trance for Serum — Trance & Techno ($13.99)"
 description: "Shocking Trance for Serum, a preset pack built for trance, future rave, and techno production, is 40% off at ADSR Sounds, down from $13.99. If you build..."
 pubDate: "2026-10-23T05:45:50Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/vandalism-shocking-trance-for-serum-presets/?a_aid=plugindrop&data1=shocking-trance-for-serum-trance-future-rave-amp-techno&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-trance-for-serum-trance-future-rave-amp-techno"
+affiliate: "https://www.adsrsounds.com/product/presets/vandalism-shocking-trance-for-serum-presets/?a_aid=plugindrop&data1=shocking-trance-for-serum-trance-future-rave-amp-techno&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-trance-for-serum-trance-future-rave-amp-techno&chan=art"
 heroImage: "/images/shocking-trance-for-serum-trance-future-rave-amp-techno.jpg"
 score: 8.03
 rawScore: 8.03
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-22"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Shocking Trance for Serum, a preset pack built for trance, future rave, and techno production, is 40% off at ADSR Sounds, down from ~~$13.99~~. If you build tracks in these styles and already run Serum, this is a low-cost way to add genre-specific starting points to your template. [Get it at ADSR Sounds](https://www.adsrsounds.com/product/presets/vandalism-shocking-trance-for-serum-presets/?a_aid=plugindrop&data1=shocking-trance-for-serum-trance-future-rave-amp-techno&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-trance-for-serum-trance-future-rave-amp-techno).
+**TL;DR:** Shocking Trance for Serum, a preset pack built for trance, future rave, and techno production, is 40% off at ADSR Sounds, down from ~~$13.99~~. If you build tracks in these styles and already run Serum, this is a low-cost way to add genre-specific starting points to your template. [Get it](https://www.adsrsounds.com/product/presets/vandalism-shocking-trance-for-serum-presets/?a_aid=plugindrop&data1=shocking-trance-for-serum-trance-future-rave-amp-techno&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-trance-for-serum-trance-future-rave-amp-techno&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

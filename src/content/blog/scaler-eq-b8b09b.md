@@ -45,7 +45,7 @@ Scaler EQ is a harmonic equalizer developed by ScalerAudio — the same team beh
 
 Plugin Boutique runs time-limited flash deals on their own-label products several times a year. 
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Scaler+EQ&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=scaler-eq-b8b09b&chan=art&data1=scaler-eq-b8b09b)
+[→ Check current price](https://www.pluginboutique.com/search?q=Scaler+EQ&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=scaler-eq-b8b09b&chan=art&data1=scaler-eq-b8b09b)
 
 ---
 
@@ -79,7 +79,7 @@ A: Pricing varies — check the current price on the Plugin Boutique product pag
 
 ## Where to Buy
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Scaler+EQ&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=scaler-eq-b8b09b&chan=art&data1=scaler-eq-b8b09b)
+[→ Check current price](https://www.pluginboutique.com/search?q=Scaler+EQ&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=scaler-eq-b8b09b&chan=art&data1=scaler-eq-b8b09b)
 
 ---
 

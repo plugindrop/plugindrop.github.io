@@ -3,7 +3,7 @@ title: "30% Off Gogoi Bedroom Beats and Chill Vol 2 for Serum ($16.10)"
 description: "ADSR Sounds has Gogoi's *Bedroom Beats and Chill Vol 2* for Serum marked down from $23 to $16.10, a 30% discount. It's a Serum preset pack built..."
 pubDate: "2026-08-13T16:30:37Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets/?a_aid=plugindrop&data1=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets"
+affiliate: "https://www.adsrsounds.com/product/presets/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets/?a_aid=plugindrop&data1=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&chan=art"
 heroImage: "/images/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets.jpg"
 score: 7.92
 dealPrice: "$16.1"
@@ -13,7 +13,7 @@ draft: true
 saleExpiry: "2026-09-12"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** ADSR Sounds has Gogoi's *Bedroom Beats and Chill Vol 2* for Serum marked down from ~~$23~~ to $16.10, a 30% discount. It's a Serum preset pack built around chill, lo-fi-leaning textures for bedroom-pop and downtempo production. [Grab the deal on ADSR Sounds](https://www.adsrsounds.com/product/presets/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets/?a_aid=plugindrop&data1=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets) while the discount is live.
+**TL;DR:** ADSR Sounds has Gogoi's *Bedroom Beats and Chill Vol 2* for Serum marked down from ~~$23~~ to $16.10, a 30% discount. It's a Serum preset pack built around chill, lo-fi-leaning textures for bedroom-pop and downtempo production. [Grab the deal](https://www.adsrsounds.com/product/presets/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets/?a_aid=plugindrop&data1=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&chan=art) while the discount is live.
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $23
@@ -34,7 +34,7 @@ Bedroom Beats and Chill Vol 2 is a Serum preset pack from producer Gogoi, sold t
 - **Chillout-focused sound design**: Presets are built around the mellow, downtempo character implied by the "Bedroom Beats and Chill" naming and product category.
 - **Volume 2 in the series**: Follows an earlier Bedroom Beats and Chill release, suggesting a continued sound palette for producers already using Vol 1.
 - **Genre-targeted workflow**: Positioned for chill-hop, lo-fi, and bedroom-pop style production based on the product listing.
-- Check the [product page](https://www.adsrsounds.com/product/presets/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets/?a_aid=plugindrop&data1=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets) for the exact preset count and full sound breakdown.
+- Check the [product page](https://www.adsrsounds.com/product/presets/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets/?a_aid=plugindrop&data1=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&chan=art) for the exact preset count and full sound breakdown.
 
 ## Who Is It For?
 
@@ -51,7 +51,7 @@ Bedroom Beats and Chill Vol 2 is a Serum preset pack from producer Gogoi, sold t
 
 Verify current pricing on the product page — deals can change. ADSR Sounds runs preset pack discounts periodically, but the exact cadence for this specific title isn't publicly tracked, so treat 30% off as a solid entry point rather than a guaranteed floor.
 
-[Get Bedroom Beats and Chill Vol 2 at ADSR Sounds](https://www.adsrsounds.com/product/presets/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets/?a_aid=plugindrop&data1=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets)
+[Get Bedroom Beats and Chill Vol 2](https://www.adsrsounds.com/product/presets/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets/?a_aid=plugindrop&data1=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&chan=art)
 
 ## Alternatives at a Glance
 
@@ -78,7 +78,7 @@ A: Check the official ADSR Sounds site for their current refund and download pol
 
 ## Get the Deal
 
-$6.90 off a Serum preset pack built for chill and lo-fi production, right now at ADSR Sounds. [Get Bedroom Beats and Chill Vol 2 here](https://www.adsrsounds.com/product/presets/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets/?a_aid=plugindrop&data1=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets) before the price reverts.
+$6.90 off a Serum preset pack built for chill and lo-fi production, right now at ADSR Sounds. [Get Bedroom Beats and Chill Vol 2 here](https://www.adsrsounds.com/product/presets/gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets/?a_aid=plugindrop&data1=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=gogoi-bedroom-beats-and-chill-vol-2-chillout-serum-presets&chan=art) before the price reverts.
 
 ## Is This Deal Worth It?
 

@@ -3,7 +3,7 @@ title: "40% Off Mystic Alankar Sepia Chill Guitar Loops"
 description: "Mystic Alankar Sepia Chill Guitar Loops are currently 40% off at ADSR Sounds — dropping from $30 to just $18. That's $12 back in your pocket for a..."
 pubDate: "2026-06-11T04:34:22Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/mystic-alankar-sepia-chill-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sepia-chill-guitar-loops-5d9ac0"
+affiliate: "https://www.adsrsounds.com/product/presets/mystic-alankar-sepia-chill-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&chan=art"
 heroImage: "/images/mystic-alankar-sepia-chill-guitar-loops-5d9ac0.jpg"
 score: 6.18
 dealPrice: "$18"
@@ -12,7 +12,7 @@ discount: "40% OFF"
 xText: "40% off these brand new sepia loops and the warmth is unreal - exactly what you reach for when all your other samples feel too bright and clinical. fresh release absolute sleeper"
 draft: true
 ---
-**TL;DR:** Mystic Alankar Sepia Chill Guitar Loops are currently 40% off at ADSR Sounds — dropping from ~~$30~~ to just **$18**. That's $12 back in your pocket for a pack built around atmospheric, mellow guitar textures. [Grab the deal here.](https://www.adsrsounds.com/product/presets/mystic-alankar-sepia-chill-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sepia-chill-guitar-loops-5d9ac0)
+**TL;DR:** Mystic Alankar Sepia Chill Guitar Loops are currently 40% off at ADSR Sounds — dropping from ~~$30~~ to just **$18**. That's $12 back in your pocket for a pack built around atmospheric, mellow guitar textures. [Grab the deal here.](https://www.adsrsounds.com/product/presets/mystic-alankar-sepia-chill-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&chan=art)
 
 ---
 
@@ -53,7 +53,7 @@ A 40% discount on a sample pack at this price point is a solid buy-in moment. Sa
 
 *Note: Verify current pricing on the product page — deals can change.*
 
-[Get it for $18 at ADSR Sounds →](https://www.adsrsounds.com/product/presets/mystic-alankar-sepia-chill-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sepia-chill-guitar-loops-5d9ac0)
+[Get it for $18 →](https://www.adsrsounds.com/product/presets/mystic-alankar-sepia-chill-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&chan=art)
 
 ---
 
@@ -89,7 +89,7 @@ A: Check ADSR Sounds' official terms and conditions for their current refund pol
 
 Mystic Alankar Sepia Chill Guitar Loops are 40% off right now — ~~$30~~ down to **$18** at ADSR Sounds. If your lo-fi or downtempo palette needs a warm, atmospheric guitar layer, this is the moment to pick it up.
 
-[→ Claim the 40% discount at ADSR Sounds](https://www.adsrsounds.com/product/presets/mystic-alankar-sepia-chill-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sepia-chill-guitar-loops-5d9ac0)
+[→ Claim the 40% discount](https://www.adsrsounds.com/product/presets/mystic-alankar-sepia-chill-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sepia-chill-guitar-loops-5d9ac0&chan=art)
 
 ## Related Guides
 

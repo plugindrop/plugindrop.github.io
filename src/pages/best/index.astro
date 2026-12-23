@@ -12,6 +12,7 @@ import priceData from '../../data/price_history.json';
 import copy from '../../data/deal_copy.json';
 import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
+import { capGroupedNotes } from '../../lib/dealDisplay.mjs';
 import { isListable } from '../../lib/dealHealthStore.ts';
 import { siteStats } from '../../lib/siteStats.mjs';
 import { rowsFor, sortRows, type ProgrammaticManifest, type ProgrammaticPriceData } from '../../lib/programmaticUtils';
@@ -26,6 +27,7 @@ const crawlPriorityPosts = rotatePriorityPosts(eligiblePriorityPosts(await getCo
 const entries = { ...priceData.bundles, ...priceData.plugins };
 const now = Date.now();
 const cards = buildDealPool(entries, [], now).map(deal => toCardModel(deal, { entries, priceData, now, videos, copy })).filter(card => !/^https?:\/\//.test(card.href) && isListable(card.key));
+const bestPicks = capGroupedNotes(categories.map(category => cards.filter(card => category.products.includes(card.key) && card.image.src).slice(0, 2)));
 const stats = siteStats(priceData);
 
 const pageTitle = `Best Plugin Deals by Category — Live Price Verdicts | ${SITE_TITLE}`;
@@ -81,7 +83,7 @@ const pageDescription = `Browse ${categories.length} plugin categories with live
       <p class="page-intro">These guides organize the plugins in each category by price rather than by opinion. For every tracked product they show the current price, the lowest price we have recorded, and whether the product is discounted right now. A category appears here once it has enough tracked products to compare. The data comes from PluginDrop's own price tracking, which records prices from vendor and manufacturer product pages and sale announcements. The verdicts are recalculated on each site update. The guides do not rate sound quality or features, and we have not hands-on tested every product. See <a href="/how-we-track-prices/">how we track prices</a> for the methodology and its limits.</p>
 
       <div class="category-grid">
-        {categories.map((category) => {
+        {categories.map((category, ci) => {
           const onSaleCount = category.rows.filter((r) => r.hasLiveDrop).length;
           return (
             <section class="category-group"><a href={`/best/${category.slug}/`} class="category-card">
@@ -90,7 +92,7 @@ const pageDescription = `Browse ${categories.length} plugin categories with live
                 {category.rows.length} tracked
                 {onSaleCount > 0 && <> · <span class="category-sale">{onSaleCount} on sale</span></>}
               </p>
-            </a><div class="deal-grid">{cards.filter(card => category.products.includes(card.key) && card.image.src).slice(0, 2).map(card => <DealCard deal={card} variant="compact" />)}</div></section>
+            </a><div class="deal-grid">{bestPicks[ci].map(card => <DealCard deal={card} variant="compact" />)}</div></section>
           );
         })}
       </div>

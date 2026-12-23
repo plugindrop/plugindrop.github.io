@@ -47,7 +47,7 @@ Eventide's Blackhole ships with over 50 presets, many created by Eventide artist
 
 ## $49 today, down from $149
 <!-- role:price -->
-At $49, the EMT 140 Classic Plate Reverberator matches the lowest price PluginDrop has tracked since it started monitoring on 2026-08-11 across 19 observations, undercutting the $79 typical sale price and sitting well below the $149 regular price. PluginDrop's verdict calls this a buy-now price, since $49 lands within 5% of the lowest price tracked for this plugin. [Grab the EMT 140 Classic Plate Reverberator at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/17663-EMT-140-Classic-Plate-Reverberator?a_aid=69cb95abe1763&chan=art&data1=uad-emt-140-classic-plate-reverberator-emt-14&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-emt-140-classic-plate-reverberator-emt-14) while it holds at this tracked low.
+At $49, the EMT 140 Classic Plate Reverberator matches the lowest price PluginDrop has tracked since it started monitoring on 2026-08-11 across 19 observations, undercutting the $79 typical sale price and sitting well below the $149 regular price. PluginDrop's verdict calls this a buy-now price, since $49 lands within 5% of the lowest price tracked for this plugin. [Grab the EMT 140 Classic Plate Reverberator](https://www.pluginboutique.com/product/2-Effects/17-Reverb/17663-EMT-140-Classic-Plate-Reverberator?a_aid=69cb95abe1763&chan=art&data1=uad-emt-140-classic-plate-reverberator-emt-14&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-emt-140-classic-plate-reverberator-emt-14) while it holds at this tracked low.
 
 <!-- deal-context-formats:start -->
 ## Formats and system requirements

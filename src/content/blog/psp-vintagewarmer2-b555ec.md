@@ -61,7 +61,7 @@ PSP VintageWarmer2 has been circulating in mixing and mastering discussions for 
 
 PSP Audioware plugins don't go on sale constantly — a 54% discount on VintageWarmer2 is toward the high end of what typically appears. If you've had it on your wishlist, this is a credible buy window.
 
-Verify current pricing on the product page — deals can change. [Check the current price and grab the deal at Plugin Boutique.](https://www.pluginboutique.com/product/2-Effects/8-Compressor/123-PSP-VintageWarmer2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=psp-vintagewarmer2-b555ec&chan=art&data1=psp-vintagewarmer2-b555ec)
+Verify current pricing on the product page — deals can change. [Check the current price and grab the deal.](https://www.pluginboutique.com/product/2-Effects/8-Compressor/123-PSP-VintageWarmer2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=psp-vintagewarmer2-b555ec&chan=art&data1=psp-vintagewarmer2-b555ec)
 
 ---
 
@@ -95,7 +95,7 @@ A: PSP Audioware offers demo versions of some plugins — check their official s
 
 ## Get the Deal
 
-$80 off a well-established saturation plugin at a 54% discount is worth acting on. [Grab PSP VintageWarmer2 for $69 at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/123-PSP-VintageWarmer2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=psp-vintagewarmer2-b555ec&chan=art&data1=psp-vintagewarmer2-b555ec) while the deal is live.
+$80 off a well-established saturation plugin at a 54% discount is worth acting on. [Grab PSP VintageWarmer2 for $69](https://www.pluginboutique.com/product/2-Effects/8-Compressor/123-PSP-VintageWarmer2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=psp-vintagewarmer2-b555ec&chan=art&data1=psp-vintagewarmer2-b555ec) while the deal is live.
 
 ## Related Guides
 

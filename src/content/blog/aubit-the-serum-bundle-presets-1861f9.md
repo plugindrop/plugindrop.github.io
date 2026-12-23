@@ -3,7 +3,7 @@ title: "40% Off Aubit The Serum Bundle Presets — Future Bass Presets"
 description: "Aubit's The Serum Bundle is 40% off its $27 regular price at ADSR Sounds right now. If you build future bass, pop, or chillwave tracks in Serum and want a..."
 pubDate: "2026-10-03T09:30:47Z"
 tags: ["sale", "preset-pack", "serum", "synth", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/aubit-the-serum-bundle-presets/?a_aid=plugindrop&data1=aubit-the-serum-bundle-presets-1861f9&utm_source=plugindrop&utm_medium=article&utm_campaign=aubit-the-serum-bundle-presets-1861f9"
+affiliate: "https://www.adsrsounds.com/product/presets/aubit-the-serum-bundle-presets/?a_aid=plugindrop&data1=aubit-the-serum-bundle-presets-1861f9&utm_source=plugindrop&utm_medium=article&utm_campaign=aubit-the-serum-bundle-presets-1861f9&chan=art"
 heroImage: "/images/aubit-the-serum-bundle-presets-1861f9.jpg"
 score: 7.96
 rawScore: 7.96
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-02"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Aubit's The Serum Bundle is 40% off its ~~$27~~ regular price at ADSR Sounds right now. If you build future bass, pop, or chillwave tracks in Serum and want a faster start on plucks, chords, and vocal-style leads, this is a low-cost way to pad out your preset bank. [Grab the bundle at the discounted price](https://www.adsrsounds.com/product/presets/aubit-the-serum-bundle-presets/?a_aid=plugindrop&data1=aubit-the-serum-bundle-presets-1861f9&utm_source=plugindrop&utm_medium=article&utm_campaign=aubit-the-serum-bundle-presets-1861f9) while the discount is live.
+**TL;DR:** Aubit's The Serum Bundle is 40% off its ~~$27~~ regular price at ADSR Sounds right now. If you build future bass, pop, or chillwave tracks in Serum and want a faster start on plucks, chords, and vocal-style leads, this is a low-cost way to pad out your preset bank. [Grab the bundle at the discounted price](https://www.adsrsounds.com/product/presets/aubit-the-serum-bundle-presets/?a_aid=plugindrop&data1=aubit-the-serum-bundle-presets-1861f9&utm_source=plugindrop&utm_medium=article&utm_campaign=aubit-the-serum-bundle-presets-1861f9&chan=art) while the discount is live.
 
 <div class="audio-embed">
 <audio controls style="width:100%">

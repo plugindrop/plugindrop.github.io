@@ -51,7 +51,7 @@ For precise system requirements and supported plugin formats (VST/AU/AAX), verif
 
  Referencing tools don't go on deep sale as frequently as synths or effects packs — when a tool in this niche drops by more than half, it's worth paying attention to. There's no widely published price history for HEARS Perfection suggesting this level of discount is routine, so treat it as an opportunistic buy rather than a sale you can wait out indefinitely.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=HEARS+Perfection&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=hears-perfection-a69088&chan=art&data1=hears-perfection-a69088)
+[Check current price](https://www.pluginboutique.com/search?q=HEARS+Perfection&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=hears-perfection-a69088&chan=art&data1=hears-perfection-a69088)
 
 ---
 
@@ -83,7 +83,7 @@ A: Refund eligibility for digital software varies; check Plugin Boutique's terms
 ## Where to Buy
 
 A dedicated referencing tool doesn't happen often in this category. 
-[Check the current price at Plugin Boutique.](https://www.pluginboutique.com/search?q=HEARS+Perfection&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=hears-perfection-a69088&chan=art&data1=hears-perfection-a69088)
+[Check the current price.](https://www.pluginboutique.com/search?q=HEARS+Perfection&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=hears-perfection-a69088&chan=art&data1=hears-perfection-a69088)
 
 ---
 

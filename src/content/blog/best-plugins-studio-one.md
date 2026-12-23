@@ -50,7 +50,7 @@ It's worth comparing against other options in the same category, such as BALANCE
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
+[View FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -94,7 +94,7 @@ Neutron 4's Track Assistant feature, documented in iZotope's official product ma
 
 **Best for:** Producers who mix their own releases and want intelligent, analyzable starting points instead of working from zero.
 
-[→ Get iZotope Neutron 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
+[→ Get iZotope Neutron 5 (successor to Neutron 4)](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
 
 ---
 
@@ -231,7 +231,7 @@ iZotope's documentation for Ozone 12 describes a modular mastering chain includi
 
 **Best for:** Producers mastering their own releases who want a guided, full-chain approach rather than assembling individual mastering plugins.
 
-[→ Get iZotope Ozone 12 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
 
 ---
 
@@ -275,7 +275,7 @@ The Soundtoys 5 bundle, per the developer's documentation, includes over 20 crea
 
 **Best for:** Producers in hip-hop, lo-fi, indie, and psychedelic pop where tape saturation and character-driven delay are core sounds, not optional additions.
 
-[→ Get Soundtoys 5 (via Plugin Boutique)](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/15254-Soundtoys-5-5?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
+[→ Get Soundtoys 5](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/15254-Soundtoys-5-5?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
 
 ---
 
@@ -293,7 +293,7 @@ Licensing is handled through a serial-number system: after acquiring the product
 
 This tool suits producers who want to assemble custom effect chains from modular building blocks, experiment with flexible signal routing, or manage multiple processors through a single consolidated control point. It sits alongside other effect and preamp tools in the same category, such as a JR-style preamp plugin and various versions of an amp-simulation suite, as alternatives worth comparing for similar production needs.
 
-[View Kilohearts Snap Heap on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/2397-Snap-Heap?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
+[View Kilohearts Snap Heap](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/2397-Snap-Heap?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
 
 [Watch Kilohearts Snap Heap demo](https://www.youtube.com/watch?v=7No8ZX4S160)
 
@@ -314,7 +314,7 @@ On the technical side, the bundle uses high-quality audio processing algorithms 
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
+[View FabFilter Total Bundle](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-plugins-studio-one)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 

@@ -12,7 +12,7 @@ discount: "30% OFF"
 draft: true
 score: 6.29
 ---
-**TL;DR:** Vandalism's *Shocking UK House for Serum* is now on sale at ADSR Sounds — check the current deal price versus the regular rate and grab it before it reverts. This is a genre-focused Serum preset pack built specifically for UK House workflows. [Grab the deal at ADSR Sounds.](https://www.adsrsounds.com/product/presets/vandalism-shocking-uk-house-for-serum/?utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-uk-house-for-serum-adsr-deal-205bd8&data1=vandalism-shocking-uk-house-for-serum-adsr-deal-205bd8)
+**TL;DR:** Vandalism's *Shocking UK House for Serum* is now on sale at ADSR Sounds — check the current deal price versus the regular rate and grab it before it reverts. This is a genre-focused Serum preset pack built specifically for UK House workflows. [Grab the deal.](https://www.adsrsounds.com/product/presets/vandalism-shocking-uk-house-for-serum/?utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-uk-house-for-serum-adsr-deal-205bd8&data1=vandalism-shocking-uk-house-for-serum-adsr-deal-205bd8)
 
 ---
 
@@ -97,7 +97,7 @@ A: UK Garage, UKG-influenced Bass House, and Tech House producers often find gen
 
 UK House is having a production moment, and a genre-specific Serum pack from an established brand is a practical shortcut to the right tonal territory. Don't wait if the current discount is live — preset sale pricing at ADSR doesn't always stay active for long.
 
-[Get Vandalism Shocking UK House for Serum at ADSR Sounds.](https://www.adsrsounds.com/product/presets/vandalism-shocking-uk-house-for-serum/?utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-uk-house-for-serum-adsr-deal-205bd8&data1=vandalism-shocking-uk-house-for-serum-adsr-deal-205bd8)
+[Get Vandalism Shocking UK House for Serum.](https://www.adsrsounds.com/product/presets/vandalism-shocking-uk-house-for-serum/?utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-uk-house-for-serum-adsr-deal-205bd8&data1=vandalism-shocking-uk-house-for-serum-adsr-deal-205bd8)
 
 ---
 

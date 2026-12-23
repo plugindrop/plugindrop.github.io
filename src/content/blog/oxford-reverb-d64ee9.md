@@ -56,7 +56,7 @@ Two percent isn't a flashy headline discount. But Sonnox doesn't flood the marke
 
 > Verify current pricing on the product page — deals can change without notice.
 
-[Get Oxford Reverb at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/17-Reverb/915-Oxford-Reverb?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=oxford-reverb-d64ee9&chan=art&data1=oxford-reverb-d64ee9)
+[Get Oxford Reverb →](https://www.pluginboutique.com/product/2-Effects/17-Reverb/915-Oxford-Reverb?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=oxford-reverb-d64ee9&chan=art&data1=oxford-reverb-d64ee9)
 
 ---
 
@@ -92,7 +92,7 @@ A: Requirements vary by version and platform. Check the product page for current
 
 Oxford Reverb drops from ~~$318~~ to **$79** — around $239 off a professional reverb tool with genuine studio heritage behind it. If it's been sitting in your wishlist, this sale is the nudge.
 
-[Get Oxford Reverb at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/17-Reverb/915-Oxford-Reverb?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=oxford-reverb-d64ee9&chan=art&data1=oxford-reverb-d64ee9)
+[Get Oxford Reverb →](https://www.pluginboutique.com/product/2-Effects/17-Reverb/915-Oxford-Reverb?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=oxford-reverb-d64ee9&chan=art&data1=oxford-reverb-d64ee9)
 
 ## Related Guides
 

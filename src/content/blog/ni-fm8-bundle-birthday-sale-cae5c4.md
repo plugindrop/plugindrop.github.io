@@ -3,7 +3,7 @@ title: "Ni Fm8 Bundle Birthday Sale"
 description: "The NI FM8 Bundle is currently 20% off its regular $29.99 price at ADSR Sounds as part of a birthday sale. It's built around Native Instruments' FM8..."
 pubDate: "2026-11-02T16:52:20Z"
 tags: ["sale", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/comprised-bundle/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-cae5c4&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-cae5c4"
+affiliate: "https://www.adsrsounds.com/product/comprised-bundle/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-cae5c4&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-cae5c4&chan=art"
 heroImage: "/images/ni-fm8-bundle-birthday-sale-cae5c4.jpg"
 score: 9.00
 rawScore: 9.00
@@ -14,7 +14,7 @@ saleExpiry: "2026-12-02"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** The NI FM8 Bundle is currently 20% off its regular $29.99 price at ADSR Sounds as part of a birthday sale. It's built around Native Instruments' FM8 synth, aimed at producers who want FM synthesis sounds without paying full price. [Grab the deal at ADSR Sounds](https://www.adsrsounds.com/product/comprised-bundle/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-cae5c4&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-cae5c4) while the sale is active.
+**TL;DR:** The NI FM8 Bundle is currently 20% off its regular $29.99 price at ADSR Sounds as part of a birthday sale. It's built around Native Instruments' FM8 synth, aimed at producers who want FM synthesis sounds without paying full price. [Grab the deal](https://www.adsrsounds.com/product/comprised-bundle/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-cae5c4&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-cae5c4&chan=art) while the sale is active.
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -63,7 +63,7 @@ A: ADSR Sounds markets this as a bundle built around FM8, but exact contents sho
 
 ## Should you buy now?
 
-Based on the tracked pricing, this bundle sits at a regular price of $29.99 with a 20% discount currently applied, which is the only pricing data available for this listing right now. If FM synthesis sounds are something your sessions are missing, a 20% cut off a sub-$30 regular price is a low-risk way to add that to your toolkit while the [ADSR Sounds birthday sale](https://www.adsrsounds.com/product/comprised-bundle/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-cae5c4&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-cae5c4) is running.
+Based on the tracked pricing, this bundle sits at a regular price of $29.99 with a 20% discount currently applied, which is the only pricing data available for this listing right now. If FM synthesis sounds are something your sessions are missing, a 20% cut off a sub-$30 regular price is a low-risk way to add that to your toolkit while the [Birthday sale](https://www.adsrsounds.com/product/comprised-bundle/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-cae5c4&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-cae5c4&chan=art) is running.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

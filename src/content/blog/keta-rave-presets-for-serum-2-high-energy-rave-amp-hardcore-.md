@@ -3,7 +3,7 @@ title: "40% Off Keta - Rave Presets for Serum 2 – High-Energy Rave &amp; Hardc
 description: "Ghosthack Audio's *Keta* rave and hardcore preset pack for Serum 2 is currently 40% off at ADSR Sounds — down from $24 to $14.40. That's under..."
 pubDate: "2026-07-02T01:20:54Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/ghosthack-audio-keta-rave-presets-for-serum-2/?a_aid=plugindrop&data1=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&utm_source=plugindrop&utm_medium=article&utm_campaign=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-"
+affiliate: "https://www.adsrsounds.com/product/presets/ghosthack-audio-keta-rave-presets-for-serum-2/?a_aid=plugindrop&data1=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&utm_source=plugindrop&utm_medium=article&utm_campaign=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&chan=art"
 heroImage: "/images/keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-.jpg"
 score: 9.60
 dealPrice: "$14.4"
@@ -13,7 +13,7 @@ xText: "40% off keta serum rave presets – these actually sit in a mix like but
 draft: true
 saleExpiry: "2025-03-20"
 ---
-**TL;DR:** Ghosthack Audio's *Keta* rave and hardcore preset pack for Serum 2 is currently **40% off** at ADSR Sounds — down from ~~$24~~ to **$14.40**. That's under $15 for a genre-specific library built directly for Serum 2's synthesis engine. [Grab it at ADSR Sounds](https://www.adsrsounds.com/product/presets/ghosthack-audio-keta-rave-presets-for-serum-2/?a_aid=plugindrop&data1=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&utm_source=plugindrop&utm_medium=article&utm_campaign=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-) before the price resets.
+**TL;DR:** Ghosthack Audio's *Keta* rave and hardcore preset pack for Serum 2 is currently **40% off** at ADSR Sounds — down from ~~$24~~ to **$14.40**. That's under $15 for a genre-specific library built directly for Serum 2's synthesis engine. [Grab it](https://www.adsrsounds.com/product/presets/ghosthack-audio-keta-rave-presets-for-serum-2/?a_aid=plugindrop&data1=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&utm_source=plugindrop&utm_medium=article&utm_campaign=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&chan=art) before the price resets.
 
 ## Price Context (tracked by PluginDrop)
 - Tracked since 2025-03-20 (4 observations)
@@ -63,7 +63,7 @@ Check the product page for the full preset count and any additional technical sp
 
 A 40% discount is a meaningful drop for a genre-specific preset pack at this price tier. Ghosthack Audio titles do appear in sales on ADSR Sounds periodically, but how consistently this specific pack sees discounts this deep isn't publicly well-documented. What's clear is that the $14.40 price point sits well below what comparable focused preset packs typically retail for. If rave or hardcore is a core part of your production work, the current discount removes most of the hesitation.
 
-[Get Keta at 40% off on ADSR Sounds →](https://www.adsrsounds.com/product/presets/ghosthack-audio-keta-rave-presets-for-serum-2/?a_aid=plugindrop&data1=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&utm_source=plugindrop&utm_medium=article&utm_campaign=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-)
+[Get Keta at 40% off →](https://www.adsrsounds.com/product/presets/ghosthack-audio-keta-rave-presets-for-serum-2/?a_aid=plugindrop&data1=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&utm_source=plugindrop&utm_medium=article&utm_campaign=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&chan=art)
 
 ---
 
@@ -99,7 +99,7 @@ A: Policies on digital goods vary. Check the ADSR Sounds official site for their
 
 Keta is **40% off right now** — ~~$24~~ down to **$14.40** at ADSR Sounds. For producers already running Serum 2 in a rave or hardcore context, that's a straightforward pickup.
 
-[Get Keta – Rave Presets for Serum 2 at ADSR Sounds](https://www.adsrsounds.com/product/presets/ghosthack-audio-keta-rave-presets-for-serum-2/?a_aid=plugindrop&data1=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&utm_source=plugindrop&utm_medium=article&utm_campaign=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-)
+[Get Keta – Rave Presets for Serum 2](https://www.adsrsounds.com/product/presets/ghosthack-audio-keta-rave-presets-for-serum-2/?a_aid=plugindrop&data1=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&utm_source=plugindrop&utm_medium=article&utm_campaign=keta-rave-presets-for-serum-2-high-energy-rave-amp-hardcore-&chan=art)
 
 ---
 

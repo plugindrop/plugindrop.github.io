@@ -49,7 +49,7 @@ The Model 82 has attracted attention in communities that follow Softube's catalo
 
 Softube does not run heavy discounts constantly — 70% is toward the top end of what they offer. Verify the exact dollar amounts on the product page, as deal pricing can update. **Deals can change without notice.**
 
-[Grab the Model 82 at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/9154-Model-82-Sequencing-Mono-Synth?utm_source=plugindrop&utm_medium=article&utm_campaign=softube-get-70-off-model-82-sequencing-mono-synth-by-softube&a_aid=69cb95abe1763&chan=art&data1=softube-get-70-off-model-82-sequencing-mono-synth-by-softube)
+[Grab the Model 82 →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/9154-Model-82-Sequencing-Mono-Synth?utm_source=plugindrop&utm_medium=article&utm_campaign=softube-get-70-off-model-82-sequencing-mono-synth-by-softube&a_aid=69cb95abe1763&chan=art&data1=softube-get-70-off-model-82-sequencing-mono-synth-by-softube)
 
 ---
 
@@ -80,7 +80,7 @@ A: Check the official product page for current OS and CPU requirements — these
 
 ## Where to Buy
 
- [Check current pricing and grab the deal at Plugin Boutique.](https://www.pluginboutique.com/product/1-Instruments/4-Synth/9154-Model-82-Sequencing-Mono-Synth?utm_source=plugindrop&utm_medium=article&utm_campaign=softube-get-70-off-model-82-sequencing-mono-synth-by-softube&a_aid=69cb95abe1763&chan=art&data1=softube-get-70-off-model-82-sequencing-mono-synth-by-softube)
+ [Check current pricing and grab the deal.](https://www.pluginboutique.com/product/1-Instruments/4-Synth/9154-Model-82-Sequencing-Mono-Synth?utm_source=plugindrop&utm_medium=article&utm_campaign=softube-get-70-off-model-82-sequencing-mono-synth-by-softube&a_aid=69cb95abe1763&chan=art&data1=softube-get-70-off-model-82-sequencing-mono-synth-by-softube)
 
 ---
 

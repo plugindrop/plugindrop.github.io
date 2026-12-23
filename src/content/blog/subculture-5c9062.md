@@ -63,7 +63,7 @@ Specific controls, plug-in formats, compatibility, and licensing details should 
 
 The supplied prices make this a straightforward percentage-sale offer: $79.00 instead of $129.00. No end date was provided, so verify the live price and availability before checking out.
 
-[View the SubCulture deal at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/17589-SubCulture?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=subculture-5c9062&chan=art&data1=subculture-5c9062).
+[View the SubCulture deal](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/17589-SubCulture?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=subculture-5c9062&chan=art&data1=subculture-5c9062).
 
 ## Alternatives at a Glance
 
@@ -93,7 +93,7 @@ A: This deal is available from Plugin Boutique. Check the live product page for 
 
 ## Get the Deal
 
-SubCulture is listed at **$79.00**, saving **$50.00** from its ~~$129.00~~ regular price. [See the current Plugin Boutique offer](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/17589-SubCulture?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=subculture-5c9062&chan=art&data1=subculture-5c9062).
+SubCulture is listed at **$79.00**, saving **$50.00** from its ~~$129.00~~ regular price. [See the current offer](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/17589-SubCulture?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=subculture-5c9062&chan=art&data1=subculture-5c9062).
 
 ## Is This Deal Worth It?
 

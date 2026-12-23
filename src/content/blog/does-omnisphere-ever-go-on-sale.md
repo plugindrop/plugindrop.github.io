@@ -54,7 +54,7 @@ At a fixed $499, this becomes a "do you need it now" decision rather than a "whe
 - **Use Plugin Boutique's Virtual Cash** — typically around 5% back on the purchase — as the only real way to soften the cost. It's not a discount, but it's the closest thing available.
 - **Wait only if** you're not actively blocked without it — in that case, explore the free/budget alternatives below while you decide.
 
-**[Buy Omnisphere 2 on Plugin Boutique →](https://www.pluginboutique.com/search?q=Omnisphere+2+Boxed&a_aid=69cb95abe1763&chan=art&data1=does-omnisphere-ever-go-on-sale)**
+**[Buy Omnisphere 2 →](https://www.pluginboutique.com/search?q=Omnisphere+2+Boxed&a_aid=69cb95abe1763&chan=art&data1=does-omnisphere-ever-go-on-sale)**
 
 ## Quick Picks: Omnisphere vs. Alternatives
 

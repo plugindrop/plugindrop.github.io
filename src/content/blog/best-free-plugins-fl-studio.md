@@ -67,7 +67,7 @@ Surge XT packs an almost intimidating feature set into a free open-source packag
 
 **Best for:** Complex sound design, FM basses, evolving pads, and producers who want to go deep.
 
-**Skip it if…** you want to load a preset and move on. Surge XT hands you 12 oscillator modes and a dense modulation matrix with almost no hand-holding — the learning curve is real. If you would rather dial in a great pad in 30 seconds, a friendlier deep synth like [Arturia Pigments on Plugin Boutique](https://www.pluginboutique.com/search?q=Arturia%20Pigments&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio) is the paid alternative.
+**Skip it if…** you want to load a preset and move on. Surge XT hands you 12 oscillator modes and a dense modulation matrix with almost no hand-holding — the learning curve is real. If you would rather dial in a great pad in 30 seconds, a friendlier deep synth like [Arturia Pigments](https://www.pluginboutique.com/search?q=Arturia%20Pigments&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio) is the paid alternative.
 
 [→ Get Surge XT (official site)](https://surge-synthesizer.github.io)
 
@@ -137,7 +137,7 @@ Dexed is a faithful DX7 emulation that also loads native DX7 patches (.syx files
 
 **Best for:** Electric pianos, FM bass, metallic percussion, lo-fi and jazz-influenced production.
 
-**Skip it if…** you have no patience for FM programming. The six-operator engine is powerful but unforgiving, the UI is utilitarian, and there are no built-in effects. If you want FM that plays nicely inside FL Studio with a modern workflow, [Sytrus on Plugin Boutique](https://www.pluginboutique.com/search?q=Sytrus&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio) is the native paid route.
+**Skip it if…** you have no patience for FM programming. The six-operator engine is powerful but unforgiving, the UI is utilitarian, and there are no built-in effects. If you want FM that plays nicely inside FL Studio with a modern workflow, [Sytrus](https://www.pluginboutique.com/search?q=Sytrus&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio) is the native paid route.
 
 [→ Download Dexed Free](https://github.com/asb2m10/dexed/releases)
 
@@ -183,7 +183,7 @@ TDR Nova combines a four-band parametric EQ with per-band dynamic EQ capability,
 
 **Best for:** Dynamic EQ on mix buses, taming problem frequencies, transparent mastering prep.
 
-**Skip it if…** you do surgical mastering EQ. Nova gives you four dynamic bands with no built-in oversampling and no spectrum grab-node workflow — fine for mixing, limiting for mastering. Engineers who need dozens of bands and linear phase will want [FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio).
+**Skip it if…** you do surgical mastering EQ. Nova gives you four dynamic bands with no built-in oversampling and no spectrum grab-node workflow — fine for mixing, limiting for mastering. Engineers who need dozens of bands and linear phase will want [FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio).
 
 [tokyodawn.net (official)](https://www.tokyodawn.net/tdr-nova/)
 
@@ -231,9 +231,9 @@ Rough Rider 3 is not a transparent compressor — it's a character compressor th
 
 **Best for:** Punchy drum buses, aggressive bass compression, adding energy to flat-sounding elements.
 
-**Skip it if…** you need clean, transparent compression. Rough Rider colors everything you feed it, with no sidechain filter and no oversampling, so it is wrong for delicate bus glue or mastering. For that, reach for TDR Kotelnikov (free) or [FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio).
+**Skip it if…** you need clean, transparent compression. Rough Rider colors everything you feed it, with no sidechain filter and no oversampling, so it is wrong for delicate bus glue or mastering. For that, reach for TDR Kotelnikov (free) or [FabFilter Pro-C 3](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio).
 
-[→ Get Rough Rider 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/6100-Rough-Rider-3?a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio)
+[→ Download Rough Rider 3 (free)](https://www.audiodamage.com/pages/roughrider3)
 
 [→ Download Rough Rider 3 Free](https://www.audiodamage.com/pages/free-and-legacy)
 
@@ -325,7 +325,7 @@ Ozone Imager 2 provides stereo field widening and narrowing with a real-time Lis
 
 **Best for:** Stereo width on mix buses, mono compatibility checking, widening synth pads before print.
 
-**Skip it if…** you expected a mastering suite. Imager 2 does stereo width and metering and nothing else — no EQ, no limiter, no per-band M/S EQ. When you outgrow it, [iZotope Ozone 12 on Plugin Boutique](https://www.pluginboutique.com/search?q=iZotope%20Ozone%2012&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio) adds the full chain.
+**Skip it if…** you expected a mastering suite. Imager 2 does stereo width and metering and nothing else — no EQ, no limiter, no per-band M/S EQ. When you outgrow it, [iZotope Ozone 12](https://www.pluginboutique.com/search?q=iZotope%20Ozone%2012&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio) adds the full chain.
 
 [Ozone Imager 2 (official)](https://www.izotope.com/en/products/ozone-imager.html)
 
@@ -403,7 +403,7 @@ Harmor — FL Studio's own additive/resynthesis powerhouse
 
 - **Why upgrade:** Harmor is an additive synthesizer with image-to-sound resynthesis, made by Image-Line, the developer of FL Studio. None of the free synths in this list lists those features. It is a native FL Studio plugin.
 
-[→ Get Harmor on Plugin Boutique](https://www.pluginboutique.com/search?q=Harmor&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio)
+[→ Get Harmor](https://www.pluginboutique.com/search?q=Harmor&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio)
 
 ## Sytrus
 
@@ -417,7 +417,7 @@ Sytrus — Advanced FM synthesis native to FL Studio
 
 - **Why upgrade:** Sytrus adds six-operator FM synthesis, ring modulation, and a comprehensive effects section that integrates tightly with FL Studio's native workflow. Unlike Dexed, which lists no built-in effects, Sytrus includes its own effects section and is a native FL Studio plugin.
 
-[→ Get Sytrus on Plugin Boutique](https://www.pluginboutique.com/search?q=Sytrus&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio)
+[→ Get Sytrus](https://www.pluginboutique.com/search?q=Sytrus&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-fl-studio)
 
 ## How to choose
 

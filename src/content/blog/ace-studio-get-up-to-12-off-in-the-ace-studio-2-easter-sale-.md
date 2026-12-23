@@ -48,7 +48,7 @@ ACE Studio has been generating steady discussion in the vocal synthesis and prod
 
 Both editions are lifetime licenses — a one-time purchase with no subscription.  
 
-**Note:** Verify the exact sale prices on the product page — the "up to 12%" wording means the discount may vary by edition. [Check the current deal at Plugin Boutique.](https://www.pluginboutique.com/deals/22658?utm_source=plugindrop&utm_medium=article&utm_campaign=ace-studio-get-up-to-12-off-in-the-ace-studio-2-easter-sale-&a_aid=69cb95abe1763&chan=art&data1=ace-studio-get-up-to-12-off-in-the-ace-studio-2-easter-sale-)
+**Note:** Verify the exact sale prices on the product page — the "up to 12%" wording means the discount may vary by edition. [Check the current deal.](https://www.pluginboutique.com/deals/22658?utm_source=plugindrop&utm_medium=article&utm_campaign=ace-studio-get-up-to-12-off-in-the-ace-studio-2-easter-sale-&a_aid=69cb95abe1763&chan=art&data1=ace-studio-get-up-to-12-off-in-the-ace-studio-2-easter-sale-)
 
 ## Alternatives at a Glance
 
@@ -76,7 +76,7 @@ A: ACE Studio's voices are listed as royalty-free. Check the official licensing 
 
 ## Where to Buy
 
-  If you've been eyeing an AI vocal synth that goes beyond just singing, this is a reasonable entry point. [Pick up the deal at Plugin Boutique here.](https://www.pluginboutique.com/deals/22658?utm_source=plugindrop&utm_medium=article&utm_campaign=ace-studio-get-up-to-12-off-in-the-ace-studio-2-easter-sale-&a_aid=69cb95abe1763&chan=art&data1=ace-studio-get-up-to-12-off-in-the-ace-studio-2-easter-sale-)
+  If you've been eyeing an AI vocal synth that goes beyond just singing, this is a reasonable entry point. [Pick up the deal here.](https://www.pluginboutique.com/deals/22658?utm_source=plugindrop&utm_medium=article&utm_campaign=ace-studio-get-up-to-12-off-in-the-ace-studio-2-easter-sale-&a_aid=69cb95abe1763&chan=art&data1=ace-studio-get-up-to-12-off-in-the-ace-studio-2-easter-sale-)
 
 ---
 

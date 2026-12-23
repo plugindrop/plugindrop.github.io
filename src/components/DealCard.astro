@@ -30,12 +30,12 @@ const backdrop = image.backdrop && image.src ? `${art ? `${art};` : ''}--bd:url(
       {support?.text && <p class="card-copy-line" data-copy-kind={support.source}>{support.text}</p>}
       {tile && deal.evidence && support?.priceNote !== false && <p class="card-evidence support-chip">{deal.evidence}</p>}
       {!lean && tile && deal.formats && <p class="formats-line" title={deal.formatsSource}>{deal.formats}</p>}
-      {!tile && <p class="card-price"><strong>{formatPrice(deal.current)}</strong>{struck && <s>{formatPrice(deal.regular)}</s>}{badge.kind === 'list' && <span class="list-tag">{badge.text}</span>}{badge.kind === 'usually' && <span class="list-tag">Usually on sale</span>}</p>}
+      {!tile && <p class="card-price"><strong>{formatPrice(deal.current)}</strong>{struck && <s>{formatPrice(deal.regular)}</s>}{badge.kind === 'list' && <span class="list-tag">{badge.text}</span>}{badge.kind === 'usually' && deal.usuallyTag !== false && <span class="list-tag">Usually on sale</span>}</p>}
     </div>
   </a>
   <a class="card-cta" href={deal.ctaHref} target="_blank" rel="noopener sponsored" aria-label={`Get ${deal.key} for ${formatPrice(deal.current)}`} data-buy>
     <span class="plate-ended">Sale ended</span>
-    <span class="plate-l">{tile && badge.kind === 'pct' && <span class="off-tag">{badge.text}</span>}{tile && badge.kind === 'list' && <span class="list-tag">{badge.text}</span>}{tile && badge.kind === 'usually' && <span class="list-tag">Usually on sale</span>}{tile && struck && <s>{formatPrice(deal.regular)}</s>}</span>
+    <span class="plate-l">{tile && badge.kind === 'pct' && <span class="off-tag">{badge.text}</span>}{tile && badge.kind === 'list' && <span class="list-tag">{badge.text}</span>}{tile && badge.kind === 'usually' && deal.usuallyTag !== false && <span class="list-tag">Usually on sale</span>}{tile && struck && <s>{formatPrice(deal.regular)}</s>}</span>
     <span class="plate-r"><strong class="pn">{price.whole}{price.cents && <sup>{price.cents}</sup>}</strong><span class="by" aria-hidden="true">Buy</span></span>
   </a>
 </article>

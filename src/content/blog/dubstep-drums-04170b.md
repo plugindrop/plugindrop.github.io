@@ -3,7 +3,7 @@ title: "50% Off Dubstep Drums — Drum Samples for Dubstep Beats"
 description: "ADSR Sounds is running a 50% discount on Dubstep Drums, cutting the regular $29 price in half for a limited time. If you build bass music and need raw..."
 pubDate: "2026-11-18T19:39:16Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b"
+affiliate: "https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b&chan=art"
 heroImage: "/images/dubstep-drums-04170b.jpg"
 score: 7.58
 rawScore: 7.58
@@ -15,7 +15,7 @@ saleExpiry: "2026-12-18"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** ADSR Sounds is running a 50% discount on Dubstep Drums, cutting the regular ~~$29~~ price in half for a limited time. If you build bass music and need raw, genre-specific drum hits without digging through generic sample packs, this is worth a look. [Check the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b).
+**TL;DR:** ADSR Sounds is running a 50% discount on Dubstep Drums, cutting the regular ~~$29~~ price in half for a limited time. If you build bass music and need raw, genre-specific drum hits without digging through generic sample packs, this is worth a look. [Check the deal](https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -41,7 +41,7 @@ They're also useful for reinforcing weak spots in an existing beat. A producer w
 
 That discount applies directly against the standard $29 list price, so the savings scale with however long ADSR Sounds keeps the sale live. Check the product page for current pricing and any time limit on the offer, since sale windows on sample packs can close without much notice.
 
-[Get Dubstep Drums at 50% off](https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b) while the discount is active.
+[Get Dubstep Drums at 50% off](https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b&chan=art) while the discount is active.
 
 ## Skip it if
 

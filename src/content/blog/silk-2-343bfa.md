@@ -54,7 +54,7 @@ SILK 2 is a virtual instrument plugin available on Plugin Boutique, designed to 
 
 78% off is a significant discount by any measure — deals this deep on virtual instruments don't appear on a predictable schedule, so it's worth acting if SILK 2 fits your workflow. Verify current pricing on the product page — deals can change.
 
-[Get SILK 2 for $31.90 at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/11871-SILK-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=silk-2-343bfa&chan=art&data1=silk-2-343bfa)
+[Get SILK 2 for $31.90](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/11871-SILK-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=silk-2-343bfa&chan=art&data1=silk-2-343bfa)
 
 ---
 
@@ -88,7 +88,7 @@ A: Refund policies for software instruments vary — review Plugin Boutique's te
 
 ## Get the Deal
 
-78% off brings SILK 2 from $141.90 down to $31.90 — that's a rare discount on a virtual instrument worth adding to your toolkit. [Lock in the price now at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/11871-SILK-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=silk-2-343bfa&chan=art&data1=silk-2-343bfa) while the deal is live.
+78% off brings SILK 2 from $141.90 down to $31.90 — that's a rare discount on a virtual instrument worth adding to your toolkit. [Lock in the price now](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/11871-SILK-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=silk-2-343bfa&chan=art&data1=silk-2-343bfa) while the deal is live.
 
 ## Related Guides
 

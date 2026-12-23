@@ -3,7 +3,7 @@ title: "88% Off NI Massive Preset Bundle — 100+ Synth Presets ($24.99)"
 description: "ADSR Sounds has the NI Massive Preset Bundle marked down to $24.99 from $200.99, an 88% discount on a collection built for Native Instruments' Massive..."
 pubDate: "2026-07-24T09:43:35Z"
 tags: ["sale", "preset-pack", "synth", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/ni-massive-preset-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-massive-preset-bundle-birthday-sale-d31f06&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-massive-preset-bundle-birthday-sale-d31f06"
+affiliate: "https://www.adsrsounds.com/product/presets/ni-massive-preset-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-massive-preset-bundle-birthday-sale-d31f06&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-massive-preset-bundle-birthday-sale-d31f06&chan=art"
 heroImage: "/images/ni-massive-preset-bundle-birthday-sale-d31f06.jpg"
 score: 7.40
 dealPrice: "$24.99"
@@ -13,7 +13,7 @@ xText: "this is the cheapest per-preset pricing i've seen in years. massive bund
 draft: true
 saleExpiry: "2024-01-16"
 ---
-**TL;DR:** ADSR Sounds has the NI Massive Preset Bundle marked down to $24.99 from ~~$200.99~~, an 88% discount on a collection built for Native Instruments' Massive synth. That works out to well under $0.25 per preset if the bundle holds 100+ patches. [Grab the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/ni-massive-preset-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-massive-preset-bundle-birthday-sale-d31f06&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-massive-preset-bundle-birthday-sale-d31f06) before pricing reverts.
+**TL;DR:** ADSR Sounds has the NI Massive Preset Bundle marked down to $24.99 from ~~$200.99~~, an 88% discount on a collection built for Native Instruments' Massive synth. That works out to well under $0.25 per preset if the bundle holds 100+ patches. [Grab the deal](https://www.adsrsounds.com/product/presets/ni-massive-preset-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-massive-preset-bundle-birthday-sale-d31f06&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-massive-preset-bundle-birthday-sale-d31f06&chan=art) before pricing reverts.
 
 ## Price Context (tracked by PluginDrop)
 - Tracked since 2024-01-16 (24 observations)
@@ -83,7 +83,7 @@ A: Refund policies vary by product type on digital marketplaces. Check ADSR's of
 
 ## Get the Deal
 
-At $24.99 versus a ~$200.99 list price, this is an 88% discount on a Massive preset collection. [Get the NI Massive Preset Bundle at ADSR Sounds](https://www.adsrsounds.com/product/presets/ni-massive-preset-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-massive-preset-bundle-birthday-sale-d31f06&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-massive-preset-bundle-birthday-sale-d31f06) while the promotion is live.
+At $24.99 versus a ~$200.99 list price, this is an 88% discount on a Massive preset collection. [Get the NI Massive Preset Bundle](https://www.adsrsounds.com/product/presets/ni-massive-preset-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-massive-preset-bundle-birthday-sale-d31f06&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-massive-preset-bundle-birthday-sale-d31f06&chan=art) while the promotion is live.
 
 ## Is This Deal Worth It?
 

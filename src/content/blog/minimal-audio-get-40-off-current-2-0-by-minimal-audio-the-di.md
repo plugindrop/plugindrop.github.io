@@ -52,7 +52,7 @@ Current 2.0 has generated genuine discussion in synthesis-focused communities. T
 
 Verify the exact current and sale price on the product page — Plugin Boutique updates deals regularly. Minimal Audio does not run steep discounts frequently, so a 40% promotion represents a meaningful entry point compared to what this plugin normally retails for.
 
-[Check current pricing and grab the deal at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11770-Current-2-0?utm_source=plugindrop&utm_medium=article&utm_campaign=minimal-audio-get-40-off-current-2-0-by-minimal-audio-the-di&a_aid=69cb95abe1763&chan=art&data1=minimal-audio-get-40-off-current-2-0-by-minimal-audio-the-di)
+[Check current pricing and grab the deal →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11770-Current-2-0?utm_source=plugindrop&utm_medium=article&utm_campaign=minimal-audio-get-40-off-current-2-0-by-minimal-audio-the-di&a_aid=69cb95abe1763&chan=art&data1=minimal-audio-get-40-off-current-2-0-by-minimal-audio-the-di)
 
 ---
 
@@ -86,7 +86,7 @@ A: Refund policies vary by store. Check Plugin Boutique's terms directly before 
 
 ## Where to Buy
 
- [Get Current 2.0 at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11770-Current-2-0?utm_source=plugindrop&utm_medium=article&utm_campaign=minimal-audio-get-40-off-current-2-0-by-minimal-audio-the-di&a_aid=69cb95abe1763&chan=art&data1=minimal-audio-get-40-off-current-2-0-by-minimal-audio-the-di) and confirm the deal is still live before checkout.
+ [Get Current 2.0](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11770-Current-2-0?utm_source=plugindrop&utm_medium=article&utm_campaign=minimal-audio-get-40-off-current-2-0-by-minimal-audio-the-di&a_aid=69cb95abe1763&chan=art&data1=minimal-audio-get-40-off-current-2-0-by-minimal-audio-the-di) and confirm the deal is still live before checkout.
 
 ---
 

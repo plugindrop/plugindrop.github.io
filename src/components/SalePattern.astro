@@ -1,0 +1,6 @@
+---
+// Factual "when does it go on sale" line. Text comes from lib/salePattern.mjs (same episodes as the episode table); shown only when the data supports it.
+const { pattern } = Astro.props;
+---
+{pattern && <p class="sale-pattern" data-sale-pattern data-months-on-sale={pattern.monthsOnSale} data-window-months={pattern.windowMonths} data-episodes={pattern.episodes}>{pattern.summary}</p>}
+<style>.sale-pattern{margin:.25rem 0 .9rem;font-size:.9rem;line-height:1.5;color:var(--text-secondary)}</style>

@@ -35,7 +35,7 @@ MELLOW 2 is a virtual acoustic double bass instrument from UJAM, part of their e
 
 UJAM runs promotional discounts across their Virtual Bassist series several times per year, often tied to seasonal sales events. At $29, this sits among the sharper single-title discounts they run — but whether it returns to this price point soon isn't guaranteed, which is worth factoring into your timing.
 
-[Check the current deal price at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6259-MELLOW-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=mellow-2-0ba4d0&chan=art&data1=mellow-2-0ba4d0)
+[Check the current deal price →](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6259-MELLOW-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=mellow-2-0ba4d0&chan=art&data1=mellow-2-0ba4d0)
 
 ## Alternatives at a Glance
 
@@ -63,7 +63,7 @@ A: Yes. MELLOW 2 includes MIDI drag-and-drop, so you can export any phrase direc
 
 ## Where to Buy
 
-$90  [Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6259-MELLOW-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=mellow-2-0ba4d0&chan=art&data1=mellow-2-0ba4d0)
+$90  [Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6259-MELLOW-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=mellow-2-0ba4d0&chan=art&data1=mellow-2-0ba4d0)
 
 ---
 

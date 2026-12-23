@@ -52,7 +52,7 @@ The Mercury-6 has built a positive reputation in plugin deal communities since i
 
 > **Note:** Cherry Audio and Plugin Boutique don't publish a universal MSRP in every region — verify the exact current and sale prices on the product page, as currency and regional pricing vary. Deals can also end without notice.
 
- [Check the current deal price at Plugin Boutique.](https://www.pluginboutique.com/product/1-Instruments/4-Synth/10332-Mercury-6?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=cherry-audio-get-50-off-mercury-6-by-cherry-audio-the-discou&chan=art&data1=cherry-audio-get-50-off-mercury-6-by-cherry-audio-the-discou)
+ [Check the current deal price.](https://www.pluginboutique.com/product/1-Instruments/4-Synth/10332-Mercury-6?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=cherry-audio-get-50-off-mercury-6-by-cherry-audio-the-discou&chan=art&data1=cherry-audio-get-50-off-mercury-6-by-cherry-audio-the-discou)
 
 ---
 

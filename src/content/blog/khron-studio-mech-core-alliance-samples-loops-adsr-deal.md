@@ -66,7 +66,7 @@ Mech Core Alliance occupies a fairly niche corner of the sample pack market, so 
 
 Exact pricing shifts on ADSR Sounds based on active promotions. ADSR runs regular flash sales and rotates deals frequently, so the current discount may not last long. Always verify the live price before committing.
 
-[See the current deal price on ADSR Sounds →](https://www.adsrsounds.com/product/presets/khron-studio-mech-core-alliance-samples-loops/?utm_source=plugindrop&utm_medium=article&utm_campaign=khron-studio-mech-core-alliance-samples-loops-adsr-deal&data1=khron-studio-mech-core-alliance-samples-loops-adsr-deal)
+[See the current deal price →](https://www.adsrsounds.com/product/presets/khron-studio-mech-core-alliance-samples-loops/?utm_source=plugindrop&utm_medium=article&utm_campaign=khron-studio-mech-core-alliance-samples-loops-adsr-deal&data1=khron-studio-mech-core-alliance-samples-loops-adsr-deal)
 
 ---
 
@@ -102,7 +102,7 @@ A: As a samples/loops pack (not a plugin), there are no strict system requiremen
 
 Mech Core Alliance is a focused, aesthetically consistent pack for producers who need that mechanical-industrial edge without digging through hundreds of mismatched samples. If the genre fits your work, the current ADSR deal is a low-risk entry point.
 
-[Pick up Khron Studio Mech Core Alliance at the current deal price on ADSR Sounds.](https://www.adsrsounds.com/product/presets/khron-studio-mech-core-alliance-samples-loops/?utm_source=plugindrop&utm_medium=article&utm_campaign=khron-studio-mech-core-alliance-samples-loops-adsr-deal&data1=khron-studio-mech-core-alliance-samples-loops-adsr-deal)
+[Pick up Khron Studio Mech Core Alliance at the current deal price.](https://www.adsrsounds.com/product/presets/khron-studio-mech-core-alliance-samples-loops/?utm_source=plugindrop&utm_medium=article&utm_campaign=khron-studio-mech-core-alliance-samples-loops-adsr-deal&data1=khron-studio-mech-core-alliance-samples-loops-adsr-deal)
 
 ---
 

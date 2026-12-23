@@ -45,7 +45,7 @@ Based on the product listing category and available information:
 
 *Deals can change without notice — verify current pricing on the product page before purchasing.*
 
-[Check the current deal price on Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14163-Bloom-Drum-Percussion?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-percussion-8617d0&chan=art&data1=bloom-drum-percussion-8617d0)
+[Check the current deal price →](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14163-Bloom-Drum-Percussion?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-percussion-8617d0&chan=art&data1=bloom-drum-percussion-8617d0)
 
 ---
 
@@ -77,7 +77,7 @@ A: Check the Plugin Boutique product listing for any available demo or trial opt
 
 ---
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14163-Bloom-Drum-Percussion?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-percussion-8617d0&chan=art&data1=bloom-drum-percussion-8617d0)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14163-Bloom-Drum-Percussion?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-percussion-8617d0&chan=art&data1=bloom-drum-percussion-8617d0)
 
 ---
 

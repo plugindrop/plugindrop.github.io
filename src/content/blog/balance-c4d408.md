@@ -44,7 +44,7 @@ BALANCE is an EQ plugin available at Plugin Boutique, categorized under Effects/
 
   At $99, BALANCE lands in competitive territory against other specialized stereo EQ options.
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14488-BALANCE?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=balance-c4d408&chan=art&data1=balance-c4d408)
+[→ Check current price](https://www.pluginboutique.com/product/2-Effects/16-EQ/14488-BALANCE?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=balance-c4d408&chan=art&data1=balance-c4d408)
 
 ---
 
@@ -77,7 +77,7 @@ A: Licensing details including any iLok or account-based activation requirements
 
 At $99 — down from $149 — this is  If stereo balance correction is part of your regular workflow, this price point makes it easier to justify a dedicated tool.
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14488-BALANCE?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=balance-c4d408&chan=art&data1=balance-c4d408)
+[→ Check current price](https://www.pluginboutique.com/product/2-Effects/16-EQ/14488-BALANCE?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=balance-c4d408&chan=art&data1=balance-c4d408)
 
 ---
 

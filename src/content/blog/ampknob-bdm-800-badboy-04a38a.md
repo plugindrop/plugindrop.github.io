@@ -96,7 +96,7 @@ A: Refer to Plugin Boutique's current refund and returns policy directly on thei
 
 30% off brings the BDM 800 Badboy from ~~$53.90~~ to **$37.73** — a straightforward saving on a purpose-built amp simulator. Deals like this don't have guaranteed end dates, so check availability now.
 
-[Get Ampknob BDM 800 Badboy at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/14858-Ampknob-BDM-800-Badboy?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ampknob-bdm-800-badboy-04a38a&chan=art&data1=ampknob-bdm-800-badboy-04a38a)
+[Get Ampknob BDM 800 Badboy →](https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/14858-Ampknob-BDM-800-Badboy?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ampknob-bdm-800-badboy-04a38a&chan=art&data1=ampknob-bdm-800-badboy-04a38a)
 
 ## Related Guides
 

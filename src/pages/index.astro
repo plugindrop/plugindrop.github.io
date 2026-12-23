@@ -90,7 +90,8 @@ const guides = posts.filter(p => !p.data.noindex && (p.data.evergreen || p.data.
   .home-main{max-width:1440px;margin:auto;padding:var(--sp-5) var(--sp-5) var(--sp-12);overflow:hidden}
   .home-hero-solo{margin:0 0 var(--sp-6)}
   .home-section{margin-top:var(--sp-8)}
-  .ny-strip{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-1) var(--sp-2);margin:var(--sp-5) 0 0;padding:var(--sp-2) var(--sp-3);border-left:3px solid var(--accent);background:var(--bg-card);font-size:var(--fs-md);line-height:1.4;color:var(--text-secondary)}
+  #deals.home-section{margin-top:var(--sp-6)}
+  .ny-strip{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-1) var(--sp-2);margin:var(--sp-3) 0 0;padding:0 var(--sp-3);border-left:3px solid var(--accent);background:var(--bg-card);font-size:var(--fs-md);line-height:1.4;color:var(--text-secondary)}
   .ny-strip strong{color:var(--text-primary)}
   .ny-strip a{display:inline-flex;align-items:center;min-height:44px}
   .section-heading{display:flex;align-items:end;justify-content:space-between;gap:var(--sp-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border)}
@@ -133,10 +134,13 @@ const guides = posts.filter(p => !p.data.noindex && (p.data.evergreen || p.data.
   @media(max-width:1280px){.sale-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.free-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:1024px){.sale-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.compact-rail{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:680px){
-    .home-main{padding:var(--sp-3) var(--sp-2) var(--sp-8)}
+    .home-main{padding:var(--sp-2) var(--sp-2) var(--sp-8)}
+    .ny-strip{display:block;padding:var(--sp-2) var(--sp-3);font-size:var(--fs-sm);line-height:20px}
+    .ny-strip a{display:inline;min-height:0;padding:12px 0}
     .sale-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-2)}
     .compact-rail{grid-template-columns:1fr}
     .section-heading{align-items:start;flex-wrap:wrap}
+    #deals .section-heading{margin-bottom:var(--sp-2)}
     .section-heading h2{font-size:var(--fs-lg)}
     .home-section{margin-top:var(--sp-6)}
     .grid-item[data-sp-fold]{display:none}

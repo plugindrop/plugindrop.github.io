@@ -55,7 +55,7 @@ The integrated LUFS readout is unambiguous, and true peak metering surfaces inte
 
 Mastering EQ operates at a different scale than mixing EQ. Moves are smaller — often under 1 dB — and affect the entire stereo mix simultaneously. The tool needs to be more precise, more transparent, and more capable than anything used on an individual track. The dynamic EQ mode allows individual bands to respond to transient content rather than applying static correction, which can tame resonances that only activate under loud passages without touching the surrounding frequency material.
 
-Mid/side processing is implemented at the band level: different EQ curves can be applied independently to the center and sides of the stereo field. This allows, for example, a high-pass filter on the side signal to tighten low-end mono focus without affecting the center. The developer-confirmed inter-plugin spectrum analysis feature — which allows two instances of Pro-Q 4 to display their frequency content simultaneously for reference track comparison — directly addresses one of the most common home mastering problems: spectral guesswork without an external reference. **Best for:** Producers who need precision surgical EQ with dynamic capabilities, M/S processing, and a transparent character. [→ Get FabFilter Pro-Q 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
+Mid/side processing is implemented at the band level: different EQ curves can be applied independently to the center and sides of the stereo field. This allows, for example, a high-pass filter on the side signal to tighten low-end mono focus without affecting the center. The developer-confirmed inter-plugin spectrum analysis feature — which allows two instances of Pro-Q 4 to display their frequency content simultaneously for reference track comparison — directly addresses one of the most common home mastering problems: spectral guesswork without an external reference. **Best for:** Producers who need precision surgical EQ with dynamic capabilities, M/S processing, and a transparent character. [→ Get FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
 
 ---
 
@@ -65,7 +65,7 @@ The limiter sits at the end of the chain. Its job is to set the output ceiling, 
 
 This algorithm variety lets one limiter cover multiple genres. The developer-confirmed ISP (inter-sample peak) metering and true peak limiting are the features that make it specifically relevant for streaming delivery. Inter-sample peaks — overloads that only appear during codec encoding, not in the DAW's own output — are one of the most common causes of distortion that passes audibility checks in the session but fails on streaming platforms.
 
-Pro-L 2's lookahead and release controls are granular enough to dial in exact transient behavior, which distinguishes it from one-knob mastering limiters at lower price points. **Best for:** Any genre. The eight-algorithm architecture gives it flexibility across genres. [→ Get FabFilter Pro-L 2 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
+Pro-L 2's lookahead and release controls are granular enough to dial in exact transient behavior, which distinguishes it from one-knob mastering limiters at lower price points. **Best for:** Any genre. The eight-algorithm architecture gives it flexibility across genres. [→ Get FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
 
 ---
 
@@ -97,7 +97,7 @@ Youlean's streaming presets and Pro-L 2's true peak limiting together address ev
 
 ## Final Thoughts
 
-The home mastering toolkit in 2026 does not require a professional studio budget to be functional. Youlean Loudness Meter 2's free tier covers streaming compliance measurement immediately, and FabFilter Pro-Q 4 + Pro-L 2 form a two-plugin mastering chain. If a guided all-in-one workflow is what you need right now, iZotope Ozone 12 is an all-in-one mastering suite and an entry point before advancing to individual plugin chains. [→ Get iZotope Ozone 12 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home) for the all-in-one path, or start the modular chain with [→ FabFilter Pro-L 2 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home) as your first dedicated mastering investment. ---
+The home mastering toolkit in 2026 does not require a professional studio budget to be functional. Youlean Loudness Meter 2's free tier covers streaming compliance measurement immediately, and FabFilter Pro-Q 4 + Pro-L 2 form a two-plugin mastering chain. If a guided all-in-one workflow is what you need right now, iZotope Ozone 12 is an all-in-one mastering suite and an entry point before advancing to individual plugin chains. [→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home) for the all-in-one path, or start the modular chain with [→ FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home) as your first dedicated mastering investment. ---
 
 *This post contains affiliate links. We may earn a small commission at no extra cost to you.*
 
@@ -149,7 +149,7 @@ This tool suits anyone who wants precise, surgical EQ work paired with dynamic p
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
+[View FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -170,7 +170,7 @@ Overall, the plugin combines a transparent sound with maximum loudness, which is
 
 Last recorded sale: $149.00 on 2026-10-16.
 
-[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
+[View FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
 
 [Watch FabFilter Pro-L 2 demo](https://www.youtube.com/watch?v=RSQoMiZkuGI)
 
@@ -194,7 +194,7 @@ The Advanced tier adds two developer-confirmed features that address common home
 
 **Best for:** Producers who want a guided all-in-one mastering workflow with AI-assisted starting points and minimal plugin-coordination overhead.
 
-[→ Get iZotope Ozone 12 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
 
 ---
 
@@ -215,7 +215,7 @@ For producers who plan to use FabFilter tools across both mastering and mixing w
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
+[View FabFilter Total Bundle](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=how-to-master-at-home)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 

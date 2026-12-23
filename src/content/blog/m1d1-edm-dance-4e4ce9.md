@@ -3,7 +3,7 @@ title: "83% Off m1d1 - EDM & Dance"
 description: "m1d1's EDM & Dance sample pack is currently 83% off at ADSR Sounds — down to just $20 from $119.95. That's nearly $100 in savings on a..."
 pubDate: "2026-05-28T20:13:14Z"
 tags: ["sale", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/wav-samples/m1d1-edm-dance/?a_aid=plugindrop&data1=m1d1-edm-dance-4e4ce9&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-edm-dance-4e4ce9"
+affiliate: "https://www.adsrsounds.com/product/wav-samples/m1d1-edm-dance/?a_aid=plugindrop&data1=m1d1-edm-dance-4e4ce9&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-edm-dance-4e4ce9&chan=art"
 heroImage: "/images/m1d1-edm-dance-4e4ce9.jpg"
 score: 7.38
 dealPrice: "$20"
@@ -12,7 +12,7 @@ discount: "83% OFF"
 xText: "m1d1 just dropped at 83% off for edm/dance. launch pricing this steep doesn't stick around once it normalizes."
 draft: true
 ---
-**TL;DR:** m1d1's EDM & Dance sample pack is currently 83% off at ADSR Sounds — down to just **$20** from ~~$119.95~~. That's nearly $100 in savings on a royalty-free WAV library built for electronic dance production. [Grab it here before the price changes.](https://www.adsrsounds.com/product/wav-samples/m1d1-edm-dance/?a_aid=plugindrop&data1=m1d1-edm-dance-4e4ce9&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-edm-dance-4e4ce9)
+**TL;DR:** m1d1's EDM & Dance sample pack is currently 83% off at ADSR Sounds — down to just **$20** from ~~$119.95~~. That's nearly $100 in savings on a royalty-free WAV library built for electronic dance production. [Grab it here before the price changes.](https://www.adsrsounds.com/product/wav-samples/m1d1-edm-dance/?a_aid=plugindrop&data1=m1d1-edm-dance-4e4ce9&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-edm-dance-4e4ce9&chan=art)
 
 ---
 
@@ -51,7 +51,7 @@ An 83% discount is a significant cut. ADSR Sounds runs periodic sales across its
 
 > Note: Verify current pricing on the product page — deals can change.
 
-[Get m1d1 – EDM & Dance for $20 at ADSR Sounds](https://www.adsrsounds.com/product/wav-samples/m1d1-edm-dance/?a_aid=plugindrop&data1=m1d1-edm-dance-4e4ce9&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-edm-dance-4e4ce9)
+[Get m1d1 – EDM & Dance for $20](https://www.adsrsounds.com/product/wav-samples/m1d1-edm-dance/?a_aid=plugindrop&data1=m1d1-edm-dance-4e4ce9&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-edm-dance-4e4ce9&chan=art)
 
 ---
 
@@ -87,7 +87,7 @@ A: No dedicated plugin is required. WAV files load directly into any DAW that ac
 
 ~~$119.95~~ down to **$20** — 83% off is a rare window on a professionally produced EDM sample library. If this genre fits your workflow, there's a clear case for moving now.
 
-[Claim the 83% discount at ADSR Sounds →](https://www.adsrsounds.com/product/wav-samples/m1d1-edm-dance/?a_aid=plugindrop&data1=m1d1-edm-dance-4e4ce9&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-edm-dance-4e4ce9)
+[Claim the 83% discount →](https://www.adsrsounds.com/product/wav-samples/m1d1-edm-dance/?a_aid=plugindrop&data1=m1d1-edm-dance-4e4ce9&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-edm-dance-4e4ce9&chan=art)
 
 ## Related Guides
 

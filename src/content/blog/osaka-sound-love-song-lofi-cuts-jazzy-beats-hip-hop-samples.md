@@ -3,7 +3,7 @@ title: "50% Off Osaka Sound Love Song — Lofi Jazzy Beats for Hip Hop"
 description: "Osaka Sound's Love Song Lofi Cuts is 50% off at ADSR Sounds, cut down from its regular $19.95 price. It's a sample pack built for jazzy, lofi hip hop..."
 pubDate: "2026-11-23T06:00:52Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples/?a_aid=plugindrop&data1=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples"
+affiliate: "https://www.adsrsounds.com/product/presets/osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples/?a_aid=plugindrop&data1=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples&chan=art"
 heroImage: "/images/osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples.jpg"
 score: 6.83
 rawScore: 6.83
@@ -15,7 +15,7 @@ saleExpiry: "2026-12-23"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Osaka Sound's Love Song Lofi Cuts is 50% off at ADSR Sounds, cut down from its regular $19.95 price. It's a sample pack built for jazzy, lofi hip hop production, aimed at producers who want ready-made loops and cuts instead of building a lofi groove from scratch. [Grab it at ADSR Sounds](https://www.adsrsounds.com/product/presets/osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples/?a_aid=plugindrop&data1=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples) while the discount is live.
+**TL;DR:** Osaka Sound's Love Song Lofi Cuts is 50% off at ADSR Sounds, cut down from its regular $19.95 price. It's a sample pack built for jazzy, lofi hip hop production, aimed at producers who want ready-made loops and cuts instead of building a lofi groove from scratch. [Grab it](https://www.adsrsounds.com/product/presets/osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples/?a_aid=plugindrop&data1=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples&chan=art) while the discount is live.
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -45,7 +45,7 @@ If you produce in a different genre, or need fully original stems rather than cu
 
 ## Pricing and deal details
 
-ADSR Sounds has Love Song Lofi Cuts marked down 50% from its regular price of $19.95.The [deal is live at ADSR Sounds](https://www.adsrsounds.com/product/presets/osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples/?a_aid=plugindrop&data1=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples), with ADSR as the only store this offer applies to.
+ADSR Sounds has Love Song Lofi Cuts marked down 50% from its regular price of $19.95.The [deal is live](https://www.adsrsounds.com/product/presets/osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples/?a_aid=plugindrop&data1=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=osaka-sound-love-song-lofi-cuts-jazzy-beats-hip-hop-samples&chan=art), with ADSR as the only store this offer applies to.
 
 ## FAQ
 

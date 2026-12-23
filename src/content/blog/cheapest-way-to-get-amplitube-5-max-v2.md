@@ -18,7 +18,7 @@ We track AmpliTube 5 MAX v2's price history directly, so this is what buying it 
 | Typical sale (recurring) | $99.99 | Achievable on a normal sale cycle |
 | All-time low (rare) | $99.99 | Lowest price we have ever recorded |
 
-[Check the current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/12444-AmpliTube-5-MAX-v2?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-amplitube-5-max-v2).
+[Check the current price](https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/12444-AmpliTube-5-MAX-v2?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-amplitube-5-max-v2).
 
 ## Data source
 

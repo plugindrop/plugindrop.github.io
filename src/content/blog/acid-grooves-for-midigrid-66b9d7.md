@@ -3,7 +3,7 @@ title: "40% Off Acid Grooves For Midigrid"
 description: "Acid Grooves For Midigrid is currently 40% off at ADSR Sounds — dropping from $24 to just $14.40. That's nearly $10 saved on a WAV sample pack..."
 pubDate: "2026-06-20T04:15:41Z"
 tags: ["sale", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/wav-samples/acid-grooves-for-midigrid/?a_aid=plugindrop&data1=acid-grooves-for-midigrid-66b9d7&utm_source=plugindrop&utm_medium=article&utm_campaign=acid-grooves-for-midigrid-66b9d7"
+affiliate: "https://www.adsrsounds.com/product/wav-samples/acid-grooves-for-midigrid/?a_aid=plugindrop&data1=acid-grooves-for-midigrid-66b9d7&utm_source=plugindrop&utm_medium=article&utm_campaign=acid-grooves-for-midigrid-66b9d7&chan=art"
 heroImage: "/images/acid-grooves-for-midigrid-66b9d7.jpg"
 score: 5.46
 dealPrice: "$14.4"
@@ -12,7 +12,7 @@ discount: "40% OFF"
 xText: "acid grooves hit 40% off. lowest it's been. if you're using midigrid, this is the 303 sound you've actually been waiting for."
 draft: true
 ---
-**TL;DR:** Acid Grooves For Midigrid is currently **40% off** at ADSR Sounds — dropping from ~~$24~~ to just **$14.40**. That's nearly $10 saved on a WAV sample pack built specifically for grid-based MIDI workflows. [Grab the deal here.](https://www.adsrsounds.com/product/wav-samples/acid-grooves-for-midigrid/?a_aid=plugindrop&data1=acid-grooves-for-midigrid-66b9d7&utm_source=plugindrop&utm_medium=article&utm_campaign=acid-grooves-for-midigrid-66b9d7)
+**TL;DR:** Acid Grooves For Midigrid is currently **40% off** at ADSR Sounds — dropping from ~~$24~~ to just **$14.40**. That's nearly $10 saved on a WAV sample pack built specifically for grid-based MIDI workflows. [Grab the deal here.](https://www.adsrsounds.com/product/wav-samples/acid-grooves-for-midigrid/?a_aid=plugindrop&data1=acid-grooves-for-midigrid-66b9d7&utm_source=plugindrop&utm_medium=article&utm_campaign=acid-grooves-for-midigrid-66b9d7&chan=art)
 
 ---
 
@@ -50,7 +50,7 @@ A 40% discount is a meaningful cut on a focused sample pack at this price point.
 
 > Verify current pricing on the product page — deals can change.
 
-[Get Acid Grooves For Midigrid at $14.40 →](https://www.adsrsounds.com/product/wav-samples/acid-grooves-for-midigrid/?a_aid=plugindrop&data1=acid-grooves-for-midigrid-66b9d7&utm_source=plugindrop&utm_medium=article&utm_campaign=acid-grooves-for-midigrid-66b9d7)
+[Get Acid Grooves For Midigrid at $14.40 →](https://www.adsrsounds.com/product/wav-samples/acid-grooves-for-midigrid/?a_aid=plugindrop&data1=acid-grooves-for-midigrid-66b9d7&utm_source=plugindrop&utm_medium=article&utm_campaign=acid-grooves-for-midigrid-66b9d7&chan=art)
 
 ---
 
@@ -86,7 +86,7 @@ A: Deal durations on ADSR Sounds vary. Check the product page directly for curre
 
 40% off brings Acid Grooves For Midigrid down to **$14.40** — a straightforward price for a focused, genre-specific sample pack. If acid grooves and grid-controller performance are part of your workflow, this is a low-risk addition.
 
-[Claim the 40% discount at ADSR Sounds →](https://www.adsrsounds.com/product/wav-samples/acid-grooves-for-midigrid/?a_aid=plugindrop&data1=acid-grooves-for-midigrid-66b9d7&utm_source=plugindrop&utm_medium=article&utm_campaign=acid-grooves-for-midigrid-66b9d7)
+[Claim the 40% discount →](https://www.adsrsounds.com/product/wav-samples/acid-grooves-for-midigrid/?a_aid=plugindrop&data1=acid-grooves-for-midigrid-66b9d7&utm_source=plugindrop&utm_medium=article&utm_campaign=acid-grooves-for-midigrid-66b9d7&chan=art)
 
 ## Related Guides
 

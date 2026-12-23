@@ -50,7 +50,7 @@ The gain reduction visualisation shows waveform, true peak activity, and gain re
 
 **Best for:** Engineers who want full manual control over every limiting decision, with the option to go deep on algorithm and metering detail.
 
-[→ Get FabFilter Pro-L 2 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-l-2-review)
+[→ Get FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-l-2-review)
 
 ## Eight Limiting Algorithms
 
@@ -120,7 +120,7 @@ iZotope Ozone 12 — Full AI-assisted mastering in one suite
 
 - **Why upgrade:** If you want a complete mastering chain — EQ, imaging, dynamics, limiting, and AI-assisted loudness matching — in a single integrated plugin, Ozone 12 provides context that Pro-L 2, as a dedicated limiter, cannot. The Master Assistant workflow significantly speeds up sessions for engineers working at high volume. The included Maximizer module is competitive, though it does not match Pro-L 2's algorithm depth as a standalone limiter.
 
-[→ Get iZotope Ozone 12 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-l-2-review)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-l-2-review)
 
 ## FabFilter Total Bundle
 
@@ -135,7 +135,7 @@ The FabFilter Total Bundle includes every FabFilter plugin with a single license
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-l-2-review)
+[View FabFilter Total Bundle](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-l-2-review)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 

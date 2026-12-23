@@ -52,7 +52,7 @@ Where SILK 2 adds a smart chord engine on top of Instrument mode, AMBER 2's equi
 ## $29 Ties AMBER 2's Lowest Tracked Price
 <!-- role:price -->
 
-AMBER 2's current $29 tag at Plugin Boutique sits right at the $29 floor PluginDrop has recorded across 22 observations since tracking began on 2026-08-16, and typical sale pricing has also landed at $29 — so this isn't a temporary dip below the usual promo, it's the plugin's established sale price. Against the $129 regular price, that's a 78% reduction. Given the price has held steady at this level across tracked observations rather than fluctuating, there's little reason to expect a materially better number later. [Buy AMBER 2 at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/10597-AMBER-2?a_aid=69cb95abe1763&chan=art&data1=amber-2-amber-&utm_source=plugindrop&utm_medium=article&utm_campaign=amber-2-amber-).
+AMBER 2's current $29 tag at Plugin Boutique sits right at the $29 floor PluginDrop has recorded across 22 observations since tracking began on 2026-08-16, and typical sale pricing has also landed at $29 — so this isn't a temporary dip below the usual promo, it's the plugin's established sale price. Against the $129 regular price, that's a 78% reduction. Given the price has held steady at this level across tracked observations rather than fluctuating, there's little reason to expect a materially better number later. [Buy AMBER 2](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/10597-AMBER-2?a_aid=69cb95abe1763&chan=art&data1=amber-2-amber-&utm_source=plugindrop&utm_medium=article&utm_campaign=amber-2-amber-).
 
 <!-- deal-context-formats:start -->
 ## Formats and system requirements

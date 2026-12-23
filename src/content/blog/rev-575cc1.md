@@ -57,7 +57,7 @@ A straight 50% cut is a meaningful discount for a dedicated Kontakt library. Plu
 
 *Note: Verify current pricing on the product page — deals can change without notice.*
 
-[Get REV at 50% off on Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/1513-REV?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=rev-575cc1&chan=art&data1=rev-575cc1)
+[Get REV at 50% off →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/1513-REV?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=rev-575cc1&chan=art&data1=rev-575cc1)
 
 ---
 
@@ -93,7 +93,7 @@ A: Kontakt's interface is consistent across instruments, so familiarity with any
 
 Half price on a dedicated Kontakt library isn't a deal that tends to stick around. If reversed textures and cinematic sound design are part of your workflow, now is the time to add REV to your toolkit.
 
-[Claim 50% off REV at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/1513-REV?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=rev-575cc1&chan=art&data1=rev-575cc1)
+[Claim 50% off REV →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/1513-REV?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=rev-575cc1&chan=art&data1=rev-575cc1)
 
 ## Related Guides
 

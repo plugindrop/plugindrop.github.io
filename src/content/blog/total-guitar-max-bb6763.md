@@ -46,7 +46,7 @@ That ~$920 in savings is the headline here. For a bundle priced at over $1,000 a
 
 Plugin Boutique does not frequently discount bundles at this depth.  **Verify current pricing on the product page — deals can change.**
 
-[See the full bundle contents and lock in the deal at Plugin Boutique.](https://www.pluginboutique.com/search?q=TOTAL+Guitar+MAX&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=total-guitar-max-bb6763&chan=art&data1=total-guitar-max-bb6763)
+[See the full bundle contents and lock in the deal.](https://www.pluginboutique.com/search?q=TOTAL+Guitar+MAX&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=total-guitar-max-bb6763&chan=art&data1=total-guitar-max-bb6763)
 
 ---
 

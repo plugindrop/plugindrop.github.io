@@ -46,7 +46,7 @@ MAutoPitch handles both natural-sounding correction and hard, locked T-Pain-styl
 
 **Skip it if:** the performance needs note-by-note surgery — MAutoPitch has no Graph Mode; correction is fully automatic, so heavily off-pitch takes are still a job for a paid editor like Auto-Tune Pro.
 
-[→ Get MAutoPitch on Plugin Boutique](https://www.pluginboutique.com/search?q=MAutoPitch%20MeldaProduction&a_aid=69cb95abe1763&chan=art&data1=best-free-vocal-vst-plugins)
+[→ Get MAutoPitch](https://www.pluginboutique.com/search?q=MAutoPitch%20MeldaProduction&a_aid=69cb95abe1763&chan=art&data1=best-free-vocal-vst-plugins)
 
 [→ Download MAutoPitch Free](https://www.meldaproduction.com/MAutoPitch)
 
@@ -266,7 +266,7 @@ Wider uses mid-side processing to expand the stereo field without introducing ph
 
 **Skip it if:** you want per-band width control or metering — Wider is one knob, and pushed hard on a mono lead it hollows out the center. Keep it gentle; save heavy widening for stereo stacks.
 
-[→ Get Wider on Plugin Boutique](https://www.pluginboutique.com/search?q=Wider%20Polyverse%20stereo%20widener&a_aid=69cb95abe1763&chan=art&data1=best-free-vocal-vst-plugins)
+[→ Get Wider](https://www.pluginboutique.com/search?q=Wider%20Polyverse%20stereo%20widener&a_aid=69cb95abe1763&chan=art&data1=best-free-vocal-vst-plugins)
 
 [→ Download Wider Free](https://polyversemusic.com/products/wider/)
 

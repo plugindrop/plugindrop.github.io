@@ -3,7 +3,7 @@ title: "40% Off Focus Techno Drum Hits Collection"
 description: "The Focus Techno Drum Hits Collection is currently 40% off at ADSR Sounds — dropping from $24.99 to just $14.99. That's a solid $10 saving on a..."
 pubDate: "2026-07-01T04:18:37Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/focus-techno-drum-hits-collection/?a_aid=plugindrop&data1=focus-techno-drum-hits-collection-748a30&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-techno-drum-hits-collection-748a30"
+affiliate: "https://www.adsrsounds.com/product/presets/focus-techno-drum-hits-collection/?a_aid=plugindrop&data1=focus-techno-drum-hits-collection-748a30&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-techno-drum-hits-collection-748a30&chan=art"
 heroImage: "/images/focus-techno-drum-hits-collection-748a30.jpg"
 score: 5.15
 dealPrice: "$14.99"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-07-31"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** The Focus Techno Drum Hits Collection is currently 40% off at ADSR Sounds — dropping from ~~$24.99~~ to just **$14.99**. That's a solid $10 saving on a dedicated techno drum sample pack. [Grab it here while the deal is live.](https://www.adsrsounds.com/product/presets/focus-techno-drum-hits-collection/?a_aid=plugindrop&data1=focus-techno-drum-hits-collection-748a30&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-techno-drum-hits-collection-748a30)
+**TL;DR:** The Focus Techno Drum Hits Collection is currently 40% off at ADSR Sounds — dropping from ~~$24.99~~ to just **$14.99**. That's a solid $10 saving on a dedicated techno drum sample pack. [Grab it here while the deal is live.](https://www.adsrsounds.com/product/presets/focus-techno-drum-hits-collection/?a_aid=plugindrop&data1=focus-techno-drum-hits-collection-748a30&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-techno-drum-hits-collection-748a30&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $24.99
@@ -66,7 +66,7 @@ A 40% discount is a meaningful cut for a genre-specific sample pack at this pric
 
 At $14.99, the entry barrier is low enough that if techno drum hits are on your radar at all, this is a reasonable window to act.
 
-[Get the Focus Techno Drum Hits Collection at 40% off →](https://www.adsrsounds.com/product/presets/focus-techno-drum-hits-collection/?a_aid=plugindrop&data1=focus-techno-drum-hits-collection-748a30&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-techno-drum-hits-collection-748a30)
+[Get the Focus Techno Drum Hits Collection at 40% off →](https://www.adsrsounds.com/product/presets/focus-techno-drum-hits-collection/?a_aid=plugindrop&data1=focus-techno-drum-hits-collection-748a30&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-techno-drum-hits-collection-748a30&chan=art)
 
 ---
 
@@ -102,7 +102,7 @@ A: Licensing terms vary by product.
 
 40% off drops the Focus Techno Drum Hits Collection to $14.99 — a straightforward entry price for a genre-specific drum kit with no subscription required.
 
-[Lock in the deal at ADSR Sounds →](https://www.adsrsounds.com/product/presets/focus-techno-drum-hits-collection/?a_aid=plugindrop&data1=focus-techno-drum-hits-collection-748a30&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-techno-drum-hits-collection-748a30)
+[Lock in the deal →](https://www.adsrsounds.com/product/presets/focus-techno-drum-hits-collection/?a_aid=plugindrop&data1=focus-techno-drum-hits-collection-748a30&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-techno-drum-hits-collection-748a30&chan=art)
 
 ---
 

@@ -3,7 +3,7 @@ title: "58% Off Brandon Chapa Zora Stem Loop Kit Samples Loops"
 description: "Brandon Chapa's Zora Stem Loop Kit is down to $24.99 (was $59.99) at ADSR Sounds — that's 58% off a professionally crafted stem loop collection..."
 pubDate: "2026-05-26T04:38:23Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/brandon-chapa-zora-stem-loop-kit-samples-loops/?a_aid=plugindrop&data1=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&utm_source=plugindrop&utm_medium=article&utm_campaign=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217"
+affiliate: "https://www.adsrsounds.com/product/presets/brandon-chapa-zora-stem-loop-kit-samples-loops/?a_aid=plugindrop&data1=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&utm_source=plugindrop&utm_medium=article&utm_campaign=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&chan=art"
 heroImage: "/images/brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217.jpg"
 score: 6.90
 dealPrice: "$24.99"
@@ -12,7 +12,7 @@ discount: "58% OFF"
 xText: "zora stem loops just dropped at 58% off and they're pre-decomposed so they actually layer without hijacking your mix. the kind of sleeper deal that quietly becomes your go-to."
 draft: true
 ---
-**TL;DR:** Brandon Chapa's Zora Stem Loop Kit is down to **$24.99** (was ~~$59.99~~) at ADSR Sounds — that's 58% off a professionally crafted stem loop collection. If you've been eyeing loop-based production tools, this is a meaningful discount worth acting on. [Grab the deal at ADSR Sounds.](https://www.adsrsounds.com/product/presets/brandon-chapa-zora-stem-loop-kit-samples-loops/?a_aid=plugindrop&data1=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&utm_source=plugindrop&utm_medium=article&utm_campaign=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217)
+**TL;DR:** Brandon Chapa's Zora Stem Loop Kit is down to **$24.99** (was ~~$59.99~~) at ADSR Sounds — that's 58% off a professionally crafted stem loop collection. If you've been eyeing loop-based production tools, this is a meaningful discount worth acting on. [Grab the deal.](https://www.adsrsounds.com/product/presets/brandon-chapa-zora-stem-loop-kit-samples-loops/?a_aid=plugindrop&data1=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&utm_source=plugindrop&utm_medium=article&utm_campaign=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&chan=art)
 
 ---
 
@@ -49,7 +49,7 @@ Brandon Chapa's Zora Stem Loop Kit is a sample library designed for modern music
 
 A 58% discount is a substantial cut for a branded sample library. ADSR Sounds does run periodic sales, but not all products reach this discount depth — if Zora has been on your radar, the current price significantly lowers the entry point. Deals on ADSR can change without notice, so current pricing should be verified at checkout.
 
-[Check the current price and grab it here.](https://www.adsrsounds.com/product/presets/brandon-chapa-zora-stem-loop-kit-samples-loops/?a_aid=plugindrop&data1=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&utm_source=plugindrop&utm_medium=article&utm_campaign=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217)
+[Check the current price and grab it here.](https://www.adsrsounds.com/product/presets/brandon-chapa-zora-stem-loop-kit-samples-loops/?a_aid=plugindrop&data1=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&utm_source=plugindrop&utm_medium=article&utm_campaign=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&chan=art)
 
 ---
 
@@ -83,7 +83,7 @@ A: Refund and return policies for digital downloads vary — check ADSR Sounds' 
 
 ## Get the Deal
 
-At $24.99 versus the regular $59.99, this is one of the steeper discounts on Brandon Chapa's catalog. Stem loop kits at this price point are hard to argue with for any producer looking to expand their loop library. [Snag the Zora Stem Loop Kit at ADSR Sounds before the price resets.](https://www.adsrsounds.com/product/presets/brandon-chapa-zora-stem-loop-kit-samples-loops/?a_aid=plugindrop&data1=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&utm_source=plugindrop&utm_medium=article&utm_campaign=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217)
+At $24.99 versus the regular $59.99, this is one of the steeper discounts on Brandon Chapa's catalog. Stem loop kits at this price point are hard to argue with for any producer looking to expand their loop library. [Snag the Zora Stem Loop Kit before the price resets.](https://www.adsrsounds.com/product/presets/brandon-chapa-zora-stem-loop-kit-samples-loops/?a_aid=plugindrop&data1=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&utm_source=plugindrop&utm_medium=article&utm_campaign=brandon-chapa-zora-stem-loop-kit-samples-loops-eb8217&chan=art)
 
 ## Related Guides
 

@@ -3,7 +3,7 @@ title: "86% Off Afro Deep"
 description: "Roundel Sounds' Afro Deep Construction Kits are down 86% at ADSR Sounds — from $148 to just $20. That's a significant drop for a royalty-free Afrobeat..."
 pubDate: "2026-05-24T13:21:54Z"
 tags: ["sale", "preset-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/roundel-sounds-afro-deep-construction-kits/?a_aid=plugindrop&data1=afro-deep-f8ae37&utm_source=plugindrop&utm_medium=article&utm_campaign=afro-deep-f8ae37"
+affiliate: "https://www.adsrsounds.com/product/presets/roundel-sounds-afro-deep-construction-kits/?a_aid=plugindrop&data1=afro-deep-f8ae37&utm_source=plugindrop&utm_medium=article&utm_campaign=afro-deep-f8ae37&chan=art"
 heroImage: "/images/afro-deep-f8ae37.jpg"
 score: 9.78
 dealPrice: "$20"
@@ -12,7 +12,7 @@ discount: "40% OFF"
 xText: "afro deep just dropped at 86% off which is wild for a new release. the kind of deal that vanishes if you sleep on it"
 draft: true
 ---
-**TL;DR:** Roundel Sounds' Afro Deep Construction Kits are down 86% at ADSR Sounds — from ~~$148~~ to just $20. That's a significant drop for a royalty-free Afrobeat sample library aimed at producers working in Afro house, Afro deep, and related genres. [Grab the deal here.](https://www.adsrsounds.com/product/presets/roundel-sounds-afro-deep-construction-kits/?a_aid=plugindrop&data1=afro-deep-f8ae37&utm_source=plugindrop&utm_medium=article&utm_campaign=afro-deep-f8ae37)
+**TL;DR:** Roundel Sounds' Afro Deep Construction Kits are down 86% at ADSR Sounds — from ~~$148~~ to just $20. That's a significant drop for a royalty-free Afrobeat sample library aimed at producers working in Afro house, Afro deep, and related genres. [Grab the deal here.](https://www.adsrsounds.com/product/presets/roundel-sounds-afro-deep-construction-kits/?a_aid=plugindrop&data1=afro-deep-f8ae37&utm_source=plugindrop&utm_medium=article&utm_campaign=afro-deep-f8ae37&chan=art)
 
 ---
 
@@ -56,7 +56,7 @@ An 86% discount is a steep cut. Sample pack sales at this depth are less common 
 
 Note: Verify current pricing on the product page — deals can change.
 
-[Get Afro Deep for $20 at ADSR Sounds](https://www.adsrsounds.com/product/presets/roundel-sounds-afro-deep-construction-kits/?a_aid=plugindrop&data1=afro-deep-f8ae37&utm_source=plugindrop&utm_medium=article&utm_campaign=afro-deep-f8ae37)
+[Get Afro Deep for $20](https://www.adsrsounds.com/product/presets/roundel-sounds-afro-deep-construction-kits/?a_aid=plugindrop&data1=afro-deep-f8ae37&utm_source=plugindrop&utm_medium=article&utm_campaign=afro-deep-f8ae37&chan=art)
 
 ---
 
@@ -92,7 +92,7 @@ A: Most sample libraries from ADSR Sounds require an account to access downloads
 
 ~~$148~~ down to $20 — 86% off is the kind of discount that doesn't stick around. If Afro deep is in your production rotation, this is worth picking up at this price point.
 
-[Grab Afro Deep for $20 at ADSR Sounds →](https://www.adsrsounds.com/product/presets/roundel-sounds-afro-deep-construction-kits/?a_aid=plugindrop&data1=afro-deep-f8ae37&utm_source=plugindrop&utm_medium=article&utm_campaign=afro-deep-f8ae37)
+[Grab Afro Deep for $20 →](https://www.adsrsounds.com/product/presets/roundel-sounds-afro-deep-construction-kits/?a_aid=plugindrop&data1=afro-deep-f8ae37&utm_source=plugindrop&utm_medium=article&utm_campaign=afro-deep-f8ae37&chan=art)
 
 ## Related Guides
 

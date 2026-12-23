@@ -105,7 +105,7 @@ A: This is sold as a perpetual license through Plugin Boutique, not a subscripti
 
 23% off Ozone 12 Standard is a solid window to pick up one of the most established mastering suites at a meaningful discount. At $185.90, the math works out well for anyone who's been sitting on the fence.
 
-[→ Get Ozone 12 Standard for $185.90 at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15507-Ozone-12-Standard?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ozone-12-standard-fa7501&chan=art&data1=ozone-12-standard-fa7501)
+[→ Get Ozone 12 Standard for $185.90](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15507-Ozone-12-Standard?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ozone-12-standard-fa7501&chan=art&data1=ozone-12-standard-fa7501)
 
 ## Related Guides
 

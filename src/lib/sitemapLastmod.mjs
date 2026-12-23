@@ -1,4 +1,5 @@
 import { isArticleDealPastWindow } from './articleDeal.mjs';
+import { measuredPriceChecks } from './pricePageEvidence.mjs';
 
 export function validLastmod(value, now = new Date()) {
   if (value == null || value === '') return undefined;
@@ -20,6 +21,30 @@ export function latestLastmod(posts, now = new Date()) {
   return posts.map((post) => postLastmod(post.data ?? post, now)).filter(Boolean).sort().at(-1);
 }
 
+// 実効価格・セール状態・終了日のどれかが変わった最後の観測日。値が同じ観測が続いても進めない。
+function lastMeaningfulChange(history, now) {
+  if (!Array.isArray(history)) return undefined;
+  const byDay = new Map();
+  // 自前チェックの行だけを見る（追跡開始前のアーカイブ行は日付の根拠にしない）
+  history.flatMap((item) => measuredPriceChecks({ history: [item] })).forEach((row) => {
+    const day = validLastmod(row.date, now);
+    if (day) byDay.set(day, row);
+  });
+  let last;
+  let prev;
+  for (const day of [...byDay.keys()].sort()) {
+    const row = byDay.get(day);
+    const regular = Number(row.regular ?? NaN);
+    const sale = Number(row.sale ?? NaN); // null はセール無し（Number(null) の 0 にしない）
+    const onSale = Number.isFinite(sale) && Number.isFinite(regular) && sale < regular;
+    const effective = Number.isFinite(sale) ? sale : regular;
+    const signature = `${effective}|${onSale}|${onSale ? row.until ?? '' : ''}`;
+    if (signature !== prev) last = day;
+    prev = signature;
+  }
+  return last;
+}
+
 export function sitemapLastmod(pathname, posts, now = new Date(), { priceData, staticDates = {} } = {}) {
   const slug = pathname.match(/^\/posts\/([^/]+)\/$/)?.[1];
   if (slug) return postLastmod(posts.find((post) => post.id === slug)?.data, now);
@@ -32,7 +57,7 @@ export function sitemapLastmod(pathname, posts, now = new Date(), { priceData, s
   if (priceSlug) {
     const entries = { ...(priceData?.bundles ?? {}), ...(priceData?.plugins ?? {}) };
     const entry = Object.entries(entries).find(([name]) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') === priceSlug)?.[1];
-    return entry?.history?.map((row) => validLastmod(row.date, now)).filter(Boolean).sort().at(-1);
+    return lastMeaningfulChange(entry?.history, now);
   }
   if (/^\/(plugin-prices|best(?:\/[^/]+)?|brands(?:\/[^/]+)?|categories|compare(?:\/[^/]+)?|sale-stats(?:\/[^/]+)?|bundle-comparison|free)\/$/.test(pathname)) {
     return validLastmod(priceData?.last_updated, now);

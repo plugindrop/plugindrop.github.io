@@ -56,7 +56,7 @@ A 41% discount is a meaningful drop for an Unfiltered Audio title — this isn't
 
 Verify current pricing on the product page — deals can change without notice.
 
-[Get Sandman Pro for $33 at Plugin Boutique →](https://www.pluginboutique.com/search?q=Unfiltered+Audio+Sandman+Pro&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=unfiltered-audio-sandman-pro-6f47ba&chan=art&data1=unfiltered-audio-sandman-pro-6f47ba)
+[Get Sandman Pro for $33 →](https://www.pluginboutique.com/search?q=Unfiltered+Audio+Sandman+Pro&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=unfiltered-audio-sandman-pro-6f47ba&chan=art&data1=unfiltered-audio-sandman-pro-6f47ba)
 
 ---
 
@@ -90,7 +90,7 @@ A: MIDI triggering of the freeze and loop functions supports live use — check 
 
 ## Get the Deal
 
-41% off brings Sandman Pro down to $33 — a solid price for a delay plugin with genuine sound design depth that goes well beyond basic echo. [Pick it up at Plugin Boutique before the deal expires.](https://www.pluginboutique.com/search?q=Unfiltered+Audio+Sandman+Pro&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=unfiltered-audio-sandman-pro-6f47ba&chan=art&data1=unfiltered-audio-sandman-pro-6f47ba)
+41% off brings Sandman Pro down to $33 — a solid price for a delay plugin with genuine sound design depth that goes well beyond basic echo. [Pick it up before the deal expires.](https://www.pluginboutique.com/search?q=Unfiltered+Audio+Sandman+Pro&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=unfiltered-audio-sandman-pro-6f47ba&chan=art&data1=unfiltered-audio-sandman-pro-6f47ba)
 
 ## Related Guides
 

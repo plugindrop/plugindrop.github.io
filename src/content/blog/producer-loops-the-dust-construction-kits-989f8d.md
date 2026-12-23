@@ -3,7 +3,7 @@ title: "40% Off Producer Loops The Dust — DTM Construction Kits"
 description: "Producer Loops The Dust Construction Kits is currently offered at 40% off through ADSR Sounds, against a tracked regular price of $31. It is a..."
 pubDate: "2026-10-31T08:17:40Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "sample-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/producer-loops-the-dust-construction-kits/?a_aid=plugindrop&data1=producer-loops-the-dust-construction-kits-989f8d&utm_source=plugindrop&utm_medium=article&utm_campaign=producer-loops-the-dust-construction-kits-989f8d"
+affiliate: "https://www.adsrsounds.com/product/presets/producer-loops-the-dust-construction-kits/?a_aid=plugindrop&data1=producer-loops-the-dust-construction-kits-989f8d&utm_source=plugindrop&utm_medium=article&utm_campaign=producer-loops-the-dust-construction-kits-989f8d&chan=art"
 heroImage: "/images/producer-loops-the-dust-construction-kits-989f8d.jpg"
 score: 5.67
 rawScore: 5.67
@@ -16,7 +16,7 @@ draft: true
 ---
 If you only add one new loop-pack deal to your shortlist, make it The Dust Construction Kits if you need construction-kit material for building DTM and audio-production ideas around a consistent source collection.
 
-**TL;DR:** Producer Loops The Dust Construction Kits is currently offered at 40% off through ADSR Sounds, against a tracked regular price of ~~$31~~. It is a construction-kit deal aimed at producers looking for loop-based starting points rather than a plug-in instrument or effect. [Check the current deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/producer-loops-the-dust-construction-kits/?a_aid=plugindrop&data1=producer-loops-the-dust-construction-kits-989f8d&utm_source=plugindrop&utm_medium=article&utm_campaign=producer-loops-the-dust-construction-kits-989f8d).
+**TL;DR:** Producer Loops The Dust Construction Kits is currently offered at 40% off through ADSR Sounds, against a tracked regular price of ~~$31~~. It is a construction-kit deal aimed at producers looking for loop-based starting points rather than a plug-in instrument or effect. [Check the current deal](https://www.adsrsounds.com/product/presets/producer-loops-the-dust-construction-kits/?a_aid=plugindrop&data1=producer-loops-the-dust-construction-kits-989f8d&utm_source=plugindrop&utm_medium=article&utm_campaign=producer-loops-the-dust-construction-kits-989f8d&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -73,7 +73,7 @@ A: The offer is active through ADSR Sounds. Review the product page for the curr
 
 ## Should you buy now?
 
-The supplied deal framing supports buying now if you specifically want construction-kit source material for an active DTM or audio project and the 40% discount fits your budget. The tracked regular price is $31; no additional tracked price figures or expiry date were supplied, so the decision should rest on whether this product type fills an immediate workflow need. [View the ADSR Sounds deal](https://www.adsrsounds.com/product/presets/producer-loops-the-dust-construction-kits/?a_aid=plugindrop&data1=producer-loops-the-dust-construction-kits-989f8d&utm_source=plugindrop&utm_medium=article&utm_campaign=producer-loops-the-dust-construction-kits-989f8d).
+The supplied deal framing supports buying now if you specifically want construction-kit source material for an active DTM or audio project and the 40% discount fits your budget. The tracked regular price is $31; no additional tracked price figures or expiry date were supplied, so the decision should rest on whether this product type fills an immediate workflow need. [View deal](https://www.adsrsounds.com/product/presets/producer-loops-the-dust-construction-kits/?a_aid=plugindrop&data1=producer-loops-the-dust-construction-kits-989f8d&utm_source=plugindrop&utm_medium=article&utm_campaign=producer-loops-the-dust-construction-kits-989f8d&chan=art).
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

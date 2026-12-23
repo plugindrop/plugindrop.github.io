@@ -55,7 +55,7 @@ The FG-116 Blue is frequently mentioned in mixing and production communities as 
 
 Slate Digital's plugins occasionally appear in sales through Plugin Boutique — if you're seeing a discount right now, it's worth acting on. Deals on individual VMR modules don't surface constantly. Verify the current pricing directly on the product page, as deal pricing can change without notice.
 
-[Check the current price and deal at Plugin Boutique.](https://www.pluginboutique.com/product/2-Effects/8-Compressor/15776-FG-116-Blue-Series-FET-Compressors?utm_source=plugindrop&utm_medium=article&utm_campaign=fg-116-blue-fet-compressors-5c150f&a_aid=69cb95abe1763&chan=art&data1=fg-116-blue-fet-compressors-5c150f)
+[Check the current price and deal.](https://www.pluginboutique.com/product/2-Effects/8-Compressor/15776-FG-116-Blue-Series-FET-Compressors?utm_source=plugindrop&utm_medium=article&utm_campaign=fg-116-blue-fet-compressors-5c150f&a_aid=69cb95abe1763&chan=art&data1=fg-116-blue-fet-compressors-5c150f)
 
 ---
 
@@ -91,7 +91,7 @@ A: Check the official product page for up-to-date compatibility details includin
 
 The FG-116 Blue Series FET Compressor is a focused, purpose-built tool for anyone who needs 1176-style compression inside the VMR ecosystem. If this fits your setup, don't wait on it.
 
-[Get the FG-116 Blue at Plugin Boutique.](https://www.pluginboutique.com/product/2-Effects/8-Compressor/15776-FG-116-Blue-Series-FET-Compressors?utm_source=plugindrop&utm_medium=article&utm_campaign=fg-116-blue-fet-compressors-5c150f&a_aid=69cb95abe1763&chan=art&data1=fg-116-blue-fet-compressors-5c150f)
+[Get the FG-116 Blue.](https://www.pluginboutique.com/product/2-Effects/8-Compressor/15776-FG-116-Blue-Series-FET-Compressors?utm_source=plugindrop&utm_medium=article&utm_campaign=fg-116-blue-fet-compressors-5c150f&a_aid=69cb95abe1763&chan=art&data1=fg-116-blue-fet-compressors-5c150f)
 
 ---
 

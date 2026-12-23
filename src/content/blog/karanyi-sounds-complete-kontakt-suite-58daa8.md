@@ -55,7 +55,7 @@ If you want to break down the per-library value, check the product page for the 
 
 > **Note:** Verify current pricing on the product page — deals can change without notice.
 
-[View the deal at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/15056-Karanyi-Sounds-Complete-Kontakt-Suite?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=karanyi-sounds-complete-kontakt-suite-58daa8&chan=art&data1=karanyi-sounds-complete-kontakt-suite-58daa8)
+[View the deal](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/15056-Karanyi-Sounds-Complete-Kontakt-Suite?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=karanyi-sounds-complete-kontakt-suite-58daa8&chan=art&data1=karanyi-sounds-complete-kontakt-suite-58daa8)
 
 ---
 
@@ -91,7 +91,7 @@ A: Check the product page for the developer's update policy — terms vary by pu
 
 $50 off a complete Kontakt instrument suite is the kind of deal worth flagging. At $99, this is competitive pricing for full-suite coverage across Karanyi Sounds' catalog.
 
-[Lock in the 34% discount at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/15056-Karanyi-Sounds-Complete-Kontakt-Suite?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=karanyi-sounds-complete-kontakt-suite-58daa8&chan=art&data1=karanyi-sounds-complete-kontakt-suite-58daa8) before the price resets.
+[Lock in the 34% discount](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/15056-Karanyi-Sounds-Complete-Kontakt-Suite?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=karanyi-sounds-complete-kontakt-suite-58daa8&chan=art&data1=karanyi-sounds-complete-kontakt-suite-58daa8) before the price resets.
 
 ## Related Guides
 

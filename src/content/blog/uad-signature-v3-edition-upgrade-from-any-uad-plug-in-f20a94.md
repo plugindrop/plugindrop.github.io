@@ -51,7 +51,7 @@ UAD does not run deep discounts frequently — a 58% cut on a flagship bundle up
 
 > **Note:** Verify current pricing on the product page — deals can change.
 
-[Check current pricing and grab the upgrade at Plugin Boutique.](https://www.pluginboutique.com/search?q=UAD+Signature+V3+Edition+Upgrade+from+Any+UAD+Plug+in&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-signature-v3-edition-upgrade-from-any-uad-plug-in-f20a94&chan=art&data1=uad-signature-v3-edition-upgrade-from-any-uad-plug-in-f20a94)
+[Check current pricing and grab the upgrade.](https://www.pluginboutique.com/search?q=UAD+Signature+V3+Edition+Upgrade+from+Any+UAD+Plug+in&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-signature-v3-edition-upgrade-from-any-uad-plug-in-f20a94&chan=art&data1=uad-signature-v3-edition-upgrade-from-any-uad-plug-in-f20a94)
 
 ---
 
@@ -85,7 +85,7 @@ A: Software license refund policies vary. Check Plugin Boutique's terms and Univ
 
 ## Get the Deal
 
-$350 off a UAD bundle upgrade doesn't happen on a regular schedule — at $249, the Signature V3 Edition represents one of the more accessible entry points into UAD's full processing suite for existing owners. [Claim the 58% discount at Plugin Boutique before it expires.](https://www.pluginboutique.com/search?q=UAD+Signature+V3+Edition+Upgrade+from+Any+UAD+Plug+in&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-signature-v3-edition-upgrade-from-any-uad-plug-in-f20a94&chan=art&data1=uad-signature-v3-edition-upgrade-from-any-uad-plug-in-f20a94)
+$350 off a UAD bundle upgrade doesn't happen on a regular schedule — at $249, the Signature V3 Edition represents one of the more accessible entry points into UAD's full processing suite for existing owners. [Claim the 58% discount before it expires.](https://www.pluginboutique.com/search?q=UAD+Signature+V3+Edition+Upgrade+from+Any+UAD+Plug+in&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-signature-v3-edition-upgrade-from-any-uad-plug-in-f20a94&chan=art&data1=uad-signature-v3-edition-upgrade-from-any-uad-plug-in-f20a94)
 
 ## Related Guides
 

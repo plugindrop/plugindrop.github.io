@@ -64,7 +64,7 @@ If you're running an amp sim in a "no cab" output mode with access to the raw po
 
 For guitar, the dynamic EQ feature addresses a specific and well-documented problem — resonant frequency buildup that varies with playing dynamics, particularly in the 200–400 Hz range on high-gain tones where harder pick attacks produce disproportionate low-mid energy. Pro-Q 4's spectrum analyzer and EQ match function are workflow tools for identifying problematic frequency bands in guitar recordings.
 
-Developer documentation confirms EQ match analyzes a reference track and generates an EQ curve to match its spectral profile — a direct workflow advantage when matching a guitar tone to an existing reference in the same genre. In the signal chain, Pro-Q 4 belongs after the amp sim and cab stage. The amp sim and cab introduce the frequency character you want to shape — the three most commonly documented EQ operations on guitar tracks are cutting low-end mud below 80–100 Hz, managing mid-range boxiness around 300–500 Hz, and controlling upper-mid harshness in the 3–5 kHz range. **Best for:** Producers who need precise frequency control and want dynamic EQ capability built into their main EQ plugin without adding a separate plugin to the chain. [→ Get FabFilter Pro-Q 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=guitar-recording-plugin-chain)
+Developer documentation confirms EQ match analyzes a reference track and generates an EQ curve to match its spectral profile — a direct workflow advantage when matching a guitar tone to an existing reference in the same genre. In the signal chain, Pro-Q 4 belongs after the amp sim and cab stage. The amp sim and cab introduce the frequency character you want to shape — the three most commonly documented EQ operations on guitar tracks are cutting low-end mud below 80–100 Hz, managing mid-range boxiness around 300–500 Hz, and controlling upper-mid harshness in the 3–5 kHz range. **Best for:** Producers who need precise frequency control and want dynamic EQ capability built into their main EQ plugin without adding a separate plugin to the chain. [→ Get FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=guitar-recording-plugin-chain)
 
 ---
 
@@ -95,7 +95,7 @@ Because each artist edition is tuned differently, trialing at least two before p
 
 ## Final Thoughts
 
-Neural DSP Archetype does the heaviest lifting in this chain — neural-network amp and cab simulation, with a free trial that removes the guesswork from buying. FabFilter Pro-Q 4 gives you the surgical precision to shape that tone for the mix, OTT adds density at zero cost, and Waves IR-L covers the cab-loading and room-ambience gap when your workflow needs it. Start with the Neural DSP Archetype trial, build the chain around it, and upgrade to the FabFilter Total Bundle when the production demands a complete environment. [→ Get Neural DSP Archetype on Plugin Boutique](https://www.pluginboutique.com/search?q=Neural%20DSP%20Archetype&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=guitar-recording-plugin-chain&chan=art&data1=guitar-recording-plugin-chain)
+Neural DSP Archetype does the heaviest lifting in this chain — neural-network amp and cab simulation, with a free trial that removes the guesswork from buying. FabFilter Pro-Q 4 gives you the surgical precision to shape that tone for the mix, OTT adds density at zero cost, and Waves IR-L covers the cab-loading and room-ambience gap when your workflow needs it. Start with the Neural DSP Archetype trial, build the chain around it, and upgrade to the FabFilter Total Bundle when the production demands a complete environment. [→ Get Neural DSP Archetype](https://www.pluginboutique.com/search?q=Neural%20DSP%20Archetype&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=guitar-recording-plugin-chain&chan=art&data1=guitar-recording-plugin-chain)
 
 ---
 
@@ -177,7 +177,7 @@ It suits producers who want precise frequency control along with built-in dynami
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=guitar-recording-plugin-chain)
+[View FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=guitar-recording-plugin-chain)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -226,7 +226,7 @@ For anyone building a complete production environment beyond just guitar process
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=guitar-recording-plugin-chain)
+[View FabFilter Total Bundle](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=guitar-recording-plugin-chain)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 

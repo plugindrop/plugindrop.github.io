@@ -3,14 +3,14 @@ title: "Massive Basstones Massive Presets"
 description: "Massive Basstones is a dedicated bass preset pack for Native Instruments Massive, available now at ADSR Sounds for $22 — verify original pricing on..."
 pubDate: "2026-05-21T05:29:46Z"
 tags: ["sale", "preset-pack", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/massive-presets/massive-basstones-massive-presets/?a_aid=plugindrop&data1=massive-basstones-massive-presets-2e3e7c&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-basstones-massive-presets-2e3e7c"
+affiliate: "https://www.adsrsounds.com/product/massive-presets/massive-basstones-massive-presets/?a_aid=plugindrop&data1=massive-basstones-massive-presets-2e3e7c&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-basstones-massive-presets-2e3e7c&chan=art"
 heroImage: "/images/massive-basstones-massive-presets-2e3e7c.jpg"
 score: 5.16
 dealPrice: "$22"
 xText: "basstones massive presets just dropped. clean sound design, modern production character, actually sits in a mix. fresh tones that work. if you're looking to expand your bass toolkit, worth the check."
 draft: true
 ---
-**TL;DR:** Massive Basstones is a dedicated bass preset pack for Native Instruments Massive, available now at ADSR Sounds for **$22** — verify original pricing on the product page to see your full savings. If your Massive library is thin on low-end firepower, [grab it here](https://www.adsrsounds.com/product/massive-presets/massive-basstones-massive-presets/?a_aid=plugindrop&data1=massive-basstones-massive-presets-2e3e7c&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-basstones-massive-presets-2e3e7c).
+**TL;DR:** Massive Basstones is a dedicated bass preset pack for Native Instruments Massive, available now at ADSR Sounds for **$22** — verify original pricing on the product page to see your full savings. If your Massive library is thin on low-end firepower, [grab it here](https://www.adsrsounds.com/product/massive-presets/massive-basstones-massive-presets/?a_aid=plugindrop&data1=massive-basstones-massive-presets-2e3e7c&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-basstones-massive-presets-2e3e7c&chan=art).
 
 ---
 
@@ -52,7 +52,7 @@ Massive Basstones is a preset pack built exclusively for Native Instruments Mass
 
 The $22 price reflects the deal at time of writing. Deals on ADSR Sounds can update, so always confirm the current price on the product page.
 
-**→ [Get Massive Basstones at ADSR Sounds](https://www.adsrsounds.com/product/massive-presets/massive-basstones-massive-presets/?a_aid=plugindrop&data1=massive-basstones-massive-presets-2e3e7c&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-basstones-massive-presets-2e3e7c)**
+**→ [Get Massive Basstones](https://www.adsrsounds.com/product/massive-presets/massive-basstones-massive-presets/?a_aid=plugindrop&data1=massive-basstones-massive-presets-2e3e7c&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-basstones-massive-presets-2e3e7c&chan=art)**
 
 ---
 
@@ -88,7 +88,7 @@ A: Digital download refund policies vary — check ADSR Sounds' official terms a
 
 A bass-focused Massive preset pack at $22 is a targeted, no-fluff addition to your library — especially if the low end is where your patches are currently thin. Check the current price and lock it in.
 
-**→ [Grab Massive Basstones on ADSR Sounds](https://www.adsrsounds.com/product/massive-presets/massive-basstones-massive-presets/?a_aid=plugindrop&data1=massive-basstones-massive-presets-2e3e7c&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-basstones-massive-presets-2e3e7c)**
+**→ [Grab Massive Basstones](https://www.adsrsounds.com/product/massive-presets/massive-basstones-massive-presets/?a_aid=plugindrop&data1=massive-basstones-massive-presets-2e3e7c&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-basstones-massive-presets-2e3e7c&chan=art)**
 
 ## Related Guides
 

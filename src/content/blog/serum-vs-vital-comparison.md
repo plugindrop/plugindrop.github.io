@@ -24,7 +24,7 @@ priceTrack:
 |--------|-------|----------|--------|
 | Serum | $249 | Industry-standard wavetable, EDM, bass music | [Xfer Records](https://xferrecords.com/products/serum-2) |
 | Vital | Free / Paid tiers | Beginners, advanced sound design, budget-conscious producers | [Vital (official)](https://vital.audio/) |
-| Phase Plant | ~$99+ | Modular power users, hybrid synthesis | [Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-vs-vital-comparison) |
+| Phase Plant | ~$99+ | Modular power users, hybrid synthesis | [Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-vs-vital-comparison) |
 
 ---
 
@@ -169,7 +169,7 @@ Once you've outgrown the standard wavetable paradigm, these tools push synthesis
 - **Price:** ~$99+ (as part of Kilohearts Toolbox or standalone)
 - **Why upgrade:** Serum and Vital are fixed-architecture instruments. Phase Plant is fully modular — you combine wavetable, granular, and additive oscillators with custom signal chains. If you find yourself wishing Serum let you stack oscillator types or route signals in non-standard ways, Phase Plant removes every constraint.
 
-[→ Get Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-vs-vital-comparison)
+[→ Get Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-vs-vital-comparison)
 
 ### Serum (Full License) — Upgrade from the Splice subscription
 

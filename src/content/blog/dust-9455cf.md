@@ -48,7 +48,7 @@ An 87% discount is deep — this isn't a typical 20-30% seasonal sale. Deals at 
 
 Verify current pricing on the product page — deals can change.
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/10541-DUST?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=dust-9455cf&chan=art&data1=dust-9455cf)
+[→ Check current price](https://www.pluginboutique.com/product/1-Instruments/4-Synth/10541-DUST?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=dust-9455cf&chan=art&data1=dust-9455cf)
 
 ---
 
@@ -81,7 +81,7 @@ A: Deal durations aren't always published in advance. Check the product page for
 
 ## Where to Buy
 
-9 for a synth with a $163.9 list price is a straightforward win if the aesthetic matches your sound. [Lock in the deal at Plugin Boutique now.](https://www.pluginboutique.com/product/1-Instruments/4-Synth/10541-DUST?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=dust-9455cf&chan=art&data1=dust-9455cf)
+9 for a synth with a $163.9 list price is a straightforward win if the aesthetic matches your sound. [Lock in the deal now.](https://www.pluginboutique.com/product/1-Instruments/4-Synth/10541-DUST?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=dust-9455cf&chan=art&data1=dust-9455cf)
 
 ---
 

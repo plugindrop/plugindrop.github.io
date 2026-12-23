@@ -59,7 +59,7 @@ Check the [official product page](https://www.pluginboutique.com/product/1-Instr
 
 > Verify current pricing on the product page — deals can change without notice.
 
-[Get Scene Nightshade for $19 at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15845-Scene-Nightshade?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=scene-nightshade-82f57e&chan=art&data1=scene-nightshade-82f57e)
+[Get Scene Nightshade for $19 →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15845-Scene-Nightshade?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=scene-nightshade-82f57e&chan=art&data1=scene-nightshade-82f57e)
 
 ---
 
@@ -95,7 +95,7 @@ A: Plugin Boutique's refund policy applies — check their site directly, as dig
 
 Scene Nightshade is ~~$28.00~~ **$19.00** right now — 32% off at Plugin Boutique. For producers already in the Kontakt ecosystem, that's a low-friction way to add dark, cinematic textures to the toolkit.
 
-[Claim the 32% discount at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15845-Scene-Nightshade?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=scene-nightshade-82f57e&chan=art&data1=scene-nightshade-82f57e)
+[Claim the 32% discount →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15845-Scene-Nightshade?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=scene-nightshade-82f57e&chan=art&data1=scene-nightshade-82f57e)
 
 ## Related Guides
 

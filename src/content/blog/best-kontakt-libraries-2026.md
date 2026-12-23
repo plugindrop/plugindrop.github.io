@@ -110,7 +110,7 @@ If you need it for a session this week, buy now — the full list price is still
 
 **Best for:** Producers who need playable strings beyond LABS depth but aren't ready for a full orchestral library investment.
 
-[→ Get Spitfire Audio Originals (via Plugin Boutique)](https://www.pluginboutique.com/search?q=Spitfire%20Audio&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
+[→ Get Spitfire Audio Originals](https://www.pluginboutique.com/search?q=Spitfire%20Audio&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
 
 ---
 
@@ -181,7 +181,7 @@ On the system side, it runs on Mac with macOS 10.12, 10.13, or 10.14 (with the l
 
 Last recorded sale: $249.00 on 2026-11-14.
 
-[View Heavyocity Damage 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/6669-Damage-2?a_aid=69cb95abe1763&chan=art&data1=best-kontakt-libraries-2026)
+[View Heavyocity Damage 2](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/6669-Damage-2?a_aid=69cb95abe1763&chan=art&data1=best-kontakt-libraries-2026)
 
 [Watch Heavyocity Damage 2 demo](https://www.youtube.com/watch?v=-VFDHhFapZI)
 
@@ -229,7 +229,7 @@ Hybrid Tools 3 targets producers working in hybrid scoring, game audio, and expe
 
 **Best for:** Scoring producers and sound designers who want experimental source material that doesn't sound like standard library output.
 
-[→ Get 8Dio Libraries on Plugin Boutique](https://www.pluginboutique.com/search?q=8Dio&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
+[→ Get 8Dio Libraries](https://www.pluginboutique.com/search?q=8Dio&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
 
 ---
 
@@ -249,7 +249,7 @@ Strezov Sampling AFFLATUS Chapter 1 — A symphonic choir library
 
 AFFLATUS Chapter 1 covers a symphonic choir recorded with sustained vowels, legato phrase transitions, and consonant attacks, giving composers genuine expressive range in choral writing.
 
-[→ Get AFFLATUS Chapter 1 on Plugin Boutique](https://www.pluginboutique.com/search?q=Strezov%20Sampling&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
+[→ Get AFFLATUS Chapter 1](https://www.pluginboutique.com/search?q=Strezov%20Sampling&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
 
 ---
 
@@ -271,7 +271,7 @@ Built from Hans Zimmer's personal Yamaha CFX grand piano captured in multiple mi
 
 **Best for:** Scoring producers who want one piano library capable of serving intimate compositions and large-scale cinematic cues equally.
 
-[→ Get Hans Zimmer Piano (via Plugin Boutique)](https://www.pluginboutique.com/search?q=Hans%20Zimmer%20Piano&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
+[→ Get Hans Zimmer Piano](https://www.pluginboutique.com/search?q=Hans%20Zimmer%20Piano&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
 
 ---
 
@@ -319,7 +319,7 @@ Unless you need it for a paying gig this week, this is close to the textbook "wa
 
 **Best for:** Composers who want one library covering the full orchestral palette at a professional standard.
 
-[→ Get Albion ONE (via Plugin Boutique)](https://www.pluginboutique.com/search?q=Albion%20ONE&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
+[→ Get Albion ONE](https://www.pluginboutique.com/search?q=Albion%20ONE&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
 
 ---
 
@@ -366,7 +366,7 @@ Spitfire BBC Symphony Orchestra — Serious articulation depth from the Discover
 
 **Buy now or wait?** Core sees regular seasonal discounts of roughly 25–30%, but the jump from Professional to Ultimate is rarely worth chasing a sale for unless you already know you need the extended articulation set — in that case, buy Core at full price now and plan the Professional upgrade around the next sale window instead.
 
-[→ Get BBC Symphony Orchestra (via Plugin Boutique)](https://www.pluginboutique.com/search?q=BBC%20Symphony%20Orchestra&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
+[→ Get BBC Symphony Orchestra](https://www.pluginboutique.com/search?q=BBC%20Symphony%20Orchestra&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-kontakt-libraries-2026&chan=art&data1=best-kontakt-libraries-2026)
 
 ---
 

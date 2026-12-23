@@ -56,7 +56,7 @@ At $99 for a perpetual bundle, this is a meaningful discount for a one-time lice
 
 Verify current pricing on the product page — deals can change.
 
-[Check the current deal price at Plugin Boutique →](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/15969-SoundID-VoiceAI-Perpetual-Expansions-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=soundid-voiceai-perpetual-expansions-bundle-9e35f8&chan=art&data1=soundid-voiceai-perpetual-expansions-bundle-9e35f8)
+[Check the current deal price →](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/15969-SoundID-VoiceAI-Perpetual-Expansions-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=soundid-voiceai-perpetual-expansions-bundle-9e35f8&chan=art&data1=soundid-voiceai-perpetual-expansions-bundle-9e35f8)
 
 ---
 
@@ -90,7 +90,7 @@ A: Refer to Plugin Boutique's official refund and returns policy for software pu
 
 ## Get the Deal
 
-$50 off a perpetual AI vocal bundle is a clean, no-subscription deal worth moving on quickly. [Secure the SoundID VoiceAI Perpetual Expansions Bundle for $99 at Plugin Boutique.](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/15969-SoundID-VoiceAI-Perpetual-Expansions-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=soundid-voiceai-perpetual-expansions-bundle-9e35f8&chan=art&data1=soundid-voiceai-perpetual-expansions-bundle-9e35f8)
+$50 off a perpetual AI vocal bundle is a clean, no-subscription deal worth moving on quickly. [Secure the SoundID VoiceAI Perpetual Expansions Bundle for $99.](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/15969-SoundID-VoiceAI-Perpetual-Expansions-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=soundid-voiceai-perpetual-expansions-bundle-9e35f8&chan=art&data1=soundid-voiceai-perpetual-expansions-bundle-9e35f8)
 
 ## Related Guides
 

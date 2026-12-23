@@ -271,7 +271,7 @@ Bloom Vocal Choir — Instant Cinematic Choir on a Budget
 
 - **Why upgrade:** Bloom Vocal Choir fills the gap between the free tier and full cinematic libraries — it gives you a usable mixed choir with built-in reverb, ensemble size controls, and a workflow designed for fast mockups rather than deep articulation editing. It is an option for producers who find Requiem Professional's sample size prohibitive or EastWest's subscription model unappealing.
 
-[→ Get Bloom Vocal Choir on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14542-Bloom-Vocal-Choir?a_aid=69cb95abe1763&chan=art&data1=best-free-choir-vst-plugins)
+[→ Get Bloom Vocal Choir](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/14542-Bloom-Vocal-Choir?a_aid=69cb95abe1763&chan=art&data1=best-free-choir-vst-plugins)
 
 ---
 

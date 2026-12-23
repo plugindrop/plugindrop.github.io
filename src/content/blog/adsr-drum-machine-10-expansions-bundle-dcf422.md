@@ -3,7 +3,7 @@ title: "ADSR Drum Machine — 10 Expansion Packs Bundle ($99)"
 description: "ADSR Sounds is bundling its ADSR Drum Machine plugin with 10 expansion packs for $99. Original pricing on the individual components isn't listed here, so..."
 pubDate: "2026-07-24T07:39:18Z"
 tags: ["sale", "vst-plugin", "drums", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/software/adsr-drum-machine-10-expansions-bundle/?a_aid=plugindrop&data1=adsr-drum-machine-10-expansions-bundle-dcf422&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-10-expansions-bundle-dcf422"
+affiliate: "https://www.adsrsounds.com/product/software/adsr-drum-machine-10-expansions-bundle/?a_aid=plugindrop&data1=adsr-drum-machine-10-expansions-bundle-dcf422&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-10-expansions-bundle-dcf422&chan=art"
 heroImage: "/images/adsr-drum-machine-10-expansions-bundle-dcf422.jpg"
 score: 5.21
 dealPrice: "$99"
@@ -12,7 +12,7 @@ draft: true
 saleExpiry: "2026-08-23"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** ADSR Sounds is bundling its ADSR Drum Machine plugin with 10 expansion packs for $99. Original pricing on the individual components isn't listed here, so [check the product page](https://www.adsrsounds.com/product/software/adsr-drum-machine-10-expansions-bundle/?a_aid=plugindrop&data1=adsr-drum-machine-10-expansions-bundle-dcf422&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-10-expansions-bundle-dcf422) to see the current savings breakdown. If you're building a drum sound library from scratch, this is a way to get a sampler and a batch of kits in one purchase.
+**TL;DR:** ADSR Sounds is bundling its ADSR Drum Machine plugin with 10 expansion packs for $99. Original pricing on the individual components isn't listed here, so [check the product page](https://www.adsrsounds.com/product/software/adsr-drum-machine-10-expansions-bundle/?a_aid=plugindrop&data1=adsr-drum-machine-10-expansions-bundle-dcf422&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-10-expansions-bundle-dcf422&chan=art) to see the current savings breakdown. If you're building a drum sound library from scratch, this is a way to get a sampler and a batch of kits in one purchase.
 
 <div class="video-embed">
 <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/odsavL0OixU" title="ADSR Drum Machine — 10 Expansion Packs Bundle ($99) — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -45,7 +45,7 @@ Exact kit names, genres, and sample counts for each expansion aren't confirmed h
 
 At $99 for a plugin plus 10 expansion packs, that works out to roughly $9 per item if you count the core plugin as one of the eleven components. Bundle math like this only holds up if you'd actually use most of the included kits, so it's worth skimming the expansion list before buying.
 
-[Get the ADSR Drum Machine 10 Expansions Bundle for $99](https://www.adsrsounds.com/product/software/adsr-drum-machine-10-expansions-bundle/?a_aid=plugindrop&data1=adsr-drum-machine-10-expansions-bundle-dcf422&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-10-expansions-bundle-dcf422)
+[Get the ADSR Drum Machine 10 Expansions Bundle for $99](https://www.adsrsounds.com/product/software/adsr-drum-machine-10-expansions-bundle/?a_aid=plugindrop&data1=adsr-drum-machine-10-expansions-bundle-dcf422&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-10-expansions-bundle-dcf422&chan=art)
 
 ## Alternatives at a Glance
 
@@ -73,7 +73,7 @@ A: ADSR Sounds typically sells plugins and sample content as one-time purchases,
 
 $99 for a drum sampler plugin plus 10 expansion packs is a straightforward way to start a drum kit library without ten separate purchases.
 
-[Grab the ADSR Drum Machine 10 Expansions Bundle here](https://www.adsrsounds.com/product/software/adsr-drum-machine-10-expansions-bundle/?a_aid=plugindrop&data1=adsr-drum-machine-10-expansions-bundle-dcf422&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-10-expansions-bundle-dcf422)
+[Grab the ADSR Drum Machine 10 Expansions Bundle here](https://www.adsrsounds.com/product/software/adsr-drum-machine-10-expansions-bundle/?a_aid=plugindrop&data1=adsr-drum-machine-10-expansions-bundle-dcf422&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-10-expansions-bundle-dcf422&chan=art)
 
 ## Is This Deal Worth It?
 

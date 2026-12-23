@@ -48,7 +48,7 @@ Check the [official product page](https://www.pluginboutique.com/product/2-Effec
 
 Slate Digital is running this as an **introductory launch discount** — these tend to expire once the plugin moves out of its release window. Prices are not listed here because they're subject to change; verify the exact figures before buying.
 
-[Check the current price at Plugin Boutique.](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17137-Bus-Clipper?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=slate-digital-slate-digital-has-released-bus-clipper-plugin-&chan=art&data1=slate-digital-slate-digital-has-released-bus-clipper-plugin-)
+[Check the current price.](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17137-Bus-Clipper?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=slate-digital-slate-digital-has-released-bus-clipper-plugin-&chan=art&data1=slate-digital-slate-digital-has-released-bus-clipper-plugin-)
 
 ---
 
@@ -81,7 +81,7 @@ A: Trial availability varies by release. Check the Slate Digital website for dem
 
 ## Where to Buy
 
- [Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17137-Bus-Clipper?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=slate-digital-slate-digital-has-released-bus-clipper-plugin-&chan=art&data1=slate-digital-slate-digital-has-released-bus-clipper-plugin-)
+ [Check current price](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17137-Bus-Clipper?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=slate-digital-slate-digital-has-released-bus-clipper-plugin-&chan=art&data1=slate-digital-slate-digital-has-released-bus-clipper-plugin-)
 
 ---
 

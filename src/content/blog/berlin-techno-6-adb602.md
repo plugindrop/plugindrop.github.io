@@ -3,7 +3,7 @@ title: "40% Off Berlin Techno 6 — Techno Presets (normally $19.99)"
 description: "Berlin Techno 6 is advertised at 40% off its tracked regular price of $19.99. It is a preset product positioned for techno-focused music production; see..."
 pubDate: "2026-11-01T22:57:13Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/berlin-techno-6/?a_aid=plugindrop&data1=berlin-techno-6-adb602&utm_source=plugindrop&utm_medium=article&utm_campaign=berlin-techno-6-adb602"
+affiliate: "https://www.adsrsounds.com/product/presets/berlin-techno-6/?a_aid=plugindrop&data1=berlin-techno-6-adb602&utm_source=plugindrop&utm_medium=article&utm_campaign=berlin-techno-6-adb602&chan=art"
 heroImage: "/images/berlin-techno-6-adb602.jpg"
 score: 6.68
 rawScore: 6.68
@@ -14,7 +14,7 @@ saleExpiry: "2026-12-01"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Berlin Techno 6 is advertised at 40% off its tracked regular price of ~~$19.99~~. It is a preset product positioned for techno-focused music production; see the current offer at [ADSR Sounds](https://www.adsrsounds.com/product/presets/berlin-techno-6/?a_aid=plugindrop&data1=berlin-techno-6-adb602&utm_source=plugindrop&utm_medium=article&utm_campaign=berlin-techno-6-adb602).
+**TL;DR:** Berlin Techno 6 is advertised at 40% off its tracked regular price of ~~$19.99~~. It is a preset product positioned for techno-focused music production; see the current offer at [the product page](https://www.adsrsounds.com/product/presets/berlin-techno-6/?a_aid=plugindrop&data1=berlin-techno-6-adb602&utm_source=plugindrop&utm_medium=article&utm_campaign=berlin-techno-6-adb602&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -43,7 +43,7 @@ It may also be relevant during revision passes, when an arrangement needs a diff
 
 ADSR Sounds is promoting Berlin Techno 6 at 40% off. PluginDrop’s tracked regular price is $19.99.
 
-The deal context describes the promotion as limited, but it does not provide an end date. Check the [product page at ADSR Sounds](https://www.adsrsounds.com/product/presets/berlin-techno-6/?a_aid=plugindrop&data1=berlin-techno-6-adb602&utm_source=plugindrop&utm_medium=article&utm_campaign=berlin-techno-6-adb602) for the current offer before completing a purchase.
+The deal context describes the promotion as limited, but it does not provide an end date. Check the [product page](https://www.adsrsounds.com/product/presets/berlin-techno-6/?a_aid=plugindrop&data1=berlin-techno-6-adb602&utm_source=plugindrop&utm_medium=article&utm_campaign=berlin-techno-6-adb602&chan=art) for the current offer before completing a purchase.
 
 No sale-price figure is stated in the supplied price context. For that reason, this roundup does not calculate or claim a final checkout total.
 

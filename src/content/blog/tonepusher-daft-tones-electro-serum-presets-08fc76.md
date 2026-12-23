@@ -3,7 +3,7 @@ title: "Tonepusher Daft Tones Electro Serum Presets"
 description: "Tonepusher's Daft Tones Electro Serum Presets are currently on sale at ADSR Sounds for $12, down from the regular $19 — that's roughly 37% off for a..."
 pubDate: "2026-05-18T16:37:12Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/tonepusher-daft-tones-electro-serum-presets/?a_aid=plugindrop&data1=tonepusher-daft-tones-electro-serum-presets-08fc76&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-daft-tones-electro-serum-presets-08fc76"
+affiliate: "https://www.adsrsounds.com/product/presets/tonepusher-daft-tones-electro-serum-presets/?a_aid=plugindrop&data1=tonepusher-daft-tones-electro-serum-presets-08fc76&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-daft-tones-electro-serum-presets-08fc76&chan=art"
 heroImage: "/images/tonepusher-daft-tones-electro-serum-presets-08fc76.jpg"
 score: 4.68
 dealPrice: "$12"
@@ -12,7 +12,7 @@ discount: "37% OFF"
 xText: "serum just got daft punk presets and they're not what i expected—locked-in minimal house textures that sit in a mix like butter. tonepusher's new electro palette is an absolute sleeper"
 draft: true
 ---
-**TL;DR:** Tonepusher's Daft Tones Electro Serum Presets are currently on sale at ADSR Sounds for **$12**, down from the regular $19 — that's roughly 37% off for a pack of electro-focused Serum presets built for modern production. [Grab the deal at ADSR Sounds.](https://www.adsrsounds.com/product/presets/tonepusher-daft-tones-electro-serum-presets/?a_aid=plugindrop&data1=tonepusher-daft-tones-electro-serum-presets-08fc76&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-daft-tones-electro-serum-presets-08fc76)
+**TL;DR:** Tonepusher's Daft Tones Electro Serum Presets are currently on sale at ADSR Sounds for **$12**, down from the regular $19 — that's roughly 37% off for a pack of electro-focused Serum presets built for modern production. [Grab the deal.](https://www.adsrsounds.com/product/presets/tonepusher-daft-tones-electro-serum-presets/?a_aid=plugindrop&data1=tonepusher-daft-tones-electro-serum-presets-08fc76&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-daft-tones-electro-serum-presets-08fc76&chan=art)
 
 ---
 
@@ -52,7 +52,7 @@ This is a straightforward percentage discount — 37% off is a solid cut for a g
 
 *Verify current pricing on the product page — deals can change.*
 
-[Pick up Tonepusher Daft Tones at this price on ADSR Sounds.](https://www.adsrsounds.com/product/presets/tonepusher-daft-tones-electro-serum-presets/?a_aid=plugindrop&data1=tonepusher-daft-tones-electro-serum-presets-08fc76&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-daft-tones-electro-serum-presets-08fc76)
+[Pick up Tonepusher Daft Tones at this price.](https://www.adsrsounds.com/product/presets/tonepusher-daft-tones-electro-serum-presets/?a_aid=plugindrop&data1=tonepusher-daft-tones-electro-serum-presets-08fc76&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-daft-tones-electro-serum-presets-08fc76&chan=art)
 
 ---
 
@@ -88,7 +88,7 @@ A: Check the ADSR Sounds website directly for their current refund and return po
 
 Tonepusher Daft Tones is sitting at $12 right now — 37% off the regular $19 price. For a genre-matched Serum preset pack, that's a straightforward buy if electro is in your production rotation.
 
-[Get Tonepusher Daft Tones Electro Serum Presets on ADSR Sounds for $12.](https://www.adsrsounds.com/product/presets/tonepusher-daft-tones-electro-serum-presets/?a_aid=plugindrop&data1=tonepusher-daft-tones-electro-serum-presets-08fc76&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-daft-tones-electro-serum-presets-08fc76)
+[Get Tonepusher Daft Tones Electro Serum Presets for $12.](https://www.adsrsounds.com/product/presets/tonepusher-daft-tones-electro-serum-presets/?a_aid=plugindrop&data1=tonepusher-daft-tones-electro-serum-presets-08fc76&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-daft-tones-electro-serum-presets-08fc76&chan=art)
 
 ## Related Guides
 

@@ -49,7 +49,7 @@ Phase Plant's generator system lets you stack multiple sound sources — wavetab
 
 **Best for:** Sound designers who want to combine synthesis types and build complex, layered textures from the ground up.
 
-[→ Get Phase Plant (via Plugin Boutique)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=phase-plant-vs-serum)
+[→ Get Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=phase-plant-vs-serum)
 
 ## Serum
 

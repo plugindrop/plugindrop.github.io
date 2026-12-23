@@ -61,7 +61,7 @@ Taken together, Pro-Q 4 is built for engineers who want surgical precision along
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=best-mixing-plugins-2026)
+[View FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=best-mixing-plugins-2026)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -104,7 +104,7 @@ Whether the need is transparent mastering control, punchy mixbus glue, classic o
 
 Last recorded sale: $149.00 on 2026-10-17.
 
-[View FabFilter Pro-C 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=best-mixing-plugins-2026)
+[View FabFilter Pro-C 3](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=best-mixing-plugins-2026)
 
 [Watch FabFilter Pro-C 3 demo](https://www.youtube.com/watch?v=mSzvpCz-M2k)
 
@@ -148,7 +148,7 @@ Neutron's AI-driven Track Assistant analyzes your audio and suggests starting se
 
 **Best for:** Producers who mix their own material and want AI-assisted starting points combined with professional-grade individual modules — EQ, compressor, transient shaper, exciter, and gate — in one interface.
 
-[→ Get iZotope Neutron on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=best-mixing-plugins-2026)
+[→ Get iZotope Neutron](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=best-mixing-plugins-2026)
 
 Reverb is the most misused effect in amateur mixes and one of the most powerful tools in professional ones. The difference between a flat, dry mix and one that sounds like it was recorded in a real space often comes down to a single reverb plugin used with intent.
 
@@ -189,7 +189,7 @@ Comparable alternatives in the same saturation-plugin category include FabFilter
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-mixing-plugins-2026)
+[View Soundtoys Decapitator](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-mixing-plugins-2026)
 
 ## FabFilter Pro-L 2
 
@@ -206,7 +206,7 @@ The plugin suits engineers working across mono, stereo, or surround material, an
 
 Last recorded sale: $149.00 on 2026-10-16.
 
-[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=best-mixing-plugins-2026)
+[View FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=best-mixing-plugins-2026)
 
 [Watch FabFilter Pro-L 2 demo](https://www.youtube.com/watch?v=RSQoMiZkuGI)
 

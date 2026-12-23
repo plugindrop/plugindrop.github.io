@@ -3,7 +3,7 @@ title: "40% Off Mystic Alankar Argentum — Latin Pop Guitars ($15)"
 description: "Mystic Alankar's Argentum Latin Pop Guitars is currently 40% off at ADSR Sounds, dropping the price from $25 to $15. If you build pop, Latin pop, or..."
 pubDate: "2026-09-17T22:21:31Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/mystic-alankar-argentum-latin-pop-guitars/?a_aid=plugindrop&data1=mystic-alankar-argentum-latin-pop-guitars-c94775&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-argentum-latin-pop-guitars-c94775"
+affiliate: "https://www.adsrsounds.com/product/presets/mystic-alankar-argentum-latin-pop-guitars/?a_aid=plugindrop&data1=mystic-alankar-argentum-latin-pop-guitars-c94775&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-argentum-latin-pop-guitars-c94775&chan=art"
 heroImage: "/images/mystic-alankar-argentum-latin-pop-guitars-c94775.jpg"
 score: 5.15
 dealPrice: "$15"
@@ -13,7 +13,7 @@ saleExpiry: "2026-10-17"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Mystic Alankar's Argentum Latin Pop Guitars is currently 40% off at ADSR Sounds, dropping the price from $25 to $15. If you build pop, Latin pop, or reggaeton-adjacent tracks and need guitar textures without booking a session player, this is a low-cost way to fill that gap. [Check the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/mystic-alankar-argentum-latin-pop-guitars/?a_aid=plugindrop&data1=mystic-alankar-argentum-latin-pop-guitars-c94775&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-argentum-latin-pop-guitars-c94775).
+**TL;DR:** Mystic Alankar's Argentum Latin Pop Guitars is currently 40% off at ADSR Sounds, dropping the price from $25 to $15. If you build pop, Latin pop, or reggaeton-adjacent tracks and need guitar textures without booking a session player, this is a low-cost way to fill that gap. [Check the deal](https://www.adsrsounds.com/product/presets/mystic-alankar-argentum-latin-pop-guitars/?a_aid=plugindrop&data1=mystic-alankar-argentum-latin-pop-guitars-c94775&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-argentum-latin-pop-guitars-c94775&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

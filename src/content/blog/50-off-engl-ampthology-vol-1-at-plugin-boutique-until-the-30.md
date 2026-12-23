@@ -49,7 +49,7 @@ ENGL as a brand carries significant weight in guitar-focused production communit
 
 ---
 
-[Check the current price and grab the deal at Plugin Boutique.](https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/15561-ENGL-Ampthology-Vol-1?utm_source=plugindrop&utm_medium=article&utm_campaign=50-off-engl-ampthology-vol-1-at-plugin-boutique-until-the-30&a_aid=69cb95abe1763&chan=art&data1=50-off-engl-ampthology-vol-1-at-plugin-boutique-until-the-30)
+[Check the current price and grab the deal.](https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/15561-ENGL-Ampthology-Vol-1?utm_source=plugindrop&utm_medium=article&utm_campaign=50-off-engl-ampthology-vol-1-at-plugin-boutique-until-the-30&a_aid=69cb95abe1763&chan=art&data1=50-off-engl-ampthology-vol-1-at-plugin-boutique-until-the-30)
 
 ---
 
@@ -82,7 +82,7 @@ A: Check the Plugin Boutique product listing for demo or trial availability — 
 
  
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/15561-ENGL-Ampthology-Vol-1?utm_source=plugindrop&utm_medium=article&utm_campaign=50-off-engl-ampthology-vol-1-at-plugin-boutique-until-the-30&a_aid=69cb95abe1763&chan=art&data1=50-off-engl-ampthology-vol-1-at-plugin-boutique-until-the-30)
+[Check current price](https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/15561-ENGL-Ampthology-Vol-1?utm_source=plugindrop&utm_medium=article&utm_campaign=50-off-engl-ampthology-vol-1-at-plugin-boutique-until-the-30&a_aid=69cb95abe1763&chan=art&data1=50-off-engl-ampthology-vol-1-at-plugin-boutique-until-the-30)
 
 ---
 

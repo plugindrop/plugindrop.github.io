@@ -75,7 +75,7 @@ Never buy a Waves plugin at its "normal" listed price; check current pricing fir
 
 **Best for:** Producers who want a specific historical character reference — British vintage from the 1960s and 70s, particularly on vocals and acoustic recordings.
 
-[→ Get Waves J37 Tape on Plugin Boutique](https://www.pluginboutique.com/search?q=Waves+J37+Tape&a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
+[→ Get Waves J37 Tape](https://www.pluginboutique.com/search?q=Waves+J37+Tape&a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 ---
 
@@ -99,7 +99,7 @@ If you're deciding between the J37 and Kramer Master Tape and both happen to be 
 
 **Best for:** Rock, blues, and vintage American production aesthetics where the recording chain character should be audible.
 
-[→ Get Waves KRAMER MASTER TAPE on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/13679-Kramer-Master-Tape?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
+[→ Get Waves KRAMER MASTER TAPE](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/13679-Kramer-Master-Tape?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 ---
 
@@ -120,7 +120,7 @@ Rather than piling on heavy vintage coloration, the plug-in is built to smooth, 
 
 Last recorded sale: $39.00 on 2026-10-30.
 
-[View Softube Tape on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/3416-Tape?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
+[View Softube Tape](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/3416-Tape?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 ## RC-20 Retro Color
 
@@ -142,7 +142,7 @@ If it's the right tool for your genre, there's little reason to wait indefinitel
 
 **Best for:** Lo-fi, bedroom pop, chillhop, and any production where vintage character is an intentional aesthetic choice rather than subtle finishing.
 
-[→ Get RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
+[→ Get RC-20 Retro Color](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 ---
 
@@ -169,7 +169,7 @@ Comparable saturation tools in this space include FabFilter Saturn 2, Slate Digi
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
+[View Soundtoys Decapitator](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 ## Slate Digital VTM
 
@@ -192,7 +192,7 @@ It works well as drum bus or full-mix bus processing, where the tape emulation r
 | Tracked price | $149.00 |
 |---|---|
 
-[View Slate Digital VTM on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/15817-Virtual-Tape-Machines?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
+[View Slate Digital VTM](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/15817-Virtual-Tape-Machines?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 ## Klevgrand DAW Cassette
 
@@ -241,7 +241,7 @@ Klanghelm also makes the DC1A and MJUC compressors. SDRR is their saturation too
 | Tracked price | $27.00 |
 |---|---|
 
-[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR&a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
+[View Klanghelm SDRR](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR&a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 [Watch Klanghelm SDRR demo](https://www.youtube.com/watch?v=j1nNbQAXhYI)
 
@@ -279,7 +279,7 @@ Soundtoys 5 — Upgrade from buying Decapitator as a standalone
 
 - **Developer:** Soundtoys
 
-[→ Get Soundtoys 5 (via Plugin Boutique)](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/15254-Soundtoys-5-5?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
+[→ Get Soundtoys 5](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/15254-Soundtoys-5-5?a_aid=69cb95abe1763&chan=art&data1=best-tape-saturation-plugins)
 
 ---
 

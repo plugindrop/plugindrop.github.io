@@ -3,7 +3,7 @@ title: "40% Off U He Bass For Spacesynth Vol 1 U He Diva"
 description: "U-he Bass For Spacesynth Vol 1 is currently 40% off at ADSR Sounds — down from $29 to just $17.40. If you produce spacesynth, italo disco, or retro"
 pubDate: "2026-05-08T04:00:01Z"
 tags: ["sale", "preset-pack", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/u-he-bass-for-spacesynth-vol-1-u-he-diva/?a_aid=plugindrop&data1=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5"
+affiliate: "https://www.adsrsounds.com/product/presets/u-he-bass-for-spacesynth-vol-1-u-he-diva/?a_aid=plugindrop&data1=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&chan=art"
 heroImage: "/images/u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5.jpg"
 score: 9.12
 dealPrice: "$17.4"
@@ -13,7 +13,7 @@ xText: "new diva spacesynth bass pack just dropped at 40% off. analog modeling t
 draft: true
 saleExpiry: "2023-11-24"
 ---
-**TL;DR:** U-he Bass For Spacesynth Vol 1 is currently 40% off at ADSR Sounds — down from ~~$29~~ to just $17.40. If you produce spacesynth, italo disco, or retro sci-fi electronic music with U-he Diva, this is a focused bass preset library worth picking up at this price. [Grab the deal on ADSR Sounds.](https://www.adsrsounds.com/product/presets/u-he-bass-for-spacesynth-vol-1-u-he-diva/?a_aid=plugindrop&data1=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5)
+**TL;DR:** U-he Bass For Spacesynth Vol 1 is currently 40% off at ADSR Sounds — down from ~~$29~~ to just $17.40. If you produce spacesynth, italo disco, or retro sci-fi electronic music with U-he Diva, this is a focused bass preset library worth picking up at this price. [Grab the deal.](https://www.adsrsounds.com/product/presets/u-he-bass-for-spacesynth-vol-1-u-he-diva/?a_aid=plugindrop&data1=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Tracked since 2023-11-24 (22 observations)
@@ -63,7 +63,7 @@ Bass For Spacesynth Vol 1 is a preset library designed specifically for U-he Div
 
 40% is a meaningful discount for a genre-specific preset pack. ADSR Sounds does run periodic sales, but specialized packs like this don't always get standalone discounts — when they do, it's worth acting.
 
-[Get Bass For Spacesynth Vol 1 at $17.40 on ADSR Sounds.](https://www.adsrsounds.com/product/presets/u-he-bass-for-spacesynth-vol-1-u-he-diva/?a_aid=plugindrop&data1=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5)
+[Get Bass For Spacesynth Vol 1 at $17.40.](https://www.adsrsounds.com/product/presets/u-he-bass-for-spacesynth-vol-1-u-he-diva/?a_aid=plugindrop&data1=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&chan=art)
 
 ---
 
@@ -91,7 +91,7 @@ A: It is a synth preset pack — these are patch files for Diva, not audio sampl
 A: Based on the genre focus, these bass tones are well-suited to italo disco, synthwave, cosmic disco, and retro electronic music broadly.
 
 **Q: Where can I hear demos before buying?**
-A: Audio previews are available on the [ADSR Sounds product page.](https://www.adsrsounds.com/product/presets/u-he-bass-for-spacesynth-vol-1-u-he-diva/?a_aid=plugindrop&data1=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5)
+A: Audio previews are available on the [ADSR Sounds product page.](https://www.adsrsounds.com/product/presets/u-he-bass-for-spacesynth-vol-1-u-he-diva/?a_aid=plugindrop&data1=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&chan=art)
 
 ---
 
@@ -99,7 +99,7 @@ A: Audio previews are available on the [ADSR Sounds product page.](https://www.a
 
 ~~$29~~ down to **$17.40** — 40% off a focused bass library built specifically for Diva and the spacesynth sound. Niche packs at this discount don't stick around indefinitely.
 
-[Lock in the price at ADSR Sounds before it expires.](https://www.adsrsounds.com/product/presets/u-he-bass-for-spacesynth-vol-1-u-he-diva/?a_aid=plugindrop&data1=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5)
+[Lock in the price before it expires.](https://www.adsrsounds.com/product/presets/u-he-bass-for-spacesynth-vol-1-u-he-diva/?a_aid=plugindrop&data1=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-bass-for-spacesynth-vol-1-u-he-diva-f476c5&chan=art)
 
 ## Related Guides
 

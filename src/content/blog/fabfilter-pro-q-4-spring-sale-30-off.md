@@ -84,4 +84,4 @@ A: Check the official FabFilter site for the latest supported formats and OS req
 
  Our tracked low is $105 at Gear4Music in November 2025; future discounts are unknown.
 
-[Check the current price at Plugin Boutique.](https://pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fabfilter-pro-q-4-spring-sale-30-off&chan=art&data1=fabfilter-pro-q-4-spring-sale-30-off)
+[Check the current price.](https://pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fabfilter-pro-q-4-spring-sale-30-off&chan=art&data1=fabfilter-pro-q-4-spring-sale-30-off)

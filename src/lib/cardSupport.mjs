@@ -47,12 +47,15 @@ export const KINDS = {
   'bundle-effects': { chip: 'Effects bundle', gist: 'A collection of effect plugins sold together at one price.' },
   'bundle-instruments': { chip: 'Instrument bundle', gist: 'A collection of instruments sold together at one price.' },
   'bundle-mix': { chip: 'Mixing bundle', gist: 'Mixing and mastering plugins sold together at one price.' },
+  'vocal-synth': { chip: 'Vocal synth', gist: 'Turns lyrics and MIDI notes into sung vocals.' },
+  resonance: { chip: 'Resonance suppressor', gist: 'Finds and softens harsh resonant peaks in a sound.' },
+  expansion: { chip: 'Sound expansion', gist: 'Extra sounds for a synth you already own.' },
   bundle: { chip: 'Plugin bundle', gist: 'Several plugins sold together at one price.' },
 };
 
 // Plugin Boutique sub-category (the "96-Tape-Emulation" part of the product URL, number and trailing dash removed) -> kind.
 export const KIND_BY_PB = {
-  synth: 'synth', 'vocal-synth': 'vocal', 'virtual-instruments': 'instrument', 'virtual-instrument': 'instrument', 'expansion-packs': 'instrument',
+  synth: 'synth', 'vocal-synth': 'vocal-synth', 'virtual-instruments': 'instrument', 'virtual-instrument': 'instrument', 'expansion-packs': 'instrument',
   'kontakt-instrument': 'kontakt', sampler: 'sampler', 'drum-machine': 'drums', 'drum-synth': 'drums', groovebox: 'drums',
   reverb: 'reverb', delay: 'delay', echo: 'delay', eq: 'eq', compressor: 'compressor', 'dynamics-processor': 'compressor', limiter: 'limiter', gate: 'gate',
   'transient-shaper': 'transient', 'de-esser': 'deesser', 'tape-emulation': 'tape-saturation', saturation: 'saturation', distortion: 'distortion', 'bit-crusher': 'distortion',
@@ -66,6 +69,9 @@ export const KIND_BY_PB = {
   'effects-bundles': 'bundle-effects', 'instrument-bundles': 'bundle-instruments', 'complete-collection': 'bundle', 'various-category': 'bundle', 'mix-master': 'bundle-mix',
 };
 
+// Products whose PB sub-category names the wrong kind (found in the round-6 audit, LOW-1). Keyed by the numeric PB product id in the URL.
+export const KIND_BY_PB_ID = { 14846: 'mastering', 8320: 'resonance', 7683: 'expansion' };
+
 // Site category (categoryInference) -> kind, used only when the URL has no Plugin Boutique sub-category. "Effects" is too generic to name.
 const KIND_BY_CATEGORY = {
   Synth: 'synth', Instrument: 'instrument', Drums: 'drums', Reverb: 'reverb', Delay: 'delay', EQ: 'eq', Compressor: 'compressor', Limiter: 'limiter',
@@ -77,8 +83,13 @@ export function pbKindKey(url) {
   return m ? m[1].replace(/-+$/, '').toLowerCase() : null;
 }
 
+export function pbProductId(url) {
+  const m = /(?:^|\/)product\/\d+-[^/]+\/\d+-[^/]+\/(\d+)-/i.exec(String(url ?? ''));
+  return m ? Number(m[1]) : null;
+}
+
 export function kindFor({ pbUrl, category } = {}) {
-  const id = KIND_BY_PB[pbKindKey(pbUrl)] ?? KIND_BY_CATEGORY[category] ?? null;
+  const id = KIND_BY_PB_ID[pbProductId(pbUrl)] ?? KIND_BY_PB[pbKindKey(pbUrl)] ?? KIND_BY_CATEGORY[category] ?? null;
   return id ? { id, ...KINDS[id] } : null;
 }
 

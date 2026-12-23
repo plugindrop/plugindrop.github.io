@@ -68,7 +68,7 @@ Exact pricing fluctuates during sales. Based on the deal being promoted, savings
 
 The Him DSP does not run frequent blanket sales, which makes a 48% discount notable. If you've been watching these plugins, waiting for a better window is a gamble.
 
-[Check current sale pricing on Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/139-Drum-Synth/13436-Kick-Ninja?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=save-up-to-48-on-kick-ninja-and-sub-ninja-plugins-by-the-him&chan=art&data1=save-up-to-48-on-kick-ninja-and-sub-ninja-plugins-by-the-him)
+[Check current sale pricing →](https://www.pluginboutique.com/product/1-Instruments/139-Drum-Synth/13436-Kick-Ninja?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=save-up-to-48-on-kick-ninja-and-sub-ninja-plugins-by-the-him&chan=art&data1=save-up-to-48-on-kick-ninja-and-sub-ninja-plugins-by-the-him)
 
 ---
 
@@ -103,7 +103,7 @@ A: Check the developer's page or Plugin Boutique listing for demo availability �
 
 Up to 48% off dedicated kick synthesis tools is a real saving in a category where good plugins hold their prices. This deal is live on Plugin Boutique — confirm current pricing before it changes.
 
-[Save up to 48% on Kick Ninja at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/139-Drum-Synth/13436-Kick-Ninja?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=save-up-to-48-on-kick-ninja-and-sub-ninja-plugins-by-the-him&chan=art&data1=save-up-to-48-on-kick-ninja-and-sub-ninja-plugins-by-the-him)
+[Save up to 48% on Kick Ninja →](https://www.pluginboutique.com/product/1-Instruments/139-Drum-Synth/13436-Kick-Ninja?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=save-up-to-48-on-kick-ninja-and-sub-ninja-plugins-by-the-him&chan=art&data1=save-up-to-48-on-kick-ninja-and-sub-ninja-plugins-by-the-him)
 
 ---
 

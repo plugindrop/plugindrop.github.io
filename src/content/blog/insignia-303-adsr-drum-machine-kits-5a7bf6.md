@@ -3,7 +3,7 @@ title: "40% Off Insignia 303 — Versatile Drum Kits for Producers"
 description: "Insignia 303 drum machine kits are currently 40% off their regular $29.99 price at ADSR Sounds. The kits are built around drum machine sounds producers..."
 pubDate: "2026-10-25T03:34:08Z"
 tags: ["sale", "preset-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/insignia-303-adsr-drum-machine-kits/?a_aid=plugindrop&data1=insignia-303-adsr-drum-machine-kits-5a7bf6&utm_source=plugindrop&utm_medium=article&utm_campaign=insignia-303-adsr-drum-machine-kits-5a7bf6"
+affiliate: "https://www.adsrsounds.com/product/presets/insignia-303-adsr-drum-machine-kits/?a_aid=plugindrop&data1=insignia-303-adsr-drum-machine-kits-5a7bf6&utm_source=plugindrop&utm_medium=article&utm_campaign=insignia-303-adsr-drum-machine-kits-5a7bf6&chan=art"
 heroImage: "/images/insignia-303-adsr-drum-machine-kits-5a7bf6.jpg"
 score: 7.21
 rawScore: 7.21
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-24"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Insignia 303 drum machine kits are currently 40% off their regular ~~$29.99~~ price at [ADSR Sounds](https://www.adsrsounds.com/product/presets/insignia-303-adsr-drum-machine-kits/?a_aid=plugindrop&data1=insignia-303-adsr-drum-machine-kits-5a7bf6&utm_source=plugindrop&utm_medium=article&utm_campaign=insignia-303-adsr-drum-machine-kits-5a7bf6). The kits are built around drum machine sounds producers can drop straight into a session. Check the product page for the current checkout price before buying.
+**TL;DR:** Insignia 303 drum machine kits are currently 40% off their regular ~~$29.99~~ price at [the product page](https://www.adsrsounds.com/product/presets/insignia-303-adsr-drum-machine-kits/?a_aid=plugindrop&data1=insignia-303-adsr-drum-machine-kits-5a7bf6&utm_source=plugindrop&utm_medium=article&utm_campaign=insignia-303-adsr-drum-machine-kits-5a7bf6&chan=art). The kits are built around drum machine sounds producers can drop straight into a session. Check the product page for the current checkout price before buying.
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -35,7 +35,7 @@ Drum machine kits like this one typically slot in at the drum programming stage,
 
 The tracked regular price for Insignia 303 is $29.99. The current ADSR Sounds listing has it at 40% off that regular price.
 
-[Get Insignia 303 at 40% off](https://www.adsrsounds.com/product/presets/insignia-303-adsr-drum-machine-kits/?a_aid=plugindrop&data1=insignia-303-adsr-drum-machine-kits-5a7bf6&utm_source=plugindrop&utm_medium=article&utm_campaign=insignia-303-adsr-drum-machine-kits-5a7bf6)
+[Get Insignia 303 at 40% off](https://www.adsrsounds.com/product/presets/insignia-303-adsr-drum-machine-kits/?a_aid=plugindrop&data1=insignia-303-adsr-drum-machine-kits-5a7bf6&utm_source=plugindrop&utm_medium=article&utm_campaign=insignia-303-adsr-drum-machine-kits-5a7bf6&chan=art)
 
 ## Skip it if
 

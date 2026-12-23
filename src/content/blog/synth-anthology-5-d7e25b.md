@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-08-09"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Plugin Boutique has Synth Anthology 5 marked down to **$89**, down from ~~$149~~ — a savings of $60 (about 40% off) on a bundle of 15 synth plugins. If you've been meaning to expand your synth collection without buying instruments one at a time, this is worth a look. [Grab the deal at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17582-Synth-Anthology-5?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=synth-anthology-5-d7e25b&chan=art&data1=synth-anthology-5-d7e25b).
+**TL;DR:** Plugin Boutique has Synth Anthology 5 marked down to **$89**, down from ~~$149~~ — a savings of $60 (about 40% off) on a bundle of 15 synth plugins. If you've been meaning to expand your synth collection without buying instruments one at a time, this is worth a look. [Grab the deal](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17582-Synth-Anthology-5?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=synth-anthology-5-d7e25b&chan=art&data1=synth-anthology-5-d7e25b).
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $149
@@ -78,7 +78,7 @@ A: System requirements vary by included plugin.
 
 ## Get the Deal
 
-$60 off a 15-synth bundle brings the per-plugin cost down significantly compared to buying instruments individually. [Get Synth Anthology 5 at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17582-Synth-Anthology-5?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=synth-anthology-5-d7e25b&chan=art&data1=synth-anthology-5-d7e25b) while the discount is live.
+$60 off a 15-synth bundle brings the per-plugin cost down significantly compared to buying instruments individually. [Get Synth Anthology 5](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17582-Synth-Anthology-5?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=synth-anthology-5-d7e25b&chan=art&data1=synth-anthology-5-d7e25b) while the discount is live.
 
 ## Is This Deal Worth It?
 

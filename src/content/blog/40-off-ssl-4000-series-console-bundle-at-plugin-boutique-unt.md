@@ -81,7 +81,7 @@ A: The bundle is expected to support common formats (VST, AU, AAX), but confirm 
 
 ## Where to Buy
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/13326-SSL-4000-Series-Console-Bundle?utm_source=plugindrop&utm_medium=article&utm_campaign=40-off-ssl-4000-series-console-bundle-at-plugin-boutique-unt&a_aid=69cb95abe1763&chan=art&data1=40-off-ssl-4000-series-console-bundle-at-plugin-boutique-unt)
+[Check current price](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/13326-SSL-4000-Series-Console-Bundle?utm_source=plugindrop&utm_medium=article&utm_campaign=40-off-ssl-4000-series-console-bundle-at-plugin-boutique-unt&a_aid=69cb95abe1763&chan=art&data1=40-off-ssl-4000-series-console-bundle-at-plugin-boutique-unt)
 
 ---
 

@@ -113,7 +113,7 @@ For professional vocal work where the performance demands maximum precision, the
 
 ## Final Thoughts
 
-The process matters more than the plugin — the six steps in this guide work with any competent EQ, and TDR Nova is a free tool that can execute each of them. When precision, collision detection, and dynamic band control become the limiting factor, FabFilter Pro-Q 4 is the paid upgrade. [→ Get FabFilter Pro-Q 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-eq-vocals-plugins) | [Free Download](https://www.tokyodawn.net/tdr-nova/)
+The process matters more than the plugin — the six steps in this guide work with any competent EQ, and TDR Nova is a free tool that can execute each of them. When precision, collision detection, and dynamic band control become the limiting factor, FabFilter Pro-Q 4 is the paid upgrade. [→ Get FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-eq-vocals-plugins) | [Free Download](https://www.tokyodawn.net/tdr-nova/)
 
 ---
 
@@ -167,7 +167,7 @@ Overall, it's best suited for professional vocal work, surgical problem-solving,
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-eq-vocals-plugins)
+[View FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-eq-vocals-plugins)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -189,7 +189,7 @@ Neutron 4 is not a standalone EQ — it's a full mixing channel strip where the 
 
 **Best for:** Producers who want AI-assisted starting points, full channel-strip mixing workflow, EQ decisions informed by the full mix context
 
-[→ Get iZotope Neutron 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=how-to-eq-vocals-plugins)
+[→ Get iZotope Neutron 5 (successor to Neutron 4)](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=how-to-eq-vocals-plugins)
 
 ---
 
@@ -205,7 +205,7 @@ iZotope Nectar 4 — Vocal-Dedicated Processing Chain
 
 - **Why upgrade:** Where Neutron 4 is a general-purpose mixing channel strip applied to any instrument, Nectar 4 is built exclusively for vocal production. Its EQ, compression, de-essing, breath control, reverb, and pitch correction modules are designed as a single integrated vocal workflow. The Unmask feature — which uses inter-plugin communication to carve frequency space for the lead vocal relative to other tracks — addresses the exact mix competition problem that Neutron handles only partially for vocal-centric sessions.
 
-[→ Get iZotope Nectar 4 (via Plugin Boutique)](https://www.pluginboutique.com/search?q=iZotope%20Nectar&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=how-to-eq-vocals-plugins&chan=art&data1=how-to-eq-vocals-plugins)
+[→ Get iZotope Nectar 4](https://www.pluginboutique.com/search?q=iZotope%20Nectar&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=how-to-eq-vocals-plugins&chan=art&data1=how-to-eq-vocals-plugins)
 
 ---
 

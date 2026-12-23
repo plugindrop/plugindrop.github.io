@@ -3,7 +3,7 @@ title: "40% Off Techno Presets for ADSR Hexcel — Techno Sound Design"
 description: "Techno - Presets for ADSR Hexcel is currently 40% off its regular $29.99 price at ADSR Sounds. If you only install one preset collection for ADSR Hexcel..."
 pubDate: "2026-10-29T14:31:23Z"
 tags: ["sale", "preset-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/techno-presets-for-adsr-hexcel/?a_aid=plugindrop&data1=techno-presets-for-adsr-hexcel-6e9997&utm_source=plugindrop&utm_medium=article&utm_campaign=techno-presets-for-adsr-hexcel-6e9997"
+affiliate: "https://www.adsrsounds.com/product/presets/techno-presets-for-adsr-hexcel/?a_aid=plugindrop&data1=techno-presets-for-adsr-hexcel-6e9997&utm_source=plugindrop&utm_medium=article&utm_campaign=techno-presets-for-adsr-hexcel-6e9997&chan=art"
 heroImage: "/images/techno-presets-for-adsr-hexcel-6e9997.jpg"
 score: 6.80
 rawScore: 6.80
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-28"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Techno - Presets for ADSR Hexcel is currently 40% off its regular ~~$29.99~~ price at ADSR Sounds. If you only install one preset collection for ADSR Hexcel, make it this one when your current project specifically needs techno-focused starting points. [See the limited-time deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/techno-presets-for-adsr-hexcel/?a_aid=plugindrop&data1=techno-presets-for-adsr-hexcel-6e9997&utm_source=plugindrop&utm_medium=article&utm_campaign=techno-presets-for-adsr-hexcel-6e9997).
+**TL;DR:** Techno - Presets for ADSR Hexcel is currently 40% off its regular ~~$29.99~~ price at ADSR Sounds. If you only install one preset collection for ADSR Hexcel, make it this one when your current project specifically needs techno-focused starting points. [See the limited-time deal](https://www.adsrsounds.com/product/presets/techno-presets-for-adsr-hexcel/?a_aid=plugindrop&data1=techno-presets-for-adsr-hexcel-6e9997&utm_source=plugindrop&utm_medium=article&utm_campaign=techno-presets-for-adsr-hexcel-6e9997&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -75,7 +75,7 @@ A: The product is described as presets for ADSR Hexcel, so it is intended for us
 
 ## Should you buy now?
 
-The supplied deal information supports buying now if you use ADSR Hexcel and need techno-oriented presets for an active project: the regular price is $29.99 and the current promotion is 40% off. Since the deal is described as limited-time and no end date is supplied, waiting means the discount may not remain available when you return. [View the ADSR Sounds offer](https://www.adsrsounds.com/product/presets/techno-presets-for-adsr-hexcel/?a_aid=plugindrop&data1=techno-presets-for-adsr-hexcel-6e9997&utm_source=plugindrop&utm_medium=article&utm_campaign=techno-presets-for-adsr-hexcel-6e9997).
+The supplied deal information supports buying now if you use ADSR Hexcel and need techno-oriented presets for an active project: the regular price is $29.99 and the current promotion is 40% off. Since the deal is described as limited-time and no end date is supplied, waiting means the discount may not remain available when you return. [View offer](https://www.adsrsounds.com/product/presets/techno-presets-for-adsr-hexcel/?a_aid=plugindrop&data1=techno-presets-for-adsr-hexcel-6e9997&utm_source=plugindrop&utm_medium=article&utm_campaign=techno-presets-for-adsr-hexcel-6e9997&chan=art).
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

@@ -3,7 +3,7 @@ title: "40% Off Whiskers — Chill Guitar Loops for Lo-Fi & Jazz-Hop"
 description: "Whiskers, the chill guitar loop pack from Mystic Alankar, is $25 discounted 40% right now at ADSR Sounds. It's aimed squarely at producers working in..."
 pubDate: "2026-11-04T15:05:44Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/mystic-alankar-whiskers-chill-guitar-loops/?a_aid=plugindrop&data1=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop&utm_source=plugindrop&utm_medium=article&utm_campaign=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop"
+affiliate: "https://www.adsrsounds.com/product/presets/mystic-alankar-whiskers-chill-guitar-loops/?a_aid=plugindrop&data1=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop&utm_source=plugindrop&utm_medium=article&utm_campaign=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop&chan=art"
 heroImage: "/images/whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop.jpg"
 score: 7.73
 rawScore: 7.73
@@ -16,7 +16,7 @@ draft: true
 ---
 If you build beats around warm, worn-in guitar tone, Whiskers is worth a look — it's a loop pack built specifically for lo-fi, jazz-hop, and chill hip-hop.
 
-**TL;DR:** Whiskers, the chill guitar loop pack from Mystic Alankar, is ~~$25~~ discounted 40% right now at ADSR Sounds. It's aimed squarely at producers working in lo-fi, jazz-hop, and chill hip-hop who want mellow guitar tone without recording it themselves. [Get Whiskers at ADSR Sounds](https://www.adsrsounds.com/product/presets/mystic-alankar-whiskers-chill-guitar-loops/?a_aid=plugindrop&data1=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop&utm_source=plugindrop&utm_medium=article&utm_campaign=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop).
+**TL;DR:** Whiskers, the chill guitar loop pack from Mystic Alankar, is ~~$25~~ discounted 40% right now at ADSR Sounds. It's aimed squarely at producers working in lo-fi, jazz-hop, and chill hip-hop who want mellow guitar tone without recording it themselves. [Get Whiskers](https://www.adsrsounds.com/product/presets/mystic-alankar-whiskers-chill-guitar-loops/?a_aid=plugindrop&data1=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop&utm_source=plugindrop&utm_medium=article&utm_campaign=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -55,7 +55,7 @@ Whiskers is a narrow tool, and that's by design. It's not the right pick if any 
 
 Whiskers normally sells for $25 at ADSR Sounds and is currently marked down 40%. That's a meaningful cut off the regular price for a library this specific in its use case.
 
-[Grab Whiskers at ADSR Sounds](https://www.adsrsounds.com/product/presets/mystic-alankar-whiskers-chill-guitar-loops/?a_aid=plugindrop&data1=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop&utm_source=plugindrop&utm_medium=article&utm_campaign=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop) while the discount is live.
+[Grab Whiskers](https://www.adsrsounds.com/product/presets/mystic-alankar-whiskers-chill-guitar-loops/?a_aid=plugindrop&data1=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop&utm_source=plugindrop&utm_medium=article&utm_campaign=whiskers-chill-guitar-loops-for-lo-fi-jazz-hop-chill-hip-hop&chan=art) while the discount is live.
 
 ## FAQ
 

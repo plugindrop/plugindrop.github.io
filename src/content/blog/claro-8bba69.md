@@ -52,7 +52,7 @@ Visit the official product page for the complete spec sheet — but based on the
 
 Verify current pricing on the product page — deals can change.
 
-[→ Get Claro for $32 at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/8182-Claro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=claro-8bba69&chan=art&data1=claro-8bba69)
+[→ Get Claro for $32](https://www.pluginboutique.com/product/2-Effects/16-EQ/8182-Claro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=claro-8bba69&chan=art&data1=claro-8bba69)
 
 ## Alternatives at a Glance
 
@@ -82,7 +82,7 @@ A: Refund and return policies differ by retailer. Check Plugin Boutique's terms 
 
 $102 off a professional EQ plugin is a real number — 76% discounts at this price tier don't happen on a regular schedule. If an EQ upgrade is on your list, this is a concrete opportunity at a concrete price.
 
-[Grab Claro for $32 at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/16-EQ/8182-Claro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=claro-8bba69&chan=art&data1=claro-8bba69)
+[Grab Claro for $32 →](https://www.pluginboutique.com/product/2-Effects/16-EQ/8182-Claro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=claro-8bba69&chan=art&data1=claro-8bba69)
 
 ## Related Guides
 

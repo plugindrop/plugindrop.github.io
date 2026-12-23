@@ -73,7 +73,7 @@ While CHOW Tape Model isn't a delay plugin in the traditional sense, its speed a
 
 **Best for:** Engineers who want the most physically accurate free tape emulation for delay chains and analog-style bus processing.
 
-[→ Get CHOW Tape Model on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/7318-CHOW-Tape-Model?a_aid=69cb95abe1763&chan=art&data1=best-free-delay-vst-plugins)
+[→ Download CHOW Tape Model (free)](https://chowdsp.com/products.html)
 
 ---
 
@@ -243,7 +243,7 @@ Waves H-Delay — Studio-standard hybrid delay at frequent sale pricing
 
 Last recorded sale: $29.99 on 2026-11-13.
 
-[View Waves H-Delay on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/13813-H-Delay-Hybrid-Delay?a_aid=69cb95abe1763&chan=art&data1=best-free-delay-vst-plugins)
+[View Waves H-Delay](https://www.pluginboutique.com/product/2-Effects/10-Delay/13813-H-Delay-Hybrid-Delay?a_aid=69cb95abe1763&chan=art&data1=best-free-delay-vst-plugins)
 
 [Watch Waves H-Delay demo](https://www.youtube.com/watch?v=CUAUI7nm5wk)
 
@@ -259,7 +259,7 @@ SoundToys EchoBoy — Hardware-accurate vintage delay emulation at the ceiling
 
 - **Why upgrade:** EchoBoy models the circuit-level behavior of specific hardware echo units — the Roland Space Echo, the Maestro Echoplex, the Binson Echorec — with physical modeling accuracy that free tape emulations don't match. If tape delay character is your signature sound, EchoBoy is the definitive tool, and the SoundToys 5 bundle amortizes the cost across the full effects collection.
 
-[→ Get SoundToys EchoBoy on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy?a_aid=69cb95abe1763&chan=art&data1=best-free-delay-vst-plugins)
+[→ Get SoundToys EchoBoy](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy?a_aid=69cb95abe1763&chan=art&data1=best-free-delay-vst-plugins)
 
 ---
 

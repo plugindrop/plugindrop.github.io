@@ -494,14 +494,14 @@ Phase Plant — Modular-style synthesis with a standout interface
 
 - **Why upgrade:** Odin2 and Surge XT push free synthesis further than most people expect, but Phase Plant's visual modular architecture, deep integration with the Kilohearts snapin ecosystem, and the quality of its commercial preset library represent a step change for producers working at a professional level who want everything in one organized instrument.
 
-[→ Get Phase Plant (Official Site) (via Plugin Boutique)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-plugins)
+[→ Get Phase Plant (Official Site)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-plugins)
 
 ---
 
 | Tracked price | $199.00 |
 |---|---|
 
-[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-plugins)
+[View Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-plugins)
 
 ## u-he Hive 2
 
@@ -515,7 +515,7 @@ u-he Hive 2 — The natural upgrade from Tyrell N6 and Podolski
 
 - **Why upgrade:** If Tyrell N6 or Podolski got you interested in u-he's synths, Hive 2 is the obvious next step. It adds a second oscillator type, more filter options, MPE support, and a full modulation matrix while staying in the same virtual analog family, and it sells for less than most flagship synths.
 
-[→ Get u-he Hive 2 (Official Site) (via Plugin Boutique)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-plugins)
+[→ Get u-he Hive 2 (Official Site)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-plugins)
 
 ---
 

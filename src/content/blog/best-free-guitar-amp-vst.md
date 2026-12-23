@@ -206,6 +206,8 @@ Guitar Rig 7 Player is the free tier of NI's Guitar Rig platform. Developer docu
 
 [→ Download Guitar Rig 7 Player Free](https://www.native-instruments.com/en/products/komplete/guitar/guitar-rig-7-player/)
 
+Paid upgrade, tracked price history: [Guitar Rig 7 Pro](/plugin-prices/native-instruments-guitar-rig-7-pro/).
+
 ---
 
 ## Amplitube Custom Shop

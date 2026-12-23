@@ -87,7 +87,7 @@ A: Check the official product page for confirmed format support (VST, AU, AAX) a
 
  If it's been on your list, this is a credible buying window.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/1807-Little-AlterBoy?utm_source=plugindrop&utm_medium=article&utm_campaign=soundtoys-spring-sale-save-up-to-75-on-plugins-incl-bundle-u&a_aid=69cb95abe1763&chan=art&data1=soundtoys-spring-sale-save-up-to-75-on-plugins-incl-bundle-u)
+[Check current price](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/1807-Little-AlterBoy?utm_source=plugindrop&utm_medium=article&utm_campaign=soundtoys-spring-sale-save-up-to-75-on-plugins-incl-bundle-u&a_aid=69cb95abe1763&chan=art&data1=soundtoys-spring-sale-save-up-to-75-on-plugins-incl-bundle-u)
 
 ---
 

@@ -3,7 +3,7 @@ title: "88% Off Serum Studio Bundle — Sound Design Presets ($24.99)"
 description: "ADSR Sounds has the Serum Studio Bundle at $24.99, down from $200.99. That's a savings of roughly $176, or about 88% off list price. Get the Serum..."
 pubDate: "2026-07-19T11:37:00Z"
 tags: ["sale", "preset-pack", "serum", "synth", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/serum-studio-bundle/?a_aid=plugindrop&data1=serum-studio-bundle-53f148&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-studio-bundle-53f148"
+affiliate: "https://www.adsrsounds.com/product/presets/serum-studio-bundle/?a_aid=plugindrop&data1=serum-studio-bundle-53f148&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-studio-bundle-53f148&chan=art"
 heroImage: "/images/serum-studio-bundle-53f148.jpg"
 score: 10.00
 dealPrice: "$24.99"
@@ -14,7 +14,7 @@ draft: true
 ---
 If you only need one preset pack for Xfer Serum this year, this is a reasonable moment to grab it — the bundle is currently 88% off at ADSR Sounds.
 
-**TL;DR:** ADSR Sounds has the Serum Studio Bundle at $24.99, down from ~~$200.99~~. That's a savings of roughly $176, or about 88% off list price. [Get the Serum Studio Bundle here](https://www.adsrsounds.com/product/presets/serum-studio-bundle/?a_aid=plugindrop&data1=serum-studio-bundle-53f148&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-studio-bundle-53f148).
+**TL;DR:** ADSR Sounds has the Serum Studio Bundle at $24.99, down from ~~$200.99~~. That's a savings of roughly $176, or about 88% off list price. [Get the Serum Studio Bundle here](https://www.adsrsounds.com/product/presets/serum-studio-bundle/?a_aid=plugindrop&data1=serum-studio-bundle-53f148&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-studio-bundle-53f148&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -53,7 +53,7 @@ This bundle assumes you already own Xfer Serum. It does not include the synthesi
 
 This is a bundle of preset content, and the exact number of packs and patches determines your real per-item cost. Check the product page for the full pack list to calculate cost per preset pack. ADSR runs discounted bundle pricing periodically, but the depth and timing of these sales varies by product and season. Verify current pricing on the product page — deals can change without notice.
 
-[Grab the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/serum-studio-bundle/?a_aid=plugindrop&data1=serum-studio-bundle-53f148&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-studio-bundle-53f148) while the discount is live.
+[Grab the deal](https://www.adsrsounds.com/product/presets/serum-studio-bundle/?a_aid=plugindrop&data1=serum-studio-bundle-53f148&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-studio-bundle-53f148&chan=art) while the discount is live.
 
 ## Alternatives at a Glance
 
@@ -81,7 +81,7 @@ A: Digital preset and sample content is often non-refundable once downloaded, bu
 
 ## Get the Deal
 
-$24.99 instead of $200.99 is a meaningful discount if you're actively building out a Serum preset library. [Head to ADSR Sounds to check the current price](https://www.adsrsounds.com/product/presets/serum-studio-bundle/?a_aid=plugindrop&data1=serum-studio-bundle-53f148&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-studio-bundle-53f148) before the offer ends.
+$24.99 instead of $200.99 is a meaningful discount if you're actively building out a Serum preset library. [Check the current price](https://www.adsrsounds.com/product/presets/serum-studio-bundle/?a_aid=plugindrop&data1=serum-studio-bundle-53f148&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-studio-bundle-53f148&chan=art) before the offer ends.
 
 ## Is This Deal Worth It?
 

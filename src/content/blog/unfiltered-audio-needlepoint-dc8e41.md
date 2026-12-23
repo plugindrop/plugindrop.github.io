@@ -53,7 +53,7 @@ Per the [Plugin Alliance product page](https://www.plugin-alliance.com/products/
 |---|---|---|
 | $78.00 | $30.00 (through 2026-09-25 check) | $48.00 (about 62%) |
 
-[Check the current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Unfiltered+Audio+Needlepoint&a_aid=69cb95abe1763&chan=art&data1=unfiltered-audio-needlepoint-dc8e41&utm_source=plugindrop&utm_medium=article&utm_campaign=unfiltered-audio-needlepoint-dc8e41).
+[Check the current price](https://www.pluginboutique.com/search?q=Unfiltered+Audio+Needlepoint&a_aid=69cb95abe1763&chan=art&data1=unfiltered-audio-needlepoint-dc8e41&utm_source=plugindrop&utm_medium=article&utm_campaign=unfiltered-audio-needlepoint-dc8e41).
 
 ## FAQ
 

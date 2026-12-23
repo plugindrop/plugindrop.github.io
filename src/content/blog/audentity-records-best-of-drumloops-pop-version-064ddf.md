@@ -3,7 +3,7 @@ title: "40% Off Audentity Records Best Of Drumloops Pop Version — Pop Loops"
 description: "Audentity Records Best Of Drumloops Pop Version is currently 40% off its regular price of $18.95 at ADSR Sounds. It targets producers who want drum loops..."
 pubDate: "2026-10-30T01:51:41Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/audentity-records-best-of-drumloops-pop-version/?a_aid=plugindrop&data1=audentity-records-best-of-drumloops-pop-version-064ddf&utm_source=plugindrop&utm_medium=article&utm_campaign=audentity-records-best-of-drumloops-pop-version-064ddf"
+affiliate: "https://www.adsrsounds.com/product/presets/audentity-records-best-of-drumloops-pop-version/?a_aid=plugindrop&data1=audentity-records-best-of-drumloops-pop-version-064ddf&utm_source=plugindrop&utm_medium=article&utm_campaign=audentity-records-best-of-drumloops-pop-version-064ddf&chan=art"
 heroImage: "/images/audentity-records-best-of-drumloops-pop-version-064ddf.jpg"
 score: 5.45
 rawScore: 5.45
@@ -16,7 +16,7 @@ draft: true
 ---
 If you only install one, make it Best Of Drumloops Pop Version — it is a pop-focused drum-loop option for producers building songs around ready-made rhythmic material.
 
-**TL;DR:** Audentity Records Best Of Drumloops Pop Version is currently 40% off its regular price of ~~$18.95~~ at ADSR Sounds. It targets producers who want drum loops for pop-oriented projects without programming every rhythmic part from scratch. [Check the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/audentity-records-best-of-drumloops-pop-version/?a_aid=plugindrop&data1=audentity-records-best-of-drumloops-pop-version-064ddf&utm_source=plugindrop&utm_medium=article&utm_campaign=audentity-records-best-of-drumloops-pop-version-064ddf).
+**TL;DR:** Audentity Records Best Of Drumloops Pop Version is currently 40% off its regular price of ~~$18.95~~ at ADSR Sounds. It targets producers who want drum loops for pop-oriented projects without programming every rhythmic part from scratch. [Check the deal](https://www.adsrsounds.com/product/presets/audentity-records-best-of-drumloops-pop-version/?a_aid=plugindrop&data1=audentity-records-best-of-drumloops-pop-version-064ddf&utm_source=plugindrop&utm_medium=article&utm_campaign=audentity-records-best-of-drumloops-pop-version-064ddf&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -53,7 +53,7 @@ Possible workflow uses include:
 
 ADSR Sounds is offering Audentity Records Best Of Drumloops Pop Version at 40% off. PluginDrop’s tracked regular price is $18.95.
 
-That discount applies to the product named in this deal, rather than to a broader collection of unspecified releases. Since the supplied price context provides the regular price and discount but not a stated sale price, check the [ADSR Sounds product page](https://www.adsrsounds.com/product/presets/audentity-records-best-of-drumloops-pop-version/?a_aid=plugindrop&data1=audentity-records-best-of-drumloops-pop-version-064ddf&utm_source=plugindrop&utm_medium=article&utm_campaign=audentity-records-best-of-drumloops-pop-version-064ddf) for current pricing before purchase.
+That discount applies to the product named in this deal, rather than to a broader collection of unspecified releases. Since the supplied price context provides the regular price and discount but not a stated sale price, check the [ADSR Sounds product page](https://www.adsrsounds.com/product/presets/audentity-records-best-of-drumloops-pop-version/?a_aid=plugindrop&data1=audentity-records-best-of-drumloops-pop-version-064ddf&utm_source=plugindrop&utm_medium=article&utm_campaign=audentity-records-best-of-drumloops-pop-version-064ddf&chan=art) for current pricing before purchase.
 
 The deal context describes this as a new-release/deal offer for producers seeking affordable drum loops. There is no supplied end date, so this article does not assign one.
 

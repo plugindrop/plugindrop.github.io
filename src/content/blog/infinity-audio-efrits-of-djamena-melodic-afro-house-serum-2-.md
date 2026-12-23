@@ -3,7 +3,7 @@ title: "40% Off Infinity Audio Efrits Of Djamena Melodic Afro House Serum 2 Seru
 description: "Infinity Audio's *Efrits Of Djamena* Serum 2 preset pack is down to $14.99 (from $24.99) at ADSR Sounds — that's 40% off for a limited time. If..."
 pubDate: "2026-05-04T13:06:31Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-serum-2-presets/?a_aid=plugindrop&data1=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-"
+affiliate: "https://www.adsrsounds.com/product/presets/infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-serum-2-presets/?a_aid=plugindrop&data1=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&chan=art"
 heroImage: "/images/infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-.jpg"
 score: 8.76
 dealPrice: "$14.99"
@@ -13,7 +13,7 @@ xText: "40% off melodic afro house serum 2 presets just dropped. if you build gr
 draft: true
 saleExpiry: "2025-03-20"
 ---
-**TL;DR:** Infinity Audio's *Efrits Of Djamena* Serum 2 preset pack is down to **$14.99** (from ~~$24.99~~) at ADSR Sounds — that's 40% off for a limited time. If you produce Melodic Afro House and work in Serum 2, this is a solid pickup at under $15. [Grab the deal on ADSR Sounds.](https://www.adsrsounds.com/product/presets/infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-serum-2-presets/?a_aid=plugindrop&data1=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-)
+**TL;DR:** Infinity Audio's *Efrits Of Djamena* Serum 2 preset pack is down to **$14.99** (from ~~$24.99~~) at ADSR Sounds — that's 40% off for a limited time. If you produce Melodic Afro House and work in Serum 2, this is a solid pickup at under $15. [Grab the deal.](https://www.adsrsounds.com/product/presets/infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-serum-2-presets/?a_aid=plugindrop&data1=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Tracked since 2025-03-20 (4 observations)
@@ -65,7 +65,7 @@ Check the product page for the exact preset count and any included macro assignm
 
 This appears to be a limited-time sale, so the regular price will return once the promotion ends. Infinity Audio doesn't run deep discounts constantly — 40% off is a meaningful markdown for a genre-specific pack at this price tier.
 
-[Get Efrits Of Djamena for $14.99 at ADSR Sounds →](https://www.adsrsounds.com/product/presets/infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-serum-2-presets/?a_aid=plugindrop&data1=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-)
+[Get Efrits Of Djamena for $14.99 →](https://www.adsrsounds.com/product/presets/infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-serum-2-presets/?a_aid=plugindrop&data1=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&chan=art)
 
 ---
 
@@ -101,7 +101,7 @@ A: The deal is listed as limited-time.
 
 40% off brings *Efrits Of Djamena* down to $14.99 — a fair entry point for a genre-specific Serum 2 library with a defined cultural identity. Limited-time pricing won't stick around.
 
-[Grab Efrits Of Djamena at $14.99 on ADSR Sounds →](https://www.adsrsounds.com/product/presets/infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-serum-2-presets/?a_aid=plugindrop&data1=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-)
+[Grab Efrits Of Djamena at $14.99 →](https://www.adsrsounds.com/product/presets/infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-serum-2-presets/?a_aid=plugindrop&data1=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-efrits-of-djamena-melodic-afro-house-serum-2-&chan=art)
 
 ## Related Guides
 

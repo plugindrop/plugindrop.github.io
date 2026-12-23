@@ -3,14 +3,14 @@ title: "Serum Bundle"
 description: "ADSR Sounds is offering a Serum preset bundle for just $20 — a sharp deal for producers looking to expand their sound library without breaking the bank. This"
 pubDate: "2026-05-08T04:29:24Z"
 tags: ["sale", "preset-pack", "serum", "synth", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/serum-bundle/?a_aid=plugindrop&data1=serum-bundle-62a157&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-bundle-62a157"
+affiliate: "https://www.adsrsounds.com/product/presets/serum-bundle/?a_aid=plugindrop&data1=serum-bundle-62a157&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-bundle-62a157&chan=art"
 heroImage: "/images/serum-bundle-62a157.jpg"
 score: 7.44
 dealPrice: "$20"
 xText: "serum bundle just made the per-plugin cost stupid low. this rarely discounts — grab it while it sticks"
 draft: true
 ---
-**TL;DR:** ADSR Sounds is offering a Serum preset bundle for just **$20** — a sharp deal for producers looking to expand their sound library without breaking the bank. This bundle packages multiple Serum preset collections together at a single low price. [Grab the Serum Bundle at ADSR Sounds →](https://www.adsrsounds.com/product/presets/serum-bundle/?a_aid=plugindrop&data1=serum-bundle-62a157&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-bundle-62a157)
+**TL;DR:** ADSR Sounds is offering a Serum preset bundle for just **$20** — a sharp deal for producers looking to expand their sound library without breaking the bank. This bundle packages multiple Serum preset collections together at a single low price. [Grab the Serum Bundle →](https://www.adsrsounds.com/product/presets/serum-bundle/?a_aid=plugindrop&data1=serum-bundle-62a157&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-bundle-62a157&chan=art)
 
 ---
 
@@ -63,7 +63,7 @@ Since the original price isn't confirmed here, the actual savings percentage sho
 
 Note: Verify current pricing on the product page — deals can change.
 
-[See the full bundle details at ADSR Sounds →](https://www.adsrsounds.com/product/presets/serum-bundle/?a_aid=plugindrop&data1=serum-bundle-62a157&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-bundle-62a157)
+[See the full bundle details →](https://www.adsrsounds.com/product/presets/serum-bundle/?a_aid=plugindrop&data1=serum-bundle-62a157&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-bundle-62a157&chan=art)
 
 ---
 
@@ -99,7 +99,7 @@ A: Any DAW that supports VST/AU/AAX plugin formats can run Serum, so compatibili
 
 At $20 for a multi-pack Serum bundle, this is one of the more straightforward value plays for any producer who uses Serum regularly. Stock up while the deal is live.
 
-[Get the Serum Bundle for $20 at ADSR Sounds →](https://www.adsrsounds.com/product/presets/serum-bundle/?a_aid=plugindrop&data1=serum-bundle-62a157&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-bundle-62a157)
+[Get the Serum Bundle for $20 →](https://www.adsrsounds.com/product/presets/serum-bundle/?a_aid=plugindrop&data1=serum-bundle-62a157&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-bundle-62a157&chan=art)
 
 ## Related Guides
 

@@ -3,31 +3,34 @@ import priceData from '../data/price_history.json';
 import { siteStats } from '../lib/siteStats.mjs';
 const { trackedProducts } = siteStats(priceData);
 // NewsletterForm.astro - Resend経由メール登録フォーム
-// フッター + evergreenガイド記事本文（BlogPost.astro isEvergreen）に埋め込む。
-// 価格ドロップアラート訴求（generic "weekly deals" から変更・2026-07 CRO改善）。
+// フッター（全ページ）と、無料系ガイド記事の本文中盤（placement="article-mid"・1つだけ）に置く。
+// 文言は実際の週次配信（daemon 火曜10:00 JST・その週に実測した値下がり。0件の週は送らない）に合わせる。
+const { placement = 'footer', slug = '' } = Astro.props;
+const inline = placement !== 'footer';
+const uid = `nl-${placement}`;
 ---
 
-<div class="newsletter-wrap" id="subscribe">
+<div class={`newsletter-wrap${inline ? " nl-inline" : ""}`} id={inline ? undefined : "subscribe"} data-nl data-nl-placement={placement} data-nl-slug={slug}>
   <div class="nl-magnet">
     <svg class="nl-gift" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9Z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
     <div class="nl-magnet-text">
-      <p class="nl-headline"><strong>Price-drop alerts</strong></p>
-      <p class="nl-sub">We track {trackedProducts} products. Get one email when something you want hits its lowest price.</p>
+      <p class="nl-headline"><strong>Weekly price drops</strong></p>
+      <p class="nl-sub">One email a Tuesday: the price drops we measured that week across {trackedProducts} tracked products. No email in a week without drops.</p>
     </div>
   </div>
-  <form class="nl-form" id="nl-form" novalidate>
-    <label for="nl-email" class="sr-only">Email address</label>
+  <form class="nl-form" novalidate>
+    <label for={`${uid}-email`} class="sr-only">Email address</label>
     <input
       type="email"
       name="email"
-      id="nl-email"
+      id={`${uid}-email`}
       placeholder="your@email.com"
       autocomplete="email"
       required
       class="nl-input"
-      aria-describedby="nl-msg"
+      aria-describedby={`${uid}-msg`}
     />
-    <button type="submit" class="nl-btn" id="nl-btn">Get Alerts</button>
+    <button type="submit" class="nl-btn">Subscribe</button>
   </form>
   <fieldset class="nl-interests">
     <legend class="nl-interests-legend">What are you into? (optional)</legend>
@@ -38,46 +41,52 @@ const { trackedProducts } = siteStats(priceData);
     <label class="nl-interest"><input type="checkbox" name="interests" value="orchestral" /> Orchestral</label>
     <label class="nl-interest"><input type="checkbox" name="interests" value="mixing" /> Mixing &amp; Mastering</label>
   </fieldset>
-  <p class="nl-msg" id="nl-msg" aria-live="polite"></p>
+  <p class="nl-msg" id={`${uid}-msg`} aria-live="polite"></p>
   <p class="nl-fine">No spam. Unsubscribe anytime.</p>
 </div>
 
 <script>
-  const form = document.getElementById("nl-form") as HTMLFormElement | null;
-  const msg = document.getElementById("nl-msg");
-  const btn = document.getElementById("nl-btn") as HTMLButtonElement | null;
+  import { pushNewsletterSignup } from "../lib/newsletterSignal.mjs";
+  const SUBSCRIBE_URL = "https://plugindrop-subscribe.plugindrop.workers.dev";
 
-  form?.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const email = (document.getElementById("nl-email") as HTMLInputElement)?.value?.trim();
-    if (!email) return;
+  document.querySelectorAll<HTMLElement>("[data-nl]").forEach((wrap) => {
+    const form = wrap.querySelector<HTMLFormElement>(".nl-form");
+    const msg = wrap.querySelector<HTMLElement>(".nl-msg");
+    const btn = wrap.querySelector<HTMLButtonElement>(".nl-btn");
+    const input = wrap.querySelector<HTMLInputElement>(".nl-input");
 
-    const interests = Array.from(
-      document.querySelectorAll<HTMLInputElement>('.nl-interest input[name="interests"]:checked')
-    ).map((el) => el.value);
+    form?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const email = input?.value?.trim();
+      if (!email) return;
 
-    if (btn) btn.disabled = true;
-    if (msg) { msg.textContent = "Subscribing…"; msg.className = "nl-msg"; }
+      const interests = Array.from(
+        wrap.querySelectorAll<HTMLInputElement>('.nl-interest input[name="interests"]:checked')
+      ).map((el) => el.value);
 
-    try {
-      const SUBSCRIBE_URL = "https://plugindrop-subscribe.plugindrop.workers.dev";
-      const res = await fetch(SUBSCRIBE_URL, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, interests }),
-      });
-      const data = await res.json();
-      if (data.success) {
-        if (msg) { msg.textContent = "You're in! Check your inbox."; msg.className = "nl-msg nl-ok"; }
-        form.reset();
-      } else {
-        throw new Error(data.error || "Unknown error");
+      if (btn) btn.disabled = true;
+      if (msg) { msg.textContent = "Subscribing…"; msg.className = "nl-msg"; }
+
+      try {
+        const res = await fetch(SUBSCRIBE_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, interests }),
+        });
+        const data = await res.json();
+        if (data.success) {
+          if (msg) { msg.textContent = "You're in! Check your inbox."; msg.className = "nl-msg nl-ok"; }
+          form.reset();
+          pushNewsletterSignup(window, { placement: wrap.dataset.nlPlacement, interests: interests.length, slug: wrap.dataset.nlSlug });
+        } else {
+          throw new Error(data.error || "Unknown error");
+        }
+      } catch {
+        if (msg) { msg.textContent = "Something went wrong. Try again."; msg.className = "nl-msg nl-err"; }
+      } finally {
+        if (btn) btn.disabled = false;
       }
-    } catch {
-      if (msg) { msg.textContent = "Something went wrong. Try again."; msg.className = "nl-msg nl-err"; }
-    } finally {
-      if (btn) btn.disabled = false;
-    }
+    });
   });
 </script>
 
@@ -93,6 +102,7 @@ const { trackedProducts } = siteStats(priceData);
     border-bottom: 1px solid var(--border, #222);
     width: 100%;
   }
+  .nl-inline { margin: 1.75rem 0; border: 1px solid var(--border, #222); border-radius: var(--radius, 6px); }
   .nl-magnet {
     display: flex;
     align-items: center;

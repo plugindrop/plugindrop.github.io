@@ -3,7 +3,7 @@ title: "40% Off Mycrazything Records Lo Fi Chords One Shots"
 description: "Mycrazything Records Lo Fi Chords One Shots is currently 40% off at ADSR Sounds — dropping from $13 to just $7.80. That's over $5 in savings..."
 pubDate: "2026-06-16T04:31:39Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-chords-one-shots/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-chords-one-shots-51711b&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-chords-one-shots-51711b"
+affiliate: "https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-chords-one-shots/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-chords-one-shots-51711b&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-chords-one-shots-51711b&chan=art"
 heroImage: "/images/mycrazything-records-lo-fi-chords-one-shots-51711b.jpg"
 score: 5.34
 dealPrice: "$7.8"
@@ -12,7 +12,7 @@ discount: "40% OFF"
 xText: "new lo-fi chord one-shots at 40% off on launch day? shouldn't happen but mycrazything records just blew past the playbook."
 draft: true
 ---
-**TL;DR:** Mycrazything Records Lo Fi Chords One Shots is currently **40% off** at ADSR Sounds — dropping from ~~$13~~ to just **$7.80**. That's over $5 in savings on a ready-to-use lo-fi chord sample pack built for chill beats and atmospheric productions. [Grab it here before the price resets.](https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-chords-one-shots/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-chords-one-shots-51711b&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-chords-one-shots-51711b)
+**TL;DR:** Mycrazything Records Lo Fi Chords One Shots is currently **40% off** at ADSR Sounds — dropping from ~~$13~~ to just **$7.80**. That's over $5 in savings on a ready-to-use lo-fi chord sample pack built for chill beats and atmospheric productions. [Grab it here before the price resets.](https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-chords-one-shots/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-chords-one-shots-51711b&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-chords-one-shots-51711b&chan=art)
 
 ---
 
@@ -53,7 +53,7 @@ A 40% discount is a meaningful cut at this price point. Sample packs in the unde
 
 Verify current pricing on the product page — deals can change.
 
-[Get Lo Fi Chords One Shots at 40% Off on ADSR Sounds →](https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-chords-one-shots/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-chords-one-shots-51711b&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-chords-one-shots-51711b)
+[Get Lo Fi Chords One Shots at 40% Off →](https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-chords-one-shots/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-chords-one-shots-51711b&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-chords-one-shots-51711b&chan=art)
 
 ---
 
@@ -89,7 +89,7 @@ A: Deal expiry dates are not always published. Check the current price on the pr
 
 **$7.80** for lo-fi chord one shots — down from ~~$13~~. Low price, low risk, and it works in any setup.
 
-[Pick Up Mycrazything Records Lo Fi Chords One Shots on ADSR Sounds →](https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-chords-one-shots/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-chords-one-shots-51711b&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-chords-one-shots-51711b)
+[Pick Up Mycrazything Records Lo Fi Chords One Shots →](https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-chords-one-shots/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-chords-one-shots-51711b&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-chords-one-shots-51711b&chan=art)
 
 ## Related Guides
 

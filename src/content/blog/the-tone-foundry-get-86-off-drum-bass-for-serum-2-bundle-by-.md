@@ -44,7 +44,7 @@ That breaks down to **$19 ÷ 3 packs = ~$6.33 per expansion** — each pack norm
 
  Verify current pricing on the product page — deals can change.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/98-Sample-and-Preset-Packs/16791-Drum-Bass-for-Serum-2-Bundle-Exclusive-?utm_source=plugindrop&utm_medium=article&utm_campaign=the-tone-foundry-get-86-off-drum-bass-for-serum-2-bundle-by-&a_aid=69cb95abe1763&chan=art&data1=the-tone-foundry-get-86-off-drum-bass-for-serum-2-bundle-by-)
+[Check current price](https://www.pluginboutique.com/product/81-Bundles/98-Sample-and-Preset-Packs/16791-Drum-Bass-for-Serum-2-Bundle-Exclusive-?utm_source=plugindrop&utm_medium=article&utm_campaign=the-tone-foundry-get-86-off-drum-bass-for-serum-2-bundle-by-&a_aid=69cb95abe1763&chan=art&data1=the-tone-foundry-get-86-off-drum-bass-for-serum-2-bundle-by-)
 
 ## Alternatives at a Glance
 

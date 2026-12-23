@@ -41,7 +41,7 @@ SynthMaster One is a wavetable and VA (virtual analog) synthesizer developed by 
 - **Existing SynthMaster 2 users** — SynthMaster One complements the full version as a faster, lighter tool for quick patch iteration.
 ---
 
-[Check current deal price at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/3188-SynthMaster-One?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=synthmaster-one-92be53&chan=art&data1=synthmaster-one-92be53)
+[Check current deal price →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/3188-SynthMaster-One?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=synthmaster-one-92be53&chan=art&data1=synthmaster-one-92be53)
 
 ---
 

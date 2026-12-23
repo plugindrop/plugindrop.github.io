@@ -66,7 +66,7 @@ saleExpirySource: "fallback"
 
 Pricing for this pack can shift during promotional windows. ADSR Sounds runs rotating deals across their catalog — verify the current discount directly on the product page rather than relying on any cached price.
 
-[Check the current deal price on ADSR Sounds →](https://www.adsrsounds.com/product/presets/collab-gem-the-heist-underground-hip-hop-sample-pack/?utm_source=plugindrop&utm_medium=article&utm_campaign=collab-gem-the-heist-underground-hip-hop-sample-pack-adsr-de&data1=collab-gem-the-heist-underground-hip-hop-sample-pack-adsr-de)
+[Check the current deal price →](https://www.adsrsounds.com/product/presets/collab-gem-the-heist-underground-hip-hop-sample-pack/?utm_source=plugindrop&utm_medium=article&utm_campaign=collab-gem-the-heist-underground-hip-hop-sample-pack-adsr-de&data1=collab-gem-the-heist-underground-hip-hop-sample-pack-adsr-de)
 
 ---
 
@@ -101,7 +101,7 @@ A: Check ADSR Sounds' official refund policy directly on their site for the most
 
 Underground hip hop sample packs with this kind of aesthetic focus don't always sit on sale for long. If the sound fits your workflow, lock it in now at the current ADSR deal price.
 
-[Grab The Heist on ADSR Sounds →](https://www.adsrsounds.com/product/presets/collab-gem-the-heist-underground-hip-hop-sample-pack/?utm_source=plugindrop&utm_medium=article&utm_campaign=collab-gem-the-heist-underground-hip-hop-sample-pack-adsr-de&data1=collab-gem-the-heist-underground-hip-hop-sample-pack-adsr-de)
+[Grab The Heist →](https://www.adsrsounds.com/product/presets/collab-gem-the-heist-underground-hip-hop-sample-pack/?utm_source=plugindrop&utm_medium=article&utm_campaign=collab-gem-the-heist-underground-hip-hop-sample-pack-adsr-de&data1=collab-gem-the-heist-underground-hip-hop-sample-pack-adsr-de)
 
 ---
 

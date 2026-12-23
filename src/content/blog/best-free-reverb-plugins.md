@@ -125,4 +125,4 @@ A: Most are stereo only. Check each plugin's documentation for surround support 
 
 All 7 plugins are available for immediate download. No subscriptions, no trials, no hidden limits.
 
-[Browse Free Reverb Plugins on Plugin Boutique](https://www.pluginboutique.com/deals?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-free-reverb-plugins&chan=art&data1=best-free-reverb-plugins)
+[Browse current plugin deals](https://www.pluginboutique.com/deals?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-free-reverb-plugins&chan=art&data1=best-free-reverb-plugins)

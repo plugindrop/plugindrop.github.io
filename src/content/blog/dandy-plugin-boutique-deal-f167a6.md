@@ -50,7 +50,7 @@ Exact pricing shifts with active promotions. Verify current numbers on the produ
 
 Plugin Boutique runs platform-wide sales and developer-specific promos throughout the year. If you're seeing a reduced price now, it's worth acting — these windows don't always repeat on a predictable schedule.
 
-[See the current price and grab the deal at Plugin Boutique.](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6618-DANDY?utm_source=plugindrop&utm_medium=article&utm_campaign=dandy-plugin-boutique-deal-f167a6&a_aid=69cb95abe1763&chan=art&data1=dandy-plugin-boutique-deal-f167a6)
+[See the current price and grab the deal.](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6618-DANDY?utm_source=plugindrop&utm_medium=article&utm_campaign=dandy-plugin-boutique-deal-f167a6&a_aid=69cb95abe1763&chan=art&data1=dandy-plugin-boutique-deal-f167a6)
 
 ---
 
@@ -84,7 +84,7 @@ A: Plugin Boutique's refund policy applies — review it on their site before pu
 
 ## Where to Buy
 
-Sales on Plugin Boutique don't linger — if the price is right, now is the time. [Check the current deal price for DANDY on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6618-DANDY?utm_source=plugindrop&utm_medium=article&utm_campaign=dandy-plugin-boutique-deal-f167a6&a_aid=69cb95abe1763&chan=art&data1=dandy-plugin-boutique-deal-f167a6) and lock it in before the window closes.
+Sales on Plugin Boutique don't linger — if the price is right, now is the time. [Check the current deal price for DANDY](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/6618-DANDY?utm_source=plugindrop&utm_medium=article&utm_campaign=dandy-plugin-boutique-deal-f167a6&a_aid=69cb95abe1763&chan=art&data1=dandy-plugin-boutique-deal-f167a6) and lock it in before the window closes.
 
 ---
 

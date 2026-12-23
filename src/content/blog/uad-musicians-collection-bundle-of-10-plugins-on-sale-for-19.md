@@ -54,7 +54,7 @@ At $199 for 10 plugins, the per-unit math works out to **~$20 per plugin** — w
 
 > **Note:** Verify current pricing on the product page — deals can change without notice.
 
-[View the UAD Musicians Collection at Plugin Boutique →](https://www.pluginboutique.com/search?q=UAD+Musicians+Collection&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-musicians-collection-bundle-of-10-plugins-on-sale-for-19&a_aid=69cb95abe1763&chan=art&data1=uad-musicians-collection-bundle-of-10-plugins-on-sale-for-19)
+[View the UAD Musicians Collection →](https://www.pluginboutique.com/search?q=UAD+Musicians+Collection&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-musicians-collection-bundle-of-10-plugins-on-sale-for-19&a_aid=69cb95abe1763&chan=art&data1=uad-musicians-collection-bundle-of-10-plugins-on-sale-for-19)
 
 ---
 
@@ -87,7 +87,7 @@ A: The specific titles in the collection are listed on the Plugin Boutique produ
 
 Ten UAD plugins for $199 is a strong value calculation — roughly $20 per plugin from a brand known for premium analog emulations. This is the kind of bundle pricing that doesn't stay around indefinitely.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=UAD+Musicians+Collection&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-musicians-collection-bundle-of-10-plugins-on-sale-for-19&a_aid=69cb95abe1763&chan=art&data1=uad-musicians-collection-bundle-of-10-plugins-on-sale-for-19)
+[Check current price](https://www.pluginboutique.com/search?q=UAD+Musicians+Collection&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-musicians-collection-bundle-of-10-plugins-on-sale-for-19&a_aid=69cb95abe1763&chan=art&data1=uad-musicians-collection-bundle-of-10-plugins-on-sale-for-19)
 
 ---
 

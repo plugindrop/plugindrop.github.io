@@ -141,7 +141,7 @@ This makes it a good fit for producers who want authentic Moog-style character s
 
 Get Cherry Audio Memorymode 2: https://cherryaudio.com/products/memorymode-v2
 
-[View Cherry Audio Memorymode 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17746-Memorymode-2?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
+[View Cherry Audio Memorymode 2](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17746-Memorymode-2?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 [Watch Cherry Audio Memorymode 2 demo](https://www.youtube.com/watch?v=DGiVmJhfkg4)
 
@@ -193,7 +193,7 @@ TAL's U-NO-LX is a Roland Juno-60 emulation. Developer documentation emphasizes 
 
 **Skip it if:** you need Jupiter-8 scale and range. This is a focused six-voice Juno-60/106 instrument built around that chorus — not a big, brass-heavy polysynth.
 
-[→ Get TAL-U-NO-LX on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/423-TAL-U-NO-LX-Synth?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
+[→ Get TAL-U-NO-LX](https://www.pluginboutique.com/product/1-Instruments/4-Synth/423-TAL-U-NO-LX-Synth?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 ---
 
@@ -228,7 +228,7 @@ Jup-8 V models the Roland Jupiter-8, known for rich polyphonic filter sweeps and
 
 Last recorded sale: $99.00 on 2026-08-17.
 
-[View Arturia Jup-8 V on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/7147-Jup-8-V?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
+[View Arturia Jup-8 V](https://www.pluginboutique.com/product/1-Instruments/4-Synth/7147-Jup-8-V?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 [Watch Arturia Jup-8 V demo](https://www.youtube.com/watch?v=aKth4B3Qi2A)
 
@@ -261,7 +261,7 @@ Prophet-5 V models Sequential's Prophet-5 — a five-voice polysynth whose Curti
 | Tracked price | $149.00 |
 |---|---|
 
-[View Arturia Prophet-5 V on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11232-Prophet-5-V?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
+[View Arturia Prophet-5 V](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11232-Prophet-5-V?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 [Watch Arturia Prophet-5 V demo](https://www.youtube.com/watch?v=vlthG5utYHA)
 
@@ -287,7 +287,7 @@ Diva is not an emulation of one synthesizer — it models components from multip
 
 **Skip it if:** your CPU is modest or you stack many synth instances. Diva's Divine quality mode will pin cores fast — plan on freezing or bouncing tracks if you run it wide open.
 
-[→ Get u-he Diva (via Plugin Boutique)](https://www.pluginboutique.com/search?q=u-he%20Diva&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-vintage-synth-vst-plugins&chan=art&data1=best-vintage-synth-vst-plugins)
+[→ Get u-he Diva](https://www.pluginboutique.com/search?q=u-he%20Diva&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-vintage-synth-vst-plugins&chan=art&data1=best-vintage-synth-vst-plugins)
 
 ---
 
@@ -296,7 +296,7 @@ Diva is not an emulation of one synthesizer — it models components from multip
 
 Last recorded sale: $119.00 on 2026-09-01.
 
-[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
+[View u-he Diva](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva?a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 ## Arturia ARP 2600 V3
 
@@ -320,7 +320,7 @@ The ARP 2600 is a semi-modular synthesizer from the early 1970s known for its bu
 
 **Skip it if:** you want quick presets and instant gratification. The 2600's patchable routing rewards tinkering; if you don't want to build sounds from a signal path up, its strengths go to waste.
 
-[→ Get Arturia ARP 2600 V3 (via Plugin Boutique)](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
+[→ See Arturia V Collection 11 (includes ARP 2600 V3)](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 ---
 
@@ -346,7 +346,7 @@ The Yamaha CS-80 was used by Vangelis on the Blade Runner soundtrack — one of 
 
 **Skip it if:** CPU is tight. The CS-80's dual-filter, eight-voice architecture makes CS-80 V one of the heavier Arturia instruments — layered pads add up quickly on an older machine.
 
-[→ Get Arturia CS-80 V (via Plugin Boutique)](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
+[→ See Arturia V Collection 11 (includes CS-80 V)](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=best-vintage-synth-vst-plugins)
 
 ---
 

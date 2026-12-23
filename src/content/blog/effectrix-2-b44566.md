@@ -63,7 +63,7 @@ Sugar Bytes doesn't run deep discounts constantly — when they do appear on Plu
 
 > Verify current pricing on the product page — deals can change without notice.
 
-[Check current pricing and get Effectrix 2 at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/11389-Effectrix-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=effectrix-2-b44566&chan=art&data1=effectrix-2-b44566)
+[Check current pricing and get Effectrix 2 →](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/11389-Effectrix-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=effectrix-2-b44566&chan=art&data1=effectrix-2-b44566)
 
 ---
 
@@ -99,7 +99,7 @@ A: Plugin Boutique serves international customers, but final pricing may reflect
 
 $30 off a proven multi-effect sequencer from one of electronic music production's most respected boutique developers. The 23% discount makes this one of the better entry points for Effectrix 2 if you've been on the fence.
 
-[Get Effectrix 2 for $99 at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/11389-Effectrix-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=effectrix-2-b44566&chan=art&data1=effectrix-2-b44566)
+[Get Effectrix 2 for $99 →](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/11389-Effectrix-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=effectrix-2-b44566&chan=art&data1=effectrix-2-b44566)
 
 ## Related Guides
 

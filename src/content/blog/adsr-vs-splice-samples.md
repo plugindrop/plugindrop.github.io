@@ -44,7 +44,7 @@ The limitation is straightforward: the library is substantially smaller than Spl
 
 **Best for:** Electronic music producers in house, techno, and drum & bass; producers who also buy plugins and want a unified platform; producers who prioritize high pack quality over catalog breadth.
 
-[→ Browse ADSR Sounds](https://www.adsrsounds.com/?a_aid=plugindrop&data1=adsr-vs-splice-samples)
+[→ Browse Sounds](https://www.adsrsounds.com/?a_aid=plugindrop&data1=adsr-vs-splice-samples&chan=art)
 
 ---
 

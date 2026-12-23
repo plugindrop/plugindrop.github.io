@@ -55,7 +55,7 @@ The dynamic EQ capability lets you cut a snare's 2kHz resonance only when it's a
 
 Developer documentation confirms linear phase mode for when phase coherence across a stereo drum bus matters, alongside a zero-latency natural phase mode for tracking or low-latency mixing scenarios. **Best for:** Kick mud removal, snare resonance control, tom high-passing, room mic cleanup
 
-[→ Get FabFilter Pro-Q 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-drums-plugins)
+[→ Get FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-drums-plugins)
 
 ---
 
@@ -127,7 +127,7 @@ OTT is a free multiband upward/downward compressor. Originally based on a classi
 - [free guitar amp sim plugins](/posts/best-free-guitar-amp-vst/)
 ## Final Thoughts
 
-The drum mixing workflow this guide covers — EQ, transient shaping, bus compression, parallel density — addresses each problem at its own stage. FabFilter Pro-Q 4 and the Waves SSL G-Master Buss Compressor cover the two core jobs, EQ and bus compression, so starting there is a practical approach. If you're working in an electronic music context, OTT is a free addition for parallel drum buses. [→ Get FabFilter Pro-Q 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-drums-plugins) | [→ Get Waves SSL G-Master Buss Compressor](https://www.waves.com/plugins/ssl-g-master-buss-compressor) | [→ Download OTT Free](https://xferrecords.com/freeware)
+The drum mixing workflow this guide covers — EQ, transient shaping, bus compression, parallel density — addresses each problem at its own stage. FabFilter Pro-Q 4 and the Waves SSL G-Master Buss Compressor cover the two core jobs, EQ and bus compression, so starting there is a practical approach. If you're working in an electronic music context, OTT is a free addition for parallel drum buses. [→ Get FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-drums-plugins) | [→ Get Waves SSL G-Master Buss Compressor](https://www.waves.com/plugins/ssl-g-master-buss-compressor) | [→ Download OTT Free](https://xferrecords.com/freeware)
 
 ---
 
@@ -157,7 +157,7 @@ Best suited for: kick mud removal, snare resonance control, tom high-passing, an
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-drums-plugins)
+[View FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-drums-plugins)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -270,7 +270,7 @@ For anyone already working within the FabFilter ecosystem because of Pro-Q 4, th
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-drums-plugins)
+[View FabFilter Total Bundle](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=how-to-mix-drums-plugins)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 

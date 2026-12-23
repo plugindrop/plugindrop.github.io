@@ -3,7 +3,7 @@ title: "88% Off Athenaeum — Melodic Chords & Arps for Cthulhu ($24.99)"
 description: "Athenaeum, a preset bank of melodic chords and arps built for Xfer Records' free Cthulhu plugin, is $200.99 $24.99 at ADSR Sounds right now — an 88%..."
 pubDate: "2026-07-26T04:43:01Z"
 tags: ["sale", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/wav-samples/athenaeum-melodic-chords-arps-for-cthulhu/?a_aid=plugindrop&data1=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&utm_source=plugindrop&utm_medium=article&utm_campaign=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58"
+affiliate: "https://www.adsrsounds.com/product/wav-samples/athenaeum-melodic-chords-arps-for-cthulhu/?a_aid=plugindrop&data1=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&utm_source=plugindrop&utm_medium=article&utm_campaign=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&chan=art"
 heroImage: "/images/athenaeum-melodic-chords-arps-for-cthulhu-e5dc58.jpg"
 score: 8.29
 dealPrice: "$24.99"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-08-25"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Athenaeum, a preset bank of melodic chords and arps built for Xfer Records' free Cthulhu plugin, is ~~$200.99~~ $24.99 at ADSR Sounds right now — an 88% discount. If you already run Cthulhu and want a fast source of atmospheric chord and arp ideas, [grab Athenaeum here](https://www.adsrsounds.com/product/wav-samples/athenaeum-melodic-chords-arps-for-cthulhu/?a_aid=plugindrop&data1=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&utm_source=plugindrop&utm_medium=article&utm_campaign=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58) while the sale is live.
+**TL;DR:** Athenaeum, a preset bank of melodic chords and arps built for Xfer Records' free Cthulhu plugin, is ~~$200.99~~ $24.99 at ADSR Sounds right now — an 88% discount. If you already run Cthulhu and want a fast source of atmospheric chord and arp ideas, [grab Athenaeum here](https://www.adsrsounds.com/product/wav-samples/athenaeum-melodic-chords-arps-for-cthulhu/?a_aid=plugindrop&data1=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&utm_source=plugindrop&utm_medium=article&utm_campaign=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&chan=art) while the sale is live.
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $200.99
@@ -54,7 +54,7 @@ Because Cthulhu is MIDI-only, Athenaeum's presets work with whatever synth or sa
 
 An 88% discount is a steep markdown by any standard, and it's worth verifying the exact terms before checkout since ADSR runs time-limited promotions that can shift.
 
-[See the deal on ADSR Sounds](https://www.adsrsounds.com/product/wav-samples/athenaeum-melodic-chords-arps-for-cthulhu/?a_aid=plugindrop&data1=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&utm_source=plugindrop&utm_medium=article&utm_campaign=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58) to confirm the price at checkout.
+[See the deal](https://www.adsrsounds.com/product/wav-samples/athenaeum-melodic-chords-arps-for-cthulhu/?a_aid=plugindrop&data1=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&utm_source=plugindrop&utm_medium=article&utm_campaign=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&chan=art) to confirm the price at checkout.
 
 ## Alternatives at a Glance
 
@@ -82,7 +82,7 @@ A: Check ADSR Sounds' official refund and support policy on the product page bef
 
 ## Get the Deal
 
-Athenaeum is $176 off its listed price right now — an 88% discount on chord and arp content for a free host plugin you likely already have. [Get Athenaeum at ADSR Sounds](https://www.adsrsounds.com/product/wav-samples/athenaeum-melodic-chords-arps-for-cthulhu/?a_aid=plugindrop&data1=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&utm_source=plugindrop&utm_medium=article&utm_campaign=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58) before the price resets.
+Athenaeum is $176 off its listed price right now — an 88% discount on chord and arp content for a free host plugin you likely already have. [Get Athenaeum](https://www.adsrsounds.com/product/wav-samples/athenaeum-melodic-chords-arps-for-cthulhu/?a_aid=plugindrop&data1=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&utm_source=plugindrop&utm_medium=article&utm_campaign=athenaeum-melodic-chords-arps-for-cthulhu-e5dc58&chan=art) before the price resets.
 
 ## Is This Deal Worth It?
 

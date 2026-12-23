@@ -37,7 +37,7 @@ Fluid Pitch is a pitch-shifting plugin sold through Plugin Boutique, sitting in 
 
 Verify current pricing on the product page — deals can change without notice.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/7552-Fluid-Pitch?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fluid-pitch-c863d7&chan=art&data1=fluid-pitch-c863d7)
+[Check current price](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/7552-Fluid-Pitch?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fluid-pitch-c863d7&chan=art&data1=fluid-pitch-c863d7)
 
 ---
 
@@ -73,7 +73,7 @@ A: Plugin Boutique's refund policy applies — review it at checkout or on their
 
 A dedicated pitch-shifting plugin is the kind of deal that's worth a quick look even if it's not top of your list today. At $39.00, the barrier to entry is low.
 
-[Check the current price at Plugin Boutique.](https://pluginboutique.com/product/2-Effects/35-Pitch-Shifter/7552-Fluid-Pitch?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fluid-pitch-c863d7&chan=art&data1=fluid-pitch-c863d7)
+[Check the current price.](https://pluginboutique.com/product/2-Effects/35-Pitch-Shifter/7552-Fluid-Pitch?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fluid-pitch-c863d7&chan=art&data1=fluid-pitch-c863d7)
 
 ---
 

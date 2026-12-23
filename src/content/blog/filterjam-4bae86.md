@@ -52,7 +52,7 @@ Filterjam is permanently free through Plugin Boutique. No time limit, no strippe
 
 > Verify current pricing on the product page — deals can change without notice.
 
-[Check the current deal price on Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/19-Filter/3022-Filterjam?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=filterjam-4bae86&chan=art&data1=filterjam-4bae86)
+[Check the current deal price →](https://www.pluginboutique.com/product/2-Effects/19-Filter/3022-Filterjam?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=filterjam-4bae86&chan=art&data1=filterjam-4bae86)
 
 ---
 
@@ -88,7 +88,7 @@ A: Platform compatibility details are listed on the product page — always veri
 
 A free dedicated creative filter plugin is always worth grabbing. No risk, no cost — just a useful tool in your library.
 
-[Download Filterjam free at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/19-Filter/3022-Filterjam?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=filterjam-4bae86&chan=art&data1=filterjam-4bae86)
+[Download Filterjam free →](https://www.pluginboutique.com/product/2-Effects/19-Filter/3022-Filterjam?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=filterjam-4bae86&chan=art&data1=filterjam-4bae86)
 
 ---
 

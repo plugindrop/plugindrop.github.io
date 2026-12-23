@@ -3,7 +3,7 @@ title: "41% Off Catch The Rhythm — Samples & Loops Bundle ($29)"
 description: "ADSR Sounds has the Catch The Rhythm Producers Bundle Vol 1 marked down from $49 to $29, a savings of about 41%. The bundle bundles samples and loops..."
 pubDate: "2026-07-21T11:52:38Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops/?a_aid=plugindrop&data1=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&utm_source=plugindrop&utm_medium=article&utm_campaign=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops"
+affiliate: "https://www.adsrsounds.com/product/presets/catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops/?a_aid=plugindrop&data1=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&utm_source=plugindrop&utm_medium=article&utm_campaign=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&chan=art"
 heroImage: "/images/catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops.jpg"
 score: 5.85
 dealPrice: "$29"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-08-20"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** ADSR Sounds has the Catch The Rhythm Producers Bundle Vol 1 marked down from ~~$49~~ to $29, a savings of about 41%. The bundle bundles samples and loops aimed at producers who want ready-to-use rhythmic content without building kits from scratch. [Get the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops/?a_aid=plugindrop&data1=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&utm_source=plugindrop&utm_medium=article&utm_campaign=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops) while the discount is live.
+**TL;DR:** ADSR Sounds has the Catch The Rhythm Producers Bundle Vol 1 marked down from ~~$49~~ to $29, a savings of about 41%. The bundle bundles samples and loops aimed at producers who want ready-to-use rhythmic content without building kits from scratch. [Get the deal](https://www.adsrsounds.com/product/presets/catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops/?a_aid=plugindrop&data1=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&utm_source=plugindrop&utm_medium=article&utm_campaign=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&chan=art) while the discount is live.
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $49
@@ -53,7 +53,7 @@ If you need fully customizable synthesis or need a specific genre confirmed befo
 |---|---|---|
 | ~~$49~~ | $29 | ~41% ($20) |
 
-[Grab the Catch The Rhythm bundle at ADSR Sounds](https://www.adsrsounds.com/product/presets/catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops/?a_aid=plugindrop&data1=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&utm_source=plugindrop&utm_medium=article&utm_campaign=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops)
+[Grab the Catch The Rhythm bundle](https://www.adsrsounds.com/product/presets/catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops/?a_aid=plugindrop&data1=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&utm_source=plugindrop&utm_medium=article&utm_campaign=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&chan=art)
 
 ## Alternatives at a Glance
 
@@ -81,7 +81,7 @@ A: Refund policies for digital sample content vary by vendor and are usually lim
 
 ## Get the Deal
 
-$20 off a $49 bundle brings this down to $29 while the sale runs. [Get Catch The Rhythm Producers Bundle Vol 1 at ADSR Sounds](https://www.adsrsounds.com/product/presets/catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops/?a_aid=plugindrop&data1=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&utm_source=plugindrop&utm_medium=article&utm_campaign=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops) before pricing reverts.
+$20 off a $49 bundle brings this down to $29 while the sale runs. [Get Catch The Rhythm Producers Bundle Vol 1](https://www.adsrsounds.com/product/presets/catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops/?a_aid=plugindrop&data1=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&utm_source=plugindrop&utm_medium=article&utm_campaign=catch-the-rhythm-producers-bundle-deal-vol-1-samples-loops&chan=art) before pricing reverts.
 
 ## Is This Deal Worth It?
 

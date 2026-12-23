@@ -70,7 +70,7 @@ At $124 for two plugins, that works out to roughly **$62 per plugin** — less t
 
 > Verify current pricing on the product page — deals can change.
 
-[Check the current deal at Plugin Boutique →](https://www.pluginboutique.com/search?q=RC+20+XO+Bundle&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=rc-20-xo-bundle-e7d44d&chan=art&data1=rc-20-xo-bundle-e7d44d)
+[Check the current deal →](https://www.pluginboutique.com/search?q=RC+20+XO+Bundle&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=rc-20-xo-bundle-e7d44d&chan=art&data1=rc-20-xo-bundle-e7d44d)
 
 ---
 
@@ -106,7 +106,7 @@ A: This specific deal is listed at Plugin Boutique. Verify availability and pric
 
 Two XLN Audio plugins for $124 — that's ~~$248~~ cut exactly in half. Both RC-20 and XO serve distinct production roles, which makes the per-plugin value here hard to argue with.
 
-[Get the RC-20 XO Bundle at Plugin Boutique for $124 →](https://www.pluginboutique.com/search?q=RC+20+XO+Bundle&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=rc-20-xo-bundle-e7d44d&chan=art&data1=rc-20-xo-bundle-e7d44d)
+[Get the RC-20 XO Bundle for $124 →](https://www.pluginboutique.com/search?q=RC+20+XO+Bundle&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=rc-20-xo-bundle-e7d44d&chan=art&data1=rc-20-xo-bundle-e7d44d)
 
 ## Related Guides
 

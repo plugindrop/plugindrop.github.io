@@ -81,7 +81,7 @@ A: Loopmasters samples are typically cleared for commercial use, but review the 
 
 60% off 80 construction kits and 5,740 sounds is a real number. Bundle deals at this discount level don't always run long, so if Latin Tech House is in your rotation, this is the window.
 
-[Grab Hy2rogen Latin Tech House Bundle 2 at 60% off on Loopmasters →](https://www.loopmasters.com/genres/66-Tech-House/products/20902-HY2ROGEN-Latin-Tech-House-Bundle-2?utm_source=plugindrop&utm_medium=article&utm_campaign=hy2rogen-launches-latin-tech-house-bundle-2-at-60-off-1819bb)
+[Grab Hy2rogen Latin Tech House Bundle 2 at 60% off →](https://www.loopmasters.com/genres/66-Tech-House/products/20902-HY2ROGEN-Latin-Tech-House-Bundle-2?utm_source=plugindrop&utm_medium=article&utm_campaign=hy2rogen-launches-latin-tech-house-bundle-2-at-60-off-1819bb)
 
 ---
 

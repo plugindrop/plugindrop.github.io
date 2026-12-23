@@ -3,7 +3,7 @@ title: "40% Off Producerlife Serum MIDI Loops — Serum MIDI Ideas ($17.99)"
 description: "Producerlife Serum MIDI Loops is currently 40% off, dropping from $29.99 to $17.99 at ADSR Sounds. It is positioned as a collection of Serum..."
 pubDate: "2026-07-31T07:28:03Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/producerlife-samples-loops-serum-midi/?a_aid=plugindrop&data1=producerlife-samples-loops-serum-midi-c2a2f8&utm_source=plugindrop&utm_medium=article&utm_campaign=producerlife-samples-loops-serum-midi-c2a2f8"
+affiliate: "https://www.adsrsounds.com/product/presets/producerlife-samples-loops-serum-midi/?a_aid=plugindrop&data1=producerlife-samples-loops-serum-midi-c2a2f8&utm_source=plugindrop&utm_medium=article&utm_campaign=producerlife-samples-loops-serum-midi-c2a2f8&chan=art"
 heroImage: "/images/producerlife-samples-loops-serum-midi-c2a2f8.jpg"
 score: 8.18
 dealPrice: "$17.99"
@@ -13,7 +13,7 @@ draft: true
 ---
 If you only install one, make it Producerlife Serum MIDI Loops if you need MIDI material aimed at building Serum-based ideas without paying full price.
 
-**TL;DR:** Producerlife Serum MIDI Loops is currently **40% off**, dropping from ~~$29.99~~ to **$17.99** at ADSR Sounds. It is positioned as a collection of Serum MIDI loops for producers working in electronic music and DTM workflows; [see the current deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/producerlife-samples-loops-serum-midi/?a_aid=plugindrop&data1=producerlife-samples-loops-serum-midi-c2a2f8&utm_source=plugindrop&utm_medium=article&utm_campaign=producerlife-samples-loops-serum-midi-c2a2f8).
+**TL;DR:** Producerlife Serum MIDI Loops is currently **40% off**, dropping from ~~$29.99~~ to **$17.99** at ADSR Sounds. It is positioned as a collection of Serum MIDI loops for producers working in electronic music and DTM workflows; [see the current deal](https://www.adsrsounds.com/product/presets/producerlife-samples-loops-serum-midi/?a_aid=plugindrop&data1=producerlife-samples-loops-serum-midi-c2a2f8&utm_source=plugindrop&utm_medium=article&utm_campaign=producerlife-samples-loops-serum-midi-c2a2f8&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -60,7 +60,7 @@ The pack is relevant to producers who already use Serum and want MIDI starting p
 
 The supplied pricing makes this a $12 reduction from the listed regular price. No sale end date was provided, so verify current pricing on the product page — deals can change.
 
-[Get Producerlife Serum MIDI Loops from ADSR Sounds for $17.99](https://www.adsrsounds.com/product/presets/producerlife-samples-loops-serum-midi/?a_aid=plugindrop&data1=producerlife-samples-loops-serum-midi-c2a2f8&utm_source=plugindrop&utm_medium=article&utm_campaign=producerlife-samples-loops-serum-midi-c2a2f8).
+[Get Producerlife Serum MIDI Loops for $17.99](https://www.adsrsounds.com/product/presets/producerlife-samples-loops-serum-midi/?a_aid=plugindrop&data1=producerlife-samples-loops-serum-midi-c2a2f8&utm_source=plugindrop&utm_medium=article&utm_campaign=producerlife-samples-loops-serum-midi-c2a2f8&chan=art).
 
 ## Alternatives at a Glance
 
@@ -88,7 +88,7 @@ A: Check the official ADSR Sounds product page and your DAW’s MIDI-import docu
 
 ## Get the Deal
 
-This deal cuts the listed price from ~~$29.99~~ to **$17.99**, a $12 saving. [Check the live ADSR Sounds listing here](https://www.adsrsounds.com/product/presets/producerlife-samples-loops-serum-midi/?a_aid=plugindrop&data1=producerlife-samples-loops-serum-midi-c2a2f8&utm_source=plugindrop&utm_medium=article&utm_campaign=producerlife-samples-loops-serum-midi-c2a2f8).
+This deal cuts the listed price from ~~$29.99~~ to **$17.99**, a $12 saving. [Check the live listing here](https://www.adsrsounds.com/product/presets/producerlife-samples-loops-serum-midi/?a_aid=plugindrop&data1=producerlife-samples-loops-serum-midi-c2a2f8&utm_source=plugindrop&utm_medium=article&utm_campaign=producerlife-samples-loops-serum-midi-c2a2f8&chan=art).
 
 ## Is This Deal Worth It?
 

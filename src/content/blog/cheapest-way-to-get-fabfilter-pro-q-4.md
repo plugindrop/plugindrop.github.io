@@ -30,7 +30,7 @@ We track FabFilter Pro-Q 4's price history directly, so the figures below show w
 | Full price | $199 | Rarely the best route |
 | Lowest tracked sale | $105 | Gear4Music, Black Friday Nov 2025; third-party retailer |
 
-[Check the current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-fabfilter-pro-q-4).
+[Check the current price](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-fabfilter-pro-q-4).
 
 ### How to read these numbers
 

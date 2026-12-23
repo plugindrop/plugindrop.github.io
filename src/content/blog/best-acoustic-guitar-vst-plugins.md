@@ -44,7 +44,7 @@ The interface is not beginner-simple. Ample Sound's UI is dense, with separate t
 
 ---
 
-[View Ample Guitar M Lite II on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instrument/4520-Ample-Guitar-M-Lite-II?a_aid=69cb95abe1763&chan=art&data1=best-acoustic-guitar-vst-plugins)
+[View Ample Guitar M Lite II](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instrument/4520-Ample-Guitar-M-Lite-II?a_aid=69cb95abe1763&chan=art&data1=best-acoustic-guitar-vst-plugins)
 
 ## Session Guitarist Strummed Acoustic
 
@@ -104,7 +104,7 @@ Ample Guitar M III — Professional articulation depth for producers who need th
 
 - **Why upgrade:** Ample Guitar M III unlocks the full articulation set and sample library that the Lite version restricts. The significant additions are expanded round-robin samples (which eliminate the repetition artifacts that become audible on looped Lite performances), more detailed hammer-on and pull-off modeling, and the complete ARP pattern library. For producers who found the Lite version convincing in dense mixes but limiting in exposed or solo acoustic arrangements, the III closes that gap substantially. Because the interface and workflow are identical to the Lite version, the upgrade path has no learning curve — only better source material.
 
-[→ Get Ample Guitar M III on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/15078-Ample-Guitar-M?a_aid=69cb95abe1763&chan=art&data1=best-acoustic-guitar-vst-plugins)
+[→ Get Ample Guitar M III](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/15078-Ample-Guitar-M?a_aid=69cb95abe1763&chan=art&data1=best-acoustic-guitar-vst-plugins)
 
 ---
 

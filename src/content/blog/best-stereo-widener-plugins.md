@@ -66,7 +66,7 @@ The mono compatibility checker alone makes this worth installing even if you use
 
 **Best for:** Visual monitoring, multi-band stereo correction, and mono compatibility checks on final mixes.
 
-[→ Get iZotope Ozone Imager 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/5997-Ozone-Imager-2?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
+[→ Download iZotope Ozone Imager 2 (free)](https://www.izotope.com/en/products/ozone-imager.html)
 
 ---
 
@@ -138,7 +138,7 @@ At its regular sale price, the S1 is one of the best value-for-money professiona
 
 **Best for:** Bus processing, mastering chains, and engineers who want the transparency of a classic M/S widener with a proven professional track record.
 
-[→ Get Waves S1 Stereo Imager on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/13667-S1-Stereo-Imager?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
+[→ Get Waves S1 Stereo Imager](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/13667-S1-Stereo-Imager?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
 
 ---
 
@@ -181,7 +181,7 @@ If you decide you want more from the same maker beyond this one plugin, it's wor
 | Tracked price | $99.00 |
 |---|---|
 
-[View Soundtoys MicroShift on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/1809-MicroShift?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
+[View Soundtoys MicroShift](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/1809-MicroShift?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
 
 [Watch Soundtoys MicroShift demo](https://www.youtube.com/watch?v=WmtmNQPreQA)
 
@@ -205,7 +205,7 @@ The Punch parameter, which controls transient behavior independently per channel
 
 **Best for:** Mix repair, stereo field balancing, and surgically adjusting center/sides balance on full mixes and stems.
 
-[→ Get Waves Center on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/13610-Center?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
+[→ Get Waves Center](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/13610-Center?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
 
 ---
 
@@ -229,7 +229,7 @@ The price is higher than most options here, and Nugen discounts less aggressivel
 
 **Best for:** Mastering engineers who need frequency-selective widening with full low-end mono protection and professional delivery standards.
 
-[→ Get Nugen Audio Stereoizer on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/1709-Stereoizer-?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
+[→ Get Nugen Audio Stereoizer](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/1709-Stereoizer-?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
 
 ---
 
@@ -247,7 +247,7 @@ A dedicated Ribbon control lets you sweep the character of the delays from dark 
 
 Last recorded sale: $49.00 on 2026-09-06.
 
-[View Eventide MicroPitch on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/6350-MicroPitch?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
+[View Eventide MicroPitch](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/6350-MicroPitch?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
 
 [Watch Eventide MicroPitch demo](https://www.youtube.com/watch?v=t_5JgtEcZHA)
 
@@ -265,7 +265,7 @@ iZotope Ozone 12 — Complete mastering suite with advanced stereo imaging
 
 This is the single biggest "wait for it" recommendation in this guide. Paying full price for Ozone 12 Standard is close to the worst possible time to buy it. Track the pattern at [when does iZotope Ozone go on sale](/posts/when-does-izotope-ozone-go-on-sale/) before committing.
 
-[→ Get iZotope Ozone 12 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
 
 ---
 
@@ -286,7 +286,7 @@ On Mac, the plugins run in VST, AU, and AAX formats; on Windows, the system requ
 
 Last recorded sale: $129.00 on 2026-11-15.
 
-[View Waves Platinum Bundle on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
+[View Waves Platinum Bundle](https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-stereo-widener-plugins)
 
 [Watch Waves Platinum Bundle demo](https://www.youtube.com/watch?v=-XuHbj_63cY)
 

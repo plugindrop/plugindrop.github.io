@@ -63,7 +63,7 @@ Specific pricing isn't confirmed here — ADSR Sounds deals can shift frequently
 
 > Verify current pricing on the product page — deals can change.
 
-[See the current deal on ADSR Sounds →](https://www.adsrsounds.com/product/presets/futuristic-weapons-vol-2/?utm_source=plugindrop&utm_medium=article&utm_campaign=futuristic-weapons-vol-2-adsr-deal-cd1ebe&data1=futuristic-weapons-vol-2-adsr-deal-cd1ebe)
+[See the current deal →](https://www.adsrsounds.com/product/presets/futuristic-weapons-vol-2/?utm_source=plugindrop&utm_medium=article&utm_campaign=futuristic-weapons-vol-2-adsr-deal-cd1ebe&data1=futuristic-weapons-vol-2-adsr-deal-cd1ebe)
 
 ---
 
@@ -99,7 +99,7 @@ A: ADSR Sounds sells packs as one-time purchases, but confirm this on the produc
 
 Futuristic Weapons Vol 2 is a targeted pick for producers who need aggressive, sci-fi-grade sounds ready to use immediately. Head to ADSR before the deal price changes.
 
-[Grab Futuristic Weapons Vol 2 on ADSR Sounds →](https://www.adsrsounds.com/product/presets/futuristic-weapons-vol-2/?utm_source=plugindrop&utm_medium=article&utm_campaign=futuristic-weapons-vol-2-adsr-deal-cd1ebe&data1=futuristic-weapons-vol-2-adsr-deal-cd1ebe)
+[Grab Futuristic Weapons Vol 2 →](https://www.adsrsounds.com/product/presets/futuristic-weapons-vol-2/?utm_source=plugindrop&utm_medium=article&utm_campaign=futuristic-weapons-vol-2-adsr-deal-cd1ebe&data1=futuristic-weapons-vol-2-adsr-deal-cd1ebe)
 
 ---
 

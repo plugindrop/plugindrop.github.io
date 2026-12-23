@@ -12,7 +12,7 @@ discount: "23% OFF"
 xText: "ozone 12 advanced just dropped at 23% off. izotope doesn't usually discount new releases this hard. if you've been sitting on 11, don't wait on this"
 draft: true
 ---
-**TL;DR:** iZotope Ozone 12 Advanced is currently 23% off at Plugin Boutique — down to **$421.30** from ~~$548.90~~, saving you over $127. If you've been waiting for a meaningful discount on one of the industry's most comprehensive mastering suites, this is a window worth taking seriously. [Grab the deal at Plugin Boutique.](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ozone-12-advanced-05a61e&chan=art&data1=ozone-12-advanced-05a61e)
+**TL;DR:** iZotope Ozone 12 Advanced is currently 23% off at Plugin Boutique — down to **$421.30** from ~~$548.90~~, saving you over $127. If you've been waiting for a meaningful discount on one of the industry's most comprehensive mastering suites, this is a window worth taking seriously. [Grab the deal.](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ozone-12-advanced-05a61e&chan=art&data1=ozone-12-advanced-05a61e)
 
 ---
 
@@ -97,7 +97,7 @@ A: Check the official iZotope product page for up-to-date macOS/Windows compatib
 
 A 23% discount on Ozone 12 Advanced translates to over $127 off a product that rarely drops below the $400 mark. If mastering is part of your workflow, this is a practical window to lock in the full Advanced tier.
 
-[Get Ozone 12 Advanced for $421.30 at Plugin Boutique.](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ozone-12-advanced-05a61e&chan=art&data1=ozone-12-advanced-05a61e)
+[Get Ozone 12 Advanced for $421.30.](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ozone-12-advanced-05a61e&chan=art&data1=ozone-12-advanced-05a61e)
 
 ## Related Guides
 

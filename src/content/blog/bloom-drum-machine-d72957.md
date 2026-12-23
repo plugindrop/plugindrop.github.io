@@ -56,7 +56,7 @@ The instrument is aimed at producers who want to build rhythmic ideas inside the
 
 This is a straightforward single-product discount, not a bundle calculation. The deal information provided lists Plugin Boutique as the active store, with Bloom Drum Machine reduced by $20.00 from its $59.00 regular price.
 
-Verify current pricing on the product page — deals can change. [See the current Bloom Drum Machine deal at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/13548-Bloom-Drum-Machine?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-machine-d72957&chan=art&data1=bloom-drum-machine-d72957).
+Verify current pricing on the product page — deals can change. [See the current Bloom Drum Machine deal](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/13548-Bloom-Drum-Machine?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-machine-d72957&chan=art&data1=bloom-drum-machine-d72957).
 
 ## Alternatives at a Glance
 
@@ -84,7 +84,7 @@ A: Check the official product page for current system requirements, plugin forma
 
 ## Get the Deal
 
-Bloom Drum Machine is listed at **$39.00 instead of $59.00**, putting $20.00 back in the production budget. [Get the live Plugin Boutique deal here](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/13548-Bloom-Drum-Machine?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-machine-d72957&chan=art&data1=bloom-drum-machine-d72957).
+Bloom Drum Machine is listed at **$39.00 instead of $59.00**, putting $20.00 back in the production budget. [Get the live deal here](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/13548-Bloom-Drum-Machine?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-machine-d72957&chan=art&data1=bloom-drum-machine-d72957).
 
 ## Is This Deal Worth It?
 

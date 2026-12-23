@@ -46,7 +46,7 @@ Scaler EQ and DC Snares round out this sale. Scaler EQ brings a musically-inform
 
 **** Verify current pricing on the product page — deals can change.
 
-[Check pricing and grab the deal at Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/14563-Scaler-3?utm_source=plugindrop&utm_medium=article&utm_campaign=save-up-to-54-on-scaler-3-scaler-eq-dc-snare-more-2f20d9&a_aid=69cb95abe1763&chan=art&data1=save-up-to-54-on-scaler-3-scaler-eq-dc-snare-more-2f20d9).
+[Check pricing and grab the deal](https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/14563-Scaler-3?utm_source=plugindrop&utm_medium=article&utm_campaign=save-up-to-54-on-scaler-3-scaler-eq-dc-snare-more-2f20d9&a_aid=69cb95abe1763&chan=art&data1=save-up-to-54-on-scaler-3-scaler-eq-dc-snare-more-2f20d9).
 
 ## Alternatives at a Glance
 
@@ -73,7 +73,7 @@ A: Yes. Scaler 3 is designed to route MIDI output to any virtual instrument in y
 
 If you've been waiting for a price drop on Scaler's lineup, this is the one.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/14563-Scaler-3?utm_source=plugindrop&utm_medium=article&utm_campaign=save-up-to-54-on-scaler-3-scaler-eq-dc-snare-more-2f20d9&a_aid=69cb95abe1763&chan=art&data1=save-up-to-54-on-scaler-3-scaler-eq-dc-snare-more-2f20d9)
+[Check current price](https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/14563-Scaler-3?utm_source=plugindrop&utm_medium=article&utm_campaign=save-up-to-54-on-scaler-3-scaler-eq-dc-snare-more-2f20d9&a_aid=69cb95abe1763&chan=art&data1=save-up-to-54-on-scaler-3-scaler-eq-dc-snare-more-2f20d9)
 
 ---
 

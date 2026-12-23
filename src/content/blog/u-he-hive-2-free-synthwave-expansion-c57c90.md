@@ -13,7 +13,7 @@ xText: "free u-he hive 2 synthwave pack just dropped and it's legitimate. this t
 draft: true
 saleExpiry: "2021-09-26"
 ---
-**TL;DR:** u-he Hive 2 is currently bundled with a free Synthwave Expansion at Plugin Boutique for ~~$167.42~~ $149.00 — saving $18.42 on a combined package that would otherwise cost more purchased separately. [→ Get Hive 2 + Free Synthwave Expansion at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/7683-u-he-Hive-2-FREE-Synthwave-Expansion?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-hive-2-free-synthwave-expansion-c57c90&chan=art&data1=u-he-hive-2-free-synthwave-expansion-c57c90)
+**TL;DR:** u-he Hive 2 is currently bundled with a free Synthwave Expansion at Plugin Boutique for ~~$167.42~~ $149.00 — saving $18.42 on a combined package that would otherwise cost more purchased separately. [→ Get Hive 2 + Free Synthwave Expansion](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/7683-u-he-Hive-2-FREE-Synthwave-Expansion?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-hive-2-free-synthwave-expansion-c57c90&chan=art&data1=u-he-hive-2-free-synthwave-expansion-c57c90)
 
 ## Price Context (tracked by PluginDrop)
 - Tracked since 2021-09-26 (44 observations)
@@ -72,7 +72,7 @@ u-he products don't see aggressive discounting frequently. The developer maintai
 
 *Price verified at publication. Check the link for current availability.*
 
-[→ Get Hive 2 + Free Synthwave Expansion at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/7683-u-he-Hive-2-FREE-Synthwave-Expansion?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-hive-2-free-synthwave-expansion-c57c90&chan=art&data1=u-he-hive-2-free-synthwave-expansion-c57c90)
+[→ Get Hive 2 + Free Synthwave Expansion](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/7683-u-he-Hive-2-FREE-Synthwave-Expansion?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-hive-2-free-synthwave-expansion-c57c90&chan=art&data1=u-he-hive-2-free-synthwave-expansion-c57c90)
 
 ---
 
@@ -108,7 +108,7 @@ A: Check the official u-he product page for the current list of supported format
 
 The bundle combines Hive 2's established synthesis engine with a genre-ready preset library at $149.00 — $18.42 less than buying them as separate line items. For producers targeting synthwave or building out their u-he toolkit, the math is straightforward.
 
-[→ Get Hive 2 + Free Synthwave Expansion at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/7683-u-he-Hive-2-FREE-Synthwave-Expansion?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-hive-2-free-synthwave-expansion-c57c90&chan=art&data1=u-he-hive-2-free-synthwave-expansion-c57c90)
+[→ Get Hive 2 + Free Synthwave Expansion](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/7683-u-he-Hive-2-FREE-Synthwave-Expansion?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=u-he-hive-2-free-synthwave-expansion-c57c90&chan=art&data1=u-he-hive-2-free-synthwave-expansion-c57c90)
 
 ---
 

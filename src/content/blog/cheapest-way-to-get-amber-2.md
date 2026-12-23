@@ -19,7 +19,7 @@ We track AMBER 2's price history directly, so this is what buying it has actuall
 | Typical sale (recurring) | $29 | Achievable on a normal sale cycle |
 | Lowest we've recorded | $29 | Lowest observed in our tracking window |
 
-[Check the current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/10597-AMBER-2?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-amber-2).
+[Check the current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/10597-AMBER-2?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-amber-2).
 
 ## Data source
 

@@ -40,7 +40,7 @@ Pulsar Audio is a French software developer known for deep analog circuit modeli
 
 At $149 for four plugins, that's roughly **$37.25 per processor** — strong value if even two of the four become go-to tools in your sessions. 
 
-[Get the Pulsar Audio Blue Bundle at Plugin Boutique →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/9102-Pulsar-Audio-Blue-Bundle-MP-EQ-VM-COMP?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pulsar-audio-blue-bundle-mp-eq-vm-comp-66a06a&chan=art&data1=pulsar-audio-blue-bundle-mp-eq-vm-comp-66a06a)
+[Get the Pulsar Audio Blue Bundle →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/9102-Pulsar-Audio-Blue-Bundle-MP-EQ-VM-COMP?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pulsar-audio-blue-bundle-mp-eq-vm-comp-66a06a&chan=art&data1=pulsar-audio-blue-bundle-mp-eq-vm-comp-66a06a)
 
 ---
 

@@ -39,7 +39,7 @@ SampleTank 4 is part of the IK Multimedia lineup. It is an all-in-one option for
 
  Price history tracking suggests this tier of discount doesn't appear every month. Verify current pricing on the product page — deals can change.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/12447-SampleTank-4-MAX?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=sampletank-4-max-f073eb&chan=art&data1=sampletank-4-max-f073eb)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/12447-SampleTank-4-MAX?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=sampletank-4-max-f073eb&chan=art&data1=sampletank-4-max-f073eb)
 
 ## Alternatives at a Glance
 

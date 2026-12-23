@@ -77,7 +77,7 @@ A: System requirements vary — check the product page for current macOS/Windows
 
  Sales at this depth don't stick around forever.
 
-[Check the current price at Plugin Boutique.](https://pluginboutique.com/product/2-Effects/44-Saturation/11077-Plamen?utm_source=plugindrop&utm_medium=article&utm_campaign=plamen-multiband-saturation-effect-by-united-plugins-on-sale&a_aid=69cb95abe1763&chan=art&data1=plamen-multiband-saturation-effect-by-united-plugins-on-sale)
+[Check the current price.](https://pluginboutique.com/product/2-Effects/44-Saturation/11077-Plamen?utm_source=plugindrop&utm_medium=article&utm_campaign=plamen-multiband-saturation-effect-by-united-plugins-on-sale&a_aid=69cb95abe1763&chan=art&data1=plamen-multiband-saturation-effect-by-united-plugins-on-sale)
 
 ---
 

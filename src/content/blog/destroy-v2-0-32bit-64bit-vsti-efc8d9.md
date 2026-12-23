@@ -3,7 +3,7 @@ title: "40% Off Destroy V2 — Sound Design VSTi"
 description: "The advertised 40% deal puts Destroy V2 in focus for producers building sound-design tools around a VSTi workflow. PluginDrop tracks its regular price at..."
 pubDate: "2026-11-01T22:03:15Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/destroy-v2-0-32bit-64bit-vsti/?a_aid=plugindrop&data1=destroy-v2-0-32bit-64bit-vsti-efc8d9&utm_source=plugindrop&utm_medium=article&utm_campaign=destroy-v2-0-32bit-64bit-vsti-efc8d9"
+affiliate: "https://www.adsrsounds.com/product/presets/destroy-v2-0-32bit-64bit-vsti/?a_aid=plugindrop&data1=destroy-v2-0-32bit-64bit-vsti-efc8d9&utm_source=plugindrop&utm_medium=article&utm_campaign=destroy-v2-0-32bit-64bit-vsti-efc8d9&chan=art"
 heroImage: "/images/destroy-v2-0-32bit-64bit-vsti-efc8d9.jpg"
 score: 7.58
 rawScore: 7.58
@@ -16,7 +16,7 @@ draft: true
 ---
 If you only install one, make it Destroy V2 — it is a VSTi positioned for sound design work.
 
-**TL;DR:** The advertised 40% deal puts Destroy V2 in focus for producers building sound-design tools around a VSTi workflow. PluginDrop tracks its regular price at ~~$19.95~~. [Check the ADSR Sounds listing](https://www.adsrsounds.com/product/presets/destroy-v2-0-32bit-64bit-vsti/?a_aid=plugindrop&data1=destroy-v2-0-32bit-64bit-vsti-efc8d9&utm_source=plugindrop&utm_medium=article&utm_campaign=destroy-v2-0-32bit-64bit-vsti-efc8d9) for the current offer.
+**TL;DR:** The advertised 40% deal puts Destroy V2 in focus for producers building sound-design tools around a VSTi workflow. PluginDrop tracks its regular price at ~~$19.95~~. [Check listing](https://www.adsrsounds.com/product/presets/destroy-v2-0-32bit-64bit-vsti/?a_aid=plugindrop&data1=destroy-v2-0-32bit-64bit-vsti-efc8d9&utm_source=plugindrop&utm_medium=article&utm_campaign=destroy-v2-0-32bit-64bit-vsti-efc8d9&chan=art) for the current offer.
 
 <div class="audio-embed">
 <audio controls style="width:100%">

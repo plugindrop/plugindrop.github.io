@@ -3,13 +3,13 @@ title: "Jungle Loops Drill Society Construction Kits"
 description: "Jungle Loops' Drill Society Construction Kits are available now on ADSR Sounds for $16. If you're building drill or trap-adjacent tracks and want..."
 pubDate: "2026-09-23T05:04:25Z"
 tags: ["sale", "samples", "drill", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/jungle-loops-drill-society-construction-kits/?a_aid=plugindrop&data1=jungle-loops-drill-society-construction-kits-619a95&utm_source=plugindrop&utm_medium=article&utm_campaign=jungle-loops-drill-society-construction-kits-619a95"
+affiliate: "https://www.adsrsounds.com/product/presets/jungle-loops-drill-society-construction-kits/?a_aid=plugindrop&data1=jungle-loops-drill-society-construction-kits-619a95&utm_source=plugindrop&utm_medium=article&utm_campaign=jungle-loops-drill-society-construction-kits-619a95&chan=art"
 heroImage: "/images/jungle-loops-drill-society-construction-kits-619a95.jpg"
 score: 6.50
 dealPrice: "$16.00"
 draft: true
 ---
-**TL;DR:** Jungle Loops' Drill Society Construction Kits are available now on ADSR Sounds for **$16**. If you're building drill or trap-adjacent tracks and want ready-to-chop loop material without starting from a blank session, this is a low-cost way to test the pack. [Get Drill Society Construction Kits for $16 at ADSR Sounds.](https://www.adsrsounds.com/product/presets/jungle-loops-drill-society-construction-kits/?a_aid=plugindrop&data1=jungle-loops-drill-society-construction-kits-619a95&utm_source=plugindrop&utm_medium=article&utm_campaign=jungle-loops-drill-society-construction-kits-619a95)
+**TL;DR:** Jungle Loops' Drill Society Construction Kits are available now on ADSR Sounds for **$16**. If you're building drill or trap-adjacent tracks and want ready-to-chop loop material without starting from a blank session, this is a low-cost way to test the pack. [Get Drill Society Construction Kits for $16.](https://www.adsrsounds.com/product/presets/jungle-loops-drill-society-construction-kits/?a_aid=plugindrop&data1=jungle-loops-drill-society-construction-kits-619a95&utm_source=plugindrop&utm_medium=article&utm_campaign=jungle-loops-drill-society-construction-kits-619a95&chan=art)
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -50,7 +50,7 @@ Producers who need fully original, non-loop-based sound design (synths, drum one
 
 ADSR Sounds runs regular promotions across its sample and preset catalog, and pricing on individual packs like this can shift with site-wide sales. Verify current pricing on the product page — deals can change.
 
-[Grab Drill Society Construction Kits at ADSR Sounds for $16.](https://www.adsrsounds.com/product/presets/jungle-loops-drill-society-construction-kits/?a_aid=plugindrop&data1=jungle-loops-drill-society-construction-kits-619a95&utm_source=plugindrop&utm_medium=article&utm_campaign=jungle-loops-drill-society-construction-kits-619a95)
+[Grab Drill Society Construction Kits for $16.](https://www.adsrsounds.com/product/presets/jungle-loops-drill-society-construction-kits/?a_aid=plugindrop&data1=jungle-loops-drill-society-construction-kits-619a95&utm_source=plugindrop&utm_medium=article&utm_campaign=jungle-loops-drill-society-construction-kits-619a95&chan=art)
 
 ## Alternatives at a Glance
 
@@ -78,7 +78,7 @@ A: Check ADSR Sounds' official refund policy on their site, since digital sample
 
 ## Get the Deal
 
-Drill Society Construction Kits is available now for $16 on ADSR Sounds. [Get it here before pricing changes.](https://www.adsrsounds.com/product/presets/jungle-loops-drill-society-construction-kits/?a_aid=plugindrop&data1=jungle-loops-drill-society-construction-kits-619a95&utm_source=plugindrop&utm_medium=article&utm_campaign=jungle-loops-drill-society-construction-kits-619a95)
+Drill Society Construction Kits is available now for $16 on ADSR Sounds. [Get it here before pricing changes.](https://www.adsrsounds.com/product/presets/jungle-loops-drill-society-construction-kits/?a_aid=plugindrop&data1=jungle-loops-drill-society-construction-kits-619a95&utm_source=plugindrop&utm_medium=article&utm_campaign=jungle-loops-drill-society-construction-kits-619a95&chan=art)
 
 ## Is This Deal Worth It?
 

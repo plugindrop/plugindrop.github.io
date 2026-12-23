@@ -43,7 +43,7 @@ Voxmotive Soundbox Instrument is a virtual instrument plugin developed by Voxmot
 
  Voxmotive is not among the most heavily discounted developers in the Plugin Boutique catalogue on a routine basis, which makes a 35% window notable when it appears.
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/13304-Voxmotive-Soundbox-Instrument?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=voxmotive-soundbox-instrument-f80b62&chan=art&data1=voxmotive-soundbox-instrument-f80b62)
+[→ Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/13304-Voxmotive-Soundbox-Instrument?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=voxmotive-soundbox-instrument-f80b62&chan=art&data1=voxmotive-soundbox-instrument-f80b62)
 
 ---
 
@@ -76,7 +76,7 @@ A: Compatibility details including supported plugin formats are listed on the Pl
 
 Voxmotive Soundbox Instrument is currently $27.95 — its regular $43.00 price. 
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/13304-Voxmotive-Soundbox-Instrument?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=voxmotive-soundbox-instrument-f80b62&chan=art&data1=voxmotive-soundbox-instrument-f80b62)
+[→ Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/13304-Voxmotive-Soundbox-Instrument?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=voxmotive-soundbox-instrument-f80b62&chan=art&data1=voxmotive-soundbox-instrument-f80b62)
 
 ---
 

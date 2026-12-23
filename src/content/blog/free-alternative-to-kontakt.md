@@ -14,6 +14,8 @@ draft: false
 
 This guide looks at six free alternatives to Kontakt, a popular sampling plugin. Decent Sampler is a free option that works with free .dspreset libraries and runs in major DAWs without needing a paid license. For SFZ-format libraries, sforzando is a good free player. The guide explains how these alternatives compare, what they might cost when considering library purchases, and when it might still be worth buying Kontakt.
 
+Tracked price history for the paid sampler these tools stand in for: [Kontakt 8](/plugin-prices/native-instruments-kontakt-8/).
+
 ## Introduction
 
 <!-- role:intro -->

@@ -3,7 +3,7 @@ title: "50% Off Cycles and Spots Chaos — Retro 16-Bit Chiptune Melodies"
 description: "ADSR Sounds is running Cycles and Spots Chaos Chiptune 16-Bit Melodies at 50% off its regular $19.99 price. It's a pack built around 16-bit chiptune-style..."
 pubDate: "2026-11-22T05:04:10Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/cycles-and-spots-chaos-chiptune-16-bit-melodies/?a_aid=plugindrop&data1=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b&utm_source=plugindrop&utm_medium=article&utm_campaign=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b"
+affiliate: "https://www.adsrsounds.com/product/presets/cycles-and-spots-chaos-chiptune-16-bit-melodies/?a_aid=plugindrop&data1=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b&utm_source=plugindrop&utm_medium=article&utm_campaign=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b&chan=art"
 heroImage: "/images/cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b.jpg"
 score: 7.58
 rawScore: 7.58
@@ -15,7 +15,7 @@ saleExpiry: "2026-12-22"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** ADSR Sounds is running Cycles and Spots Chaos Chiptune 16-Bit Melodies at 50% off its regular ~~$19.99~~ price. It's a pack built around 16-bit chiptune-style melodic content for producers chasing a retro synth sound. [Grab it at the discounted price here](https://www.adsrsounds.com/product/presets/cycles-and-spots-chaos-chiptune-16-bit-melodies/?a_aid=plugindrop&data1=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b&utm_source=plugindrop&utm_medium=article&utm_campaign=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b).
+**TL;DR:** ADSR Sounds is running Cycles and Spots Chaos Chiptune 16-Bit Melodies at 50% off its regular ~~$19.99~~ price. It's a pack built around 16-bit chiptune-style melodic content for producers chasing a retro synth sound. [Grab it at the discounted price here](https://www.adsrsounds.com/product/presets/cycles-and-spots-chaos-chiptune-16-bit-melodies/?a_aid=plugindrop&data1=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b&utm_source=plugindrop&utm_medium=article&utm_campaign=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -56,7 +56,7 @@ A: Compatibility and format details are best confirmed directly on the product p
 
 ## Should you buy now?
 
-The deal cuts the regular $19.99 price by 50% through ADSR Sounds, which is a meaningful discount on a niche, genre-specific pack. If chiptune or retro 16-bit melodic content fits your workflow, the price drop from $19.99 makes this a low-risk pickup; if it doesn't fit your genre, there's little reason to buy regardless of the discount. Either way, [the deal is live at ADSR Sounds now](https://www.adsrsounds.com/product/presets/cycles-and-spots-chaos-chiptune-16-bit-melodies/?a_aid=plugindrop&data1=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b&utm_source=plugindrop&utm_medium=article&utm_campaign=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b).
+The deal cuts the regular $19.99 price by 50% through ADSR Sounds, which is a meaningful discount on a niche, genre-specific pack. If chiptune or retro 16-bit melodic content fits your workflow, the price drop from $19.99 makes this a low-risk pickup; if it doesn't fit your genre, there's little reason to buy regardless of the discount. Either way, [the deal is live now](https://www.adsrsounds.com/product/presets/cycles-and-spots-chaos-chiptune-16-bit-melodies/?a_aid=plugindrop&data1=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b&utm_source=plugindrop&utm_medium=article&utm_campaign=cycles-and-spots-chaos-chiptune-16-bit-melodies-76b54b&chan=art).
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

@@ -30,7 +30,7 @@ heroImage: '/images/when-does-fabfilter-pro-q-4-go-on-sale.jpg'
 |------|---------------|--------|
 | Black Friday 2025 (November) | $105 | Gear4Music (third-party retailer) |
 
-**[Check current price on Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=when-does-fabfilter-pro-q-4-go-on-sale)**
+**[Check current price →](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=when-does-fabfilter-pro-q-4-go-on-sale)**
 
 Compare the current FabFilter and retailer prices before buying.
 

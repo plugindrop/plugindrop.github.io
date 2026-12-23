@@ -3,7 +3,7 @@ title: "40% Off Master Of Dreams 90S Drum Loops Remake Vol 1 Vintage 90S Drum Lo
 description: "Master Of Dreams 90S Drum Loops Remake Vol 1 is currently $17.40 ($29) at ADSR Sounds — a straight 40% discount on a vintage-focused drum loop..."
 pubDate: "2026-05-04T15:02:30Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "sample-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-drum-loop-sample-pack/?a_aid=plugindrop&data1=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru"
+affiliate: "https://www.adsrsounds.com/product/presets/master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-drum-loop-sample-pack/?a_aid=plugindrop&data1=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru&chan=art"
 heroImage: "/images/master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru.jpg"
 score: 4.50
 dealPrice: "$17.4"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-06-03"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Master Of Dreams 90S Drum Loops Remake Vol 1 is currently **$17.40** (~~$29~~) at ADSR Sounds — a straight 40% discount on a vintage-focused drum loop sample pack built around the classic 90s aesthetic. If you're filling gaps in your sample library, [grab it at the deal price here](https://www.adsrsounds.com/product/presets/master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-drum-loop-sample-pack/?a_aid=plugindrop&data1=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru).
+**TL;DR:** Master Of Dreams 90S Drum Loops Remake Vol 1 is currently **$17.40** (~~$29~~) at ADSR Sounds — a straight 40% discount on a vintage-focused drum loop sample pack built around the classic 90s aesthetic. If you're filling gaps in your sample library, [grab it at the deal price here](https://www.adsrsounds.com/product/presets/master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-drum-loop-sample-pack/?a_aid=plugindrop&data1=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru&chan=art).
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $29
@@ -86,7 +86,7 @@ A: ADSR Sounds deal durations vary.
 
 $17.40 for a focused 90s drum loop pack is a clean entry point — especially at 40% off the standard price. If the vintage drum aesthetic fits your workflow, now is the practical time to pick it up.
 
-[Lock in the deal at ADSR Sounds →](https://www.adsrsounds.com/product/presets/master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-drum-loop-sample-pack/?a_aid=plugindrop&data1=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru)
+[Lock in the deal →](https://www.adsrsounds.com/product/presets/master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-drum-loop-sample-pack/?a_aid=plugindrop&data1=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-90s-drum-loops-remake-vol-1-vintage-90s-dru&chan=art)
 
 ## Related Guides
 

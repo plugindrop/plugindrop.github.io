@@ -104,7 +104,7 @@ A: Yes, AAS offers upgrade pricing from Session instruments to their full Profes
 
 ## Where to Buy
 
- Whether you're after a single instrument or the full Integral bundle, this is one of the better price points AAS hits during the year. [Pick up the AAS Band Month Sale at Plugin Boutique](https://www.pluginboutique.com/deals/22636?utm_source=plugindrop&utm_medium=article&utm_campaign=applied-acoustic-systems-aas-get-up-to-50-off-in-the-aas-ban&a_aid=69cb95abe1763&chan=art&data1=applied-acoustic-systems-aas-get-up-to-50-off-in-the-aas-ban).
+ Whether you're after a single instrument or the full Integral bundle, this is one of the better price points AAS hits during the year. [Pick up the AAS Band Month Sale](https://www.pluginboutique.com/deals/22636?utm_source=plugindrop&utm_medium=article&utm_campaign=applied-acoustic-systems-aas-get-up-to-50-off-in-the-aas-ban&a_aid=69cb95abe1763&chan=art&data1=applied-acoustic-systems-aas-get-up-to-50-off-in-the-aas-ban).
 
 ---
 

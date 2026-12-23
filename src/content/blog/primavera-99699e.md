@@ -30,7 +30,7 @@ Based on the product listing and category context:
 - **Wet/Dry Mix** — Standard blend control for parallel processing workflows.
 - **Intuitive Interface** — Geared toward fast, musical decisions rather than deep menu-diving.
 
-*For full specs, system requirements, and supported formats (VST/AU/AAX), check the [official product page at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/12011-Primavera?utm_source=plugindrop&utm_medium=article&utm_campaign=primavera-99699e&a_aid=69cb95abe1763&chan=art&data1=primavera-99699e).*
+*For full specs, system requirements, and supported formats (VST/AU/AAX), check the [official product page](https://www.pluginboutique.com/product/2-Effects/17-Reverb/12011-Primavera?utm_source=plugindrop&utm_medium=article&utm_campaign=primavera-99699e&a_aid=69cb95abe1763&chan=art&data1=primavera-99699e).*
 
 ---
 
@@ -53,7 +53,7 @@ Exact pricing fluctuates with promotions. Plugin Boutique regularly runs sales a
 
 > **Verify current pricing on the product page — deals can change.**
 
-[See the current price and grab Primavera at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/17-Reverb/12011-Primavera?utm_source=plugindrop&utm_medium=article&utm_campaign=primavera-99699e&a_aid=69cb95abe1763&chan=art&data1=primavera-99699e)
+[See the current price and grab Primavera →](https://www.pluginboutique.com/product/2-Effects/17-Reverb/12011-Primavera?utm_source=plugindrop&utm_medium=article&utm_campaign=primavera-99699e&a_aid=69cb95abe1763&chan=art&data1=primavera-99699e)
 
 ---
 

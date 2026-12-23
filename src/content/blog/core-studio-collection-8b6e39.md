@@ -51,7 +51,7 @@ To put that in perspective: $366 spread across a multi-plugin bundle means indiv
 
 Bundles at this discount tier don't stay live indefinitely — Plugin Boutique runs time-limited promotions. Verify current pricing on the product page before purchasing, as deals can change.
 
-[Grab Core Studio Collection for $366 at Plugin Boutique →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/16195-Core-Studio-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=core-studio-collection-8b6e39&chan=art&data1=core-studio-collection-8b6e39)
+[Grab Core Studio Collection for $366 →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/16195-Core-Studio-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=core-studio-collection-8b6e39&chan=art&data1=core-studio-collection-8b6e39)
 
 ---
 
@@ -85,7 +85,7 @@ A: Refund eligibility for digital software varies. Review Plugin Boutique's curr
 
 ## Get the Deal
 
-~~$2,743~~ → **$366**. That's a hard number to argue with for a studio effects bundle. [Get Core Studio Collection at Plugin Boutique while the deal is live.](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/16195-Core-Studio-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=core-studio-collection-8b6e39&chan=art&data1=core-studio-collection-8b6e39)
+~~$2,743~~ → **$366**. That's a hard number to argue with for a studio effects bundle. [Get Core Studio Collection while the deal is live.](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/16195-Core-Studio-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=core-studio-collection-8b6e39&chan=art&data1=core-studio-collection-8b6e39)
 
 ## Related Guides
 

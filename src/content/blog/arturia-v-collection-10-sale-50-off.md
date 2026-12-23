@@ -65,7 +65,7 @@ V Collection is a consistent recommendation in "best plugin bundle" threads on R
 
 ** They typically run major sales at Black Friday and occasionally mid-year. Upgrade pricing for existing Arturia customers can significantly reduce the entry cost.
 
-[Check current pricing on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/14665-V-Collection-11-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=arturia-v-collection-10-sale-50-off&chan=art&data1=arturia-v-collection-10-sale-50-off)
+[Check current pricing](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/14665-V-Collection-11-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=arturia-v-collection-10-sale-50-off&chan=art&data1=arturia-v-collection-10-sale-50-off)
 
 ## Alternatives at a Glance
 <div class="video-embed">
@@ -110,4 +110,4 @@ A: Arturia offers upgrade pricing based on what you own. Check their site — it
 
 45 instruments. Vintage analog, digital, keys, organs, and hybrid. Arturia runs 50% sales periodically — worth watching for.
 
-[View V Collection 11 Pro on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/14665-V-Collection-11-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=arturia-v-collection-10-sale-50-off&chan=art&data1=arturia-v-collection-10-sale-50-off)
+[View V Collection 11 Pro](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/14665-V-Collection-11-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=arturia-v-collection-10-sale-50-off&chan=art&data1=arturia-v-collection-10-sale-50-off)

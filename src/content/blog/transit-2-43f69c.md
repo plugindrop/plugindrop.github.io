@@ -47,7 +47,7 @@ Check the product page for the full, current list of included effect modules and
 
 Cableguys plugins go on sale periodically through Plugin Boutique and other retailers, though the exact cadence varies by product. Verify current pricing on the product page — deals can change.
 
-[Check the deal at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/13431-Transit-2?a_aid=69cb95abe1763&chan=art&data1=transit-2-43f69c&utm_source=plugindrop&utm_medium=article&utm_campaign=transit-2-43f69c).
+[Check the deal](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/13431-Transit-2?a_aid=69cb95abe1763&chan=art&data1=transit-2-43f69c&utm_source=plugindrop&utm_medium=article&utm_campaign=transit-2-43f69c).
 
 ## Alternatives at a Glance
 

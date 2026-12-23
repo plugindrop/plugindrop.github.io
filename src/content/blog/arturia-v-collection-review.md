@@ -38,7 +38,7 @@ Analog Lab V is the front-end browser that ties the entire collection together. 
 
 **Best for:** Live performers, producers who want instant inspiration without deep programming.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -62,7 +62,7 @@ Arturia's Prophet-5 V captures both the Rev 3.2 and Rev 3.3 circuit behaviors, i
 
 **Best for:** Classic poly pads, 80s-influenced leads, any genre needing warm harmonic density.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -84,7 +84,7 @@ The Yamaha CS-80 is the most sonically complex polysynth ever built, and Arturia
 
 **Best for:** Film scoring, ambient music, any producer chasing that expensive, organic poly pad sound.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -106,7 +106,7 @@ The Oberheim OB-Xa's defining characteristic is its chorus — thick, slightly d
 
 **Best for:** Pop, retro-funk, synthwave producers needing instant warmth without heavy processing.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -128,7 +128,7 @@ Version 4 of Arturia's Minimoog model added a polyphonic mode and an expanded mo
 
 **Best for:** Bass-heavy genres, classic rock lead tones, any producer who needs the Moog filter character.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -150,7 +150,7 @@ The ARP 2600 is a semi-modular system with a built-in spring reverb and a signal
 
 **Best for:** Sound designers, experimental producers, anyone building unique sample libraries.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -172,7 +172,7 @@ Roland's TB-303 has spawned hundreds of emulations but few capture the specific 
 
 **Best for:** House, techno, acid producers who need an authentic 303 without the hardware maintenance headaches.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -194,7 +194,7 @@ Arturia models the Rhodes Stage 73 tine behavior with velocity-sensitive bark, s
 
 **Best for:** Soul, R&B, jazz, neo-soul producers needing a mix-ready electric piano.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -216,7 +216,7 @@ B-3 V3 models the Hammond B-3's tonewheel generator system, including crosstalk,
 
 **Best for:** Gospel, blues, rock, jazz — any context requiring authentic organ tone.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -238,7 +238,7 @@ Arturia's CMI V captures its 8-bit sampling character, its Page R sequencer work
 
 **Best for:** Producers hunting for that specific 80s digital grit; sample library builders.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -260,7 +260,7 @@ The Yamaha DX7's 6-operator FM architecture is notoriously difficult to program 
 
 **Best for:** Electronic producers, lo-fi hip-hop beatmakers, anyone needing authentic FM tones without a FM programming degree.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -276,7 +276,7 @@ Arturia V Collection 11 — the complete vintage library at one price
 
 - **Why upgrade:** Buying even three or four individual Arturia instruments costs more than the full collection. The bundle nets you 40+ instruments, Analog Lab V, and all future Collection updates included in the license year.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 
@@ -336,7 +336,7 @@ A: Arturia has historically offered V Collection updates as paid upgrades to the
 
 Arturia V Collection 11 remains the most comprehensive and musically credible vintage synth emulation library available in 2026 — nothing else at this price point gives you the Prophet-5, CS-80, Minimoog, DX7, Rhodes, Hammond B-3, and 35+ more instruments with this level of circuit-model accuracy. If vintage texture, warmth, and authentic analog character matter to your productions, this is the benchmark buy that pays for itself within the first serious project.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=arturia-v-collection-review)
 
 ---
 

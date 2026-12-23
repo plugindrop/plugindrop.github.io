@@ -12,7 +12,7 @@ discount: "92% OFF"
 saleExpiry: "2026-10-05"
 draft: true
 ---
-**TL;DR:** Complete Drums 2 from Wave Alchemy is on sale at Plugin Boutique, discounted 92% off its ~~$525~~ regular price. Community sale tracking has also shown this library at $44 and £39 during separate promotional windows, so pricing moves around — [check the current deal at Plugin Boutique](https://www.pluginboutique.com/search?q=Complete+Drums+2&a_aid=69cb95abe1763&chan=art&data1=complete-drums-2-075797&utm_source=plugindrop&utm_medium=article&utm_campaign=complete-drums-2-075797). It's a large-scale drum and percussion sample collection aimed at producers who need raw and processed hit material rather than pre-built loops.
+**TL;DR:** Complete Drums 2 from Wave Alchemy is on sale at Plugin Boutique, discounted 92% off its ~~$525~~ regular price. Community sale tracking has also shown this library at $44 and £39 during separate promotional windows, so pricing moves around — [check the current deal](https://www.pluginboutique.com/search?q=Complete+Drums+2&a_aid=69cb95abe1763&chan=art&data1=complete-drums-2-075797&utm_source=plugindrop&utm_medium=article&utm_campaign=complete-drums-2-075797). It's a large-scale drum and percussion sample collection aimed at producers who need raw and processed hit material rather than pre-built loops.
 
 <div class="video-embed">
 <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/mgmLozO7oIw" title="92% Off Complete Drums 2 — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -71,7 +71,7 @@ A: Complete Drums 2 has appeared in multiple separate promotions at different pr
 
 ## Should you buy now?
 
-At 92% off its $525 regular price, this deal brings Complete Drums 2 down to $44, which lines up with the lower end of prices this library has hit during past promotions. For producers who want a large, layered drum and percussion sample source with tape and vinyl-processed variants included, the current discount represents a substantial cut from full price. [Grab the deal at Plugin Boutique](https://www.pluginboutique.com/search?q=Complete+Drums+2&a_aid=69cb95abe1763&chan=art&data1=complete-drums-2-075797&utm_source=plugindrop&utm_medium=article&utm_campaign=complete-drums-2-075797) while the promotional pricing is active.
+At 92% off its $525 regular price, this deal brings Complete Drums 2 down to $44, which lines up with the lower end of prices this library has hit during past promotions. For producers who want a large, layered drum and percussion sample source with tape and vinyl-processed variants included, the current discount represents a substantial cut from full price. [Grab the deal](https://www.pluginboutique.com/search?q=Complete+Drums+2&a_aid=69cb95abe1763&chan=art&data1=complete-drums-2-075797&utm_source=plugindrop&utm_medium=article&utm_campaign=complete-drums-2-075797) while the promotional pricing is active.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

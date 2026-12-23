@@ -3,7 +3,7 @@ title: "50% Off Infinity Audio Wood — Organic Afro House Loops"
 description: "Infinity Audio Wood is on sale at ADSR Sounds at 50% off its $19.99 regular price, for producers building organic Afro House tracks. The discount applies..."
 pubDate: "2026-11-20T01:34:31Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/infinity-audio-wood-organic-afro-house-samples-loops/?a_aid=plugindrop&data1=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58"
+affiliate: "https://www.adsrsounds.com/product/presets/infinity-audio-wood-organic-afro-house-samples-loops/?a_aid=plugindrop&data1=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58&chan=art"
 heroImage: "/images/infinity-audio-wood-organic-afro-house-samples-loops-c0ef58.jpg"
 score: 6.83
 rawScore: 6.83
@@ -15,7 +15,7 @@ saleExpiry: "2026-12-20"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Infinity Audio Wood is on sale at ADSR Sounds at 50% off its ~~$19.99~~ regular price, for producers building organic Afro House tracks. The discount applies to the full loop and sample pack as listed on the [product page](https://www.adsrsounds.com/product/presets/infinity-audio-wood-organic-afro-house-samples-loops/?a_aid=plugindrop&data1=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58). If organic, percussion-driven Afro House textures fit your current project, this is a straightforward way to add them without programming them from scratch.
+**TL;DR:** Infinity Audio Wood is on sale at ADSR Sounds at 50% off its ~~$19.99~~ regular price, for producers building organic Afro House tracks. The discount applies to the full loop and sample pack as listed on the [product page](https://www.adsrsounds.com/product/presets/infinity-audio-wood-organic-afro-house-samples-loops/?a_aid=plugindrop&data1=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58&chan=art). If organic, percussion-driven Afro House textures fit your current project, this is a straightforward way to add them without programming them from scratch.
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -59,7 +59,7 @@ A: Those details are listed on the ADSR Sounds product page.
 
 ## Should you buy now?
 
-The deal is 50% off Infinity Audio Wood's regular price of $19.99 at ADSR Sounds, and both of those numbers are the only confirmed figures for this offer. If you're already working on an Afro House project and want organic loop content without building it yourself, the discount makes this a reasonable time to pick it up through the [ADSR Sounds listing](https://www.adsrsounds.com/product/presets/infinity-audio-wood-organic-afro-house-samples-loops/?a_aid=plugindrop&data1=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58). If Afro House isn't part of your workflow, there's no pricing argument strong enough to change that.
+The deal is 50% off Infinity Audio Wood's regular price of $19.99 at ADSR Sounds, and both of those numbers are the only confirmed figures for this offer. If you're already working on an Afro House project and want organic loop content without building it yourself, the discount makes this a reasonable time to pick it up through the [ADSR Sounds listing](https://www.adsrsounds.com/product/presets/infinity-audio-wood-organic-afro-house-samples-loops/?a_aid=plugindrop&data1=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-wood-organic-afro-house-samples-loops-c0ef58&chan=art). If Afro House isn't part of your workflow, there's no pricing argument strong enough to change that.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

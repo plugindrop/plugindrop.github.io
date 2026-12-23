@@ -45,7 +45,7 @@ Bus Clipper is a dynamics processor plug-in built specifically for hard clipping
 
  Dedicated clippers at this price point are competitive with alternatives from established brands. The deal is active on Plugin Boutique — but these promotions have end dates, so verify availability before you wait too long.
 
-[Check the current price and grab Bus Clipper at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17137-Bus-Clipper?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bus-clipper-837a04&chan=art&data1=bus-clipper-837a04)
+[Check the current price and grab Bus Clipper →](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17137-Bus-Clipper?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bus-clipper-837a04&chan=art&data1=bus-clipper-837a04)
 
 ---
 
@@ -76,7 +76,7 @@ A: Check the official product page for current macOS/Windows version requirement
 
 ## Where to Buy
 
-Half price on a dedicated bus clipper is the kind of deal worth acting on — especially if peak control on your mix bus is currently handled by a workaround rather than a purpose-built tool. [Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17137-Bus-Clipper?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bus-clipper-837a04&chan=art&data1=bus-clipper-837a04)
+Half price on a dedicated bus clipper is the kind of deal worth acting on — especially if peak control on your mix bus is currently handled by a workaround rather than a purpose-built tool. [Check current price](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17137-Bus-Clipper?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bus-clipper-837a04&chan=art&data1=bus-clipper-837a04)
 
 ---
 

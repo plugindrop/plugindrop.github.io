@@ -60,9 +60,9 @@ Because Waves discounts are near-continuous, the "when to buy" question is less 
 - **Spring and Summer flash sales (roughly monthly)** — smaller in marketing push but usually land in the same 90% off range as Black Friday, just without the hype.
 - **Random Tuesday** — genuinely, Waves runs unadvertised flash sales throughout the year that show up in your inbox if you're on their mailing list. These are frequently just as good as the "big" sales.
 
-> **Buying tip:** Waves' listed price is essentially fiction — they've run perpetual sales for over a decade. If you see a Waves plugin at full MSRP, wait 3–7 days and a sale will appear. [Plugin Boutique](https://www.pluginboutique.com/product/81-bundles/37-studio-tool-bundles/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=when-do-waves-plugins-go-on-sale) also stocks Waves and typically matches their flash sale pricing.
+> **Buying tip:** Waves' listed price is essentially fiction — they've run perpetual sales for over a decade. If you see a Waves plugin at full MSRP, wait 3–7 days and a sale will appear. [the product page](https://www.pluginboutique.com/product/81-bundles/37-studio-tool-bundles/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=when-do-waves-plugins-go-on-sale) also stocks Waves and typically matches their flash sale pricing.
 
-**[Check current price on Plugin Boutique →](https://www.pluginboutique.com/product/81-bundles/37-studio-tool-bundles/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=when-do-waves-plugins-go-on-sale)**
+**[Check current price →](https://www.pluginboutique.com/product/81-bundles/37-studio-tool-bundles/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=when-do-waves-plugins-go-on-sale)**
 
 Plugin Boutique often matches official sale prices and gives you Virtual Cash back (typically 5%) on every purchase, redeemable on future orders — effectively an extra discount layered on top of whatever Waves sale is running.
 

@@ -3,7 +3,7 @@ title: "40% Off Vandalism Shocking Afro House For Vital"
 description: "Vandalism's *Shocking Afro House* preset pack for Vital is down to $8.39 ($13.99) at ADSR Sounds — that's 40% off for a genre-specific library..."
 pubDate: "2026-05-04T08:29:51Z"
 tags: ["sale", "preset-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/vandalism-shocking-afro-house-for-vital/?a_aid=plugindrop&data1=vandalism-shocking-afro-house-for-vital-8aafc8&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-afro-house-for-vital-8aafc8"
+affiliate: "https://www.adsrsounds.com/product/presets/vandalism-shocking-afro-house-for-vital/?a_aid=plugindrop&data1=vandalism-shocking-afro-house-for-vital-8aafc8&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-afro-house-for-vital-8aafc8&chan=art"
 heroImage: "/images/vandalism-shocking-afro-house-for-vital-8aafc8.jpg"
 score: 7.80
 dealPrice: "$8.39"
@@ -13,7 +13,7 @@ xText: "40% off vandalism shocking afro house for vital—this is the discount t
 draft: true
 saleExpiry: "2026-07-10"
 ---
-**TL;DR:** Vandalism's *Shocking Afro House* preset pack for Vital is down to **$8.39** (~~$13.99~~) at ADSR Sounds — that's 40% off for a genre-specific library built to drop straight into Afro house sessions. If you've been sitting on this one, now's a reasonable window to pull the trigger. [Grab it at ADSR Sounds.](https://www.adsrsounds.com/product/presets/vandalism-shocking-afro-house-for-vital/?a_aid=plugindrop&data1=vandalism-shocking-afro-house-for-vital-8aafc8&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-afro-house-for-vital-8aafc8)
+**TL;DR:** Vandalism's *Shocking Afro House* preset pack for Vital is down to **$8.39** (~~$13.99~~) at ADSR Sounds — that's 40% off for a genre-specific library built to drop straight into Afro house sessions. If you've been sitting on this one, now's a reasonable window to pull the trigger. [Grab it.](https://www.adsrsounds.com/product/presets/vandalism-shocking-afro-house-for-vital/?a_aid=plugindrop&data1=vandalism-shocking-afro-house-for-vital-8aafc8&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-afro-house-for-vital-8aafc8&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Tracked since 2026-07-10 (1 observations)
@@ -63,7 +63,7 @@ Vital itself is available as a free download, which means the only investment he
 
 Vandalism doesn't run heavy discounts constantly, so a 40% reduction is worth noting. Whether this price tier returns frequently is worth checking on ADSR Sounds' product page directly.
 
-[Get Shocking Afro House for Vital at $8.39 →](https://www.adsrsounds.com/product/presets/vandalism-shocking-afro-house-for-vital/?a_aid=plugindrop&data1=vandalism-shocking-afro-house-for-vital-8aafc8&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-afro-house-for-vital-8aafc8)
+[Get Shocking Afro House for Vital at $8.39 →](https://www.adsrsounds.com/product/presets/vandalism-shocking-afro-house-for-vital/?a_aid=plugindrop&data1=vandalism-shocking-afro-house-for-vital-8aafc8&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-afro-house-for-vital-8aafc8&chan=art)
 
 ---
 
@@ -97,7 +97,7 @@ A: Requirements depend on Vital's system specs, not the preset pack itself. Chec
 
 ## Get the Deal
 
-40% off puts *Shocking Afro House* at under $9 — a low-friction way to add a focused Afro house palette to your Vital setup. [Grab it at ADSR Sounds before the price reverts.](https://www.adsrsounds.com/product/presets/vandalism-shocking-afro-house-for-vital/?a_aid=plugindrop&data1=vandalism-shocking-afro-house-for-vital-8aafc8&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-afro-house-for-vital-8aafc8)
+40% off puts *Shocking Afro House* at under $9 — a low-friction way to add a focused Afro house palette to your Vital setup. [Grab it before the price reverts.](https://www.adsrsounds.com/product/presets/vandalism-shocking-afro-house-for-vital/?a_aid=plugindrop&data1=vandalism-shocking-afro-house-for-vital-8aafc8&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-afro-house-for-vital-8aafc8&chan=art)
 
 ## Related Guides
 

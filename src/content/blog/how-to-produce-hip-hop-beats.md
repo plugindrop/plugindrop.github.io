@@ -123,7 +123,7 @@ Stay on the free chain until you have hit a specific, identifiable ceiling. When
 
 - **Developer:** XLN Audio
 - **Price:** Paid — see current pricing on site
-- **Why upgrade:** MT Power Drum Kit 2 covers one acoustic kit well. Addictive Drums 2 ships with multiple genre-specific kits — including boom bap and live hip-hop options — along with sophisticated room, overhead, and bleed controls that produce a more fully realized acoustic drum sound at the mixing stage. For producers whose drum mix is the primary quality bottleneck, it addresses that directly. [→ Get XLN Audio Addictive Drums 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18589-Addictive-Drums-2?a_aid=69cb95abe1763&chan=art&data1=how-to-produce-hip-hop-beats)
+- **Why upgrade:** MT Power Drum Kit 2 covers one acoustic kit well. Addictive Drums 2 ships with multiple genre-specific kits — including boom bap and live hip-hop options — along with sophisticated room, overhead, and bleed controls that produce a more fully realized acoustic drum sound at the mixing stage. For producers whose drum mix is the primary quality bottleneck, it addresses that directly. [→ Get XLN Audio Addictive Drums 2](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18589-Addictive-Drums-2?a_aid=69cb95abe1763&chan=art&data1=how-to-produce-hip-hop-beats)
 
 ---
 
@@ -323,7 +323,7 @@ Beyond the core library, expansion packs are available that provide additional k
 
 Last recorded sale: $99.00 on 2026-08-16.
 
-[View Native Instruments Battery 4 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/10990-Battery-4?a_aid=69cb95abe1763&chan=art&data1=how-to-produce-hip-hop-beats)
+[View Native Instruments Battery 4](https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/10990-Battery-4?a_aid=69cb95abe1763&chan=art&data1=how-to-produce-hip-hop-beats)
 
 [Watch Native Instruments Battery 4 demo](https://www.youtube.com/watch?v=vB66fKl1zpE)
 
@@ -339,7 +339,7 @@ XLN Audio Addictive Drums 2 — Realistic acoustic drums with genre-specific kit
 
 - **Why upgrade:** MT Power Drum Kit 2 covers one acoustic kit well. Addictive Drums 2 ships with multiple genre-specific kits — including boom bap and live hip-hop options — along with sophisticated room, overhead, and bleed controls that produce a more fully realized acoustic drum sound at the mixing stage. For producers whose drum mix is the primary quality bottleneck, it addresses that directly.
 
-[→ Get XLN Audio Addictive Drums 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18589-Addictive-Drums-2?a_aid=69cb95abe1763&chan=art&data1=how-to-produce-hip-hop-beats)
+[→ Get XLN Audio Addictive Drums 2](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/18589-Addictive-Drums-2?a_aid=69cb95abe1763&chan=art&data1=how-to-produce-hip-hop-beats)
 
 ---
 

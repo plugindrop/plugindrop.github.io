@@ -3,14 +3,14 @@ title: "Infinity Audio Ambient Trap Vol 2 Serum Presets"
 description: "Infinity Audio Ambient Trap Vol 2 is currently available at ADSR Sounds for $19.99 — a dedicated Serum preset pack built for the atmospheric, melodic side of"
 pubDate: "2026-04-28T08:56:46Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/infinity-audio-ambient-trap-vol-2-serum-presets/?a_aid=plugindrop&data1=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba"
+affiliate: "https://www.adsrsounds.com/product/presets/infinity-audio-ambient-trap-vol-2-serum-presets/?a_aid=plugindrop&data1=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&chan=art"
 heroImage: "/images/infinity-audio-ambient-trap-vol-2-serum-presets-b81bba.jpg"
 score: 5.70
 dealPrice: "$19.99"
 xText: "infinity audio vol 2 landed. if you work in serum the ambient trap sound design is worth your time — these aren't just loops, actual preset architecture"
 draft: true
 ---
-**TL;DR:** Infinity Audio Ambient Trap Vol 2 is currently available at ADSR Sounds for **$19.99** — a dedicated Serum preset pack built for the atmospheric, melodic side of trap production. [→ Get Infinity Audio Ambient Trap Vol 2 at ADSR Sounds](https://www.adsrsounds.com/product/presets/infinity-audio-ambient-trap-vol-2-serum-presets/?a_aid=plugindrop&data1=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba)
+**TL;DR:** Infinity Audio Ambient Trap Vol 2 is currently available at ADSR Sounds for **$19.99** — a dedicated Serum preset pack built for the atmospheric, melodic side of trap production. [→ Get Infinity Audio Ambient Trap Vol 2](https://www.adsrsounds.com/product/presets/infinity-audio-ambient-trap-vol-2-serum-presets/?a_aid=plugindrop&data1=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&chan=art)
 
 ---
 
@@ -49,7 +49,7 @@ At $19.99, this sits at the lower end of the Serum preset pack market, where pac
 
 *Price verified at publication. Check the link for current availability.*
 
-[→ Get Infinity Audio Ambient Trap Vol 2 at ADSR Sounds](https://www.adsrsounds.com/product/presets/infinity-audio-ambient-trap-vol-2-serum-presets/?a_aid=plugindrop&data1=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba)
+[→ Get Infinity Audio Ambient Trap Vol 2](https://www.adsrsounds.com/product/presets/infinity-audio-ambient-trap-vol-2-serum-presets/?a_aid=plugindrop&data1=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&chan=art)
 
 ---
 
@@ -85,7 +85,7 @@ A: No. Vol 2 is a standalone pack and functions independently without Vol 1 inst
 
 Infinity Audio Ambient Trap Vol 2 is available now at $19.99 on ADSR Sounds — a compact, genre-specific addition to a Serum library for producers working in atmospheric trap.
 
-[→ Get Infinity Audio Ambient Trap Vol 2 at ADSR Sounds](https://www.adsrsounds.com/product/presets/infinity-audio-ambient-trap-vol-2-serum-presets/?a_aid=plugindrop&data1=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba)
+[→ Get Infinity Audio Ambient Trap Vol 2](https://www.adsrsounds.com/product/presets/infinity-audio-ambient-trap-vol-2-serum-presets/?a_aid=plugindrop&data1=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&utm_source=plugindrop&utm_medium=article&utm_campaign=infinity-audio-ambient-trap-vol-2-serum-presets-b81bba&chan=art)
 
 ---
 

@@ -36,7 +36,7 @@ FabFilter Pro-Q 4 is an EQ plug-in with up to 24 bands. Its distinctive addition
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-review)
+[View FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-review)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -138,7 +138,7 @@ EQuality uses analog-modeled filter curves and has a dedicated following among e
 
 **Best for:** Engineers who specifically want analog filter character paired with strong CPU performance.
 
-[→ Get DMG Audio EQuality on Plugin Boutique](https://www.pluginboutique.com/search?q=DMG%20Audio%20EQuality&a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-review)
+[→ Get DMG Audio EQuality](https://www.pluginboutique.com/search?q=DMG%20Audio%20EQuality&a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-review)
 
 ## iZotope Neutron
 
@@ -158,7 +158,7 @@ Neutron's EQ module includes AI-generated band suggestions, session-level maskin
 
 **Best for:** Producers who want AI assistance baked into their EQ and are invested in iZotope's ecosystem.
 
-[→ Get iZotope Neutron on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-review)
+[→ Get iZotope Neutron](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-review)
 
 ## FabFilter Total Bundle
 
@@ -173,7 +173,7 @@ The Total Bundle includes every FabFilter plugin — Pro-Q 4, Pro-C 3, Pro-L 2, 
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-review)
+[View FabFilter Total Bundle](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-review)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 

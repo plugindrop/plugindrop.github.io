@@ -3,7 +3,7 @@ title: "40% Off MYTHOS — Melodic Techno for Serum 2 ($13.13)"
 description: "MYTHOS brings melodic techno sound design to Xfer Serum 2, and it's currently discounted from its $249 regular price at ADSR Sounds. PluginDrop's tracking..."
 pubDate: "2026-10-26T01:09:50Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/viral-samples-mythos-melodic-techno-for-serum-2/?a_aid=plugindrop&data1=mythos-melodic-techno-for-serum-2-af76c3&utm_source=plugindrop&utm_medium=article&utm_campaign=mythos-melodic-techno-for-serum-2-af76c3"
+affiliate: "https://www.adsrsounds.com/product/presets/viral-samples-mythos-melodic-techno-for-serum-2/?a_aid=plugindrop&data1=mythos-melodic-techno-for-serum-2-af76c3&utm_source=plugindrop&utm_medium=article&utm_campaign=mythos-melodic-techno-for-serum-2-af76c3&chan=art"
 heroImage: "/images/mythos-melodic-techno-for-serum-2-af76c3.jpg"
 score: 8.58
 rawScore: 8.58
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-25"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** MYTHOS brings melodic techno sound design to Xfer Serum 2, and it's currently discounted from its ~~$249~~ regular price at ADSR Sounds. PluginDrop's tracking shows the pack has sold as low as $99 before, and the current deal lands within 5% of that floor. If you work in melodic techno and already own Serum 2, this is a reasonable window to [grab MYTHOS at ADSR Sounds](https://www.adsrsounds.com/product/presets/viral-samples-mythos-melodic-techno-for-serum-2/?a_aid=plugindrop&data1=mythos-melodic-techno-for-serum-2-af76c3&utm_source=plugindrop&utm_medium=article&utm_campaign=mythos-melodic-techno-for-serum-2-af76c3).
+**TL;DR:** MYTHOS brings melodic techno sound design to Xfer Serum 2, and it's currently discounted from its ~~$249~~ regular price at ADSR Sounds. PluginDrop's tracking shows the pack has sold as low as $99 before, and the current deal lands within 5% of that floor. If you work in melodic techno and already own Serum 2, this is a reasonable window to [grab MYTHOS](https://www.adsrsounds.com/product/presets/viral-samples-mythos-melodic-techno-for-serum-2/?a_aid=plugindrop&data1=mythos-melodic-techno-for-serum-2-af76c3&utm_source=plugindrop&utm_medium=article&utm_campaign=mythos-melodic-techno-for-serum-2-af76c3&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

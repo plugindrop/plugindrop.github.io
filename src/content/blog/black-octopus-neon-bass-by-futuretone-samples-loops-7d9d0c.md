@@ -3,7 +3,7 @@ title: "40% Off Black Octopus Neon Bass By Futuretone Samples Loops"
 description: "Black Octopus Neon Bass by Futuretone is now 40% off at ADSR Sounds — $29.95 down to $17.97. That's a solid saving on a bass-focused sample..."
 pubDate: "2026-06-15T23:47:50Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/black-octopus-neon-bass-by-futuretone-samples-loops/?a_aid=plugindrop&data1=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c"
+affiliate: "https://www.adsrsounds.com/product/presets/black-octopus-neon-bass-by-futuretone-samples-loops/?a_aid=plugindrop&data1=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&chan=art"
 heroImage: "/images/black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c.jpg"
 score: 4.50
 dealPrice: "$17.97"
@@ -12,7 +12,7 @@ discount: "40% OFF"
 xText: "black octopus neon bass dropped at 40% off. loops sit in a mix like butter. new from futuretone and worth stocking up honestly"
 draft: true
 ---
-**TL;DR:** Black Octopus Neon Bass by Futuretone is now **40% off** at ADSR Sounds — ~~$29.95~~ down to **$17.97**. That's a solid saving on a bass-focused sample pack from one of electronic music's most consistent sample labels. [Grab it here at ADSR Sounds](https://www.adsrsounds.com/product/presets/black-octopus-neon-bass-by-futuretone-samples-loops/?a_aid=plugindrop&data1=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c).
+**TL;DR:** Black Octopus Neon Bass by Futuretone is now **40% off** at ADSR Sounds — ~~$29.95~~ down to **$17.97**. That's a solid saving on a bass-focused sample pack from one of electronic music's most consistent sample labels. [Grab it here](https://www.adsrsounds.com/product/presets/black-octopus-neon-bass-by-futuretone-samples-loops/?a_aid=plugindrop&data1=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&chan=art).
 
 ---
 
@@ -51,7 +51,7 @@ Black Octopus doesn't run deep discounts on every pack constantly — a 40% redu
 
 Verify current pricing on the product page — deals can change.
 
-[Get Black Octopus Neon Bass at $17.97 on ADSR Sounds](https://www.adsrsounds.com/product/presets/black-octopus-neon-bass-by-futuretone-samples-loops/?a_aid=plugindrop&data1=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c)
+[Get Black Octopus Neon Bass at $17.97](https://www.adsrsounds.com/product/presets/black-octopus-neon-bass-by-futuretone-samples-loops/?a_aid=plugindrop&data1=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&chan=art)
 
 ---
 
@@ -85,7 +85,7 @@ A: Refund policies on digital downloads vary. Check the ADSR Sounds product page
 
 ## Get the Deal
 
-40% off a Black Octopus pack from a named-artist collaboration doesn't come around every week — at $17.97, this is a low-risk entry price for a label with consistent quality. [Grab Black Octopus Neon Bass by Futuretone at ADSR Sounds](https://www.adsrsounds.com/product/presets/black-octopus-neon-bass-by-futuretone-samples-loops/?a_aid=plugindrop&data1=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c) before the price reverts.
+40% off a Black Octopus pack from a named-artist collaboration doesn't come around every week — at $17.97, this is a low-risk entry price for a label with consistent quality. [Grab Black Octopus Neon Bass by Futuretone](https://www.adsrsounds.com/product/presets/black-octopus-neon-bass-by-futuretone-samples-loops/?a_aid=plugindrop&data1=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-neon-bass-by-futuretone-samples-loops-7d9d0c&chan=art) before the price reverts.
 
 ## Related Guides
 

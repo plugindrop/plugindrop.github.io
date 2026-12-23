@@ -238,7 +238,7 @@ On the technical side, the plugin uses 64-bit internal processing where needed. 
 
 Last recorded sale: $134.00 on 2024-11-18.
 
-[View FabFilter Pro-MB on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/919-FabFilter-Pro-MB?a_aid=69cb95abe1763&chan=art&data1=best-free-multiband-compressor-vst)
+[View FabFilter Pro-MB](https://www.pluginboutique.com/product/2-Effects/8-Compressor/919-FabFilter-Pro-MB?a_aid=69cb95abe1763&chan=art&data1=best-free-multiband-compressor-vst)
 
 [Watch FabFilter Pro-MB demo](https://www.youtube.com/watch?v=LNkaGACWuhs)
 
@@ -254,7 +254,7 @@ iZotope Ozone 12 — AI-assisted multiband mastering suite
 
 - **Why upgrade:** Ozone 12's Multiband Dynamics module sits within a complete mastering suite that includes AI-driven Mastering Assistant, spectral shaping, stereo imaging, and stem mastering capabilities. No free option offers anything in the same category — Ozone competes as an integrated mastering workflow tool, not just an isolated compressor, and its adaptive processing and metering infrastructure address problems that standalone free compressors are not designed to solve.
 
-[→ Get iZotope Ozone 12 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=best-free-multiband-compressor-vst)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=best-free-multiband-compressor-vst)
 
 ---
 

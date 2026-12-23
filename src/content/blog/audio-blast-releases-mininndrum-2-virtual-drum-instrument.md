@@ -53,7 +53,7 @@ Pricing and any active promotions can change frequently. Always verify the curre
 
 > **Note:** Verify current pricing on the product page — deals can change.
 
-[Get MininnDrum 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/17144-MininnDrum2?utm_source=plugindrop&utm_medium=article&utm_campaign=audio-blast-releases-mininndrum-2-virtual-drum-instrument&a_aid=69cb95abe1763&chan=art&data1=audio-blast-releases-mininndrum-2-virtual-drum-instrument)
+[Get MininnDrum 2](https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/17144-MininnDrum2?utm_source=plugindrop&utm_medium=article&utm_campaign=audio-blast-releases-mininndrum-2-virtual-drum-instrument&a_aid=69cb95abe1763&chan=art&data1=audio-blast-releases-mininndrum-2-virtual-drum-instrument)
 
 ---
 
@@ -89,7 +89,7 @@ A: Upgrade pricing or eligibility isn't confirmed in public listings — contact
 
 MininnDrum 2 is live on Plugin Boutique now. Head over to confirm current pricing and any active promotions before the deal changes.
 
-[Check MininnDrum 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/17144-MininnDrum2?utm_source=plugindrop&utm_medium=article&utm_campaign=audio-blast-releases-mininndrum-2-virtual-drum-instrument&a_aid=69cb95abe1763&chan=art&data1=audio-blast-releases-mininndrum-2-virtual-drum-instrument)
+[Check MininnDrum 2](https://www.pluginboutique.com/product/1-Instruments/7-Drum-Machine/17144-MininnDrum2?utm_source=plugindrop&utm_medium=article&utm_campaign=audio-blast-releases-mininndrum-2-virtual-drum-instrument&a_aid=69cb95abe1763&chan=art&data1=audio-blast-releases-mininndrum-2-virtual-drum-instrument)
 
 ---
 

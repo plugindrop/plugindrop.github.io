@@ -3,7 +3,7 @@ title: "40% Off Master Of Dreams Bass — Space Synth Bass Sounds"
 description: "ADSR Sounds is offering 40% off Master Of Dreams Bass For Spacesynth Vol 2 Tal U No Lx V2, regularly priced at $19. It is a sound-design deal for..."
 pubDate: "2026-10-29T16:22:19Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2/?a_aid=plugindrop&data1=master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2"
+affiliate: "https://www.adsrsounds.com/product/presets/master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2/?a_aid=plugindrop&data1=master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2&chan=art"
 heroImage: "/images/master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2.jpg"
 score: 6.11
 rawScore: 6.11
@@ -16,7 +16,7 @@ draft: true
 ---
 If you only install one, make it Master Of Dreams Bass For Spacesynth Vol 2 Tal U No Lx V2 — the deal is aimed at producers building atmospheric bass parts for space synth-focused tracks.
 
-**TL;DR:** ADSR Sounds is offering 40% off Master Of Dreams Bass For Spacesynth Vol 2 Tal U No Lx V2, regularly priced at ~~$19~~. It is a sound-design deal for producers seeking bass material in a space synth context. [Check the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2/?a_aid=plugindrop&data1=master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2).
+**TL;DR:** ADSR Sounds is offering 40% off Master Of Dreams Bass For Spacesynth Vol 2 Tal U No Lx V2, regularly priced at ~~$19~~. It is a sound-design deal for producers seeking bass material in a space synth context. [Check the deal](https://www.adsrsounds.com/product/presets/master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2/?a_aid=plugindrop&data1=master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-bass-for-spacesynth-vol-2-tal-u-no-lx-v2&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

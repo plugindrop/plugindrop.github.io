@@ -72,7 +72,7 @@ Physical modeling involves trade-offs. On isolated, slow sustained passages, sam
 
 **Best for:** Producers who work across multiple genres, need to switch between instrument characters frequently, or want a single license that covers the full electric bass spectrum.
 
-[→ Get MODO Bass 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/12454-MODO-BASS-2?a_aid=69cb95abe1763&chan=art&data1=best-bass-guitar-vst-plugins)
+[→ Get MODO Bass 2](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/12454-MODO-BASS-2?a_aid=69cb95abe1763&chan=art&data1=best-bass-guitar-vst-plugins)
 
 ---
 

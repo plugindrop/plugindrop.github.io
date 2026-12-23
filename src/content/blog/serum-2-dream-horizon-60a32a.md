@@ -3,7 +3,7 @@ title: "40% Off Serum 2: Dream Horizon — Ambient Pad Sounds ($18)"
 description: "Dream Horizon, the Serum 2 preset pack from Noise Harmony, is currently $18 at ADSR Sounds, well under the $249 regular price and below the $249 typical..."
 pubDate: "2026-09-30T07:22:07Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/noise-harmony-serum-2-dream-horizon-serum-presets/?a_aid=plugindrop&data1=serum-2-dream-horizon-60a32a&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-2-dream-horizon-60a32a"
+affiliate: "https://www.adsrsounds.com/product/presets/noise-harmony-serum-2-dream-horizon-serum-presets/?a_aid=plugindrop&data1=serum-2-dream-horizon-60a32a&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-2-dream-horizon-60a32a&chan=art"
 heroImage: "/images/serum-2-dream-horizon-60a32a.jpg"
 score: 10.00
 rawScore: 12.63
@@ -15,7 +15,7 @@ draft: true
 ---
 If you only add one preset bank to your Serum 2 library this week, make it Dream Horizon — it's sitting close to the lowest price PluginDrop has ever tracked for it.
 
-**TL;DR:** Dream Horizon, the Serum 2 preset pack from Noise Harmony, is currently $18 at ADSR Sounds, well under the ~$249~~ regular price and below the $249 typical sale price PluginDrop has logged. That puts it within 5% of the $99 lowest price tracked since 2025-03-20. [Check the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/noise-harmony-serum-2-dream-horizon-serum-presets/?a_aid=plugindrop&data1=serum-2-dream-horizon-60a32a&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-2-dream-horizon-60a32a).
+**TL;DR:** Dream Horizon, the Serum 2 preset pack from Noise Harmony, is currently $18 at ADSR Sounds, well under the ~$249~~ regular price and below the $249 typical sale price PluginDrop has logged. That puts it within 5% of the $99 lowest price tracked since 2025-03-20. [Check the deal](https://www.adsrsounds.com/product/presets/noise-harmony-serum-2-dream-horizon-serum-presets/?a_aid=plugindrop&data1=serum-2-dream-horizon-60a32a&utm_source=plugindrop&utm_medium=article&utm_campaign=serum-2-dream-horizon-60a32a&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

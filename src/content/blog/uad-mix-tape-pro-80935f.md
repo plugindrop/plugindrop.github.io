@@ -50,7 +50,7 @@ UAD Mix Tape Pro is a tape emulation plugin bundle from Universal Audio, the com
 
 Universal Audio and its retail partners run promotions periodically, but discounts on newer plugin releases like this one aren't guaranteed to repeat on a fixed schedule.
 
-Ready to lock in the savings? [Get UAD Mix Tape Pro at $99 on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/17197-UAD-Mix-Tape-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-mix-tape-pro-80935f&chan=art&data1=uad-mix-tape-pro-80935f).
+Ready to lock in the savings? [Get UAD Mix Tape Pro at $99](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/17197-UAD-Mix-Tape-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-mix-tape-pro-80935f&chan=art&data1=uad-mix-tape-pro-80935f).
 
 ## Alternatives at a Glance
 
@@ -78,7 +78,7 @@ A: Universal Audio plugins are increasingly available as native plugins that don
 
 ## Get the Deal
 
-$50 off a mix bus tape emulation bundle is a straightforward way to add analog character to your mixes without hardware. [Get UAD Mix Tape Pro for $99 at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/17197-UAD-Mix-Tape-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-mix-tape-pro-80935f&chan=art&data1=uad-mix-tape-pro-80935f) before the price changes.
+$50 off a mix bus tape emulation bundle is a straightforward way to add analog character to your mixes without hardware. [Get UAD Mix Tape Pro for $99](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/17197-UAD-Mix-Tape-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=uad-mix-tape-pro-80935f&chan=art&data1=uad-mix-tape-pro-80935f) before the price changes.
 
 ## Is This Deal Worth It?
 

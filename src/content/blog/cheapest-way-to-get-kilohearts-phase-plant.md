@@ -27,7 +27,7 @@ Pricing in this guide comes from PluginDrop's own price history tracking, not fr
 | Typical sale (recurring) | $119 | Achievable on a normal sale cycle |
 | Lowest we've recorded | $92 | Lowest observed in our tracking window |
 
-[Check the current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-kilohearts-phase-plant).
+[Check the current price](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-kilohearts-phase-plant).
 
 ### How to read these tiers
 

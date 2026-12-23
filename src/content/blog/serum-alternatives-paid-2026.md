@@ -52,7 +52,7 @@ This guide compares those differences. It covers Phase Plant, Pigments, and Spir
 
 ## Final Thoughts
 
-Phase Plant is the strongest paid Serum alternative for producers who've hit the ceiling of fixed-architecture synthesis — its modular routing is a genuine capability upgrade, not a lateral substitution. Pigments is the better call when multi-engine versatility matters more than architectural freedom. Serum 2 holds the ecosystem advantage, but in 2026 that advantage only translates into a purchase recommendation if preset interoperability is an active workflow requirement rather than a theoretical comfort. [→ Get Phase Plant (via Plugin Boutique)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026) | [→ Get Pigments (via Plugin Boutique)](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026) | [→ Get Spire](https://www.reveal-sound.com/store/product/Spire_Synthesizer_License)
+Phase Plant is the strongest paid Serum alternative for producers who've hit the ceiling of fixed-architecture synthesis — its modular routing is a genuine capability upgrade, not a lateral substitution. Pigments is the better call when multi-engine versatility matters more than architectural freedom. Serum 2 holds the ecosystem advantage, but in 2026 that advantage only translates into a purchase recommendation if preset interoperability is an active workflow requirement rather than a theoretical comfort. [→ Get Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026) | [→ Get Pigments](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026) | [→ Get Spire](https://www.reveal-sound.com/store/product/Spire_Synthesizer_License)
 
 ---
 
@@ -85,11 +85,11 @@ The Kilohearts ecosystem argument is worth taking seriously. If you already use 
 
 **Best for:** Sound designers and producers who've hit the ceiling of Serum's fixed architecture and want modular routing without moving to a hardware-style modular environment.
 
-[→ Get Phase Plant (via Plugin Boutique)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026)
+[→ Get Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026)
 
 ---
 
-[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026)
+[View Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026)
 
 ## Pigments
 
@@ -113,7 +113,7 @@ The preset library shipped with Pigments covers ambient, cinematic, and contempo
 
 **Best for:** Producers who want a single synth covering wavetable, granular, and analog in one purchase, or who find Serum's mod routing opaque.
 
-[→ Get Pigments (via Plugin Boutique)](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026)
+[→ Get Pigments](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026)
 
 ---
 
@@ -207,7 +207,7 @@ A: It depends on genre: Spire's factory presets are most immediately deployable 
 
 Phase Plant is the strongest paid Serum alternative for producers who've hit the ceiling of fixed-architecture synthesis — its modular routing is a genuine capability upgrade, not a lateral substitution. Pigments is the better call when multi-engine versatility matters more than architectural freedom. Serum 2 holds the ecosystem advantage, but in 2026 that advantage only translates into a purchase recommendation if preset interoperability is an active workflow requirement rather than a theoretical comfort.
 
-[→ Get Phase Plant (via Plugin Boutique)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026) | [→ Get Pigments (via Plugin Boutique)](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026) | [→ Get Spire](https://www.reveal-sound.com/store/product/Spire_Synthesizer_License)
+[→ Get Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026) | [→ Get Pigments](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&chan=art&data1=serum-alternatives-paid-2026) | [→ Get Spire](https://www.reveal-sound.com/store/product/Spire_Synthesizer_License)
 
 ---
 

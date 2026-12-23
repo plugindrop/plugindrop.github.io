@@ -12,7 +12,7 @@ score: 3.82
 saleExpiry: "2026-05-14"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** NUGEN Audio has pushed a meaningful update to Halo Vision, adding precision analysis features that sharpen its spatial audio metering workflow. If immersive audio is part of your toolkit and you've been sitting on the fence, this update makes it a stronger buy. [Grab Halo Vision at Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/9680-Halo-Vision?utm_source=plugindrop&utm_medium=article&utm_campaign=nugen-audio-updates-halo-vision-with-new-precision-analysis-&a_aid=69cb95abe1763&chan=art&data1=nugen-audio-updates-halo-vision-with-new-precision-analysis-) — check the product page for current pricing.
+**TL;DR:** NUGEN Audio has pushed a meaningful update to Halo Vision, adding precision analysis features that sharpen its spatial audio metering workflow. If immersive audio is part of your toolkit and you've been sitting on the fence, this update makes it a stronger buy. [Grab Halo Vision](https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/9680-Halo-Vision?utm_source=plugindrop&utm_medium=article&utm_campaign=nugen-audio-updates-halo-vision-with-new-precision-analysis-&a_aid=69cb95abe1763&chan=art&data1=nugen-audio-updates-halo-vision-with-new-precision-analysis-) — check the product page for current pricing.
 
 ---
 
@@ -55,7 +55,7 @@ Halo Vision sits in a specialized corner of the plugin market — it's a profess
 
 NUGEN Audio doesn't run flash sales as frequently as some plugin brands — when they do discount, it tends to be during major sales events. If you catch a discount window, it's worth acting on.
 
-[Check current Halo Vision pricing at Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/9680-Halo-Vision?utm_source=plugindrop&utm_medium=article&utm_campaign=nugen-audio-updates-halo-vision-with-new-precision-analysis-&a_aid=69cb95abe1763&chan=art&data1=nugen-audio-updates-halo-vision-with-new-precision-analysis-)
+[Check current Halo Vision pricing](https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/9680-Halo-Vision?utm_source=plugindrop&utm_medium=article&utm_campaign=nugen-audio-updates-halo-vision-with-new-precision-analysis-&a_aid=69cb95abe1763&chan=art&data1=nugen-audio-updates-halo-vision-with-new-precision-analysis-)
 
 ---
 
@@ -89,7 +89,7 @@ A: The update adds new precision analysis features for spatial audio monitoring.
 
 NUGEN Audio has strengthened Halo Vision's position as a go-to spatial metering tool with this precision analysis update — if immersive audio is in your workflow, now is a solid time to add it.
 
-[Get Halo Vision at Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/9680-Halo-Vision?utm_source=plugindrop&utm_medium=article&utm_campaign=nugen-audio-updates-halo-vision-with-new-precision-analysis-&a_aid=69cb95abe1763&chan=art&data1=nugen-audio-updates-halo-vision-with-new-precision-analysis-)
+[Get Halo Vision](https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/9680-Halo-Vision?utm_source=plugindrop&utm_medium=article&utm_campaign=nugen-audio-updates-halo-vision-with-new-precision-analysis-&a_aid=69cb95abe1763&chan=art&data1=nugen-audio-updates-halo-vision-with-new-precision-analysis-)
 
 ---
 

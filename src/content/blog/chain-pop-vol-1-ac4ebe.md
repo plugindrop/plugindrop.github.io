@@ -3,7 +3,7 @@ title: "98% Off Chain Pop Vol 1 — Pop Music Presets ($869)"
 description: "Chain Pop Vol 1 is now on sale for 98% off at ADSR Sounds — a massive discount on a pop music preset pack normally priced at $869. This deal is ideal for..."
 pubDate: "2026-11-24T20:51:01Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/chain-pop-vol-1/?a_aid=plugindrop&data1=chain-pop-vol-1-ac4ebe&utm_source=plugindrop&utm_medium=article&utm_campaign=chain-pop-vol-1-ac4ebe"
+affiliate: "https://www.adsrsounds.com/product/presets/chain-pop-vol-1/?a_aid=plugindrop&data1=chain-pop-vol-1-ac4ebe&utm_source=plugindrop&utm_medium=article&utm_campaign=chain-pop-vol-1-ac4ebe&chan=art"
 heroImage: "/images/chain-pop-vol-1-ac4ebe.jpg"
 score: 9.82
 rawScore: 9.82
@@ -15,7 +15,7 @@ saleExpiry: "2026-12-24"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Chain Pop Vol 1 is now on sale for 98% off at ADSR Sounds — a massive discount on a pop music preset pack normally priced at ~~$869~~. This deal is ideal for producers looking to add catchy, versatile sounds to their workflow. [Get the deal here](https://www.adsrsounds.com/product/presets/chain-pop-vol-1/?a_aid=plugindrop&data1=chain-pop-vol-1-ac4ebe&utm_source=plugindrop&utm_medium=article&utm_campaign=chain-pop-vol-1-ac4ebe).
+**TL;DR:** Chain Pop Vol 1 is now on sale for 98% off at ADSR Sounds — a massive discount on a pop music preset pack normally priced at ~~$869~~. This deal is ideal for producers looking to add catchy, versatile sounds to their workflow. [Get the deal here](https://www.adsrsounds.com/product/presets/chain-pop-vol-1/?a_aid=plugindrop&data1=chain-pop-vol-1-ac4ebe&utm_source=plugindrop&utm_medium=article&utm_campaign=chain-pop-vol-1-ac4ebe&chan=art).
 
 <div class="video-embed">
 <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/2Nxc97Dsnws" title="98% Off Chain Pop Vol 1 — Pop Music Presets ($869) — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

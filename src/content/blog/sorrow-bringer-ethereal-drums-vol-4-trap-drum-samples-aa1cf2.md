@@ -3,7 +3,7 @@ title: "40% Off Sorrow Bringer Vol 4 — Ethereal Trap Drum Samples"
 description: "Sorrow Bringer Ethereal Drums Vol 4 is currently 40% off the regular $19.99 price at ADSR Sounds. It's a trap-focused drum sample pack built around..."
 pubDate: "2026-10-22T04:42:21Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples/?a_aid=plugindrop&data1=sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples-aa1cf2&utm_source=plugindrop&utm_medium=article&utm_campaign=sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples-aa1cf2"
+affiliate: "https://www.adsrsounds.com/product/presets/sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples/?a_aid=plugindrop&data1=sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples-aa1cf2&utm_source=plugindrop&utm_medium=article&utm_campaign=sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples-aa1cf2&chan=art"
 heroImage: "/images/sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples-aa1cf2.jpg"
 score: 5.01
 rawScore: 5.01
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-21"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Sorrow Bringer Ethereal Drums Vol 4 is currently 40% off the regular ~~$19.99~~ price at ADSR Sounds. It's a trap-focused drum sample pack built around atmospheric, ethereal textures rather than standard 808-and-hi-hat kits. If dark, moody trap is your lane, this is worth a look while the [40% discount is live](https://www.adsrsounds.com/product/presets/sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples/?a_aid=plugindrop&data1=sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples-aa1cf2&utm_source=plugindrop&utm_medium=article&utm_campaign=sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples-aa1cf2).
+**TL;DR:** Sorrow Bringer Ethereal Drums Vol 4 is currently 40% off the regular ~~$19.99~~ price at ADSR Sounds. It's a trap-focused drum sample pack built around atmospheric, ethereal textures rather than standard 808-and-hi-hat kits. If dark, moody trap is your lane, this is worth a look while the [40% discount is live](https://www.adsrsounds.com/product/presets/sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples/?a_aid=plugindrop&data1=sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples-aa1cf2&utm_source=plugindrop&utm_medium=article&utm_campaign=sorrow-bringer-ethereal-drums-vol-4-trap-drum-samples-aa1cf2&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

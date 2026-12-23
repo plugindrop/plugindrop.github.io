@@ -118,14 +118,25 @@ export function evidenceLine(card) {
 }
 
 // A price note only helps when it tells cards apart: past `max` repeats of the same sentence on one page the later cards go without it (the badge and price plate still state the deal).
+// Same rule for the kind sentence (only when it is the generic dictionary line, never a product's own tagline; the kind chip stays) and for the "Usually on sale" tag.
+// Call it on the final display order.
 export function capRepeatedNotes(cards, max = 2) {
   const seen = new Map();
+  const count = (k) => { const n = (seen.get(k) ?? 0) + 1; seen.set(k, n); return n; };
   return cards.map((card) => {
-    if (!card.evidence) return card;
-    const n = (seen.get(card.evidence) ?? 0) + 1;
-    seen.set(card.evidence, n);
-    return n > max ? { ...card, evidence: '' } : card;
+    let out = card;
+    if (card.evidence && count(`e:${card.evidence}`) > max) out = { ...out, evidence: '' };
+    if (card.support?.source === 'kind' && card.support.text && count(`k:${card.support.text}`) > max) out = { ...out, support: { ...card.support, text: null } };
+    if (card.trust && card.trust !== 'ok' && count('u') > max) out = { ...out, usuallyTag: false };
+    return out;
   });
+}
+
+// Same cap across several card groups shown on one page (e.g. two picks per brand): groups keep their shape, the cap runs over them in page order.
+export function capGroupedNotes(groups, max = 2) {
+  const capped = capRepeatedNotes(groups.flat(), max);
+  let i = 0;
+  return groups.map(g => g.map(() => capped[i++]));
 }
 
 // Detail line for the hero: the recorded low (if any), the regular price and how many full-price checks back it.

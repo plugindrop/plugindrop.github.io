@@ -277,7 +277,7 @@ iZotope RX Elements — Repair First, Degrade Second
 
 - **Why upgrade:** iZotope Vinyl adds lo-fi artifacts — RX Elements removes the wrong ones before you start. If your workflow involves sample flipping or recorded sources with broadband noise, hum, or clicks you did not intend, RX Elements' spectral repair and noise reduction tools let you clean the source before applying intentional degradation. It is a workflow tool, not a lo-fi plugin itself: it gives you control over which artifacts stay.
 
-[→ Get iZotope RX Elements (via Plugin Boutique)](https://www.pluginboutique.com/search?q=iZotope%20RX&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-plugins-for-lofi-beats&chan=art&data1=best-plugins-for-lofi-beats)
+[→ Get iZotope RX Elements](https://www.pluginboutique.com/search?q=iZotope%20RX&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-plugins-for-lofi-beats&chan=art&data1=best-plugins-for-lofi-beats)
 
 ---
 

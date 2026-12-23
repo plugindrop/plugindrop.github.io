@@ -66,7 +66,7 @@ A: Trial availability varies by developer — check the product page for demo op
 
  crossed out, $19 in your cart.  At this price, it's a straightforward pickup.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/8862-Usynth-Core?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=usynth-core-0be891&chan=art&data1=usynth-core-0be891)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/4-Synth/8862-Usynth-Core?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=usynth-core-0be891&chan=art&data1=usynth-core-0be891)
 
 ---
 

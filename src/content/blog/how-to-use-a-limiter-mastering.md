@@ -41,7 +41,7 @@ This is why every modern mastering limiter includes a true peak (ISP) mode, and 
 
 For CD delivery, -0.3 dBFS is a common ceiling. Developer documentation confirms that ISP protection is applied independently of the main limiting algorithm, which means the character of the main algorithm remains intact while true peak compliance is handled separately. The Transparent algorithm suits material that needs clean limiting with minimal character addition, and the Aggressive or Bus Power algorithms for electronic music that benefits from slight saturation-adjacent density. **Setting:** Output ceiling at -1.0 dBTP, ISP mode enabled.
 
-Start with the Transparent algorithm. Input gain set at 0 — you'll add gain in Step 2. [→ Get FabFilter Pro-L 2 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-a-limiter-mastering)
+Start with the Transparent algorithm. Input gain set at 0 — you'll add gain in Step 2. [→ Get FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-a-limiter-mastering)
 
 ---
 
@@ -76,7 +76,7 @@ It is priced low. The per-module architecture is particularly useful for underst
 
 A practical mastering starting point: attack at 0.1ms, release at 80ms, auto release enabled. The RMS compressor module preceding the peak limiter can add gentle density (ratio 1.5:1, threshold at -10 dB) that reduces the dynamic load reaching the peak limiter, which often results in more transparent final limiting. **Setting:** Peak Limiter attack 0.1ms, release 80ms, auto release on.
 
-True Peak module output at -1.0 dBTP. [→ Get Limiter 6 GE (via Plugin Boutique)](https://www.pluginboutique.com/search?q=Limiter%206%20GE&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=how-to-use-a-limiter-mastering&chan=art&data1=how-to-use-a-limiter-mastering)
+True Peak module output at -1.0 dBTP. [→ Get Limiter 6 GE](https://www.pluginboutique.com/search?q=Limiter%206%20GE&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=how-to-use-a-limiter-mastering&chan=art&data1=how-to-use-a-limiter-mastering)
 
 ---
 
@@ -96,7 +96,7 @@ In FabFilter Pro-L 2 specifically: the Transparent algorithm is the clean option
 
 Mastering limiting in 2026 is fundamentally a loudness compliance and transient control problem, not a volume race. Start with the true peak ceiling at -1.0 dBTP — this is non-negotiable for streaming delivery. Adjust input gain to hit your LUFS target for the platform. Set release to auto or 80ms and listen for pumping artifacts.
 
-Choose between transparent and aggressive algorithm modes based on whether the genre benefits from limiting character or demands invisibility. The free W1 Limiter handles everything a new mastering engineer needs to learn the fundamentals. Limiter 6 GE adds per-stage visibility and control at a modest price. FabFilter Pro-L 2 is a paid limiter with multiple algorithms — the tool to consider when you want algorithmic flexibility. [→ Get FabFilter Pro-L 2 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-a-limiter-mastering)
+Choose between transparent and aggressive algorithm modes based on whether the genre benefits from limiting character or demands invisibility. The free W1 Limiter handles everything a new mastering engineer needs to learn the fundamentals. Limiter 6 GE adds per-stage visibility and control at a modest price. FabFilter Pro-L 2 is a paid limiter with multiple algorithms — the tool to consider when you want algorithmic flexibility. [→ Get FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-a-limiter-mastering)
 
 ---
 
@@ -138,7 +138,7 @@ Suggested starting point: set the output ceiling to a conservative true-peak lev
 
 Last recorded sale: $149.00 on 2026-10-16.
 
-[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-a-limiter-mastering)
+[View FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-a-limiter-mastering)
 
 [Watch FabFilter Pro-L 2 demo](https://www.youtube.com/watch?v=RSQoMiZkuGI)
 
@@ -184,7 +184,7 @@ For attack and release, Limiter 6 GE's peak limiter module provides independent 
 
 **Setting:** Peak Limiter attack 0.1ms, release 80ms, auto release on. True Peak module output at -1.0 dBTP.
 
-[→ Get Limiter 6 GE (via Plugin Boutique)](https://www.pluginboutique.com/search?q=Limiter%206%20GE&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=how-to-use-a-limiter-mastering&chan=art&data1=how-to-use-a-limiter-mastering)
+[→ Get Limiter 6 GE](https://www.pluginboutique.com/search?q=Limiter%206%20GE&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=how-to-use-a-limiter-mastering&chan=art&data1=how-to-use-a-limiter-mastering)
 
 ---
 
@@ -230,7 +230,7 @@ Mastering limiting in 2026 is fundamentally a loudness compliance and transient 
 
 The free W1 Limiter handles everything a new mastering engineer needs to learn the fundamentals. Limiter 6 GE adds per-stage visibility and control at a modest price. FabFilter Pro-L 2 is a paid limiter with multiple algorithms — the tool to consider when you want algorithmic flexibility.
 
-[→ Get FabFilter Pro-L 2 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-a-limiter-mastering)
+[→ Get FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-a-limiter-mastering)
 
 ---
 

@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-08-18"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Space Age 555 is currently ~~$69~~ **$35** at Plugin Boutique, a 49% discount. If you want a retro-flavored reverb effect for less than the price of most single plugins, this is a straightforward way to add one to your rack. [Grab the deal at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/13936-Space-Age-555?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=space-age-555-17dbe2&chan=art&data1=space-age-555-17dbe2).
+**TL;DR:** Space Age 555 is currently ~~$69~~ **$35** at Plugin Boutique, a 49% discount. If you want a retro-flavored reverb effect for less than the price of most single plugins, this is a straightforward way to add one to your rack. [Grab the deal](https://www.pluginboutique.com/product/2-Effects/17-Reverb/13936-Space-Age-555?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=space-age-555-17dbe2&chan=art&data1=space-age-555-17dbe2).
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $69
@@ -49,7 +49,7 @@ Space Age 555 is an audio effects plugin listed in Plugin Boutique's Reverb cate
 
 Plugin Boutique runs frequent sitewide and developer-specific promotions, so discounts like this one do resurface periodically, though the exact cadence and depth vary by title.
 
-[Check the current deal price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/13936-Space-Age-555?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=space-age-555-17dbe2&chan=art&data1=space-age-555-17dbe2).
+[Check the current deal price](https://www.pluginboutique.com/product/2-Effects/17-Reverb/13936-Space-Age-555?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=space-age-555-17dbe2&chan=art&data1=space-age-555-17dbe2).
 
 ## Alternatives at a Glance
 
@@ -77,7 +77,7 @@ A: Deal pricing on Plugin Boutique is typically time-limited or stock-limited.
 
 ## Get the Deal
 
-Space Age 555 is $35 instead of $69 right now, a 49% saving while the promotion lasts. [Get Space Age 555 at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/13936-Space-Age-555?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=space-age-555-17dbe2&chan=art&data1=space-age-555-17dbe2).
+Space Age 555 is $35 instead of $69 right now, a 49% saving while the promotion lasts. [Get Space Age 555](https://www.pluginboutique.com/product/2-Effects/17-Reverb/13936-Space-Age-555?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=space-age-555-17dbe2&chan=art&data1=space-age-555-17dbe2).
 
 ## Is This Deal Worth It?
 

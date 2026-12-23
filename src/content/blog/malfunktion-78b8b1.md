@@ -3,7 +3,7 @@ title: "40% Off Malfunktion"
 description: "Malfunktion is currently 40% off at ADSR Sounds — drop from $32.95 down to $19.77. That's over $13 in savings on a synth preset pack built for..."
 pubDate: "2026-07-01T15:22:55Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/malfunktion/?a_aid=plugindrop&data1=malfunktion-78b8b1&utm_source=plugindrop&utm_medium=article&utm_campaign=malfunktion-78b8b1"
+affiliate: "https://www.adsrsounds.com/product/presets/malfunktion/?a_aid=plugindrop&data1=malfunktion-78b8b1&utm_source=plugindrop&utm_medium=article&utm_campaign=malfunktion-78b8b1&chan=art"
 heroImage: "/images/malfunktion-78b8b1.jpg"
 score: 6.25
 dealPrice: "$19.77"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-07-31"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Malfunktion is currently 40% off at ADSR Sounds — drop from ~~$32.95~~ down to **$19.77**. That's over $13 in savings on a synth preset pack built for producers who want versatile, characterful sound design material. [Grab it here while the deal is live.](https://www.adsrsounds.com/product/presets/malfunktion/?a_aid=plugindrop&data1=malfunktion-78b8b1&utm_source=plugindrop&utm_medium=article&utm_campaign=malfunktion-78b8b1)
+**TL;DR:** Malfunktion is currently 40% off at ADSR Sounds — drop from ~~$32.95~~ down to **$19.77**. That's over $13 in savings on a synth preset pack built for producers who want versatile, characterful sound design material. [Grab it here while the deal is live.](https://www.adsrsounds.com/product/presets/malfunktion/?a_aid=plugindrop&data1=malfunktion-78b8b1&utm_source=plugindrop&utm_medium=article&utm_campaign=malfunktion-78b8b1&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $32.95
@@ -60,7 +60,7 @@ Malfunktion is a synth preset pack available on ADSR Sounds, designed to give pr
 
 A 40% discount is a meaningful cut — not every preset pack on ADSR Sounds reaches this discount tier. ADSR Sounds does run periodic sales across its catalog, but 40% off represents a solid window for this title.
 
-[Get Malfunktion for $19.77 at ADSR Sounds →](https://www.adsrsounds.com/product/presets/malfunktion/?a_aid=plugindrop&data1=malfunktion-78b8b1&utm_source=plugindrop&utm_medium=article&utm_campaign=malfunktion-78b8b1)
+[Get Malfunktion for $19.77 →](https://www.adsrsounds.com/product/presets/malfunktion/?a_aid=plugindrop&data1=malfunktion-78b8b1&utm_source=plugindrop&utm_medium=article&utm_campaign=malfunktion-78b8b1&chan=art)
 
 ---
 
@@ -95,7 +95,7 @@ A: Check the ADSR Sounds website directly for their current refund and return po
 
 Malfunktion is 40% off right now — ~~$32.95~~ down to **$19.77** at ADSR Sounds. That's a straightforward saving with no bundle complexity.
 
-[Grab Malfunktion at $19.77 →](https://www.adsrsounds.com/product/presets/malfunktion/?a_aid=plugindrop&data1=malfunktion-78b8b1&utm_source=plugindrop&utm_medium=article&utm_campaign=malfunktion-78b8b1)
+[Grab Malfunktion at $19.77 →](https://www.adsrsounds.com/product/presets/malfunktion/?a_aid=plugindrop&data1=malfunktion-78b8b1&utm_source=plugindrop&utm_medium=article&utm_campaign=malfunktion-78b8b1&chan=art)
 
 ---
 

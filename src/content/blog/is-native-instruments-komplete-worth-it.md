@@ -94,7 +94,7 @@ But value-per-plugin only matters if you actually use those plugins.
 
 **Best for:** Composers and session producers who regularly need orchestral, cinematic, or ethnically diverse instrument depth.
 
-[→ Get Komplete 26 Ultimate on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/17259-Komplete-26-Ultimate?a_aid=69cb95abe1763&chan=art&data1=is-native-instruments-komplete-worth-it)
+[→ Get Komplete 26 Ultimate](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/17259-Komplete-26-Ultimate?a_aid=69cb95abe1763&chan=art&data1=is-native-instruments-komplete-worth-it)
 
 ---
 
@@ -118,7 +118,7 @@ The Collector's Edition targets professional composers, sound designers, and stu
 
 **Best for:** Professional composers and sound designers who need the complete NI catalog as a core daily toolset.
 
-[→ Get Komplete on Plugin Boutique](https://www.pluginboutique.com/search?q=KOMPLETE+26+Collector+s+Edition&a_aid=69cb95abe1763&chan=art&data1=is-native-instruments-komplete-worth-it)
+[→ Get Komplete](https://www.pluginboutique.com/search?q=KOMPLETE+26+Collector+s+Edition&a_aid=69cb95abe1763&chan=art&data1=is-native-instruments-komplete-worth-it)
 
 ---
 
@@ -150,7 +150,7 @@ Arturia V Collection 11 — The Synthesis Alternative
 
 - **Why upgrade:** If your workflow is synthesis-first and Kontakt's sample library access is not a priority, V Collection 11 makes a more focused case than any Komplete tier. Developer documentation confirms Arturia's use of physical modeling and circuit simulation methodologies across its emulations. V Collection includes Minimoog, Prophet-5, and Juno-60 emulations. Komplete's synthesizer roster includes Massive X and Reaktor 6, but its focus is not vintage hardware emulation.
 
-[→ Get Arturia V Collection 11 (via Plugin Boutique)](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=is-native-instruments-komplete-worth-it)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=is-native-instruments-komplete-worth-it)
 
 ---
 
@@ -204,7 +204,7 @@ A: Native Instruments has released native Apple Silicon support across the Kompl
 
 Komplete 26 Standard is worth buying during NI's regular sales if Kontakt is part of your workflow — the bundle economics hold, and the included instruments cover enough ground for most production styles without requiring you to build a library from scratch. If synthesis is your primary focus and sample-based production is not in your workflow, Arturia V Collection 11 is the more targeted and arguably stronger purchase at comparable sale pricing.
 
-[→ Get Native Instruments Komplete (via Plugin Boutique)](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=is-native-instruments-komplete-worth-it)
+[→ Get Native Instruments Komplete 26](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/17256-Komplete-26-Standard?a_aid=69cb95abe1763&chan=art&data1=is-native-instruments-komplete-worth-it)
 
 ---
 

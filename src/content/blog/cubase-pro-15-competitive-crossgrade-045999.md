@@ -46,7 +46,7 @@ Cubase Pro 15 is Steinberg's professional-tier digital audio workstation, coveri
 
 Verify current pricing on the product page — deals can change without notice.
 
-[Get Cubase Pro 15 Competitive Crossgrade at Plugin Boutique →](https://www.pluginboutique.com/product/3-Studio-Tools/23-DAW/16171-Cubase-Pro-15-Competitive-Crossgrade?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=cubase-pro-15-competitive-crossgrade-045999&chan=art&data1=cubase-pro-15-competitive-crossgrade-045999)
+[Get Cubase Pro 15 Competitive Crossgrade →](https://www.pluginboutique.com/product/3-Studio-Tools/23-DAW/16171-Cubase-Pro-15-Competitive-Crossgrade?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=cubase-pro-15-competitive-crossgrade-045999&chan=art&data1=cubase-pro-15-competitive-crossgrade-045999)
 
 ---
 
@@ -79,7 +79,7 @@ A: Check Steinberg's official product page for current macOS and Windows compati
 
 **$251.99**  If the timing lines up with your workflow plans, this is a deal worth acting on.
 
-[Grab Cubase Pro 15 at Plugin Boutique →](https://www.pluginboutique.com/product/3-Studio-Tools/23-DAW/16171-Cubase-Pro-15-Competitive-Crossgrade?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=cubase-pro-15-competitive-crossgrade-045999&chan=art&data1=cubase-pro-15-competitive-crossgrade-045999)
+[Grab Cubase Pro 15 →](https://www.pluginboutique.com/product/3-Studio-Tools/23-DAW/16171-Cubase-Pro-15-Competitive-Crossgrade?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=cubase-pro-15-competitive-crossgrade-045999&chan=art&data1=cubase-pro-15-competitive-crossgrade-045999)
 
 ---
 

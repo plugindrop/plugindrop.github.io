@@ -3,7 +3,7 @@ title: "40% Off Mycrazything Lo-Fi Latin Percussions Vol 2 — For Lo-Fi Beats"
 description: "Mycrazything Records' Lo-Fi Latin Percussions Vol 2 is 40% off its $13 regular price at ADSR Sounds. It's a sample pack built around vintage-style Latin..."
 pubDate: "2026-10-24T04:57:49Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-latin-percussions-vol-2-samples/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-latin-percussions-vol-2-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-latin-percussions-vol-2-samples"
+affiliate: "https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-latin-percussions-vol-2-samples/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-latin-percussions-vol-2-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-latin-percussions-vol-2-samples&chan=art"
 heroImage: "/images/mycrazything-records-lo-fi-latin-percussions-vol-2-samples.jpg"
 score: 5.01
 rawScore: 5.01
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-23"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Mycrazything Records' Lo-Fi Latin Percussions Vol 2 is 40% off its ~~$13~~ regular price at ADSR Sounds. It's a sample pack built around vintage-style Latin percussion for producers working in lo-fi, boom bap, and sample-based hip-hop. [Get Lo-Fi Latin Percussions Vol 2 at ADSR Sounds](https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-latin-percussions-vol-2-samples/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-latin-percussions-vol-2-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-latin-percussions-vol-2-samples).
+**TL;DR:** Mycrazything Records' Lo-Fi Latin Percussions Vol 2 is 40% off its ~~$13~~ regular price at ADSR Sounds. It's a sample pack built around vintage-style Latin percussion for producers working in lo-fi, boom bap, and sample-based hip-hop. [Get Lo-Fi Latin Percussions Vol 2](https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-latin-percussions-vol-2-samples/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-latin-percussions-vol-2-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-latin-percussions-vol-2-samples&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -33,7 +33,7 @@ Drop these percussion hits into the rhythm section of a beat alongside a core dr
 Skip this pack if your work doesn't call for Latin percussion or a lo-fi aesthetic, since the content is tailored to that specific niche rather than general-purpose drums. Skip it too if you already own Lo-Fi Latin Percussions Vol 1 and are looking for a dramatically different sound rather than more material in the same vein. If you rely on a particular sampler or plugin format for your workflow, check the product page to confirm the included files match your setup before buying, since format details aren't listed here.
 
 ## Pricing and deal details
-ADSR Sounds has Lo-Fi Latin Percussions Vol 2 at 40% off its regular $13 price. That's a sizeable percentage cut on a pack that was already inexpensive to begin with.[Grab the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-latin-percussions-vol-2-samples/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-latin-percussions-vol-2-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-latin-percussions-vol-2-samples).
+ADSR Sounds has Lo-Fi Latin Percussions Vol 2 at 40% off its regular $13 price. That's a sizeable percentage cut on a pack that was already inexpensive to begin with.[Grab the deal](https://www.adsrsounds.com/product/presets/mycrazything-records-lo-fi-latin-percussions-vol-2-samples/?a_aid=plugindrop&data1=mycrazything-records-lo-fi-latin-percussions-vol-2-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=mycrazything-records-lo-fi-latin-percussions-vol-2-samples&chan=art).
 
 ## FAQ
 

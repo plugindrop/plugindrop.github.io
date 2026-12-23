@@ -38,7 +38,7 @@ This kind of plugin sits on a DI or re-amp guitar track, replacing or supplement
 
 ## Pricing and deal details
 
-Paradise Guitar Studio V2 has a regular price of $199, and it's currently 25% off at Plugin Boutique. Check the product page for current pricing before checkout, since sale pricing can change. [See the current deal on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/18431-Paradise-Guitar-Studio-V2?a_aid=69cb95abe1763&chan=art&data1=paradise-guitar-studio-v2-4b2f71&utm_source=plugindrop&utm_medium=article&utm_campaign=paradise-guitar-studio-v2-4b2f71).
+Paradise Guitar Studio V2 has a regular price of $199, and it's currently 25% off at Plugin Boutique. Check the product page for current pricing before checkout, since sale pricing can change. [See the current deal](https://www.pluginboutique.com/product/2-Effects/18-Amp-Simulator/18431-Paradise-Guitar-Studio-V2?a_aid=69cb95abe1763&chan=art&data1=paradise-guitar-studio-v2-4b2f71&utm_source=plugindrop&utm_medium=article&utm_campaign=paradise-guitar-studio-v2-4b2f71).
 
 ## Skip it if
 

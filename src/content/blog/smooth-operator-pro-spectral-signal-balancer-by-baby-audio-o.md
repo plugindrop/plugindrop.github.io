@@ -38,7 +38,7 @@ Baby Audio has built a strong reputation in the plugin community, and Smooth Ope
 
  Baby Audio doesn't run deep discounts constantly, so a ~39% cut is worth paying attention to if this plugin has been on your radar. That said, Plugin Boutique occasionally features Baby Audio in broader sales events, so there's historical precedent for deals in this price range.
 
-[Pick up Smooth Operator Pro for $79 at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/16-EQ/14607-Smooth-Operator-Pro?utm_source=plugindrop&utm_medium=article&utm_campaign=smooth-operator-pro-spectral-signal-balancer-by-baby-audio-o&a_aid=69cb95abe1763&chan=art&data1=smooth-operator-pro-spectral-signal-balancer-by-baby-audio-o)
+[Pick up Smooth Operator Pro for $79 →](https://www.pluginboutique.com/product/2-Effects/16-EQ/14607-Smooth-Operator-Pro?utm_source=plugindrop&utm_medium=article&utm_campaign=smooth-operator-pro-spectral-signal-balancer-by-baby-audio-o&a_aid=69cb95abe1763&chan=art&data1=smooth-operator-pro-spectral-signal-balancer-by-baby-audio-o)
 
 ## Alternatives at a Glance
 
@@ -65,7 +65,7 @@ A: Check Baby Audio's official site for current activation and licensing details
 
 A well-regarded spectral balancer doesn't come around every week. 
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14607-Smooth-Operator-Pro?utm_source=plugindrop&utm_medium=article&utm_campaign=smooth-operator-pro-spectral-signal-balancer-by-baby-audio-o&a_aid=69cb95abe1763&chan=art&data1=smooth-operator-pro-spectral-signal-balancer-by-baby-audio-o)
+[Check current price](https://www.pluginboutique.com/product/2-Effects/16-EQ/14607-Smooth-Operator-Pro?utm_source=plugindrop&utm_medium=article&utm_campaign=smooth-operator-pro-spectral-signal-balancer-by-baby-audio-o&a_aid=69cb95abe1763&chan=art&data1=smooth-operator-pro-spectral-signal-balancer-by-baby-audio-o)
 
 ---
 

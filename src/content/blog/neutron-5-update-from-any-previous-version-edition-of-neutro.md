@@ -67,7 +67,7 @@ iZotope does run periodic upgrade promotions, but 25% off on update pricing is a
 
 > Verify current pricing on the product page — deals can change without notice.
 
-[Grab the Neutron 5 update at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13566-Neutron-5-Update-from-any-previous-version-edition-of-Neutron?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=neutron-5-update-from-any-previous-version-edition-of-neutro&chan=art&data1=neutron-5-update-from-any-previous-version-edition-of-neutro)
+[Grab the Neutron 5 update →](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13566-Neutron-5-Update-from-any-previous-version-edition-of-Neutron?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=neutron-5-update-from-any-previous-version-edition-of-neutro&chan=art&data1=neutron-5-update-from-any-previous-version-edition-of-neutro)
 
 ---
 
@@ -100,7 +100,7 @@ A: iZotope offers both perpetual and subscription options across their product l
 
 ## Get the Deal
 
-$50 off an iZotope Neutron upgrade doesn't happen constantly — if you've been on an older version and have been waiting for the right moment, this is a legitimate reason to move. [Claim the 25% discount on Neutron 5 at Plugin Boutique.](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13566-Neutron-5-Update-from-any-previous-version-edition-of-Neutron?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=neutron-5-update-from-any-previous-version-edition-of-neutro&chan=art&data1=neutron-5-update-from-any-previous-version-edition-of-neutro)
+$50 off an iZotope Neutron upgrade doesn't happen constantly — if you've been on an older version and have been waiting for the right moment, this is a legitimate reason to move. [Claim the 25% discount on Neutron 5.](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13566-Neutron-5-Update-from-any-previous-version-edition-of-Neutron?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=neutron-5-update-from-any-previous-version-edition-of-neutro&chan=art&data1=neutron-5-update-from-any-previous-version-edition-of-neutro)
 
 ## Related Guides
 

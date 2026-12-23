@@ -52,7 +52,7 @@ Let's be honest: this is essentially full price. The $30.70 difference is a roun
 
 > Verify current pricing on the product page — deals can change without notice.
 
-[View Bull Sub Machine on Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/15367-Bull-Sub-Machine?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bull-sub-machine-7e2f84&chan=art&data1=bull-sub-machine-7e2f84)
+[View Bull Sub Machine →](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/15367-Bull-Sub-Machine?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bull-sub-machine-7e2f84&chan=art&data1=bull-sub-machine-7e2f84)
 
 ## Alternatives at a Glance
 
@@ -82,7 +82,7 @@ A: Based on its classification as a sub-bass enhancer, it's most relevant for ba
 
 The discount is negligible, so this is a straight-up purchase decision based on the plugin's value to your workflow. If sub-bass enhancement belongs in your toolkit, it's available now.
 
-[Pick up Bull Sub Machine on Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/15367-Bull-Sub-Machine?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bull-sub-machine-7e2f84&chan=art&data1=bull-sub-machine-7e2f84)
+[Pick up Bull Sub Machine →](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/15367-Bull-Sub-Machine?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bull-sub-machine-7e2f84&chan=art&data1=bull-sub-machine-7e2f84)
 
 ## Related Guides
 

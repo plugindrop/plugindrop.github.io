@@ -16,6 +16,8 @@ draft: false
 
 **TL;DR:** The current version is RX 12, not RX 11. The three editions differ mainly in how many modules and plugins they include. This page sticks to what the vendor documents: prices, editions, what is new, and system requirements. We have not tested it hands-on.
 
+Tracked price history: [RX 12 Elements](/plugin-prices/izotope-rx-12-elements/), [RX 12 Standard](/plugin-prices/izotope-rx-12-standard/), [RX 12 Advanced](/plugin-prices/izotope-rx-12-advanced/).
+
 Prices are the list prices shown on izotope.com (checke
 
 ## Introduction

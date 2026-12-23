@@ -14,7 +14,7 @@ discount: "25% OFF"
 saleExpiry: "2024-12-12"
 draft: false
 ---
-**TL;DR:** FabFilter Pro-Q 4 is down to $149 from a ~~$199~~ regular price at Plugin Boutique, a 25% cut on one of the most widely used equalizers in mixing and mastering. PluginDrop has tracked this plugin since 2024-12-12 across 54 observations, and $149 is the typical sale price rather than a new low. [Check the current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-d3b005&utm_source=plugindrop&utm_medium=article&utm_campaign=fabfilter-pro-q-4-d3b005).
+**TL;DR:** FabFilter Pro-Q 4 is down to $149 from a ~~$199~~ regular price at Plugin Boutique, a 25% cut on one of the most widely used equalizers in mixing and mastering. PluginDrop has tracked this plugin since 2024-12-12 across 54 observations, and $149 is the typical sale price rather than a new low. [Check the current price](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-4-d3b005&utm_source=plugindrop&utm_medium=article&utm_campaign=fabfilter-pro-q-4-d3b005).
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale

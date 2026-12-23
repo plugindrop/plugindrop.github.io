@@ -52,7 +52,7 @@ The Oxford Inflator in particular has a long-standing reputation on mixing and m
 
 > **Note:** Verify current pricing on the product page — deals can change without notice.
 
-[See current pricing and buy at Plugin Boutique.](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/16123-Sonnox-Producer-Power-Bundle-Oxford-Inflator-Oxford-Limiter?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=sonnox-producer-power-bundle-oxford-inflator-limiter-on-sale&chan=art&data1=sonnox-producer-power-bundle-oxford-inflator-limiter-on-sale)
+[See current pricing and buy.](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/16123-Sonnox-Producer-Power-Bundle-Oxford-Inflator-Oxford-Limiter?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=sonnox-producer-power-bundle-oxford-inflator-limiter-on-sale&chan=art&data1=sonnox-producer-power-bundle-oxford-inflator-limiter-on-sale)
 
 ---
 
@@ -83,7 +83,7 @@ A: Sonnox sometimes offers upgrade pricing for existing license holders. Check t
 
 ## Where to Buy
 
-Two professional mastering tools for $49 — the Sonnox Producer Power Bundle is a straightforward value add for anyone building out a mixing or mastering signal chain. [Pick it up at Plugin Boutique while the deal is active.](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/16123-Sonnox-Producer-Power-Bundle-Oxford-Inflator-Oxford-Limiter?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=sonnox-producer-power-bundle-oxford-inflator-limiter-on-sale&chan=art&data1=sonnox-producer-power-bundle-oxford-inflator-limiter-on-sale)
+Two professional mastering tools for $49 — the Sonnox Producer Power Bundle is a straightforward value add for anyone building out a mixing or mastering signal chain. [Pick it up while the deal is active.](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/16123-Sonnox-Producer-Power-Bundle-Oxford-Inflator-Oxford-Limiter?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=sonnox-producer-power-bundle-oxford-inflator-limiter-on-sale&chan=art&data1=sonnox-producer-power-bundle-oxford-inflator-limiter-on-sale)
 
 ---
 

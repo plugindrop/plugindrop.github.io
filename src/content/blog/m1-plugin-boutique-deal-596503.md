@@ -49,7 +49,7 @@ Korg's legacy plugins don't go on deep discount frequently, which makes Plugin B
 
 > **Note:** Verify current pricing on the product page — deals can change.
 
-[Check the current deal price at Plugin Boutique.](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11198-M1?utm_source=plugindrop&utm_medium=article&utm_campaign=m1-plugin-boutique-deal-596503&a_aid=69cb95abe1763&chan=art&data1=m1-plugin-boutique-deal-596503)
+[Check the current deal price.](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11198-M1?utm_source=plugindrop&utm_medium=article&utm_campaign=m1-plugin-boutique-deal-596503&a_aid=69cb95abe1763&chan=art&data1=m1-plugin-boutique-deal-596503)
 
 ---
 
@@ -85,7 +85,7 @@ A: The plugin uses the same waveform data and synthesis architecture as the orig
 
 The Korg M1 plugin is a piece of synthesis history — and getting it at a discount is a genuine win for any producer's toolkit. Don't sleep on this one.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11198-M1?utm_source=plugindrop&utm_medium=article&utm_campaign=m1-plugin-boutique-deal-596503&a_aid=69cb95abe1763&chan=art&data1=m1-plugin-boutique-deal-596503)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11198-M1?utm_source=plugindrop&utm_medium=article&utm_campaign=m1-plugin-boutique-deal-596503&a_aid=69cb95abe1763&chan=art&data1=m1-plugin-boutique-deal-596503)
 
 ---
 

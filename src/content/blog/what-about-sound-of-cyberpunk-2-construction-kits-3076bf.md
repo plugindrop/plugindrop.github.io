@@ -3,7 +3,7 @@ title: "50% Off Cyberpunk 2 Kits — Dark Synthwave Sound Design"
 description: "What About Sound's Cyberpunk 2 Construction Kits are 50% off the regular $29.9 price at ADSR Sounds right now. If you build electronic, synthwave, or..."
 pubDate: "2026-10-27T15:37:08Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "sample-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/what-about-sound-of-cyberpunk-2-construction-kits/?a_aid=plugindrop&data1=what-about-sound-of-cyberpunk-2-construction-kits-3076bf&utm_source=plugindrop&utm_medium=article&utm_campaign=what-about-sound-of-cyberpunk-2-construction-kits-3076bf"
+affiliate: "https://www.adsrsounds.com/product/presets/what-about-sound-of-cyberpunk-2-construction-kits/?a_aid=plugindrop&data1=what-about-sound-of-cyberpunk-2-construction-kits-3076bf&utm_source=plugindrop&utm_medium=article&utm_campaign=what-about-sound-of-cyberpunk-2-construction-kits-3076bf&chan=art"
 heroImage: "/images/what-about-sound-of-cyberpunk-2-construction-kits-3076bf.jpg"
 score: 5.45
 rawScore: 5.45
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-26"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** What About Sound's Cyberpunk 2 Construction Kits are 50% off the regular ~~$29.9~~ price at ADSR Sounds right now. If you build electronic, synthwave, or cinematic tracks and want a themed starting point instead of a blank session, this is worth a look at half price. [Grab the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/what-about-sound-of-cyberpunk-2-construction-kits/?a_aid=plugindrop&data1=what-about-sound-of-cyberpunk-2-construction-kits-3076bf&utm_source=plugindrop&utm_medium=article&utm_campaign=what-about-sound-of-cyberpunk-2-construction-kits-3076bf).
+**TL;DR:** What About Sound's Cyberpunk 2 Construction Kits are 50% off the regular ~~$29.9~~ price at ADSR Sounds right now. If you build electronic, synthwave, or cinematic tracks and want a themed starting point instead of a blank session, this is worth a look at half price. [Grab the deal](https://www.adsrsounds.com/product/presets/what-about-sound-of-cyberpunk-2-construction-kits/?a_aid=plugindrop&data1=what-about-sound-of-cyberpunk-2-construction-kits-3076bf&utm_source=plugindrop&utm_medium=article&utm_campaign=what-about-sound-of-cyberpunk-2-construction-kits-3076bf&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

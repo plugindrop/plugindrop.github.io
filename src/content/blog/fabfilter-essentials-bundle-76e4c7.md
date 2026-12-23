@@ -55,7 +55,7 @@ At $314 for three plugins, that works out to about **$104.67 per plugin**, again
 
 Verify current pricing on the product page — deals can change.
 
-[Check the current deal at Plugin Boutique →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/17434-FabFilter-Essentials-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fabfilter-essentials-bundle-76e4c7&chan=art&data1=fabfilter-essentials-bundle-76e4c7)
+[Check the current deal →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/17434-FabFilter-Essentials-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fabfilter-essentials-bundle-76e4c7&chan=art&data1=fabfilter-essentials-bundle-76e4c7)
 
 ---
 
@@ -91,7 +91,7 @@ A: This specific deal is listed at Plugin Boutique. Pricing at other retailers m
 
 If you already planned to buy Pro-Q 4, Pro-C 3 and Pro-R 2, compare the bundle price with the three separate prices before buying.
 
-[Get the FabFilter Essentials Bundle for $314 at Plugin Boutique →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/17434-FabFilter-Essentials-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fabfilter-essentials-bundle-76e4c7&chan=art&data1=fabfilter-essentials-bundle-76e4c7)
+[Get the FabFilter Essentials Bundle for $314 →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/17434-FabFilter-Essentials-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fabfilter-essentials-bundle-76e4c7&chan=art&data1=fabfilter-essentials-bundle-76e4c7)
 
 ## Related Guides
 

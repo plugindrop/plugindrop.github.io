@@ -56,7 +56,7 @@ Meldaproduction doesn't run steep discounts constantly — a 69% cut is toward t
 
 Note: Verify current pricing on the product page — deals can change without notice.
 
-[Get MSoundFactoryLE for $35 at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/6602-MSoundFactoryLE?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=msoundfactoryle-85b244&chan=art&data1=msoundfactoryle-85b244)
+[Get MSoundFactoryLE for $35 →](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/6602-MSoundFactoryLE?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=msoundfactoryle-85b244&chan=art&data1=msoundfactoryle-85b244)
 
 ---
 
@@ -92,7 +92,7 @@ A: Plugin Boutique deals for Meldaproduction products are typically perpetual li
 
 69% off puts MSoundFactoryLE at one of its lowest-ever price points — **$35 instead of $113**. If Meldaproduction's engine is on your radar, this is the time.
 
-[Claim 69% off MSoundFactoryLE at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/6602-MSoundFactoryLE?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=msoundfactoryle-85b244&chan=art&data1=msoundfactoryle-85b244)
+[Claim 69% off MSoundFactoryLE →](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/6602-MSoundFactoryLE?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=msoundfactoryle-85b244&chan=art&data1=msoundfactoryle-85b244)
 
 ## Related Guides
 

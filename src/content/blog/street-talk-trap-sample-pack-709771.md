@@ -3,14 +3,14 @@ title: "76% Off STREET TALK - Trap Sample Pack"
 description: "STREET TALK by TKID The Producer is currently $25 — down from $105.99 — at ADSR Sounds, a 76% discount on a focused trap production library. Sales at"
 pubDate: "2026-04-23T06:03:55Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "sample-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/tkid-the-producer-street-talk-trap-sample-pack/?a_aid=plugindrop&data1=street-talk-trap-sample-pack-709771&utm_source=plugindrop&utm_medium=article&utm_campaign=street-talk-trap-sample-pack-709771"
+affiliate: "https://www.adsrsounds.com/product/presets/tkid-the-producer-street-talk-trap-sample-pack/?a_aid=plugindrop&data1=street-talk-trap-sample-pack-709771&utm_source=plugindrop&utm_medium=article&utm_campaign=street-talk-trap-sample-pack-709771&chan=art"
 heroImage: "/images/street-talk-trap-sample-pack-709771.jpg"
 score: 6.25
 dealPrice: "$14"
 xText: "trap sample packs don't go this cheap. street talk hit 76% off and it's the lowest i've ever clocked — grab it before they realize what happened."
 draft: true
 ---
-**TL;DR:** STREET TALK by TKID The Producer is currently **$25** — down from ~~$105.99~~ — at ADSR Sounds, a 76% discount on a focused trap production library. Sales at this depth on individual packs are less common than shallow sitewide promotions, making this a notable price point. [Grab STREET TALK at ADSR Sounds →](https://www.adsrsounds.com/product/presets/tkid-the-producer-street-talk-trap-sample-pack/?a_aid=plugindrop&data1=street-talk-trap-sample-pack-709771&utm_source=plugindrop&utm_medium=article&utm_campaign=street-talk-trap-sample-pack-709771)
+**TL;DR:** STREET TALK by TKID The Producer is currently **$25** — down from ~~$105.99~~ — at ADSR Sounds, a 76% discount on a focused trap production library. Sales at this depth on individual packs are less common than shallow sitewide promotions, making this a notable price point. [Grab STREET TALK →](https://www.adsrsounds.com/product/presets/tkid-the-producer-street-talk-trap-sample-pack/?a_aid=plugindrop&data1=street-talk-trap-sample-pack-709771&utm_source=plugindrop&utm_medium=article&utm_campaign=street-talk-trap-sample-pack-709771&chan=art)
 
 ---
 
@@ -49,7 +49,7 @@ A 76% discount is a meaningful markdown for a single sample pack. ADSR Sounds ru
 
 Verify current pricing on the product page — deals can change.
 
-[Check current pricing at ADSR Sounds →](https://www.adsrsounds.com/product/presets/tkid-the-producer-street-talk-trap-sample-pack/?a_aid=plugindrop&data1=street-talk-trap-sample-pack-709771&utm_source=plugindrop&utm_medium=article&utm_campaign=street-talk-trap-sample-pack-709771)
+[Check current pricing →](https://www.adsrsounds.com/product/presets/tkid-the-producer-street-talk-trap-sample-pack/?a_aid=plugindrop&data1=street-talk-trap-sample-pack-709771&utm_source=plugindrop&utm_medium=article&utm_campaign=street-talk-trap-sample-pack-709771&chan=art)
 
 ---
 
@@ -85,7 +85,7 @@ A: The end date for this promotion isn't always listed publicly. Check the produ
 
 ~~$105.99~~ down to **$25** is a 76% saving — straightforward math on a trap library that's priced to move right now. Check it out before the price reverts.
 
-[Get STREET TALK for $25 at ADSR Sounds →](https://www.adsrsounds.com/product/presets/tkid-the-producer-street-talk-trap-sample-pack/?a_aid=plugindrop&data1=street-talk-trap-sample-pack-709771&utm_source=plugindrop&utm_medium=article&utm_campaign=street-talk-trap-sample-pack-709771)
+[Get STREET TALK for $25 →](https://www.adsrsounds.com/product/presets/tkid-the-producer-street-talk-trap-sample-pack/?a_aid=plugindrop&data1=street-talk-trap-sample-pack-709771&utm_source=plugindrop&utm_medium=article&utm_campaign=street-talk-trap-sample-pack-709771&chan=art)
 
 ---
 

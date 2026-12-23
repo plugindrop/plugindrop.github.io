@@ -3,13 +3,13 @@ title: "Soundree Vaults Construction Kits"
 description: "Soundree Vaults Construction Kits are on sale at ADSR Sounds for $19. Original pricing isn't confirmed on this listing, so check the product page for the..."
 pubDate: "2026-09-23T05:04:27Z"
 tags: ["sale", "samples", "future-bass", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/soundree-vaults-construction-kits/?a_aid=plugindrop&data1=soundree-vaults-construction-kits-4a17ed&utm_source=plugindrop&utm_medium=article&utm_campaign=soundree-vaults-construction-kits-4a17ed"
+affiliate: "https://www.adsrsounds.com/product/presets/soundree-vaults-construction-kits/?a_aid=plugindrop&data1=soundree-vaults-construction-kits-4a17ed&utm_source=plugindrop&utm_medium=article&utm_campaign=soundree-vaults-construction-kits-4a17ed&chan=art"
 heroImage: "/images/soundree-vaults-construction-kits-4a17ed.jpg"
 score: 6.50
 dealPrice: "$19.00"
 draft: true
 ---
-**TL;DR:** Soundree Vaults Construction Kits are on sale at ADSR Sounds for **$19**. Original pricing isn't confirmed on this listing, so check the product page for the full breakdown before you buy. [Get the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/soundree-vaults-construction-kits/?a_aid=plugindrop&data1=soundree-vaults-construction-kits-4a17ed&utm_source=plugindrop&utm_medium=article&utm_campaign=soundree-vaults-construction-kits-4a17ed).
+**TL;DR:** Soundree Vaults Construction Kits are on sale at ADSR Sounds for **$19**. Original pricing isn't confirmed on this listing, so check the product page for the full breakdown before you buy. [Get the deal](https://www.adsrsounds.com/product/presets/soundree-vaults-construction-kits/?a_aid=plugindrop&data1=soundree-vaults-construction-kits-4a17ed&utm_source=plugindrop&utm_medium=article&utm_campaign=soundree-vaults-construction-kits-4a17ed&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -29,7 +29,7 @@ Soundree Vaults Construction Kits is a sample content bundle sold through ADSR S
 - **DTM-focused content**: Listed under ADSR's DTM/audio production category, aimed at producers building tracks in-the-box.
 - **Downloadable sample content**: As with most ADSR sample packs, delivery is digital — check the product page for exact file formats and total download size.
 
-For the full track list, genre breakdown, and file specs, check the [official product page](https://www.adsrsounds.com/product/presets/soundree-vaults-construction-kits/?a_aid=plugindrop&data1=soundree-vaults-construction-kits-4a17ed&utm_source=plugindrop&utm_medium=article&utm_campaign=soundree-vaults-construction-kits-4a17ed) — that's where ADSR lists the definitive spec sheet.
+For the full track list, genre breakdown, and file specs, check the [official product page](https://www.adsrsounds.com/product/presets/soundree-vaults-construction-kits/?a_aid=plugindrop&data1=soundree-vaults-construction-kits-4a17ed&utm_source=plugindrop&utm_medium=article&utm_campaign=soundree-vaults-construction-kits-4a17ed&chan=art) — that's where ADSR lists the definitive spec sheet.
 
 ## Who Is It For?
 
@@ -46,7 +46,7 @@ For the full track list, genre breakdown, and file specs, check the [official pr
 
 Original pricing for this bundle isn't listed with confidence here, so the savings percentage can't be stated accurately. Verify current pricing on the product page — deals can change without notice.
 
-[Check the current price at ADSR Sounds](https://www.adsrsounds.com/product/presets/soundree-vaults-construction-kits/?a_aid=plugindrop&data1=soundree-vaults-construction-kits-4a17ed&utm_source=plugindrop&utm_medium=article&utm_campaign=soundree-vaults-construction-kits-4a17ed).
+[Check the current price](https://www.adsrsounds.com/product/presets/soundree-vaults-construction-kits/?a_aid=plugindrop&data1=soundree-vaults-construction-kits-4a17ed&utm_source=plugindrop&utm_medium=article&utm_campaign=soundree-vaults-construction-kits-4a17ed&chan=art).
 
 ## Alternatives at a Glance
 
@@ -74,7 +74,7 @@ A: Check ADSR's official refund policy on their site, as digital sample content 
 
 ## Get the Deal
 
-Soundree Vaults Construction Kits are available now at ADSR Sounds for $19. [Grab it here](https://www.adsrsounds.com/product/presets/soundree-vaults-construction-kits/?a_aid=plugindrop&data1=soundree-vaults-construction-kits-4a17ed&utm_source=plugindrop&utm_medium=article&utm_campaign=soundree-vaults-construction-kits-4a17ed) before the price changes.
+Soundree Vaults Construction Kits are available now at ADSR Sounds for $19. [Grab it here](https://www.adsrsounds.com/product/presets/soundree-vaults-construction-kits/?a_aid=plugindrop&data1=soundree-vaults-construction-kits-4a17ed&utm_source=plugindrop&utm_medium=article&utm_campaign=soundree-vaults-construction-kits-4a17ed&chan=art) before the price changes.
 
 ## Is This Deal Worth It?
 

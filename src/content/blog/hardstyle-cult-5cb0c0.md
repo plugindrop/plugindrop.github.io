@@ -3,7 +3,7 @@ title: "40% Off Hardstyle Cult — Raw Hardstyle Construction Kits"
 description: "Hardstyle Cult construction kits are 40% off the regular $27.38 price at ADSR Sounds. The pack is built around raw hardstyle production elements, aimed at..."
 pubDate: "2026-10-25T04:27:38Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/trance-euphoria-hardstyle-cult-hardstyle-construction-kits/?a_aid=plugindrop&data1=hardstyle-cult-5cb0c0&utm_source=plugindrop&utm_medium=article&utm_campaign=hardstyle-cult-5cb0c0"
+affiliate: "https://www.adsrsounds.com/product/presets/trance-euphoria-hardstyle-cult-hardstyle-construction-kits/?a_aid=plugindrop&data1=hardstyle-cult-5cb0c0&utm_source=plugindrop&utm_medium=article&utm_campaign=hardstyle-cult-5cb0c0&chan=art"
 heroImage: "/images/hardstyle-cult-5cb0c0.jpg"
 score: 5.80
 rawScore: 5.80
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-24"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Hardstyle Cult construction kits are 40% off the regular ~~$27.38~~ price at ADSR Sounds. The pack is built around raw hardstyle production elements, aimed at producers who want genre-correct starting points instead of building kicks, leads, and screeches from a blank synth. [Get Hardstyle Cult at ADSR Sounds](https://www.adsrsounds.com/product/presets/trance-euphoria-hardstyle-cult-hardstyle-construction-kits/?a_aid=plugindrop&data1=hardstyle-cult-5cb0c0&utm_source=plugindrop&utm_medium=article&utm_campaign=hardstyle-cult-5cb0c0).
+**TL;DR:** Hardstyle Cult construction kits are 40% off the regular ~~$27.38~~ price at ADSR Sounds. The pack is built around raw hardstyle production elements, aimed at producers who want genre-correct starting points instead of building kicks, leads, and screeches from a blank synth. [Get Hardstyle Cult](https://www.adsrsounds.com/product/presets/trance-euphoria-hardstyle-cult-hardstyle-construction-kits/?a_aid=plugindrop&data1=hardstyle-cult-5cb0c0&utm_source=plugindrop&utm_medium=article&utm_campaign=hardstyle-cult-5cb0c0&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -41,7 +41,7 @@ It's also not a fit if you need a flexible synthesizer rather than fixed audio e
 ## Pricing and deal details
 Hardstyle Cult is priced at 40% off its regular $27.38 price at ADSR Sounds. That discount is applied directly to the pack rather than bundled into a larger offer.
 
-[Grab the Hardstyle Cult deal here](https://www.adsrsounds.com/product/presets/trance-euphoria-hardstyle-cult-hardstyle-construction-kits/?a_aid=plugindrop&data1=hardstyle-cult-5cb0c0&utm_source=plugindrop&utm_medium=article&utm_campaign=hardstyle-cult-5cb0c0) if raw hardstyle fits what you're producing, and verify current pricing on the product page before you buy.
+[Grab the Hardstyle Cult deal here](https://www.adsrsounds.com/product/presets/trance-euphoria-hardstyle-cult-hardstyle-construction-kits/?a_aid=plugindrop&data1=hardstyle-cult-5cb0c0&utm_source=plugindrop&utm_medium=article&utm_campaign=hardstyle-cult-5cb0c0&chan=art) if raw hardstyle fits what you're producing, and verify current pricing on the product page before you buy.
 
 ## FAQ
 

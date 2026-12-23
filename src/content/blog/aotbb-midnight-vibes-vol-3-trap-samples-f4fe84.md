@@ -3,7 +3,7 @@ title: "40% Off Aotbb Midnight Vibes Vol 3 — Dark Trap Drums ($12 reg.)"
 description: "Aotbb Midnight Vibes Vol 3 Trap Samples is currently 40% off its $12 regular price at ADSR Sounds. It's a trap-focused sample pack aimed at producers..."
 pubDate: "2026-10-23T04:49:28Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/aotbb-midnight-vibes-vol-3-trap-samples/?a_aid=plugindrop&data1=aotbb-midnight-vibes-vol-3-trap-samples-f4fe84&utm_source=plugindrop&utm_medium=article&utm_campaign=aotbb-midnight-vibes-vol-3-trap-samples-f4fe84"
+affiliate: "https://www.adsrsounds.com/product/presets/aotbb-midnight-vibes-vol-3-trap-samples/?a_aid=plugindrop&data1=aotbb-midnight-vibes-vol-3-trap-samples-f4fe84&utm_source=plugindrop&utm_medium=article&utm_campaign=aotbb-midnight-vibes-vol-3-trap-samples-f4fe84&chan=art"
 heroImage: "/images/aotbb-midnight-vibes-vol-3-trap-samples-f4fe84.jpg"
 score: 5.01
 rawScore: 5.01
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-22"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Aotbb Midnight Vibes Vol 3 Trap Samples is currently 40% off its $12 regular price at ADSR Sounds. It's a trap-focused sample pack aimed at producers building dark, atmospheric beats. [Grab it at ADSR Sounds](https://www.adsrsounds.com/product/presets/aotbb-midnight-vibes-vol-3-trap-samples/?a_aid=plugindrop&data1=aotbb-midnight-vibes-vol-3-trap-samples-f4fe84&utm_source=plugindrop&utm_medium=article&utm_campaign=aotbb-midnight-vibes-vol-3-trap-samples-f4fe84) while the discount runs.
+**TL;DR:** Aotbb Midnight Vibes Vol 3 Trap Samples is currently 40% off its $12 regular price at ADSR Sounds. It's a trap-focused sample pack aimed at producers building dark, atmospheric beats. [Grab it](https://www.adsrsounds.com/product/presets/aotbb-midnight-vibes-vol-3-trap-samples/?a_aid=plugindrop&data1=aotbb-midnight-vibes-vol-3-trap-samples-f4fe84&utm_source=plugindrop&utm_medium=article&utm_campaign=aotbb-midnight-vibes-vol-3-trap-samples-f4fe84&chan=art) while the discount runs.
 
 <div class="audio-embed">
 <audio controls style="width:100%">

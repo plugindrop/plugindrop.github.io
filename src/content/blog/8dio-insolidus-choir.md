@@ -18,7 +18,7 @@ draft: true
 - **Pricing:** The regular price is listed as $99. 8Dio has also offered it inside a "Pick Any 3 Choirs for $69" bundle. That bundle is not assumed to be active now, so treat it as a periodic promotion rather than a standing price.
 - **Best fit:** Harmonic choral writing for film, games, and emotional underscore, where playability matters more than raw scale.
 
-[Check Insolidus on Plugin Boutique →](https://www.pluginboutique.com/search?q=insolidus%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-insolidus-choir&chan=art&data1=8dio-insolidus-choir)
+[Check Insolidus →](https://www.pluginboutique.com/search?q=insolidus%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-insolidus-choir&chan=art&data1=8dio-insolidus-choir)
 
 ---
 
@@ -32,7 +32,7 @@ draft: true
 
 | Pick | Best For | Price | Link |
 |---|---|---|---|
-| **8Dio Insolidus Choir** | Polyphonic legato, harmonic choral writing | $99 regular price (bundle pricing has been offered periodically) | [View on Plugin Boutique](https://www.pluginboutique.com/search?q=insolidus%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-insolidus-choir&chan=art&data1=8dio-insolidus-choir) |
+| **8Dio Insolidus Choir** | Polyphonic legato, harmonic choral writing | $99 regular price (bundle pricing has been offered periodically) | [View the product page](https://www.pluginboutique.com/search?q=insolidus%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-insolidus-choir&chan=art&data1=8dio-insolidus-choir) |
 | **8Dio Lacrimosa** | Epic, large-scale choral sound to pair alongside Insolidus | ~$99 solo / eligible for the Pick 3 bundle when it runs | [Pick Any 3 Choirs bundle](https://8dio.com/) |
 | **8Dio Aetheria** | Intimate double-choir texture, a natural third title in a bundle | ~$99 solo / eligible for the Pick 3 bundle when it runs | [Pick Any 3 Choirs bundle](https://8dio.com/) |
 
@@ -143,7 +143,7 @@ Insolidus is one of six eligible titles in the [Pick Any 3 Choirs bundle](https:
 - **Lacrimosa:** epic scale to contrast with Insolidus's softer character.
 - **Aetheria:** an intimate double-choir texture for a third slot.
 
-[→ Browse Insolidus on Plugin Boutique](https://www.pluginboutique.com/search?q=insolidus%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-insolidus-choir&chan=art&data1=8dio-insolidus-choir)
+[→ Browse Insolidus](https://www.pluginboutique.com/search?q=insolidus%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-insolidus-choir&chan=art&data1=8dio-insolidus-choir)
 
 ---
 

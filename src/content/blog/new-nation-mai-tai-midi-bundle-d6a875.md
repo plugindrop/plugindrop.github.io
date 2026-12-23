@@ -3,7 +3,7 @@ title: "82% Off New Nation Mai Tai Midi Bundle"
 description: "New Nation's Mai Tai Midi Bundle drops from $109.76 to just $20 — an 82% discount on 100+ MIDI loops built for producers who need ready-to-use..."
 pubDate: "2026-06-04T15:34:43Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/new-nation-mai-tai-midi-bundle/?a_aid=plugindrop&data1=new-nation-mai-tai-midi-bundle-d6a875&utm_source=plugindrop&utm_medium=article&utm_campaign=new-nation-mai-tai-midi-bundle-d6a875"
+affiliate: "https://www.adsrsounds.com/product/presets/new-nation-mai-tai-midi-bundle/?a_aid=plugindrop&data1=new-nation-mai-tai-midi-bundle-d6a875&utm_source=plugindrop&utm_medium=article&utm_campaign=new-nation-mai-tai-midi-bundle-d6a875&chan=art"
 heroImage: "/images/new-nation-mai-tai-midi-bundle-d6a875.jpg"
 score: 8.10
 dealPrice: "$20"
@@ -12,7 +12,7 @@ discount: "82% OFF"
 xText: "82% off bundle = per-pack costs in single digits. mai tai midi sitting at this price is the kind of deal where you actually do the math and go okay, i'm in."
 draft: true
 ---
-**TL;DR:** New Nation's Mai Tai Midi Bundle drops from ~~$109.76~~ to just **$20** — an 82% discount on 100+ MIDI loops built for producers who need ready-to-use creative material fast. That's less than $0.20 per loop. [Grab it on ADSR Sounds before it's gone.](https://www.adsrsounds.com/product/presets/new-nation-mai-tai-midi-bundle/?a_aid=plugindrop&data1=new-nation-mai-tai-midi-bundle-d6a875&utm_source=plugindrop&utm_medium=article&utm_campaign=new-nation-mai-tai-midi-bundle-d6a875)
+**TL;DR:** New Nation's Mai Tai Midi Bundle drops from ~~$109.76~~ to just **$20** — an 82% discount on 100+ MIDI loops built for producers who need ready-to-use creative material fast. That's less than $0.20 per loop. [Grab it before it's gone.](https://www.adsrsounds.com/product/presets/new-nation-mai-tai-midi-bundle/?a_aid=plugindrop&data1=new-nation-mai-tai-midi-bundle-d6a875&utm_source=plugindrop&utm_medium=article&utm_campaign=new-nation-mai-tai-midi-bundle-d6a875&chan=art)
 
 ---
 
@@ -45,7 +45,7 @@ New Nation is a sample and preset developer focused on production-ready content 
 
 New Nation doesn't run deep discounts frequently at this level, so an 82%-off window is worth paying attention to if MIDI loops are on your shopping list. Verify current pricing on the product page — deals can change.
 
-[Get the New Nation Mai Tai Midi Bundle at ADSR Sounds →](https://www.adsrsounds.com/product/presets/new-nation-mai-tai-midi-bundle/?a_aid=plugindrop&data1=new-nation-mai-tai-midi-bundle-d6a875&utm_source=plugindrop&utm_medium=article&utm_campaign=new-nation-mai-tai-midi-bundle-d6a875)
+[Get the New Nation Mai Tai Midi Bundle →](https://www.adsrsounds.com/product/presets/new-nation-mai-tai-midi-bundle/?a_aid=plugindrop&data1=new-nation-mai-tai-midi-bundle-d6a875&utm_source=plugindrop&utm_medium=article&utm_campaign=new-nation-mai-tai-midi-bundle-d6a875&chan=art)
 
 ## Alternatives at a Glance
 
@@ -77,7 +77,7 @@ A: Check ADSR Sounds' official refund and returns policy on their website before
 
 82% off 100+ MIDI loops for a flat $20 is the kind of deal that's easy to act on and hard to justify passing up if MIDI content is on your radar. Stock up your library now while the price holds.
 
-[Claim the New Nation Mai Tai Midi Bundle — $20 at ADSR Sounds →](https://www.adsrsounds.com/product/presets/new-nation-mai-tai-midi-bundle/?a_aid=plugindrop&data1=new-nation-mai-tai-midi-bundle-d6a875&utm_source=plugindrop&utm_medium=article&utm_campaign=new-nation-mai-tai-midi-bundle-d6a875)
+[Claim the New Nation Mai Tai Midi Bundle — $20 →](https://www.adsrsounds.com/product/presets/new-nation-mai-tai-midi-bundle/?a_aid=plugindrop&data1=new-nation-mai-tai-midi-bundle-d6a875&utm_source=plugindrop&utm_medium=article&utm_campaign=new-nation-mai-tai-midi-bundle-d6a875&chan=art)
 
 ## Related Guides
 

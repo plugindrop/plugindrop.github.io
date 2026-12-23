@@ -3,7 +3,7 @@ title: "40% Off Vandalism Shocking Future Rave — Pigments Preset Pack"
 description: "Vandalism's Shocking Future Rave bank for Arturia Pigments is currently 40% off its $13.99 regular price at ADSR Sounds. It's a genre-focused preset pack..."
 pubDate: "2026-09-29T18:19:51Z"
 tags: ["sale", "preset-pack", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/vandalism-shocking-future-rave-for-pigments-presets/?a_aid=plugindrop&data1=vandalism-shocking-future-rave-for-pigments-presets-80c931&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-future-rave-for-pigments-presets-80c931"
+affiliate: "https://www.adsrsounds.com/product/presets/vandalism-shocking-future-rave-for-pigments-presets/?a_aid=plugindrop&data1=vandalism-shocking-future-rave-for-pigments-presets-80c931&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-future-rave-for-pigments-presets-80c931&chan=art"
 heroImage: "/images/vandalism-shocking-future-rave-for-pigments-presets-80c931.jpg"
 score: 5.70
 rawScore: 5.70
@@ -14,7 +14,7 @@ saleExpiry: "2026-10-29"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Vandalism's Shocking Future Rave bank for Arturia Pigments is currently 40% off its ~~$13.99~~ regular price at ADSR Sounds. It's a genre-focused preset pack built for future rave and big-room dance production inside Pigments. [Check the current price at ADSR Sounds](https://www.adsrsounds.com/product/presets/vandalism-shocking-future-rave-for-pigments-presets/?a_aid=plugindrop&data1=vandalism-shocking-future-rave-for-pigments-presets-80c931&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-future-rave-for-pigments-presets-80c931).
+**TL;DR:** Vandalism's Shocking Future Rave bank for Arturia Pigments is currently 40% off its ~~$13.99~~ regular price at ADSR Sounds. It's a genre-focused preset pack built for future rave and big-room dance production inside Pigments. [Check the current price](https://www.adsrsounds.com/product/presets/vandalism-shocking-future-rave-for-pigments-presets/?a_aid=plugindrop&data1=vandalism-shocking-future-rave-for-pigments-presets-80c931&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-future-rave-for-pigments-presets-80c931&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -65,7 +65,7 @@ A: The deal listed here is a standard preset pack purchase from ADSR Sounds, not
 
 At a regular price of $13.99, a 40% discount keeps this pack in impulse-buy territory for anyone already producing in Pigments and working in the future rave or dance space. The combination of a low $13.99 list price and a 40% markdown makes the entry cost low even if only a portion of the presets end up in regular use. For producers without Pigments, or working outside the future rave style, there's less reason to act on this particular discount.
 
-[Get Shocking Future Rave for Pigments at ADSR Sounds](https://www.adsrsounds.com/product/presets/vandalism-shocking-future-rave-for-pigments-presets/?a_aid=plugindrop&data1=vandalism-shocking-future-rave-for-pigments-presets-80c931&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-future-rave-for-pigments-presets-80c931)
+[Get Shocking Future Rave for Pigments](https://www.adsrsounds.com/product/presets/vandalism-shocking-future-rave-for-pigments-presets/?a_aid=plugindrop&data1=vandalism-shocking-future-rave-for-pigments-presets-80c931&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-future-rave-for-pigments-presets-80c931&chan=art)
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

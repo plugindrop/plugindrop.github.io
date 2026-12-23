@@ -56,7 +56,7 @@ Confirm the full feature list and any new-in-v3 additions on the official produc
 
 This is an upgrade price, not the standalone full version cost, so it only applies if you already hold a Melody Sauce 1 or 2 license. Plugin Boutique frequently runs promotions across its music theory and MIDI tools catalog, but individual upgrade SKUs like this one don't always follow a predictable schedule.
 
-[Get Melody Sauce 3 Upgrade at Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/16923-Melody-Sauce-3-Upgrade-from-Melody-Sauce-1-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=melody-sauce-3-upgrade-from-melody-sauce-1-2-b24fc6&chan=art&data1=melody-sauce-3-upgrade-from-melody-sauce-1-2-b24fc6)
+[Get Melody Sauce 3 Upgrade](https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/16923-Melody-Sauce-3-Upgrade-from-Melody-Sauce-1-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=melody-sauce-3-upgrade-from-melody-sauce-1-2-b24fc6&chan=art&data1=melody-sauce-3-upgrade-from-melody-sauce-1-2-b24fc6)
 
 ## Alternatives at a Glance
 
@@ -85,7 +85,7 @@ A: This isn't specified in the listing.
 
 $10 off a MIDI melody tool upgrade brings Melody Sauce 3 down to $29 for existing license holders. If you already own version 1 or 2, this is the intended way to move to the current release without paying full price.
 
-[Upgrade to Melody Sauce 3 at Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/16923-Melody-Sauce-3-Upgrade-from-Melody-Sauce-1-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=melody-sauce-3-upgrade-from-melody-sauce-1-2-b24fc6&chan=art&data1=melody-sauce-3-upgrade-from-melody-sauce-1-2-b24fc6)
+[Upgrade to Melody Sauce 3](https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/16923-Melody-Sauce-3-Upgrade-from-Melody-Sauce-1-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=melody-sauce-3-upgrade-from-melody-sauce-1-2-b24fc6&chan=art&data1=melody-sauce-3-upgrade-from-melody-sauce-1-2-b24fc6)
 
 ## Is This Deal Worth It?
 

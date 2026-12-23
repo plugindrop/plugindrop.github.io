@@ -56,7 +56,7 @@ Check the product page for the complete feature list, supported plugin formats (
 
 This is a straightforward percentage-off promotion rather than a bundle, so there's no per-unit math to break down.
 
-[See the current Dialekt price at Plugin Boutique.](https://www.pluginboutique.com/product/1-Instruments/6-Groovebox/14669-Dialekt?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=dialekt-d72ebc&chan=art&data1=dialekt-d72ebc)
+[See the current Dialekt price.](https://www.pluginboutique.com/product/1-Instruments/6-Groovebox/14669-Dialekt?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=dialekt-d72ebc&chan=art&data1=dialekt-d72ebc)
 
 ## Alternatives at a Glance
 

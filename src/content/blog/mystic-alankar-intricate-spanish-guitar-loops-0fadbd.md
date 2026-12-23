@@ -3,7 +3,7 @@ title: "40% Off Mystic Alankar — Intricate Spanish Guitar Loops"
 description: "Mystic Alankar is on sale at ADSR Sounds, marked down 40% from its regular $25 price. It's a loop collection built around Spanish guitar performances..."
 pubDate: "2026-10-05T18:17:18Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/mystic-alankar-intricate-spanish-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-intricate-spanish-guitar-loops-0fadbd&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-intricate-spanish-guitar-loops-0fadbd"
+affiliate: "https://www.adsrsounds.com/product/presets/mystic-alankar-intricate-spanish-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-intricate-spanish-guitar-loops-0fadbd&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-intricate-spanish-guitar-loops-0fadbd&chan=art"
 heroImage: "/images/mystic-alankar-intricate-spanish-guitar-loops-0fadbd.jpg"
 score: 5.67
 rawScore: 5.67
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-04"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Mystic Alankar is on sale at ADSR Sounds, marked down 40% from its regular ~~$25~~ price. It's a loop collection built around Spanish guitar performances, aimed at producers who want authentic acoustic guitar textures without recording a session. [Check the current price at ADSR Sounds](https://www.adsrsounds.com/product/presets/mystic-alankar-intricate-spanish-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-intricate-spanish-guitar-loops-0fadbd&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-intricate-spanish-guitar-loops-0fadbd).
+**TL;DR:** Mystic Alankar is on sale at ADSR Sounds, marked down 40% from its regular ~~$25~~ price. It's a loop collection built around Spanish guitar performances, aimed at producers who want authentic acoustic guitar textures without recording a session. [Check the current price](https://www.adsrsounds.com/product/presets/mystic-alankar-intricate-spanish-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-intricate-spanish-guitar-loops-0fadbd&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-intricate-spanish-guitar-loops-0fadbd&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -39,7 +39,7 @@ Because the loops are pre-performed, they're suited to sketching ideas quickly: 
 
 ADSR Sounds has Mystic Alankar discounted 40% off its regular price of $25.No end date has been specified for this deal, so treat the discount as active for a limited window rather than guaranteed to last.
 
-[Get Mystic Alankar at ADSR Sounds](https://www.adsrsounds.com/product/presets/mystic-alankar-intricate-spanish-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-intricate-spanish-guitar-loops-0fadbd&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-intricate-spanish-guitar-loops-0fadbd).
+[Get Mystic Alankar](https://www.adsrsounds.com/product/presets/mystic-alankar-intricate-spanish-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-intricate-spanish-guitar-loops-0fadbd&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-intricate-spanish-guitar-loops-0fadbd&chan=art).
 
 ## Skip it if
 

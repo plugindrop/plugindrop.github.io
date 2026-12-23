@@ -3,7 +3,7 @@ title: "40% Off Master Of Dreams Module 9090 — Drum & Dance Hit Sounds"
 description: "Master Of Dreams Module 9090 is a drums-and-dance-hits pack sold through ADSR Sounds, currently 40% off its regular $29 price. It's built for producers..."
 pubDate: "2026-10-09T08:18:27Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/master-of-dreams-module-9090-drums-and-dance-hits/?a_aid=plugindrop&data1=master-of-dreams-module-9090-drums-and-dance-hits-7ce877&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-module-9090-drums-and-dance-hits-7ce877"
+affiliate: "https://www.adsrsounds.com/product/presets/master-of-dreams-module-9090-drums-and-dance-hits/?a_aid=plugindrop&data1=master-of-dreams-module-9090-drums-and-dance-hits-7ce877&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-module-9090-drums-and-dance-hits-7ce877&chan=art"
 heroImage: "/images/master-of-dreams-module-9090-drums-and-dance-hits-7ce877.jpg"
 score: 5.67
 rawScore: 5.67
@@ -16,7 +16,7 @@ draft: true
 ---
 If you build house, dance, or festival-leaning tracks and need extra drum and hit layers without programming them from zero, Master Of Dreams Module 9090 is worth a look while the price is down.
 
-**TL;DR:** Master Of Dreams Module 9090 is a drums-and-dance-hits pack sold through ADSR Sounds, currently 40% off its regular ~~$29~~ price. It's built for producers who want ready-made dance and drum hit sounds to drop into a session rather than sound-design from scratch. [Check the current price at ADSR Sounds](https://www.adsrsounds.com/product/presets/master-of-dreams-module-9090-drums-and-dance-hits/?a_aid=plugindrop&data1=master-of-dreams-module-9090-drums-and-dance-hits-7ce877&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-module-9090-drums-and-dance-hits-7ce877).
+**TL;DR:** Master Of Dreams Module 9090 is a drums-and-dance-hits pack sold through ADSR Sounds, currently 40% off its regular ~~$29~~ price. It's built for producers who want ready-made dance and drum hit sounds to drop into a session rather than sound-design from scratch. [Check the current price](https://www.adsrsounds.com/product/presets/master-of-dreams-module-9090-drums-and-dance-hits/?a_aid=plugindrop&data1=master-of-dreams-module-9090-drums-and-dance-hits-7ce877&utm_source=plugindrop&utm_medium=article&utm_campaign=master-of-dreams-module-9090-drums-and-dance-hits-7ce877&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

@@ -60,7 +60,7 @@ Plugin Boutique does run promotional pricing events regularly, but a 97% markdow
 
 > Verify current pricing on the product page — deals can change.
 
-[Grab the Deluxe Vocal Bundle for $9.90 at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/7073-Deluxe-Vocal-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=deluxe-vocal-bundle-d3f766&chan=art&data1=deluxe-vocal-bundle-d3f766)
+[Grab the Deluxe Vocal Bundle for $9.90](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/7073-Deluxe-Vocal-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=deluxe-vocal-bundle-d3f766&chan=art&data1=deluxe-vocal-bundle-d3f766)
 
 ---
 
@@ -96,7 +96,7 @@ A: Plugin Boutique's standard refund and licensing terms apply — review their 
 
 ~~$284.34~~ down to **$9.90**. For a vocal processing bundle at that price, the risk-reward calculus is straightforward.
 
-[Get the Deluxe Vocal Bundle at Plugin Boutique →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/7073-Deluxe-Vocal-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=deluxe-vocal-bundle-d3f766&chan=art&data1=deluxe-vocal-bundle-d3f766)
+[Get the Deluxe Vocal Bundle →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/7073-Deluxe-Vocal-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=deluxe-vocal-bundle-d3f766&chan=art&data1=deluxe-vocal-bundle-d3f766)
 
 ## Related Guides
 

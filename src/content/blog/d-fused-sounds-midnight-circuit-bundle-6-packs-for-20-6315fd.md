@@ -3,7 +3,7 @@ title: "82% Off D Fused Sounds Midnight Circuit Bundle 6 Packs For 20"
 description: "D Fused Sounds is bundling 6 Midnight Circuit packs for just $20 — down from $109.76 — an 82% discount that works out to roughly $3.33 per pack. If..."
 pubDate: "2026-06-08T15:31:34Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/d-fused-sounds-midnight-circuit-bundle-6-packs-for-20/?a_aid=plugindrop&data1=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&utm_source=plugindrop&utm_medium=article&utm_campaign=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd"
+affiliate: "https://www.adsrsounds.com/product/presets/d-fused-sounds-midnight-circuit-bundle-6-packs-for-20/?a_aid=plugindrop&data1=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&utm_source=plugindrop&utm_medium=article&utm_campaign=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&chan=art"
 heroImage: "/images/d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd.jpg"
 score: 7.50
 dealPrice: "$20"
@@ -12,7 +12,7 @@ discount: "82% OFF"
 xText: "midnight circuit 6-pack for twenty bucks—that's $3.33 per pack. absolute sleeper deal at this price. floor pricing doesn't happen often."
 draft: true
 ---
-**TL;DR:** D Fused Sounds is bundling 6 Midnight Circuit packs for just $20 — down from ~~$109.76~~ — an 82% discount that works out to roughly $3.33 per pack. If you produce dark electronic music and need fresh sound design material, [grab this bundle on ADSR Sounds](https://www.adsrsounds.com/product/presets/d-fused-sounds-midnight-circuit-bundle-6-packs-for-20/?a_aid=plugindrop&data1=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&utm_source=plugindrop&utm_medium=article&utm_campaign=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd) before the price changes.
+**TL;DR:** D Fused Sounds is bundling 6 Midnight Circuit packs for just $20 — down from ~~$109.76~~ — an 82% discount that works out to roughly $3.33 per pack. If you produce dark electronic music and need fresh sound design material, [grab this bundle](https://www.adsrsounds.com/product/presets/d-fused-sounds-midnight-circuit-bundle-6-packs-for-20/?a_aid=plugindrop&data1=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&utm_source=plugindrop&utm_medium=article&utm_campaign=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&chan=art) before the price changes.
 
 ---
 
@@ -51,7 +51,7 @@ D Fused Sounds is a sound design label that focuses on electronic music producti
 
 For context, individual preset packs on ADSR Sounds regularly run $15–$25 each. Getting 6 for $20 total is a substantial discount by any measure. Bundle deals of this depth don't stay active indefinitely — verify current pricing on the product page, as deals can change.
 
-[Check the current deal price on ADSR Sounds](https://www.adsrsounds.com/product/presets/d-fused-sounds-midnight-circuit-bundle-6-packs-for-20/?a_aid=plugindrop&data1=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&utm_source=plugindrop&utm_medium=article&utm_campaign=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd)
+[Check the current deal price](https://www.adsrsounds.com/product/presets/d-fused-sounds-midnight-circuit-bundle-6-packs-for-20/?a_aid=plugindrop&data1=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&utm_source=plugindrop&utm_medium=article&utm_campaign=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&chan=art)
 
 ---
 
@@ -85,7 +85,7 @@ A: Refund policies for digital downloads vary — check ADSR Sounds' official te
 
 ## Get the Deal
 
-82% off six packs of dark electronic presets for $20 total — that math doesn't need much explaining. [Head to ADSR Sounds to lock in the Midnight Circuit Bundle](https://www.adsrsounds.com/product/presets/d-fused-sounds-midnight-circuit-bundle-6-packs-for-20/?a_aid=plugindrop&data1=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&utm_source=plugindrop&utm_medium=article&utm_campaign=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd) while the deal is live.
+82% off six packs of dark electronic presets for $20 total — that math doesn't need much explaining. [Lock in the Midnight Circuit Bundle](https://www.adsrsounds.com/product/presets/d-fused-sounds-midnight-circuit-bundle-6-packs-for-20/?a_aid=plugindrop&data1=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&utm_source=plugindrop&utm_medium=article&utm_campaign=d-fused-sounds-midnight-circuit-bundle-6-packs-for-20-6315fd&chan=art) while the deal is live.
 
 ## Related Guides
 

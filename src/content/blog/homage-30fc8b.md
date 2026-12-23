@@ -56,7 +56,7 @@ Plugin Boutique doesn't run deep discounts on every instrument year-round — wh
 
 > Verify current pricing on the product page — deals can change.
 
-[Get Homage for $34.00 at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15886-Homage?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=homage-30fc8b&chan=art&data1=homage-30fc8b)
+[Get Homage for $34.00 →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15886-Homage?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=homage-30fc8b&chan=art&data1=homage-30fc8b)
 
 ---
 
@@ -92,7 +92,7 @@ A: Deal end dates are not always published in advance. Treat time-limited sales 
 
 $13 off a focused vintage synth Kontakt instrument is a straightforward win for producers already in the Kontakt ecosystem. At $34, the barrier to adding a new sound palette to your toolkit is low.
 
-[Claim the 28% discount on Homage at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15886-Homage?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=homage-30fc8b&chan=art&data1=homage-30fc8b)
+[Claim the 28% discount on Homage →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15886-Homage?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=homage-30fc8b&chan=art&data1=homage-30fc8b)
 
 ## Related Guides
 

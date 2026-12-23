@@ -54,7 +54,7 @@ A 33% reduction on LANDR's plugin is a meaningful move. LANDR runs periodic prom
 
 *Price verified at publication. Check the link for current availability.*
 
-[→ Get LANDR Mastering Plugin PRO at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/50-Mastering-/11463-LANDR-Mastering-Plugin-PRO?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=landr-mastering-plugin-pro-93f1a9&chan=art&data1=landr-mastering-plugin-pro-93f1a9)
+[→ Get LANDR Mastering Plugin PRO](https://www.pluginboutique.com/product/2-Effects/50-Mastering-/11463-LANDR-Mastering-Plugin-PRO?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=landr-mastering-plugin-pro-93f1a9&chan=art&data1=landr-mastering-plugin-pro-93f1a9)
 
 ---
 
@@ -87,7 +87,7 @@ A: Activation method is not confirmed in available sources — check the officia
 
 ##  Producers looking for an AI-first, in-DAW mastering tool from an established platform have a clear window here.
 
-[→ Get LANDR Mastering Plugin PRO at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/50-Mastering-/11463-LANDR-Mastering-Plugin-PRO?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=landr-mastering-plugin-pro-93f1a9&chan=art&data1=landr-mastering-plugin-pro-93f1a9)
+[→ Get LANDR Mastering Plugin PRO](https://www.pluginboutique.com/product/2-Effects/50-Mastering-/11463-LANDR-Mastering-Plugin-PRO?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=landr-mastering-plugin-pro-93f1a9&chan=art&data1=landr-mastering-plugin-pro-93f1a9)
 
 ---
 

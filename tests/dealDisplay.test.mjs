@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { discountFloor, daysLeft, daysLeftLabel, priceParts, money, badgeFor, pickHeroes, heroEligible, evidenceLine, rarityHolds, capRepeatedNotes, heroEvidence, utcIsoDate } from '../src/lib/dealDisplay.mjs';
+import { capGroupedNotes, discountFloor, daysLeft, daysLeftLabel, priceParts, money, badgeFor, pickHeroes, heroEligible, evidenceLine, rarityHolds, capRepeatedNotes, heroEvidence, utcIsoDate } from '../src/lib/dealDisplay.mjs';
 
 test('discountFloor floors like Plugin Boutique and survives float noise', () => {
   assert.equal(discountFloor(199, 39), 80);          // 80.4
@@ -107,4 +107,22 @@ test('low-price evidence is dropped when the shown price contradicts it', () => 
   assert.equal(rarityHolds({ type: 'new-low', ref: { low: 9, month: 'Oct 2026' } }, 9), false);
   assert.equal(rarityHolds({ type: 'new-low', ref: { low: 9, month: 'Oct 2026' } }, 7), true);
   assert.equal(rarityHolds({ type: 'deeper-than-usual' }, 9), true);
+});
+
+test('capRepeatedNotes also caps a repeated kind sentence and the "Usually on sale" tag after the 2nd card', () => {
+  const mk = (key, extra = {}) => card({ key, evidence: '', trust: 'always_on_sale', support: { chip: 'Sampled instrument', text: 'Recorded real instruments you play.', source: 'kind' }, ...extra });
+  const out = capRepeatedNotes(['a', 'b', 'c', 'd'].map(k => mk(k)));
+  assert.deepEqual(out.map(c => c.support.text), ['Recorded real instruments you play.', 'Recorded real instruments you play.', null, null]);
+  assert.deepEqual(out.map(c => c.usuallyTag), [undefined, undefined, false, false]);
+  assert.equal(out[2].support.chip, 'Sampled instrument'); // the kind chip stays
+  // a product's own tagline is never blanked
+  const own = ['a', 'b', 'c'].map(k => mk(k, { support: { chip: 'Reverb', text: 'Plate reverb', source: 'tagline' } }));
+  assert.deepEqual(capRepeatedNotes(own).map(c => c.support.text), ['Plate reverb', 'Plate reverb', 'Plate reverb']);
+});
+
+test('capGroupedNotes caps across groups in page order and keeps each group shape', () => {
+  const g = (...keys) => keys.map(key => card({ key, evidence: 'Ends Dec 31' }));
+  const out = capGroupedNotes([g('a', 'b'), g('c'), g('d', 'e')]);
+  assert.deepEqual(out.map(x => x.length), [2, 1, 2]);
+  assert.deepEqual(out.flat().map(c => c.evidence), ['Ends Dec 31', 'Ends Dec 31', '', '', '']);
 });

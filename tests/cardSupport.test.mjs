@@ -106,3 +106,14 @@ test('heroReasons: only facts the card already holds; at most three; ended deals
 test('allSupportWords lists every dictionary string so dist checks can look for banned wording', () => {
   assert.ok(allSupportWords().length >= Object.keys(KINDS).length * 2);
 });
+
+test('LOW-1: INTENSITY 2, RESO, ACE Studio and the Hive 2 Synthwave Expansion get their own kind, not the PB sub-category default', () => {
+  const pb = (cat, id, slug) => `https://www.pluginboutique.com/product/${cat}/${id}/${slug}`;
+  assert.equal(kindFor({ pbUrl: pb('2-Effects', '71-Dynamics-Processor', '14846-INTENSITY-2') }).chip, 'Mastering');
+  assert.equal(kindFor({ pbUrl: pb('2-Effects', '71-Dynamics-Processor', '8320-RESO') }).chip, 'Resonance suppressor');
+  assert.equal(kindFor({ pbUrl: pb('1-Instruments', '140-Vocal-Synth', '15409-ACE-Studio-2-0-Artist-Pro-Lifetime-License') }).chip, 'Vocal synth');
+  assert.equal(kindFor({ pbUrl: pb('81-Bundles', '97-Various-Category', '7683-u-he-Hive-2-FREE-Synthwave-Expansion') }).chip, 'Sound expansion');
+  // other products in the same PB sub-categories are unchanged
+  assert.equal(kindFor({ pbUrl: pb('2-Effects', '71-Dynamics-Processor', '1-Other') }).chip, 'Compressor');
+  assert.equal(kindFor({ pbUrl: pb('81-Bundles', '97-Various-Category', '2-Other') }).chip, 'Plugin bundle');
+});

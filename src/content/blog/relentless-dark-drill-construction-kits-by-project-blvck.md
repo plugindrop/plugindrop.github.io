@@ -3,7 +3,7 @@ title: "40% Off Relentless Dark Drill Construction Kits By Project Blvck"
 description: "Relentless Dark Drill Construction Kits by Project Blvck is 40% off at ADSR Sounds right now — $16.99 down to $10.19. That's a solid discount on a..."
 pubDate: "2026-06-16T05:17:56Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "sample-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/relentless-dark-drill-construction-kits-by-project-blvck/?a_aid=plugindrop&data1=relentless-dark-drill-construction-kits-by-project-blvck&utm_source=plugindrop&utm_medium=article&utm_campaign=relentless-dark-drill-construction-kits-by-project-blvck"
+affiliate: "https://www.adsrsounds.com/product/presets/relentless-dark-drill-construction-kits-by-project-blvck/?a_aid=plugindrop&data1=relentless-dark-drill-construction-kits-by-project-blvck&utm_source=plugindrop&utm_medium=article&utm_campaign=relentless-dark-drill-construction-kits-by-project-blvck&chan=art"
 heroImage: "/images/relentless-dark-drill-construction-kits-by-project-blvck.jpg"
 score: 5.34
 dealPrice: "$10.19"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-07-16"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Relentless Dark Drill Construction Kits by Project Blvck is 40% off at ADSR Sounds right now — ~~$16.99~~ down to **$10.19**. That's a solid discount on a purpose-built drill pack, and at this price it's hard to argue with. [Grab the deal at ADSR Sounds.](https://www.adsrsounds.com/product/presets/relentless-dark-drill-construction-kits-by-project-blvck/?a_aid=plugindrop&data1=relentless-dark-drill-construction-kits-by-project-blvck&utm_source=plugindrop&utm_medium=article&utm_campaign=relentless-dark-drill-construction-kits-by-project-blvck)
+**TL;DR:** Relentless Dark Drill Construction Kits by Project Blvck is 40% off at ADSR Sounds right now — ~~$16.99~~ down to **$10.19**. That's a solid discount on a purpose-built drill pack, and at this price it's hard to argue with. [Grab the deal.](https://www.adsrsounds.com/product/presets/relentless-dark-drill-construction-kits-by-project-blvck/?a_aid=plugindrop&data1=relentless-dark-drill-construction-kits-by-project-blvck&utm_source=plugindrop&utm_medium=article&utm_campaign=relentless-dark-drill-construction-kits-by-project-blvck&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $16.99
@@ -62,7 +62,7 @@ A 40% discount on a niche, style-specific pack like this is worth paying attenti
 
 > Verify current pricing on the product page — deals can change without notice.
 
-[Get Relentless Dark Drill Construction Kits for $10.19 →](https://www.adsrsounds.com/product/presets/relentless-dark-drill-construction-kits-by-project-blvck/?a_aid=plugindrop&data1=relentless-dark-drill-construction-kits-by-project-blvck&utm_source=plugindrop&utm_medium=article&utm_campaign=relentless-dark-drill-construction-kits-by-project-blvck)
+[Get Relentless Dark Drill Construction Kits for $10.19 →](https://www.adsrsounds.com/product/presets/relentless-dark-drill-construction-kits-by-project-blvck/?a_aid=plugindrop&data1=relentless-dark-drill-construction-kits-by-project-blvck&utm_source=plugindrop&utm_medium=article&utm_campaign=relentless-dark-drill-construction-kits-by-project-blvck&chan=art)
 
 ---
 
@@ -98,7 +98,7 @@ A: ADSR Sounds sales are typically promotional and subject to change.
 
 ~~$16.99~~ to **$10.19** — 40% off a dark drill construction kit that's built for one specific job. If that job matches your workflow, this is the window.
 
-[Pick up Relentless Dark Drill Construction Kits at ADSR Sounds →](https://www.adsrsounds.com/product/presets/relentless-dark-drill-construction-kits-by-project-blvck/?a_aid=plugindrop&data1=relentless-dark-drill-construction-kits-by-project-blvck&utm_source=plugindrop&utm_medium=article&utm_campaign=relentless-dark-drill-construction-kits-by-project-blvck)
+[Pick up Relentless Dark Drill Construction Kits →](https://www.adsrsounds.com/product/presets/relentless-dark-drill-construction-kits-by-project-blvck/?a_aid=plugindrop&data1=relentless-dark-drill-construction-kits-by-project-blvck&utm_source=plugindrop&utm_medium=article&utm_campaign=relentless-dark-drill-construction-kits-by-project-blvck&chan=art)
 
 ## Related Guides
 

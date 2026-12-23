@@ -67,7 +67,7 @@ Set Feedback to 30–45%. **Critical consideration — mono compatibility:** Pin
 
 Set Tape Age to 50–70% for moderate vintage character without obvious artifacts. The Ghost mode's spectral delay and the Pitch mode's clean pitch-shifted feedback are particularly useful for atmospheric mixing applications. The Groove control — which adds subtle timing humanization to the delay repeats — is a feature unique to EchoBoy that makes delay effects feel organic rather than mechanical.
 
-For vocals, guitars, and any source where the delay should feel like part of a live performance rather than a digital effect, the combination of authentic hardware modeling and groove humanization makes EchoBoy the premium choice. [→ Get Soundtoys EchoBoy (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy?a_aid=69cb95abe1763&chan=art&data1=how-to-use-delay-mixing)
+For vocals, guitars, and any source where the delay should feel like part of a live performance rather than a digital effect, the combination of authentic hardware modeling and groove humanization makes EchoBoy the premium choice. [→ Get Soundtoys EchoBoy](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy?a_aid=69cb95abe1763&chan=art&data1=how-to-use-delay-mixing)
 
 ---
 
@@ -77,7 +77,7 @@ For vocals, guitars, and any source where the delay should feel like part of a l
 - **Price:** Free
 - **Platforms:** Windows, macOS
 - **Formats:** VST, VST3, AU
-- **Why it matters for mixing:** TAL-Dub-X models dub reggae delay units — the tape-based delay effects that defined dub production and influenced most electronic music delay aesthetics. The filter on the feedback path introduces frequency rolloff with each repeat; the wobble control adds pitch instability. For lo-fi, dub, and reggae applications specifically, TAL-Dub-X produces the right character without cost. For general mixing applications where the lo-fi character is inappropriate, Valhalla Delay is more versatile — but for its specific use case, TAL-Dub-X is unmatched at the price. Its tape delay simulation includes the pitch drift, filtering, and saturation of vintage tape echo units, and the Mellotron tape sample playback mode allows unusual sound design applications beyond standard delay. For producers working in lo-fi, indie, or experimental styles where delay character is as important as delay timing, MELLO-FI's specific vintage personality is a significant creative resource. [→ Get Arturia Tape MELLO-FI (via Plugin Boutique)](https://www.pluginboutique.com/search?q=Arturia%20MELLO-FI&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=how-to-use-delay-mixing&chan=art&data1=how-to-use-delay-mixing)
+- **Why it matters for mixing:** TAL-Dub-X models dub reggae delay units — the tape-based delay effects that defined dub production and influenced most electronic music delay aesthetics. The filter on the feedback path introduces frequency rolloff with each repeat; the wobble control adds pitch instability. For lo-fi, dub, and reggae applications specifically, TAL-Dub-X produces the right character without cost. For general mixing applications where the lo-fi character is inappropriate, Valhalla Delay is more versatile — but for its specific use case, TAL-Dub-X is unmatched at the price. Its tape delay simulation includes the pitch drift, filtering, and saturation of vintage tape echo units, and the Mellotron tape sample playback mode allows unusual sound design applications beyond standard delay. For producers working in lo-fi, indie, or experimental styles where delay character is as important as delay timing, MELLO-FI's specific vintage personality is a significant creative resource. [→ Get Arturia Tape MELLO-FI](https://www.pluginboutique.com/search?q=Arturia%20MELLO-FI&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=how-to-use-delay-mixing&chan=art&data1=how-to-use-delay-mixing)
 
 ---
 
@@ -128,7 +128,7 @@ EchoBoy is a tape-style delay plugin built around recreations of more than thirt
 | Tracked price | $199.00 |
 |---|---|
 
-[View Soundtoys EchoBoy on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy?a_aid=69cb95abe1763&chan=art&data1=how-to-use-delay-mixing)
+[View Soundtoys EchoBoy](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy?a_aid=69cb95abe1763&chan=art&data1=how-to-use-delay-mixing)
 
 ## TAL-Dub-X
 

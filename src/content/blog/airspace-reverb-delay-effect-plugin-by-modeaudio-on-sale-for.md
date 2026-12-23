@@ -47,7 +47,7 @@ One frequently noted limitation: Airspace does not support loading custom impuls
 
 A 15-day free trial is also available with no restrictions, so you can test it in your DAW before committing.
 
-[**Get Airspace for $59 at Plugin Boutique →**](https://www.pluginboutique.com/product/2-Effects/17-Reverb/14865-Airspace?utm_source=plugindrop&utm_medium=article&utm_campaign=airspace-reverb-delay-effect-plugin-by-modeaudio-on-sale-for&a_aid=69cb95abe1763&chan=art&data1=airspace-reverb-delay-effect-plugin-by-modeaudio-on-sale-for)
+[**Get Airspace for $59 →**](https://www.pluginboutique.com/product/2-Effects/17-Reverb/14865-Airspace?utm_source=plugindrop&utm_medium=article&utm_campaign=airspace-reverb-delay-effect-plugin-by-modeaudio-on-sale-for&a_aid=69cb95abe1763&chan=art&data1=airspace-reverb-delay-effect-plugin-by-modeaudio-on-sale-for)
 
 ## Alternatives at a Glance
 
@@ -77,7 +77,7 @@ A: Check the Plugin Boutique product page or ModeAudio's official site for curre
 
 Airspace is a hybrid convolution reverb and stereo delay with 450+ IRs and 240+ presets out of the box.
 
-[**Pick up Airspace for $59 at Plugin Boutique →**](https://www.pluginboutique.com/product/2-Effects/17-Reverb/14865-Airspace?utm_source=plugindrop&utm_medium=article&utm_campaign=airspace-reverb-delay-effect-plugin-by-modeaudio-on-sale-for&a_aid=69cb95abe1763&chan=art&data1=airspace-reverb-delay-effect-plugin-by-modeaudio-on-sale-for)
+[**Pick up Airspace for $59 →**](https://www.pluginboutique.com/product/2-Effects/17-Reverb/14865-Airspace?utm_source=plugindrop&utm_medium=article&utm_campaign=airspace-reverb-delay-effect-plugin-by-modeaudio-on-sale-for&a_aid=69cb95abe1763&chan=art&data1=airspace-reverb-delay-effect-plugin-by-modeaudio-on-sale-for)
 
 ---
 

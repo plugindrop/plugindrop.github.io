@@ -69,7 +69,7 @@ Eventide doesn't run deep discounts constantly — this 47% off window is worth 
 
 Note: Verify current pricing on the product page — deals can change.
 
-[Get SplitEQ at 47% off on Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/16-EQ/8345-SplitEQ?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=spliteq-a33804&chan=art&data1=spliteq-a33804)
+[Get SplitEQ at 47% off →](https://www.pluginboutique.com/product/2-Effects/16-EQ/8345-SplitEQ?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=spliteq-a33804&chan=art&data1=spliteq-a33804)
 
 ---
 
@@ -102,7 +102,7 @@ A: The transient/tonal split is applicable to any audio source with distinct att
 
 ## Get the Deal
 
-47% off SplitEQ is one of the deeper discounts on an Eventide plugin in recent memory — $86.90 for a genuinely differentiated EQ concept is hard to argue with. [Grab SplitEQ at Plugin Boutique before the deal expires.](https://www.pluginboutique.com/product/2-Effects/16-EQ/8345-SplitEQ?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=spliteq-a33804&chan=art&data1=spliteq-a33804)
+47% off SplitEQ is one of the deeper discounts on an Eventide plugin in recent memory — $86.90 for a genuinely differentiated EQ concept is hard to argue with. [Grab SplitEQ before the deal expires.](https://www.pluginboutique.com/product/2-Effects/16-EQ/8345-SplitEQ?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=spliteq-a33804&chan=art&data1=spliteq-a33804)
 
 ## Related Guides
 

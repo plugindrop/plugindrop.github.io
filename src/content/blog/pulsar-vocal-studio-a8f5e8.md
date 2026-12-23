@@ -35,7 +35,7 @@ For full feature specs and system requirements, check the product page directly.
 
 Pulsar Audio does not run broad catalog discounts constantly —  Deals at Plugin Boutique can end without notice.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/15002-Pulsar-Vocal-Studio?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pulsar-vocal-studio-a8f5e8&chan=art&data1=pulsar-vocal-studio-a8f5e8)
+[Check current price](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/15002-Pulsar-Vocal-Studio?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pulsar-vocal-studio-a8f5e8&chan=art&data1=pulsar-vocal-studio-a8f5e8)
 
 ## Alternatives at a Glance
 
@@ -62,7 +62,7 @@ A: Check the Plugin Boutique listing or the Pulsar Audio website for demo availa
 
 A purpose-built vocal chain from a developer with a strong analog modeling pedigree. At $89, this is one of the more substantive vocal plugin deals currently active.
 
-[Check the current price at Plugin Boutique.](https://pluginboutique.com/product/2-Effects/54-Vocal-Processing/15002-Pulsar-Vocal-Studio?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pulsar-vocal-studio-a8f5e8&chan=art&data1=pulsar-vocal-studio-a8f5e8)
+[Check the current price.](https://pluginboutique.com/product/2-Effects/54-Vocal-Processing/15002-Pulsar-Vocal-Studio?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pulsar-vocal-studio-a8f5e8&chan=art&data1=pulsar-vocal-studio-a8f5e8)
 
 ---
 

@@ -47,7 +47,7 @@ If you've had this on your wishlist, this is a meaningful price drop worth actin
 
 Note: Verify current pricing on the product page — deals can change.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=bx+console+SSL+9000+J&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bx-console-ssl-9000-j-ec1327&chan=art&data1=bx-console-ssl-9000-j-ec1327)
+[Check current price](https://www.pluginboutique.com/search?q=bx+console+SSL+9000+J&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bx-console-ssl-9000-j-ec1327&chan=art&data1=bx-console-ssl-9000-j-ec1327)
 
 ---
 
@@ -76,7 +76,7 @@ A: Plugin Alliance and Plugin Boutique frequently offer trial versions — check
 
 ---
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=bx+console+SSL+9000+J&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bx-console-ssl-9000-j-ec1327&chan=art&data1=bx-console-ssl-9000-j-ec1327)
+[Check current price](https://www.pluginboutique.com/search?q=bx+console+SSL+9000+J&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bx-console-ssl-9000-j-ec1327&chan=art&data1=bx-console-ssl-9000-j-ec1327)
 
 ---
 

@@ -3,7 +3,7 @@ title: "50% Off Wa Production What About Deep Techno Signal"
 description: "WA Production's deep techno signal pack is on sale for $29, down from the $119 regular price. PluginDrop has tracked this deal since September 13, 2026..."
 pubDate: "2026-11-03T20:42:42Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/wa-production-what-about-deep-techno-signal/?a_aid=plugindrop&data1=wa-production-what-about-deep-techno-signal-fefeaf&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-deep-techno-signal-fefeaf"
+affiliate: "https://www.adsrsounds.com/product/presets/wa-production-what-about-deep-techno-signal/?a_aid=plugindrop&data1=wa-production-what-about-deep-techno-signal-fefeaf&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-deep-techno-signal-fefeaf&chan=art"
 heroImage: "/images/wa-production-what-about-deep-techno-signal-fefeaf.jpg"
 score: 7.43
 rawScore: 7.43
@@ -14,7 +14,7 @@ saleExpiry: "2026-12-03"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** WA Production's deep techno signal pack is on sale for $29, down from the ~~$119~~ regular price. PluginDrop has tracked this deal since September 13, 2026, across 13 observations, and $29 is both the lowest and the typical sale price seen in that window. If you produce deep or driving techno and want ready-made sound design material instead of building every patch from scratch, [grab the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/wa-production-what-about-deep-techno-signal/?a_aid=plugindrop&data1=wa-production-what-about-deep-techno-signal-fefeaf&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-deep-techno-signal-fefeaf).
+**TL;DR:** WA Production's deep techno signal pack is on sale for $29, down from the ~~$119~~ regular price. PluginDrop has tracked this deal since September 13, 2026, across 13 observations, and $29 is both the lowest and the typical sale price seen in that window. If you produce deep or driving techno and want ready-made sound design material instead of building every patch from scratch, [grab the deal](https://www.adsrsounds.com/product/presets/wa-production-what-about-deep-techno-signal/?a_aid=plugindrop&data1=wa-production-what-about-deep-techno-signal-fefeaf&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-deep-techno-signal-fefeaf&chan=art).
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
@@ -62,7 +62,7 @@ A: Visit the product page at ADSR Sounds for the complete listing before purchas
 
 ## Should you buy now?
 
-Yes. At $29, you're paying the lowest price PluginDrop has tracked for this pack, matching the typical sale price seen across 13 observations since tracking began on September 13, 2026. That consistency suggests $29 is a fair entry point rather than something likely to drop further soon, so [getting it at ADSR Sounds](https://www.adsrsounds.com/product/presets/wa-production-what-about-deep-techno-signal/?a_aid=plugindrop&data1=wa-production-what-about-deep-techno-signal-fefeaf&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-deep-techno-signal-fefeaf) now makes sense if the sound fits your style.
+Yes. At $29, you're paying the lowest price PluginDrop has tracked for this pack, matching the typical sale price seen across 13 observations since tracking began on September 13, 2026. That consistency suggests $29 is a fair entry point rather than something likely to drop further soon, so [getting it](https://www.adsrsounds.com/product/presets/wa-production-what-about-deep-techno-signal/?a_aid=plugindrop&data1=wa-production-what-about-deep-techno-signal-fefeaf&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-deep-techno-signal-fefeaf&chan=art) now makes sense if the sound fits your style.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

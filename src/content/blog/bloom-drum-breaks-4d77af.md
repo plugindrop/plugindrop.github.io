@@ -44,7 +44,7 @@ A 34% cut on a sub-$60 product is worth paying attention to. It pushes Bloom Dru
 
 *Verify current pricing on the product page — deals can change without notice.*
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/11893-Bloom-Drum-Breaks?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-breaks-4d77af&chan=art&data1=bloom-drum-breaks-4d77af)
+[→ Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/11893-Bloom-Drum-Breaks?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-breaks-4d77af&chan=art&data1=bloom-drum-breaks-4d77af)
 
 ---
 
@@ -75,7 +75,7 @@ A: Refund eligibility depends on the developer's terms. Check Plugin Boutique's 
 
 ## Where to Buy
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/11893-Bloom-Drum-Breaks?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-breaks-4d77af&chan=art&data1=bloom-drum-breaks-4d77af)
+[→ Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/11893-Bloom-Drum-Breaks?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-drum-breaks-4d77af&chan=art&data1=bloom-drum-breaks-4d77af)
 
 ---
 

@@ -3,7 +3,7 @@ title: "Patchmaker Synthwave Horizons — 80s Synth Presets ($18.50)"
 description: "Patchmaker's Synthwave Horizons preset bank for Arturia Pigments is available at ADSR Sounds for $18.50. The original list price isn't confirmed here, so..."
 pubDate: "2026-07-27T06:19:49Z"
 tags: ["sale", "preset-pack", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/patchmaker-synthwave-horizons-for-arturia-pigments-presets/?a_aid=plugindrop&data1=patchmaker-synthwave-horizons-for-arturia-pigments-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-synthwave-horizons-for-arturia-pigments-presets"
+affiliate: "https://www.adsrsounds.com/product/presets/patchmaker-synthwave-horizons-for-arturia-pigments-presets/?a_aid=plugindrop&data1=patchmaker-synthwave-horizons-for-arturia-pigments-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-synthwave-horizons-for-arturia-pigments-presets&chan=art"
 heroImage: "/images/patchmaker-synthwave-horizons-for-arturia-pigments-presets.jpg"
 score: 8.20
 dealPrice: "$18.5"
@@ -12,7 +12,7 @@ draft: true
 saleExpiry: "2026-08-26"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Patchmaker's Synthwave Horizons preset bank for Arturia Pigments is available at ADSR Sounds for $18.50. The original list price isn't confirmed here, so [check the product page for current pricing](https://www.adsrsounds.com/product/presets/patchmaker-synthwave-horizons-for-arturia-pigments-presets/?a_aid=plugindrop&data1=patchmaker-synthwave-horizons-for-arturia-pigments-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-synthwave-horizons-for-arturia-pigments-presets) before you buy. If you run Pigments and want retro synth tones without programming them from scratch, this is a low-cost way to get there.
+**TL;DR:** Patchmaker's Synthwave Horizons preset bank for Arturia Pigments is available at ADSR Sounds for $18.50. The original list price isn't confirmed here, so [check the product page for current pricing](https://www.adsrsounds.com/product/presets/patchmaker-synthwave-horizons-for-arturia-pigments-presets/?a_aid=plugindrop&data1=patchmaker-synthwave-horizons-for-arturia-pigments-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-synthwave-horizons-for-arturia-pigments-presets&chan=art) before you buy. If you run Pigments and want retro synth tones without programming them from scratch, this is a low-cost way to get there.
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -46,7 +46,7 @@ Synthwave Horizons is a preset bank built by Patchmaker for Arturia Pigments. It
 
  Since the regular price isn't confirmed here, compare it directly on the listing to see the actual discount before you buy.
 
-[Get Synthwave Horizons at ADSR Sounds](https://www.adsrsounds.com/product/presets/patchmaker-synthwave-horizons-for-arturia-pigments-presets/?a_aid=plugindrop&data1=patchmaker-synthwave-horizons-for-arturia-pigments-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-synthwave-horizons-for-arturia-pigments-presets)
+[Get Synthwave Horizons](https://www.adsrsounds.com/product/presets/patchmaker-synthwave-horizons-for-arturia-pigments-presets/?a_aid=plugindrop&data1=patchmaker-synthwave-horizons-for-arturia-pigments-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-synthwave-horizons-for-arturia-pigments-presets&chan=art)
 
 ## Alternatives at a Glance
 
@@ -76,7 +76,7 @@ A: Refund policies vary by store. Check ADSR Sounds' official policy page before
 
 Synthwave Horizons is available now at ADSR Sounds for $18.50. If retro synth patches for Pigments fit your workflow, this is a straightforward way to add them.
 
-[Grab Synthwave Horizons for Pigments here](https://www.adsrsounds.com/product/presets/patchmaker-synthwave-horizons-for-arturia-pigments-presets/?a_aid=plugindrop&data1=patchmaker-synthwave-horizons-for-arturia-pigments-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-synthwave-horizons-for-arturia-pigments-presets)
+[Grab Synthwave Horizons for Pigments here](https://www.adsrsounds.com/product/presets/patchmaker-synthwave-horizons-for-arturia-pigments-presets/?a_aid=plugindrop&data1=patchmaker-synthwave-horizons-for-arturia-pigments-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-synthwave-horizons-for-arturia-pigments-presets&chan=art)
 
 ## Is This Deal Worth It?
 

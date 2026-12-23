@@ -16,6 +16,8 @@ draft: false
 
 **TL;DR:** The current version is Kontakt 8, not Kontakt 7. This page sticks to what the vendor documents: price, editions, what is included, and what is new. We have not tested it hands-on.
 
+Tracked price history: [Kontakt 8](/plugin-prices/native-instruments-kontakt-8/).
+
 ## Introduction
 
 <!-- role:intro -->

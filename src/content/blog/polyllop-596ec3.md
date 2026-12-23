@@ -59,7 +59,7 @@ Check the [official product page](https://www.pluginboutique.com/product/2-Effec
 
 > Verify current pricing on the product page — deals can change without notice.
 
-[Get POLYLLOP at $39.00 on Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/24-Sequencer/14957-POLYLLOP?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=polyllop-596ec3&chan=art&data1=polyllop-596ec3)
+[Get POLYLLOP at $39.00 →](https://www.pluginboutique.com/product/2-Effects/24-Sequencer/14957-POLYLLOP?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=polyllop-596ec3&chan=art&data1=polyllop-596ec3)
 
 ---
 

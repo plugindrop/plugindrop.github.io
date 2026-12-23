@@ -53,7 +53,7 @@ A 33% discount on a standalone Kontakt instrument is a meaningful cut — most i
 
 Note: verify current pricing on the product page — deals can change without notice.
 
-[Check the current price and grab Erosia at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15656-Erosia?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=erosia-332f34&chan=art&data1=erosia-332f34)
+[Check the current price and grab Erosia →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15656-Erosia?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=erosia-332f34&chan=art&data1=erosia-332f34)
 
 ## Alternatives at a Glance
 
@@ -85,7 +85,7 @@ A: Refund policies for digital instruments vary. Check Plugin Boutique's terms o
 
 ~~$149~~ → **$100** is a straightforward $49 saving on a Kontakt instrument — 33% off is worth acting on if Erosia matches your production style.
 
-[Grab Erosia at 33% off on Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15656-Erosia?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=erosia-332f34&chan=art&data1=erosia-332f34)
+[Grab Erosia at 33% off →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15656-Erosia?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=erosia-332f34&chan=art&data1=erosia-332f34)
 
 ## Related Guides
 

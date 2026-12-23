@@ -22,7 +22,7 @@ draft: true
 - Standalone it lists at $149. The Pick Any 3 Choirs bundle ($69 for three titles) has been offered before, and it is the cheaper route only if you want two more choirs from the eligible list.
 - It needs the full version of Kontakt 6 or later. The free Kontakt Player will not load it.
 
-[Browse Lacrimosa on Plugin Boutique →](https://www.pluginboutique.com/search?q=lacrimosa%20epic%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-lacrimosa-choir&chan=art&data1=8dio-lacrimosa-choir)
+[Browse Lacrimosa →](https://www.pluginboutique.com/search?q=lacrimosa%20epic%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-lacrimosa-choir&chan=art&data1=8dio-lacrimosa-choir)
 
 <div class="audio-embed">
 <iframe width="100%" height="450" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/8dioproductions/sets/8dio-lacrimosa-epic-choir-200-singers&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=true"></iframe>
@@ -127,7 +127,7 @@ Lacrimosa is one of 6 eligible titles in the **[Pick Any 3 Choirs for $69 deal](
 
 Pairing a 200-voice choir with a mid-size one gives you a loud option and a quiet option inside one project, without having to fake intimacy by turning Lacrimosa down.
 
-[→ See Lacrimosa on Plugin Boutique](https://www.pluginboutique.com/search?q=lacrimosa%20epic%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-lacrimosa-choir&chan=art&data1=8dio-lacrimosa-choir)
+[→ See Lacrimosa](https://www.pluginboutique.com/search?q=lacrimosa%20epic%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-lacrimosa-choir&chan=art&data1=8dio-lacrimosa-choir)
 
 ---
 

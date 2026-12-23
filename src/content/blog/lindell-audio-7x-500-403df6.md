@@ -11,7 +11,7 @@ discount: "33% OFF"
 score: 6.53
 draft: true
 ---
-**TL;DR:** The Lindell Audio 7X-500 compressor plugin is available now at Plugin Boutique — check the current deal price (~~full price~~ → discounted) before it changes. A hardware-modeled bus compressor with serious vintage character, this is a strong pick for any mixing toolkit. [Grab the deal at Plugin Boutique.](https://www.pluginboutique.com/search?q=Lindell+Audio+7X+500&utm_source=plugindrop&utm_medium=article&utm_campaign=lindell-audio-7x-500-403df6&a_aid=69cb95abe1763&chan=art&data1=lindell-audio-7x-500-403df6)
+**TL;DR:** The Lindell Audio 7X-500 compressor plugin is available now at Plugin Boutique — check the current deal price (~~full price~~ → discounted) before it changes. A hardware-modeled bus compressor with serious vintage character, this is a strong pick for any mixing toolkit. [Grab the deal.](https://www.pluginboutique.com/search?q=Lindell+Audio+7X+500&utm_source=plugindrop&utm_medium=article&utm_campaign=lindell-audio-7x-500-403df6&a_aid=69cb95abe1763&chan=art&data1=lindell-audio-7x-500-403df6)
 
 ---
 
@@ -92,7 +92,7 @@ A: Check the Plugin Boutique listing to see if a demo or trial version is availa
 
 Lindell Audio's 7X-500 is one of those compressors that fits naturally into a hardware-minded mixing chain — and at a discounted price, it's worth a closer look. Don't sit on it if the deal is live.
 
-[Get the Lindell Audio 7X-500 at Plugin Boutique.](https://www.pluginboutique.com/search?q=Lindell+Audio+7X+500&utm_source=plugindrop&utm_medium=article&utm_campaign=lindell-audio-7x-500-403df6&a_aid=69cb95abe1763&chan=art&data1=lindell-audio-7x-500-403df6)
+[Get the Lindell Audio 7X-500.](https://www.pluginboutique.com/search?q=Lindell+Audio+7X+500&utm_source=plugindrop&utm_medium=article&utm_campaign=lindell-audio-7x-500-403df6&a_aid=69cb95abe1763&chan=art&data1=lindell-audio-7x-500-403df6)
 
 ---
 

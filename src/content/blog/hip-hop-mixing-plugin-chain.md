@@ -43,7 +43,7 @@ Compression applied to a frequency-cluttered signal makes the problem permanent.
 
 The spectrum analyzer with collision detection, which visually flags where two tracks compete for the same frequency range, is a workflow tool when mixing kicks against 808s. Linear phase mode, available on every band, handles high-frequency work on sampled material without the smearing that minimum-phase processing introduces at steep correction angles. Place Pro-Q 4 on every channel in the session: a static high-pass on all non-bass elements, a dynamic notch on the 808's worst resonant frequency, and gentle shelf work on hi-hats and samples.
 
-This stage does more for perceived loudness and clarity than any limiter setting downstream. **Best for:** Producers who need one EQ that handles both corrective and creative work across all stems without switching tools. [→ Get FabFilter Pro-Q 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
+This stage does more for perceived loudness and clarity than any limiter setting downstream. **Best for:** Producers who need one EQ that handles both corrective and creative work across all stems without switching tools. [→ Get FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
 
 ---
 
@@ -113,7 +113,7 @@ The four-plugin chain above covers EQ, dynamics, and character for a complete hi
 
 ## Final Thoughts
 
-The hip-hop mixing plugin chain documented here — FabFilter Pro-Q 4 for EQ, OTT for parallel density, Waves SSL G-Master Buss Compressor for bus glue, and iZotope Vinyl for character — is built on the developers' documented technical design. Two of the four tools are free with no restrictions, which means the only real barrier is applying them in the right sequence. Start with the free tools to establish the workflow, add the SSL G-Master Buss Compressor for bus work, and prioritize Pro-Q 4 when EQ becomes the limiting factor in your mixes. [→ Get FabFilter Pro-Q 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
+The hip-hop mixing plugin chain documented here — FabFilter Pro-Q 4 for EQ, OTT for parallel density, Waves SSL G-Master Buss Compressor for bus glue, and iZotope Vinyl for character — is built on the developers' documented technical design. Two of the four tools are free with no restrictions, which means the only real barrier is applying them in the right sequence. Start with the free tools to establish the workflow, add the SSL G-Master Buss Compressor for bus work, and prioritize Pro-Q 4 when EQ becomes the limiting factor in your mixes. [→ Get FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
 
 ---
 
@@ -145,7 +145,7 @@ This EQ suits producers who want one tool that handles both corrective and creat
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
+[View FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -244,7 +244,7 @@ On the technical side, the plugins run on Mac in VST, AU, and AAX formats, and o
 
 Last recorded sale: $129.00 on 2026-11-15.
 
-[View Waves Platinum Bundle on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
+[View Waves Platinum Bundle](https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
 
 [Watch Waves Platinum Bundle demo](https://www.youtube.com/watch?v=-XuHbj_63cY)
 
@@ -312,7 +312,7 @@ A: It depends on whether you need its dynamic EQ mode, frequency collision detec
 
 The hip-hop mixing plugin chain documented here — FabFilter Pro-Q 4 for EQ, OTT for parallel density, Waves SSL G-Master Buss Compressor for bus glue, and iZotope Vinyl for character — is built on the developers' documented technical design. Two of the four tools are free with no restrictions, which means the only real barrier is applying them in the right sequence. Start with the free tools to establish the workflow, add the SSL G-Master Buss Compressor for bus work, and prioritize Pro-Q 4 when EQ becomes the limiting factor in your mixes.
 
-[→ Get FabFilter Pro-Q 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
+[→ Get FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
 
 ---
 
@@ -323,7 +323,7 @@ This guide brings together publicly available product information and prices tra
 | Tracked price | $905.00 |
 |---|---|
 
-[View iZotope Music Production Suite on Plugin Boutique](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
+[View iZotope Music Production Suite](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
 
 [Watch iZotope Music Production Suite demo](https://www.youtube.com/watch?v=BbADT051Nuk)
 

@@ -54,7 +54,7 @@ Exact pricing varies and can change — always verify on the product page. Here'
 - Plugin Boutique occasionally stacks deals with their VIP rewards system — check your account for additional savings.
 - **Verify current pricing on the product page — deals can change.**
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17070-Bark24-Dyn?utm_source=plugindrop&utm_medium=article&utm_campaign=fsk-audio-get-23-off-bark24-dyn-by-fsk-audio-the-discounted-&a_aid=69cb95abe1763&chan=art&data1=fsk-audio-get-23-off-bark24-dyn-by-fsk-audio-the-discounted-)
+[Check current price](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17070-Bark24-Dyn?utm_source=plugindrop&utm_medium=article&utm_campaign=fsk-audio-get-23-off-bark24-dyn-by-fsk-audio-the-discounted-&a_aid=69cb95abe1763&chan=art&data1=fsk-audio-get-23-off-bark24-dyn-by-fsk-audio-the-discounted-)
 
 ---
 
@@ -87,7 +87,7 @@ A: Supported formats (VST, VST3, AU, AAX) and system requirements are listed on 
 
  If Bark24 | Dyn fits your workflow, now is the time to check it out.
 
-[See the current price and grab Bark24 | Dyn at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17070-Bark24-Dyn?utm_source=plugindrop&utm_medium=article&utm_campaign=fsk-audio-get-23-off-bark24-dyn-by-fsk-audio-the-discounted-&a_aid=69cb95abe1763&chan=art&data1=fsk-audio-get-23-off-bark24-dyn-by-fsk-audio-the-discounted-)
+[See the current price and grab Bark24 | Dyn](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17070-Bark24-Dyn?utm_source=plugindrop&utm_medium=article&utm_campaign=fsk-audio-get-23-off-bark24-dyn-by-fsk-audio-the-discounted-&a_aid=69cb95abe1763&chan=art&data1=fsk-audio-get-23-off-bark24-dyn-by-fsk-audio-the-discounted-)
 
 ---
 

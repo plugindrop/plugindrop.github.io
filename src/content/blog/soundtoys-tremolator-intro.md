@@ -16,6 +16,8 @@ officialUrl: "https://www.soundtoys.com/"
 
 **TL;DR:** Tremolator is a plugin that recreates the tremolo sound of classic hardware, including the Fender Vibrolux and the Wurlitzer electric piano. It can lock to MIDI for tempo and beat synced tremolo, and it includes auto gate rhythmic control for chopped, gated effects. Dynamic controls let the amount of modulation respond to how loud or soft you play, so speedups and slowdowns can follow a performance in real time. It works on guitar and piano parts, and it fits producers and musicians who want either a vintage style tremolo tone or a more rhythmic, electronic modulation effect in their mix.
 
+Tracked price history: [Soundtoys Tremolator](/plugin-prices/soundtoys-tremolator/).
+
 ## Tremolator's main job and controls
 <!-- role:intro -->
 <!-- pick:Soundtoys Tremolator -->

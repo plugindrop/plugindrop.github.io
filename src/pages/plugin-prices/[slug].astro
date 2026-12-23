@@ -16,6 +16,9 @@ import productContentRaw from '../../data/product_content.json';
 import contentRollout from '../../data/content_rollout.json';
 import { hasContentDepth } from '../../lib/productContent.mjs';
 import PriceStatTiles from '../../components/PriceStatTiles.astro';
+import SalePattern from '../../components/SalePattern.astro';
+import { salePattern } from '../../lib/salePattern.mjs';
+import { thinTicks } from '../../lib/chartTicks.mjs';
 import AlternativesRail from '../../components/AlternativesRail.astro';
 import pluginFacts from '../../data/plugin_facts.json';
 import notableUsers from '../../data/notable_users.json';
@@ -23,7 +26,7 @@ import { resolveCardImage, toCardModel } from '../../lib/homeDeals.mjs';
 import { taglineForProduct, makerQuoteForProduct } from '../../lib/dealCopy.mjs';
 import { cardCopyLine } from '../../lib/cardCopy.mjs';
 import { rarityTag, supportChips } from '../../lib/dealSignals.mjs';
-import { composeHeadline, composePricePageTitle } from '../../lib/headline.mjs';
+import { composeHeadline, composePricePageTitle, composeDealPriceTitle, composeDealPriceDescription } from '../../lib/headline.mjs';
 import { detectBrand } from '../../lib/brands.mjs';
 import { dealState } from '../../lib/articleDeal.mjs';
 import { verdictLabel } from '../../lib/verdict.mjs';
@@ -197,6 +200,7 @@ const pageTrust = (() => {
 })();
 const offer = detailOfferModel({ trust: pageTrust, status: statusOf(name), mismatch: priceUnconfirmed.has(name), verifiedLive, onSale, current, regular, healthRecord: recordOf(name), searchOnly: isSearchUrl(entry.pb_url) });
 // Product-page citations are affiliate links only while a purchase is possible; ended / dead offers cite the page as plain text.
+const salePatternModel = salePattern(entry, { openNow: offer.state === 'buy' && statusOf(name) !== 'unverified' && pageTrust !== 'unverified' });
 const sourceLinked = offer.state === 'buy' || offer.state === 'check';
 const buildDate = new Date().toISOString().slice(0, 10);
 const { fresh, lastCheck } = freshness(entry, buildDate);
@@ -212,11 +216,13 @@ const rarity = verifiedLive ? rarityTag(entry, Date.now()) : null;
 const chips = supportChips(entry, Date.now(), 2);
 const facts = buildPageFacts(entry, { buildDate: data.last_updated });
 const seenLow = lowestSeen(entry);
+// A low from before our own checks is an archived/researched price, not one we tracked.
+const lowBeforeTracking = Boolean(seenLow && measuredRows[0] && seenLow.date < measuredRows[0].date);
 const lastSale = [...measuredRows].reverse().find(row => row.sale !== null);
 const statTiles = [
   { label: fresh || offer.state !== 'buy' ? 'Current' : 'Last recorded', value: offer.state === 'buy' ? formatPrice(current) : offer.price !== null ? formatPrice(offer.price) : 'Unconfirmed', note: offer.state === 'buy' ? (fresh ? '' : (lastCheck ?? '')) : offer.state === 'ended' ? 'regular price' : 'see store' },
   { label: 'Regular', value: formatPrice(regular), note: 'list price' },
-  { label: 'Lowest tracked', value: formatPrice(seenLow?.price ?? null), note: '' },
+  { label: lowBeforeTracking ? 'Lowest on record' : 'Lowest tracked', value: formatPrice(seenLow?.price ?? null), note: '' },
   { label: 'Last sale', value: formatPrice(lastSale?.sale ?? null), note: lastSale?.date ?? '' },
 ];
 const verdictCopy = summarizeVerdict(name, facts, { buildDate });
@@ -374,6 +380,8 @@ function buildChartGeom(series: SeriesPoint[], regularVal: number | null, lowest
   const xTicks: AxisTick[] = [...tickIdxs]
     .sort((a, b) => a - b)
     .map((idx) => ({ pos: points[idx].x, label: formatShortDate(points[idx].date) }));
+  // "Jul 2026" at 10px is about 45 viewBox units wide.
+  const spacedXTicks = thinTicks(xTicks, 64);
 
   return {
     width,
@@ -385,7 +393,7 @@ function buildChartGeom(series: SeriesPoint[], regularVal: number | null, lowest
     stepPath,
     areaPath,
     yTicks,
-    xTicks,
+    xTicks: spacedXTicks,
     regularY: regularVal !== null ? yForV(regularVal) : null,
     lowestY: lowestVal !== null ? yForV(lowestVal) : null,
   };
@@ -402,6 +410,7 @@ const chartGeom = buildChartGeom(series, entry.typical_regular, seenLow?.price ?
 function faqAvailabilityAnswer(e: EntryData): string {
   if (!e.pb_url) return `We don't currently have a Plugin Boutique link for ${name}.`;
   if (isSearchUrl(e.pb_url)) return `We only have a Plugin Boutique search link for ${name}, not a verified product page.`;
+  if (offer.state === 'unavailable') return `We can't currently confirm a working Plugin Boutique page for ${name}, so we are not linking to it.`;
   if (offer.state !== 'buy') return `${name} is listed at Plugin Boutique; check the store page for the current price.`;
   return fresh ? `Yes — ${name} is sold through Plugin Boutique, currently listed around ${formatPrice(current)}${onSale ? ' (on sale)' : ''}.`
     : `Yes — ${name} was last recorded at ${formatPrice(current)} on ${lastCheck}.`;
@@ -433,10 +442,18 @@ const peerDeals = peers.filter(peer => isListable(peer.name)).map(peer => {
 });
 
 // --- Meta / JSON-LD -----------------------------------------------------------
-const pageTitle = composePricePageTitle(name, SITE_TITLE);
-const pageDescription = current !== null && offer.state === 'buy'
+// A confirmed live deal (verified, trusted list price, checked within 7 days) goes into the title and description; anything else keeps the neutral text.
+const dealUntil = sale_until(ownChecks(entry).filter((row: any) => row.source === 'auto_check').at(-1)?.until, Date.now());
+const latestOwnCheck = ownChecks(entry).at(-1)?.date ?? null;
+const ownFresh = latestOwnCheck !== null && (Date.now() - Date.parse(`${latestOwnCheck}T00:00:00Z`)) / 86400000 <= 7;
+const dealMeta = offer.offerAssertable && offer.pct > 0 && ownFresh && offer.price !== null
+  ? { name, price: offer.price, pct: offer.pct, until: dealUntil } : null;
+const dealTitle = dealMeta ? composeDealPriceTitle(dealMeta) : null;
+const pageTitle = dealTitle ?? composePricePageTitle(name, SITE_TITLE);
+const dealDescription = dealTitle && dealMeta ? composeDealPriceDescription({ ...dealMeta, regular, lowPrice: seenLow?.price ?? null, lowDate: seenLow?.date ?? null, sales: episodeDetails.length, since: measuredRows[0]?.date ?? null }) : null;
+const pageDescription = dealDescription ?? (current !== null && offer.state === 'buy'
   ? `${name} price history: currently ${formatPrice(current)}${regular !== null && onSale && offer.pct > 0 ? ` (regular ${formatPrice(regular)})` : ''}${seenLow ? `, lowest seen at Plugin Boutique ${formatPrice(seenLow.price)}` : ''}. Every sale we tracked, with dates.`
-  : `Price history and sale tracking for ${name} at Plugin Boutique — updated regularly.`;
+  : `Price history and sale tracking for ${name} at Plugin Boutique — updated regularly.`);
 
 const productLD: Record<string, unknown> = {
   "@context": "https://schema.org",
@@ -913,6 +930,7 @@ const faqLD = {
         {publishedHub && <a class="category-link" href={`/best/${publishedHub.slug}/`}>Compare {publishedHub.label} plugins and guides</a>}
       </section>
       <PriceStatTiles tiles={statTiles} />
+      <SalePattern pattern={salePatternModel} />
       <NotableUsers records={(notableUsers as Record<string, any[]>)[notableKey] ?? []} brand={productBrand ?? ''} />
 
         {offer.state === 'buy' && (() => {
@@ -1007,6 +1025,7 @@ const faqLD = {
         {pageVerdict && <p class="decision-verdict" data-pp-element="verdict" data-verdict-key={pageVerdict.key}>{pageVerdict.text}</p>}
         <details class="decision-details" open><summary>Read the price evidence</summary>
         {decisionAnswers.map(({ q, a }) => (<><h3>{q}</h3><p>{a}</p></>))}
+        {salePatternModel && <><h3>When does {name} go on sale?</h3><p data-sale-pattern-faq>{salePatternModel.summary}</p></>}
         {researchNote && <p class="section-sub">{researchNote}</p>}
         {coverageLine && <p class="section-sub">{coverageLine}</p>}
         </details>
@@ -1014,7 +1033,7 @@ const faqLD = {
 
       <section class="page-section" id="price-history">
         <h2 class="section-title">Price History</h2>
-        <p class="section-sub">{series.length} logged price points for {name}{seenLow ? `, with a lowest tracked price of ${formatPrice(seenLow.price)}` : ''}.</p>
+        <p class="section-sub">{series.length} logged price points for {name}{seenLow ? `, with a lowest ${lowBeforeTracking ? 'recorded' : 'tracked'} price of ${formatPrice(seenLow.price)}` : ''}.</p>
         {chartGeom ? (
           <div class="chart-card" id="price-chart-card">
             <svg

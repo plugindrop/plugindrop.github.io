@@ -83,7 +83,7 @@ A: Valve-style compressors like this are commonly used for both mix-bus glue and
 
 ## Get the Deal
 
-$39 in savings on an SSL-branded compressor plugin is a notable discount while it lasts. [Get SSL Native X ValveComp at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/8673-SSL-Native-X-ValveComp?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ssl-native-x-valvecomp-416524&chan=art&data1=ssl-native-x-valvecomp-416524).
+$39 in savings on an SSL-branded compressor plugin is a notable discount while it lasts. [Get SSL Native X ValveComp](https://www.pluginboutique.com/product/2-Effects/8-Compressor/8673-SSL-Native-X-ValveComp?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ssl-native-x-valvecomp-416524&chan=art&data1=ssl-native-x-valvecomp-416524).
 
 ## Is This Deal Worth It?
 

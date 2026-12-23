@@ -3,7 +3,7 @@ title: "40% Off Dreamscape Construction Kits — DTM Sound Kits ($14.95)"
 description: "Dreamscape Construction Kits is available with a 40% off deal at ADSR Sounds, against a tracked regular price of $14.95. It is a sound-library purchase..."
 pubDate: "2026-10-31T17:39:33Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "sample-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/collab-gem-hidden-gems-dreamscape-construction-kits/?a_aid=plugindrop&data1=collab-gem-hidden-gems-dreamscape-construction-kits-0500af&utm_source=plugindrop&utm_medium=article&utm_campaign=collab-gem-hidden-gems-dreamscape-construction-kits-0500af"
+affiliate: "https://www.adsrsounds.com/product/presets/collab-gem-hidden-gems-dreamscape-construction-kits/?a_aid=plugindrop&data1=collab-gem-hidden-gems-dreamscape-construction-kits-0500af&utm_source=plugindrop&utm_medium=article&utm_campaign=collab-gem-hidden-gems-dreamscape-construction-kits-0500af&chan=art"
 heroImage: "/images/collab-gem-hidden-gems-dreamscape-construction-kits-0500af.jpg"
 score: 6.13
 rawScore: 6.13
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-30"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Dreamscape Construction Kits is available with a 40% off deal at ADSR Sounds, against a tracked regular price of ~~$14.95~~. It is a sound-library purchase aimed at producers building DTM and audio-production projects; see the [ADSR Sounds deal page](https://www.adsrsounds.com/product/presets/collab-gem-hidden-gems-dreamscape-construction-kits/?a_aid=plugindrop&data1=collab-gem-hidden-gems-dreamscape-construction-kits-0500af&utm_source=plugindrop&utm_medium=article&utm_campaign=collab-gem-hidden-gems-dreamscape-construction-kits-0500af) for the current offer.
+**TL;DR:** Dreamscape Construction Kits is available with a 40% off deal at ADSR Sounds, against a tracked regular price of ~~$14.95~~. It is a sound-library purchase aimed at producers building DTM and audio-production projects; see the [ADSR Sounds deal page](https://www.adsrsounds.com/product/presets/collab-gem-hidden-gems-dreamscape-construction-kits/?a_aid=plugindrop&data1=collab-gem-hidden-gems-dreamscape-construction-kits-0500af&utm_source=plugindrop&utm_medium=article&utm_campaign=collab-gem-hidden-gems-dreamscape-construction-kits-0500af&chan=art) for the current offer.
 
 <div class="audio-embed">
 <audio controls style="width:100%">

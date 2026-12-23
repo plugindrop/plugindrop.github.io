@@ -3,7 +3,7 @@ title: "Sylenth1 EDM Workstation — Synth Presets for Producers ($22.99)"
 description: "Sylenth1 EDM Workstation is available at ADSR Sounds for $22.99. ADSR has not listed a separate original price for this specific bundle, so treat the..."
 pubDate: "2026-07-19T15:50:16Z"
 tags: ["sale", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/sylenth/sylenth1-edm-workstation/?a_aid=plugindrop&data1=sylenth1-edm-workstation-014b95&utm_source=plugindrop&utm_medium=article&utm_campaign=sylenth1-edm-workstation-014b95"
+affiliate: "https://www.adsrsounds.com/product/sylenth/sylenth1-edm-workstation/?a_aid=plugindrop&data1=sylenth1-edm-workstation-014b95&utm_source=plugindrop&utm_medium=article&utm_campaign=sylenth1-edm-workstation-014b95&chan=art"
 heroImage: "/images/sylenth1-edm-workstation-014b95.jpg"
 score: 5.30
 dealPrice: "$22.99"
@@ -14,7 +14,7 @@ saleExpirySource: "fallback"
 ---
 If you only add one synth to your template this month, make it Sylenth1 — the EDM Workstation package at ADSR Sounds brings the long-running virtual analog synth down to $22.99.
 
-**TL;DR:** Sylenth1 EDM Workstation is available at ADSR Sounds for **$22.99**. ADSR has not listed a separate original price for this specific bundle, so treat the savings as bundle pricing rather than a percentage-off sale. [Grab the deal at ADSR Sounds](https://www.adsrsounds.com/product/sylenth/sylenth1-edm-workstation/?a_aid=plugindrop&data1=sylenth1-edm-workstation-014b95&utm_source=plugindrop&utm_medium=article&utm_campaign=sylenth1-edm-workstation-014b95) while the offer is live.
+**TL;DR:** Sylenth1 EDM Workstation is available at ADSR Sounds for **$22.99**. ADSR has not listed a separate original price for this specific bundle, so treat the savings as bundle pricing rather than a percentage-off sale. [Grab the deal](https://www.adsrsounds.com/product/sylenth/sylenth1-edm-workstation/?a_aid=plugindrop&data1=sylenth1-edm-workstation-014b95&utm_source=plugindrop&utm_medium=article&utm_campaign=sylenth1-edm-workstation-014b95&chan=art) while the offer is live.
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -54,7 +54,7 @@ Producers commonly cite it as a go-to for supersaws, plucks, and trance leads. I
 
 ADSR Sounds runs plugin bundle promotions periodically, and pricing on packages like this can shift without notice.
 
-[Get Sylenth1 EDM Workstation at ADSR Sounds](https://www.adsrsounds.com/product/sylenth/sylenth1-edm-workstation/?a_aid=plugindrop&data1=sylenth1-edm-workstation-014b95&utm_source=plugindrop&utm_medium=article&utm_campaign=sylenth1-edm-workstation-014b95)
+[Get Sylenth1 EDM Workstation](https://www.adsrsounds.com/product/sylenth/sylenth1-edm-workstation/?a_aid=plugindrop&data1=sylenth1-edm-workstation-014b95&utm_source=plugindrop&utm_medium=article&utm_campaign=sylenth1-edm-workstation-014b95&chan=art)
 
 ## Alternatives at a Glance
 
@@ -82,7 +82,7 @@ A: Check the official ADSR Sounds product page for current Windows and Mac syste
 
 ## Get the Deal
 
-Sylenth1 EDM Workstation is priced at $22.99 through ADSR Sounds right now. [Head to ADSR Sounds to lock in the deal](https://www.adsrsounds.com/product/sylenth/sylenth1-edm-workstation/?a_aid=plugindrop&data1=sylenth1-edm-workstation-014b95&utm_source=plugindrop&utm_medium=article&utm_campaign=sylenth1-edm-workstation-014b95) before pricing changes.
+Sylenth1 EDM Workstation is priced at $22.99 through ADSR Sounds right now. [Lock in the deal](https://www.adsrsounds.com/product/sylenth/sylenth1-edm-workstation/?a_aid=plugindrop&data1=sylenth1-edm-workstation-014b95&utm_source=plugindrop&utm_medium=article&utm_campaign=sylenth1-edm-workstation-014b95&chan=art) before pricing changes.
 
 ## Is This Deal Worth It?
 

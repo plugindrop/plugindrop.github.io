@@ -62,7 +62,7 @@ A: Soundtoys supports major DAW formats including VST, AU, and AAX. Check the pr
 
 ## Where to Buy
 
- Seasonal sales like this are the practical window to add these tools at a lower entry cost. [View the Soundtoys Spring Sale at Plugin Boutique](https://www.pluginboutique.com/deals/22775?utm_source=plugindrop&utm_medium=article&utm_campaign=soundtoys-get-up-to-73-off-in-the-soundtoys-spring-sale-expi&a_aid=69cb95abe1763&chan=art&data1=soundtoys-get-up-to-73-off-in-the-soundtoys-spring-sale-expi) and confirm pricing before it changes.
+ Seasonal sales like this are the practical window to add these tools at a lower entry cost. [View the Soundtoys Spring Sale](https://www.pluginboutique.com/deals/22775?utm_source=plugindrop&utm_medium=article&utm_campaign=soundtoys-get-up-to-73-off-in-the-soundtoys-spring-sale-expi&a_aid=69cb95abe1763&chan=art&data1=soundtoys-get-up-to-73-off-in-the-soundtoys-spring-sale-expi) and confirm pricing before it changes.
 
 ---
 

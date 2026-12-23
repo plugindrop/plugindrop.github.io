@@ -24,7 +24,7 @@ This page is based on published specifications and price records. It does not as
 | Plugin | Price | Best For | Get It |
 |--------|-------|----------|--------|
 | Serum (Xfer Records) | $249 | All-around wavetable synthesis | [Xfer Records](https://xferrecords.com/products/serum-2) |
-| Phase Plant | ~$199 | Modular-style sound design | [Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-vst-review) |
+| Phase Plant | ~$199 | Modular-style sound design | [Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-vst-review) |
 | Vital | Free / Paid | Budget Serum alternative | [Vital (official)](https://vital.audio/) |
 
 ---
@@ -110,7 +110,7 @@ For producers who've evaluated Serum and want to understand the wider landscape 
 
 Phase Plant rewards the producer who has already learned synthesis fundamentals and wants to push into complex, layered sound design without a hardware modular. Its integration with the Kilohearts Toolbox of Snapin effects is genuinely powerful for creating complete sounds internally.
 
-[→ Get Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-vst-review)
+[→ Get Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-vst-review)
 
 ### Vital — Best Free Serum Alternative, Expandable via Paid Tier
 
@@ -133,7 +133,7 @@ For producers on a strict budget, Vital is where to start. For producers ready t
 | Plugin | Price | Type | Highlights | CTA |
 |--------|-------|------|------------|-----|
 | Serum | $249 | Wavetable | Custom wavetable editor, drag-and-drop modulation, 100+ filters, built-in FX | [Xfer Records](https://xferrecords.com/products/serum-2) |
-| Phase Plant | ~$199 | Modular / Multi-engine | Node-based routing, wavetable + FM + analog sources, Snapin effects integration | [Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-vst-review) |
+| Phase Plant | ~$199 | Modular / Multi-engine | Node-based routing, wavetable + FM + analog sources, Snapin effects integration | [Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=serum-vst-review) |
 | Vital | Free / Paid | Wavetable | Free tier covers core features, strong community, visual modulation | [Vital (official)](https://vital.audio/) |
 
 ---

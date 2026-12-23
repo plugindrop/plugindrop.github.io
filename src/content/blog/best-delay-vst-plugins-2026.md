@@ -64,7 +64,7 @@ If you're not in a rush, check our When Does SoundToys EchoBoy Go On Sale? page 
 
 **Best for:** Producers and engineers who want a single delay plugin covering slapback, tape warmth, rhythmic patterning, and studio echo without switching tools.
 
-[→ Get SoundToys EchoBoy on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy?a_aid=69cb95abe1763&chan=art&data1=best-delay-vst-plugins-2026)
+[→ Get SoundToys EchoBoy](https://www.pluginboutique.com/product/2-Effects/49-Echo/1798-EchoBoy?a_aid=69cb95abe1763&chan=art&data1=best-delay-vst-plugins-2026)
 
 ---
 
@@ -94,7 +94,7 @@ On macOS, the plugin runs in VST, AU, and AAX formats; on Windows, it requires W
 
 Last recorded sale: $29.99 on 2026-11-13.
 
-[View Waves H-Delay on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/13813-H-Delay-Hybrid-Delay?a_aid=69cb95abe1763&chan=art&data1=best-delay-vst-plugins-2026)
+[View Waves H-Delay](https://www.pluginboutique.com/product/2-Effects/10-Delay/13813-H-Delay-Hybrid-Delay?a_aid=69cb95abe1763&chan=art&data1=best-delay-vst-plugins-2026)
 
 [Watch Waves H-Delay demo](https://www.youtube.com/watch?v=CUAUI7nm5wk)
 
@@ -202,7 +202,7 @@ Best suited for sound designers, film composers, and producers who want detailed
 
 Last recorded sale: $149.00 on 2026-11-13.
 
-[View FabFilter Timeless 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/7604-FabFilter-Timeless-3?a_aid=69cb95abe1763&chan=art&data1=best-delay-vst-plugins-2026)
+[View FabFilter Timeless 3](https://www.pluginboutique.com/product/2-Effects/10-Delay/7604-FabFilter-Timeless-3?a_aid=69cb95abe1763&chan=art&data1=best-delay-vst-plugins-2026)
 
 [Watch FabFilter Timeless 3 demo](https://www.youtube.com/watch?v=EjpKyLGqe6A)
 

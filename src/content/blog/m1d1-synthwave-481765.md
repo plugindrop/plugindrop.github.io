@@ -3,7 +3,7 @@ title: "83% Off M1D1 Synthwave"
 description: "M1D1 Synthwave is down to $20 (was $119.95) at ADSR Sounds — an 83% cut on a royalty-free WAV sample pack built around authentic retro-electronic..."
 pubDate: "2026-06-08T08:39:31Z"
 tags: ["sale", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/wav-samples/m1d1-synthwave/?a_aid=plugindrop&data1=m1d1-synthwave-481765&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-synthwave-481765"
+affiliate: "https://www.adsrsounds.com/product/wav-samples/m1d1-synthwave/?a_aid=plugindrop&data1=m1d1-synthwave-481765&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-synthwave-481765&chan=art"
 heroImage: "/images/m1d1-synthwave-481765.jpg"
 score: 7.98
 dealPrice: "$20"
@@ -12,7 +12,7 @@ discount: "83% OFF"
 xText: "m1d1 synthwave just dropped at 83% off. new synth gear rarely discounts this deep. if you're sketching retro vibes this window probably won't last long"
 draft: true
 ---
-**TL;DR:** M1D1 Synthwave is down to **$20** (was ~~$119.95~~) at ADSR Sounds — an 83% cut on a royalty-free WAV sample pack built around authentic retro-electronic tones. Sales this steep on dedicated genre packs don't happen often. [Grab it at ADSR Sounds before the price changes.](https://www.adsrsounds.com/product/wav-samples/m1d1-synthwave/?a_aid=plugindrop&data1=m1d1-synthwave-481765&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-synthwave-481765)
+**TL;DR:** M1D1 Synthwave is down to **$20** (was ~~$119.95~~) at ADSR Sounds — an 83% cut on a royalty-free WAV sample pack built around authentic retro-electronic tones. Sales this steep on dedicated genre packs don't happen often. [Grab it before the price changes.](https://www.adsrsounds.com/product/wav-samples/m1d1-synthwave/?a_aid=plugindrop&data1=m1d1-synthwave-481765&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-synthwave-481765&chan=art)
 
 ---
 
@@ -51,7 +51,7 @@ Check the official product page for the full sample count and content breakdown.
 
 An 83% discount on ADSR Sounds is on the steeper end of what this platform typically offers. That puts a pack that normally sits in the $120 range into genuine impulse-buy territory. Verify current pricing on the product page — deals can change without notice.
 
-[Lock in the $20 price at ADSR Sounds here.](https://www.adsrsounds.com/product/wav-samples/m1d1-synthwave/?a_aid=plugindrop&data1=m1d1-synthwave-481765&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-synthwave-481765)
+[Lock in the $20 price here.](https://www.adsrsounds.com/product/wav-samples/m1d1-synthwave/?a_aid=plugindrop&data1=m1d1-synthwave-481765&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-synthwave-481765&chan=art)
 
 ---
 
@@ -85,7 +85,7 @@ A: Retro-electronic subgenres like outrun, lo-fi electro, and cinematic/score wo
 
 ## Get the Deal
 
-~~$119.95~~ → **$20**. That's an $100 saving on a dedicated synthwave sample pack, and it won't stay at this price indefinitely. [Head to ADSR Sounds and grab M1D1 Synthwave while the deal is live.](https://www.adsrsounds.com/product/wav-samples/m1d1-synthwave/?a_aid=plugindrop&data1=m1d1-synthwave-481765&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-synthwave-481765)
+~~$119.95~~ → **$20**. That's an $100 saving on a dedicated synthwave sample pack, and it won't stay at this price indefinitely. [And grab M1D1 Synthwave while the deal is live.](https://www.adsrsounds.com/product/wav-samples/m1d1-synthwave/?a_aid=plugindrop&data1=m1d1-synthwave-481765&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-synthwave-481765&chan=art)
 
 ## Related Guides
 

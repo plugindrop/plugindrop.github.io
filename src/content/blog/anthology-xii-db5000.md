@@ -33,7 +33,7 @@ Anthology XII is a complete plugin collection bundle available through Plugin Bo
 
 ## Who Is It For?
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/8762-Anthology-XII?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=anthology-xii-db5000&chan=art&data1=anthology-xii-db5000)
+[→ Check current price](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/8762-Anthology-XII?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=anthology-xii-db5000&chan=art&data1=anthology-xii-db5000)
 
 ---
 
@@ -62,7 +62,7 @@ A: System requirements depend on the publisher's specifications — check the of
 
 ---
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/8762-Anthology-XII?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=anthology-xii-db5000&chan=art&data1=anthology-xii-db5000)
+[→ Check current price](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/8762-Anthology-XII?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=anthology-xii-db5000&chan=art&data1=anthology-xii-db5000)
 
 ---
 

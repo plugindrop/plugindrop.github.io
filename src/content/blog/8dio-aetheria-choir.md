@@ -25,7 +25,7 @@ draft: true
 | Option | Best For | Price (2026) | Link |
 |---|---|---|---|
 | **Aetheria (Pick 3 deal)** | Composers who want Aetheria + 2 other 8Dio choirs | $69 for 3 titles ($23/title) | [Pick Any 3 Choirs for $69 deal](https://8dio.com/) |
-| **Aetheria (standalone)** | Buyers who only want this one library | ~$99 | [View on Plugin Boutique →](https://www.pluginboutique.com/search?q=aetheria&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-aetheria-choir&chan=art&data1=8dio-aetheria-choir) |
+| **Aetheria (standalone)** | Buyers who only want this one library | ~$99 | [View the product page →](https://www.pluginboutique.com/search?q=aetheria&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-aetheria-choir&chan=art&data1=8dio-aetheria-choir) |
 | **Aetheria + Lacrimosa** | Covering both intimate and epic choir scales | $69 (Pick 3, pick both + one more) | [Pick Any 3 Choirs for $69 deal](https://8dio.com/) |
 
 If you only need one small-ensemble choir and don't already own other 8Dio libraries, the Pick 3 deal is still the better math than buying Aetheria alone — you're paying roughly a third of the combined regular price for three tools instead of one.

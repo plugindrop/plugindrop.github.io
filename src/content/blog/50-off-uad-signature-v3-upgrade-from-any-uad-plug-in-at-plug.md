@@ -46,7 +46,7 @@ UAD plug-ins are hardware-modeled emulations sold under a "buy once" license, an
 
  
 
-[Check current pricing and grab the deal at Plugin Boutique](https://www.pluginboutique.com/search?q=UAD+Signature+V3+Upgrade+from+Any+UAD+Plug+in&utm_source=plugindrop&utm_medium=article&utm_campaign=50-off-uad-signature-v3-upgrade-from-any-uad-plug-in-at-plug&a_aid=69cb95abe1763&chan=art&data1=50-off-uad-signature-v3-upgrade-from-any-uad-plug-in-at-plug)
+[Check current pricing and grab the deal](https://www.pluginboutique.com/search?q=UAD+Signature+V3+Upgrade+from+Any+UAD+Plug+in&utm_source=plugindrop&utm_medium=article&utm_campaign=50-off-uad-signature-v3-upgrade-from-any-uad-plug-in-at-plug&a_aid=69cb95abe1763&chan=art&data1=50-off-uad-signature-v3-upgrade-from-any-uad-plug-in-at-plug)
 
 ---
 
@@ -79,7 +79,7 @@ A: Check the official product page or UAD's site for current activation requirem
 
  Don't let the deadline catch you off guard.
 
-[Check the current price at Plugin Boutique.](https://www.pluginboutique.com/search?q=UAD+Signature+V3+Upgrade+from+Any+UAD+Plug+in&utm_source=plugindrop&utm_medium=article&utm_campaign=50-off-uad-signature-v3-upgrade-from-any-uad-plug-in-at-plug&a_aid=69cb95abe1763&chan=art&data1=50-off-uad-signature-v3-upgrade-from-any-uad-plug-in-at-plug)
+[Check the current price.](https://www.pluginboutique.com/search?q=UAD+Signature+V3+Upgrade+from+Any+UAD+Plug+in&utm_source=plugindrop&utm_medium=article&utm_campaign=50-off-uad-signature-v3-upgrade-from-any-uad-plug-in-at-plug&a_aid=69cb95abe1763&chan=art&data1=50-off-uad-signature-v3-upgrade-from-any-uad-plug-in-at-plug)
 
 ---
 

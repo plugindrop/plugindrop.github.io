@@ -53,7 +53,7 @@ Seven plugins for $49.50 works out to approximately **$7.07 per plugin** — str
 
 Verify current pricing on the product page — deals can change.
 
-[Get Mix Bundle One at Plugin Boutique →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/15800-Mix-Bundle-One?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=mix-bundle-one-06032f&chan=art&data1=mix-bundle-one-06032f)
+[Get Mix Bundle One →](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/15800-Mix-Bundle-One?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=mix-bundle-one-06032f&chan=art&data1=mix-bundle-one-06032f)
 
 ---
 
@@ -86,7 +86,7 @@ A: iLok cloud licensing typically allows multi-machine activation — check the 
 
 Seven analog-modeled mixing plugins from Slate Digital for **$49.50** — half the regular price. That's a complete EQ, compression, limiting, and enhancement chain for less than the cost of a single premium plugin from most developers.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/15800-Mix-Bundle-One?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=mix-bundle-one-06032f&chan=art&data1=mix-bundle-one-06032f)
+[Check current price](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/15800-Mix-Bundle-One?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=mix-bundle-one-06032f&chan=art&data1=mix-bundle-one-06032f)
 
 ---
 

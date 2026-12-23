@@ -54,7 +54,7 @@ SSL's mix bus tools have long-standing credibility in professional circles. The 
 
 *Price verified at publication. Check the link for current availability.*
 
-[→ Get the SSL Fusion Bundle at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/14036-Solid-State-Logic-SSL-Fusion-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=solid-state-logic-ssl-fusion-bundle-bcf899&chan=art&data1=solid-state-logic-ssl-fusion-bundle-bcf899)
+[→ Get the SSL Fusion Bundle](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/14036-Solid-State-Logic-SSL-Fusion-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=solid-state-logic-ssl-fusion-bundle-bcf899&chan=art&data1=solid-state-logic-ssl-fusion-bundle-bcf899)
 
 ---
 
@@ -82,7 +82,7 @@ A: Plugin Boutique's bundle pricing does not typically offer ownership-based upg
 
 ## 
 
-[→ Get the SSL Fusion Bundle at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/14036-Solid-State-Logic-SSL-Fusion-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=solid-state-logic-ssl-fusion-bundle-bcf899&chan=art&data1=solid-state-logic-ssl-fusion-bundle-bcf899)
+[→ Get the SSL Fusion Bundle](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/14036-Solid-State-Logic-SSL-Fusion-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=solid-state-logic-ssl-fusion-bundle-bcf899&chan=art&data1=solid-state-logic-ssl-fusion-bundle-bcf899)
 
 ---
 

@@ -3,7 +3,7 @@ title: "50% Off FOCUS — Deep Melodic Techno Serum 2 Presets ($12.5)"
 description: "FOCUS: Serum 2 Deep Melodic Techno is marked down to $12.5 at ADSR Sounds, down from a regular $249. That price sits close to the $99 low PluginDrop has..."
 pubDate: "2026-11-21T15:49:20Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/datacode-focus-serum-2-deep-melodic-techno/?a_aid=plugindrop&data1=focus-serum-2-deep-melodic-techno-premium-serum-2-preset-pac&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-serum-2-deep-melodic-techno-premium-serum-2-preset-pac"
+affiliate: "https://www.adsrsounds.com/product/presets/datacode-focus-serum-2-deep-melodic-techno/?a_aid=plugindrop&data1=focus-serum-2-deep-melodic-techno-premium-serum-2-preset-pac&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-serum-2-deep-melodic-techno-premium-serum-2-preset-pac&chan=art"
 heroImage: "/images/focus-serum-2-deep-melodic-techno-premium-serum-2-preset-pac.jpg"
 score: 10.00
 rawScore: 11.70
@@ -15,7 +15,7 @@ saleExpiry: "2026-12-21"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** FOCUS: Serum 2 Deep Melodic Techno is marked down to $12.5 at ADSR Sounds, down from a regular ~~$249~~. That price sits close to the $99 low PluginDrop has tracked since March 2025. [Get FOCUS at ADSR Sounds](https://www.adsrsounds.com/product/presets/datacode-focus-serum-2-deep-melodic-techno/?a_aid=plugindrop&data1=focus-serum-2-deep-melodic-techno-premium-serum-2-preset-pac&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-serum-2-deep-melodic-techno-premium-serum-2-preset-pac).
+**TL;DR:** FOCUS: Serum 2 Deep Melodic Techno is marked down to $12.5 at ADSR Sounds, down from a regular ~~$249~~. That price sits close to the $99 low PluginDrop has tracked since March 2025. [Get FOCUS](https://www.adsrsounds.com/product/presets/datacode-focus-serum-2-deep-melodic-techno/?a_aid=plugindrop&data1=focus-serum-2-deep-melodic-techno-premium-serum-2-preset-pac&utm_source=plugindrop&utm_medium=article&utm_campaign=focus-serum-2-deep-melodic-techno-premium-serum-2-preset-pac&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

@@ -51,7 +51,7 @@ Mystic Alankar Sapphire Drill Melody Loops is a sample pack designed for produce
 
 Exact pricing can shift without notice. **Verify current pricing on the product page — deals can change.** ADSR Sounds periodically discounts sample content, and this type of niche fusion pack may not see frequent re-promotions, so acting during an active deal window makes sense.
 
-[Check the current deal price on ADSR Sounds](https://www.adsrsounds.com/product/presets/mystic-alankar-sapphire-drill-melody-loops/?utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sapphire-drill-melody-loops-adsr-deal-65781d&data1=mystic-alankar-sapphire-drill-melody-loops-adsr-deal-65781d)
+[Check the current deal price](https://www.adsrsounds.com/product/presets/mystic-alankar-sapphire-drill-melody-loops/?utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sapphire-drill-melody-loops-adsr-deal-65781d&data1=mystic-alankar-sapphire-drill-melody-loops-adsr-deal-65781d)
 
 ---
 
@@ -87,7 +87,7 @@ A: Check ADSR Sounds' official site for their current refund and download policy
 
 Eastern melodic textures in a drill format aren't easy to find — and this pack targets exactly that gap in most producers' libraries. Don't wait on this one if Eastern-influenced drill is part of your sound palette.
 
-[Get Mystic Alankar Sapphire Drill Melody Loops on ADSR Sounds](https://www.adsrsounds.com/product/presets/mystic-alankar-sapphire-drill-melody-loops/?utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sapphire-drill-melody-loops-adsr-deal-65781d&data1=mystic-alankar-sapphire-drill-melody-loops-adsr-deal-65781d)
+[Get Mystic Alankar Sapphire Drill Melody Loops](https://www.adsrsounds.com/product/presets/mystic-alankar-sapphire-drill-melody-loops/?utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-sapphire-drill-melody-loops-adsr-deal-65781d&data1=mystic-alankar-sapphire-drill-melody-loops-adsr-deal-65781d)
 
 ---
 

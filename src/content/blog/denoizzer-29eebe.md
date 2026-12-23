@@ -57,7 +57,7 @@ DeNoizzer is an audio restoration plugin sold through Plugin Boutique, designed 
 
 > Verify current pricing on the product page — deals can change.
 
-[**Get DeNoizzer for $9.90 at Plugin Boutique →**](https://www.pluginboutique.com/product/3-Studio-Tools/51-Audio-Restoration-/17374-DeNoizzer?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=denoizzer-29eebe&chan=art&data1=denoizzer-29eebe)
+[**Get DeNoizzer for $9.90 →**](https://www.pluginboutique.com/product/3-Studio-Tools/51-Audio-Restoration-/17374-DeNoizzer?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=denoizzer-29eebe&chan=art&data1=denoizzer-29eebe)
 
 ---
 
@@ -93,7 +93,7 @@ A: Refund and license transfer policies are set by Plugin Boutique — check the
 
 DeNoizzer is currently **67% off** — down from ~~$29.90~~ to **$9.90** at Plugin Boutique. If noise reduction is a gap in your plugin folder, this is an easy entry point.
 
-[**Grab DeNoizzer for $9.90 at Plugin Boutique →**](https://www.pluginboutique.com/product/3-Studio-Tools/51-Audio-Restoration-/17374-DeNoizzer?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=denoizzer-29eebe&chan=art&data1=denoizzer-29eebe)
+[**Grab DeNoizzer for $9.90 →**](https://www.pluginboutique.com/product/3-Studio-Tools/51-Audio-Restoration-/17374-DeNoizzer?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=denoizzer-29eebe&chan=art&data1=denoizzer-29eebe)
 
 ## Related Guides
 

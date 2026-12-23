@@ -86,7 +86,7 @@ RC-20 lets you dial in character without building a multi-plugin chain manually.
 
 **Best for:** Producers who want a complete lo-fi palette in one plugin, especially for lo-fi hip-hop beats and vintage-flavored sample-based production.
 
-[→ Get RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
+[→ Browse the plugin catalog](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
 
 ---
 
@@ -95,7 +95,7 @@ RC-20 lets you dial in character without building a multi-plugin chain manually.
 
 Last recorded sale: $29.00 on 2026-10-17.
 
-[View XLN Audio RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
+[View XLN Audio RC-20 Retro Color](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
 
 [Watch XLN Audio RC-20 Retro Color demo](https://www.youtube.com/watch?v=tba_KPAzDvk)
 
@@ -119,7 +119,7 @@ Where iZotope Vinyl handles mechanical wear and surface noise, Decimort 2 handle
 
 **Best for:** Producers who want precise control over digital degradation, particularly when processing sampled vinyl material that needs additional texture without sounding obviously crushed.
 
-[→ Get Decimort 2 on Plugin Boutique](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
+[→ Get Decimort 2](https://www.pluginboutique.com/product/2-Effects/32-Bit-Crusher/2017-Decimort-2?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
 
 ---
 
@@ -140,7 +140,7 @@ The underlying approach draws on an emulation method built around the behavior o
 
 Last recorded sale: $29.00 on 2026-11-14.
 
-[View Baby Audio TAIP on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/8102-TAIP?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
+[View Baby Audio TAIP](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/8102-TAIP?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
 
 [Watch Baby Audio TAIP demo](https://www.youtube.com/watch?v=CbRucOvuXW8)
 
@@ -164,7 +164,7 @@ AudioThing positions Wires as a texture and character tool for experimental lo-f
 
 **Best for:** Sound designers and producers working in experimental lo-fi, film scoring, or any context that needs a distinctly unusual vintage texture that no standard vinyl plugin produces.
 
-[→ Get AudioThing Wires on Plugin Boutique](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
+[→ Browse the plugin catalog](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
 
 ---
 
@@ -232,7 +232,7 @@ Vinyl noise reduces the perceptual cleanliness of a digital mix by introducing r
 
 That combination is our pick. Start with iZotope Vinyl, understand what each degradation parameter does, and buy RC-20 when you need wobble and saturation added to the chain. Everything else in this guide exists to refine or specialize that foundation.
 
-[→ Browse vinyl simulation and lo-fi plugins on Plugin Boutique](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
+[→ Browse vinyl simulation and lo-fi plugins](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=best-vinyl-simulation-vst-plugins)
 
 ---
 

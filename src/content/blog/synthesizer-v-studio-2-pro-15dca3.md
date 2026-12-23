@@ -15,7 +15,7 @@ draft: true
 ---
 If you only need one AI vocal synthesizer this year, Synthesizer V Studio 2 Pro is the one to check out — Dreamtonics' flagship is currently 20% off at Plugin Boutique.
 
-**TL;DR:** Synthesizer V Studio 2 Pro is down to **$79** from ~~$99~~ at Plugin Boutique, a 20% discount ($20 off). It's an AI-driven vocal synthesis application for producing singing vocals from text and note input, with DAW plugin support. [Get the deal at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17506-Synthesizer-V-Studio-2-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=synthesizer-v-studio-2-pro-15dca3&chan=art&data1=synthesizer-v-studio-2-pro-15dca3).
+**TL;DR:** Synthesizer V Studio 2 Pro is down to **$79** from ~~$99~~ at Plugin Boutique, a 20% discount ($20 off). It's an AI-driven vocal synthesis application for producing singing vocals from text and note input, with DAW plugin support. [Get the deal](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17506-Synthesizer-V-Studio-2-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=synthesizer-v-studio-2-pro-15dca3&chan=art&data1=synthesizer-v-studio-2-pro-15dca3).
 
 <div class="video-embed">
 <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/m3hI0YzucRw" title="20% Off Synthesizer V Studio 2 Pro — AI Vocal Synthesis ($79) — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

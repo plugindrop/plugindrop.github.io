@@ -3,13 +3,13 @@ title: "Future Mainstage Bass — Bass Samples for Producers"
 description: "Future Mainstage Bass is a WAV sample pack on ADSR Sounds priced at $19.95. ADSR hasn't listed a separate original price on the product page, so treat..."
 pubDate: "2026-09-23T05:04:28Z"
 tags: ["sale", "samples", "bass", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/wav-samples/future-mainstage-bass/?a_aid=plugindrop&data1=future-mainstage-bass-092b78&utm_source=plugindrop&utm_medium=article&utm_campaign=future-mainstage-bass-092b78"
+affiliate: "https://www.adsrsounds.com/product/wav-samples/future-mainstage-bass/?a_aid=plugindrop&data1=future-mainstage-bass-092b78&utm_source=plugindrop&utm_medium=article&utm_campaign=future-mainstage-bass-092b78&chan=art"
 heroImage: "/images/future-mainstage-bass-092b78.jpg"
 score: 6.50
 dealPrice: "$19.95"
 draft: true
 ---
-**TL;DR:** Future Mainstage Bass is a WAV sample pack on ADSR Sounds priced at **$19.95**. ADSR hasn't listed a separate original price on the product page, so treat this as the current sale price rather than a percentage-off deal. If you need bass tones for future bass, festival, or mainstage-style productions, [grab it here](https://www.adsrsounds.com/product/wav-samples/future-mainstage-bass/?a_aid=plugindrop&data1=future-mainstage-bass-092b78&utm_source=plugindrop&utm_medium=article&utm_campaign=future-mainstage-bass-092b78).
+**TL;DR:** Future Mainstage Bass is a WAV sample pack on ADSR Sounds priced at **$19.95**. ADSR hasn't listed a separate original price on the product page, so treat this as the current sale price rather than a percentage-off deal. If you need bass tones for future bass, festival, or mainstage-style productions, [grab it here](https://www.adsrsounds.com/product/wav-samples/future-mainstage-bass/?a_aid=plugindrop&data1=future-mainstage-bass-092b78&utm_source=plugindrop&utm_medium=article&utm_campaign=future-mainstage-bass-092b78&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -44,7 +44,7 @@ Future Mainstage Bass is a WAV sample pack sold through ADSR Sounds, a sample an
 
 ADSR Sounds runs regular promotions across its sample and plugin catalog, and pricing on individual packs can change without notice. Verify current pricing on the product page — deals can change.
 
-[Check the current price and get Future Mainstage Bass on ADSR Sounds](https://www.adsrsounds.com/product/wav-samples/future-mainstage-bass/?a_aid=plugindrop&data1=future-mainstage-bass-092b78&utm_source=plugindrop&utm_medium=article&utm_campaign=future-mainstage-bass-092b78).
+[Check the current price and get Future Mainstage Bass](https://www.adsrsounds.com/product/wav-samples/future-mainstage-bass/?a_aid=plugindrop&data1=future-mainstage-bass-092b78&utm_source=plugindrop&utm_medium=article&utm_campaign=future-mainstage-bass-092b78&chan=art).
 
 ## Alternatives at a Glance
 
@@ -72,7 +72,7 @@ A: Most ADSR Sounds sample packs include a royalty-free license for use in your 
 
 ## Get the Deal
 
-Future Mainstage Bass is available now on ADSR Sounds for $19.95. [Get Future Mainstage Bass here](https://www.adsrsounds.com/product/wav-samples/future-mainstage-bass/?a_aid=plugindrop&data1=future-mainstage-bass-092b78&utm_source=plugindrop&utm_medium=article&utm_campaign=future-mainstage-bass-092b78) before pricing changes.
+Future Mainstage Bass is available now on ADSR Sounds for $19.95. [Get Future Mainstage Bass here](https://www.adsrsounds.com/product/wav-samples/future-mainstage-bass/?a_aid=plugindrop&data1=future-mainstage-bass-092b78&utm_source=plugindrop&utm_medium=article&utm_campaign=future-mainstage-bass-092b78&chan=art) before pricing changes.
 
 ## Is This Deal Worth It?
 

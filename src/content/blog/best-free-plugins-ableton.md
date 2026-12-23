@@ -75,7 +75,7 @@ Surge XT is a hybrid synthesizer that combines subtractive, FM, wavetable, and w
 
 [→ Download Surge XT Free](https://surge-synthesizer.github.io/)
 
-[→ Get Surge XT on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17453-Surge-XT?a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-ableton)
+[→ Download Surge XT (free)](https://surge-synth-team.org/surge-xt/)
 
 ## OB-Xd
 
@@ -171,7 +171,7 @@ Rough Rider 3 is a compressor with attitude — it adds warmth and grit that tra
 
 [→ Download Rough Rider 3 Free](https://www.audiodamage.com/pages/free-and-legacy)
 
-[→ Get Rough Rider 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/6100-Rough-Rider-3?a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-ableton)
+[→ Download Rough Rider 3 (free)](https://www.audiodamage.com/pages/roughrider3)
 
 ## Valhalla Supermassive
 
@@ -331,7 +331,7 @@ Massive X (Native Instruments) — Next-Level Wavetable Architecture
 
 - **Why upgrade:** Massive X offers a unique dual-oscillator architecture with phase modulation routing and a modulation depth that pushes beyond what conventional wavetable synthesizers can explore. If you produce experimental electronic music or need a synth built specifically for complex, evolving sound design, its timbral range is difficult to replicate with free alternatives.
 
-[→ Get Massive X on Plugin Boutique](https://www.pluginboutique.com/search?q=Massive%20X%20Native%20Instruments&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-ableton)
+[→ Get Massive X](https://www.pluginboutique.com/search?q=Massive%20X%20Native%20Instruments&a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-ableton)
 
 ## iZotope Neutron 5
 
@@ -345,7 +345,7 @@ iZotope Neutron 5 — Mixing Suite with AI-Powered Mix Assistant
 
 - **Why upgrade:** The free Ozone Imager 2 handles stereo width, but iZotope's Neutron 5 is a mixing suite with ten modules (including Equalizer, Compressor, Transient Shaper, Exciter, Gate and Unmask) plus the AI-powered Mix Assistant. Formats: VST3, AU and AAX, 64-bit only.
 
-[→ Get iZotope Neutron 5 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-ableton)
+[→ Get iZotope Neutron 5](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=best-free-plugins-ableton)
 
 ## How to choose
 

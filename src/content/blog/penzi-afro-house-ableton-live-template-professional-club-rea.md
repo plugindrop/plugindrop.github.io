@@ -3,7 +3,7 @@ title: "40% Off PENZI – Afro House Ableton Live Template – Profession…"
 description: "Ableton Live producers can grab PENZI, a club-ready Afro House template from Mister Pluck Production, for $22 $13.20 at ADSR Sounds — a 40%..."
 pubDate: "2026-07-12T05:13:55Z"
 tags: ["sale", "preset-pack", "daw", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/mister-pluck-production-penzi-afro-house-ableton-live-template-professional-club-ready-production-project/?a_aid=plugindrop&data1=penzi-afro-house-ableton-live-template-professional-club-rea&utm_source=plugindrop&utm_medium=article&utm_campaign=penzi-afro-house-ableton-live-template-professional-club-rea"
+affiliate: "https://www.adsrsounds.com/product/presets/mister-pluck-production-penzi-afro-house-ableton-live-template-professional-club-ready-production-project/?a_aid=plugindrop&data1=penzi-afro-house-ableton-live-template-professional-club-rea&utm_source=plugindrop&utm_medium=article&utm_campaign=penzi-afro-house-ableton-live-template-professional-club-rea&chan=art"
 heroImage: "/images/penzi-afro-house-ableton-live-template-professional-club-rea.jpg"
 score: 8.50
 dealPrice: "$13.2"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-08-11"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Ableton Live producers can grab PENZI, a club-ready Afro House template from Mister Pluck Production, for ~~$22~~ **$13.20** at ADSR Sounds — a 40% discount. If you're building out an Afro House set and want a professional arrangement to learn from or remix, [get PENZI here](https://www.adsrsounds.com/product/presets/mister-pluck-production-penzi-afro-house-ableton-live-template-professional-club-ready-production-project/?a_aid=plugindrop&data1=penzi-afro-house-ableton-live-template-professional-club-rea&utm_source=plugindrop&utm_medium=article&utm_campaign=penzi-afro-house-ableton-live-template-professional-club-rea) while the deal is live.
+**TL;DR:** Ableton Live producers can grab PENZI, a club-ready Afro House template from Mister Pluck Production, for ~~$22~~ **$13.20** at ADSR Sounds — a 40% discount. If you're building out an Afro House set and want a professional arrangement to learn from or remix, [get PENZI here](https://www.adsrsounds.com/product/presets/mister-pluck-production-penzi-afro-house-ableton-live-template-professional-club-ready-production-project/?a_aid=plugindrop&data1=penzi-afro-house-ableton-live-template-professional-club-rea&utm_source=plugindrop&utm_medium=article&utm_campaign=penzi-afro-house-ableton-live-template-professional-club-rea&chan=art) while the deal is live.
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $22
@@ -53,7 +53,7 @@ For the exact plugin/device list, sample credits, and any included presets, chec
 
 The discount brings PENZI down from $22 to $13.20 at ADSR Sounds.
 
-[Grab PENZI at 40% off here](https://www.adsrsounds.com/product/presets/mister-pluck-production-penzi-afro-house-ableton-live-template-professional-club-ready-production-project/?a_aid=plugindrop&data1=penzi-afro-house-ableton-live-template-professional-club-rea&utm_source=plugindrop&utm_medium=article&utm_campaign=penzi-afro-house-ableton-live-template-professional-club-rea).
+[Grab PENZI at 40% off here](https://www.adsrsounds.com/product/presets/mister-pluck-production-penzi-afro-house-ableton-live-template-professional-club-ready-production-project/?a_aid=plugindrop&data1=penzi-afro-house-ableton-live-template-professional-club-rea&utm_source=plugindrop&utm_medium=article&utm_campaign=penzi-afro-house-ableton-live-template-professional-club-rea&chan=art).
 
 ## Alternatives at a Glance
 
@@ -80,7 +80,7 @@ A: License terms vary by producer and store.
 
 ## Get the Deal
 
-40% off is a solid entry point for a genre-specific, club-ready Ableton template — especially if Afro House is a genre you're actively producing in. [Get PENZI for $13.20 at ADSR Sounds](https://www.adsrsounds.com/product/presets/mister-pluck-production-penzi-afro-house-ableton-live-template-professional-club-ready-production-project/?a_aid=plugindrop&data1=penzi-afro-house-ableton-live-template-professional-club-rea&utm_source=plugindrop&utm_medium=article&utm_campaign=penzi-afro-house-ableton-live-template-professional-club-rea) before the discount ends.
+40% off is a solid entry point for a genre-specific, club-ready Ableton template — especially if Afro House is a genre you're actively producing in. [Get PENZI for $13.20](https://www.adsrsounds.com/product/presets/mister-pluck-production-penzi-afro-house-ableton-live-template-professional-club-ready-production-project/?a_aid=plugindrop&data1=penzi-afro-house-ableton-live-template-professional-club-rea&utm_source=plugindrop&utm_medium=article&utm_campaign=penzi-afro-house-ableton-live-template-professional-club-rea&chan=art) before the discount ends.
 
 ## Is This Deal Worth It?
 

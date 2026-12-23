@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-08-15"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** If you only install one, make it Digital Polysynth Collection if you specifically need Roland’s D-50, JD-800, SYSTEM-1, and SYSTEM-8 software instruments in one purchase. Plugin Boutique lists it at ~~$499.00~~ **$199.00**, a $300 saving, or about **$49.75 per synth**. [Check the deal at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/16254-Digital-Polysynth-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=digital-polysynth-collection-4e5023&chan=art&data1=digital-polysynth-collection-4e5023).
+**TL;DR:** If you only install one, make it Digital Polysynth Collection if you specifically need Roland’s D-50, JD-800, SYSTEM-1, and SYSTEM-8 software instruments in one purchase. Plugin Boutique lists it at ~~$499.00~~ **$199.00**, a $300 saving, or about **$49.75 per synth**. [Check the deal](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/16254-Digital-Polysynth-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=digital-polysynth-collection-4e5023&chan=art&data1=digital-polysynth-collection-4e5023).
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $499
@@ -99,7 +99,7 @@ A: The product page lists Windows 10 or Windows 11, plus macOS 11 or later, and 
 
 ## Get the Deal
 
-The headline number is simple: **$300 off**, reducing Digital Polysynth Collection from ~~$499.00~~ to **$199.00**. [Get the 60% off deal at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/16254-Digital-Polysynth-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=digital-polysynth-collection-4e5023&chan=art&data1=digital-polysynth-collection-4e5023).
+The headline number is simple: **$300 off**, reducing Digital Polysynth Collection from ~~$499.00~~ to **$199.00**. [Get the 60% off deal](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/16254-Digital-Polysynth-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=digital-polysynth-collection-4e5023&chan=art&data1=digital-polysynth-collection-4e5023).
 
 ## Is This Deal Worth It?
 

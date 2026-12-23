@@ -39,7 +39,7 @@ Based on its positioning as a Virtual Instrument on Plugin Boutique:
 
 ---
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/12929-Bloom-Palette-Object?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-palette-object-2e5878&chan=art&data1=bloom-palette-object-2e5878)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/12929-Bloom-Palette-Object?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-palette-object-2e5878&chan=art&data1=bloom-palette-object-2e5878)
 
 ---
 
@@ -75,7 +75,7 @@ A: Plugin Boutique's refund policy applies — check their terms of service dire
 
 A virtual instrument isn't something to sit on — sales like this don't have indefinite expiry dates. At $39.00, Bloom Palette Object is priced low enough to take a shot on a new sonic direction.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/12929-Bloom-Palette-Object?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-palette-object-2e5878&chan=art&data1=bloom-palette-object-2e5878)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/12929-Bloom-Palette-Object?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bloom-palette-object-2e5878&chan=art&data1=bloom-palette-object-2e5878)
 
 ---
 

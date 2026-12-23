@@ -3,7 +3,7 @@ title: "40% Off Wicked Drum Hits — Hard-Hitting Drum Samples ($34.95)"
 description: "ADSR Sounds is running 40% off Wicked Drum Hits, cutting the cost well below the regular $34.95 list price. It's a WAV drum sample pack aimed at producers..."
 pubDate: "2026-10-26T15:27:39Z"
 tags: ["sale", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/wav-samples/wicked-drum-hits/?a_aid=plugindrop&data1=wicked-drum-hits-b25fb0&utm_source=plugindrop&utm_medium=article&utm_campaign=wicked-drum-hits-b25fb0"
+affiliate: "https://www.adsrsounds.com/product/wav-samples/wicked-drum-hits/?a_aid=plugindrop&data1=wicked-drum-hits-b25fb0&utm_source=plugindrop&utm_medium=article&utm_campaign=wicked-drum-hits-b25fb0&chan=art"
 heroImage: "/images/wicked-drum-hits-b25fb0.jpg"
 score: 5.78
 rawScore: 5.78
@@ -16,7 +16,7 @@ draft: true
 ---
 If you only grab one sample pack this week, make it Wicked Drum Hits — ADSR Sounds has it marked down 40% off the regular price.
 
-**TL;DR:** ADSR Sounds is running 40% off Wicked Drum Hits, cutting the cost well below the regular ~~$34.95~~ list price. It's a WAV drum sample pack aimed at producers who want ready-made hits instead of programming drums from scratch. [Grab it at the discounted price while it's live](https://www.adsrsounds.com/product/wav-samples/wicked-drum-hits/?a_aid=plugindrop&data1=wicked-drum-hits-b25fb0&utm_source=plugindrop&utm_medium=article&utm_campaign=wicked-drum-hits-b25fb0).
+**TL;DR:** ADSR Sounds is running 40% off Wicked Drum Hits, cutting the cost well below the regular ~~$34.95~~ list price. It's a WAV drum sample pack aimed at producers who want ready-made hits instead of programming drums from scratch. [Grab it at the discounted price while it's live](https://www.adsrsounds.com/product/wav-samples/wicked-drum-hits/?a_aid=plugindrop&data1=wicked-drum-hits-b25fb0&utm_source=plugindrop&utm_medium=article&utm_campaign=wicked-drum-hits-b25fb0&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

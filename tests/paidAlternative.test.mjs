@@ -57,3 +57,41 @@ test('shipped map: every entry has a reason, no hype words', () => {
     }
   }
 });
+
+import { readFileSync, existsSync } from 'node:fs';
+import { FREE_GUIDE_SLUGS } from '../src/lib/freeGuides.mjs';
+import freeToPaidMap from '../src/data/free_to_paid_map.json' with { type: 'json' };
+
+test('shipped map covers all 40 free guides: an entry or a stated skip reason, never both', () => {
+  assert.equal(FREE_GUIDE_SLUGS.length, 40);
+  assert.equal(new Set(FREE_GUIDE_SLUGS).size, 40);
+  for (const s of FREE_GUIDE_SLUGS) {
+    const row = realMap[s];
+    const skip = realMap._skipped?.[s];
+    assert.ok(Boolean(row) !== Boolean(skip), `${s}: need exactly one of entry / skip reason`);
+    if (skip) assert.ok(skip.length > 10, s);
+    assert.ok(existsSync(new URL(`../src/content/blog/${s}.md`, import.meta.url)), `${s} has no article file`);
+  }
+  for (const k of Object.keys(realMap._skipped)) assert.ok(FREE_GUIDE_SLUGS.includes(k), `skip for unknown guide ${k}`);
+});
+
+test('shipped map: no duplicate candidate inside an article, none equals the free-to-paid pick, no store names', () => {
+  for (const [key, row] of Object.entries(realMap)) {
+    if (key.startsWith('_')) continue;
+    const names = row.candidates.map((c) => c.product);
+    assert.equal(new Set(names).size, names.length, key);
+    assert.ok(row.category && row.free_reference, key);
+    for (const c of row.candidates) {
+      assert.doesNotMatch(c.reason, /plugin ?boutique|pluginfox|splice|sweetwater/i, key);
+      assert.ok(c.reason.length <= 140, key);
+    }
+  }
+});
+
+test('free-to-paid product on the same page is excluded by name (no repeat)', () => {
+  const slug2 = 'best-free-tape-saturation-vst';
+  const picked = freeToPaidMap[slug2].paid_product_key;
+  const m = { [slug2]: { free_reference: 'x', candidates: [{ product: picked, reason: 'f' }, { product: 'Other', reason: 'g' }] } };
+  const prices = { plugins: { [picked]: entry(), Other: entry() } };
+  assert.equal(paidAlternative(slug2, m, prices, { now, statusOf: live, excludeNames: [picked] }).name, 'Other');
+});

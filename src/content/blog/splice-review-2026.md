@@ -49,7 +49,7 @@ Splice INSTRUMENT is a sample-based virtual instrument, available as a plugin (V
 ## Splice Rent-to-Own: Plugins
 
 - **Developer:** Splice, with plugin vendors
-- **How it works (per Splice):** Try any software free, then pay as you go until you own it. No interest. The number of months varies by plugin (Serum 2's page lists 25), so check the plugin's page on splice.com before starting. If you would rather compare one-time prices, retailers such as [Plugin Boutique](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=splice-review-2026) sell perpetual licenses for many of the same products; check both prices before deciding. ---
+- **How it works (per Splice):** Try any software free, then pay as you go until you own it. No interest. The number of months varies by plugin (Serum 2's page lists 25), so check the plugin's page on splice.com before starting. If you would rather compare one-time prices, one-time-purchase retailers ([browse the plugin catalog](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=splice-review-2026)) sell perpetual licenses for many of the same products; check both prices before deciding. ---
 
 ## How to Choose
 
@@ -100,7 +100,7 @@ Splice INSTRUMENT is a sample-based virtual instrument, available as a plugin (V
 
 - **Catalog:** Full software licenses for 130+ tools
 
-Each plugin has its own monthly price on Splice's marketplace, which also lists some plugins for outright sale and some as free. The number of months varies by plugin (Serum 2's page lists 25), so check the plugin's page on splice.com before starting. If you would rather compare one-time prices, retailers such as [Plugin Boutique](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=splice-review-2026) sell perpetual licenses for many of the same products; check both prices before deciding.
+Each plugin has its own monthly price on Splice's marketplace, which also lists some plugins for outright sale and some as free. The number of months varies by plugin (Serum 2's page lists 25), so check the plugin's page on splice.com before starting. If you would rather compare one-time prices, one-time-purchase retailers ([browse the plugin catalog](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=splice-review-2026)) sell perpetual licenses for many of the same products; check both prices before deciding.
 
 ---
 

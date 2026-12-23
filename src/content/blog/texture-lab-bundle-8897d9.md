@@ -44,7 +44,7 @@ The Texture Lab Bundle is an effects bundle available exclusively through Plugin
 
 Verify current pricing on the product page — deals can change.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Texture+Lab+Bundle&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=texture-lab-bundle-8897d9&chan=art&data1=texture-lab-bundle-8897d9)
+[Check current price](https://www.pluginboutique.com/search?q=Texture+Lab+Bundle&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=texture-lab-bundle-8897d9&chan=art&data1=texture-lab-bundle-8897d9)
 
 ---
 
@@ -80,7 +80,7 @@ A: Plugin Boutique's refund policy applies to this purchase — check their offi
 
 If texture and experimental processing are gaps in your plugin setup, this is a cost-efficient way to fill them.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Texture+Lab+Bundle&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=texture-lab-bundle-8897d9&chan=art&data1=texture-lab-bundle-8897d9)
+[Check current price](https://www.pluginboutique.com/search?q=Texture+Lab+Bundle&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=texture-lab-bundle-8897d9&chan=art&data1=texture-lab-bundle-8897d9)
 
 ---
 

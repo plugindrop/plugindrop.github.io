@@ -44,7 +44,7 @@ Portatron occupies a specific niche — it's not trying to be an all-purpose sam
 
  
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/8849-Portatron?utm_source=plugindrop&utm_medium=article&utm_campaign=robotic-bean-get-30-off-portatron-by-robotic-bean-the-discou&a_aid=69cb95abe1763&chan=art&data1=robotic-bean-get-30-off-portatron-by-robotic-bean-the-discou)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/8849-Portatron?utm_source=plugindrop&utm_medium=article&utm_campaign=robotic-bean-get-30-off-portatron-by-robotic-bean-the-discou&a_aid=69cb95abe1763&chan=art&data1=robotic-bean-get-30-off-portatron-by-robotic-bean-the-discou)
 
 ## Alternatives at a Glance
 
@@ -74,7 +74,7 @@ A: No. It's monophonic by design — you can layer up to four sounds across the 
 
  If tape-loop textures and lo-fi character are part of your production toolkit, this is a good time to pick it up. 
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/8849-Portatron?utm_source=plugindrop&utm_medium=article&utm_campaign=robotic-bean-get-30-off-portatron-by-robotic-bean-the-discou&a_aid=69cb95abe1763&chan=art&data1=robotic-bean-get-30-off-portatron-by-robotic-bean-the-discou)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/8849-Portatron?utm_source=plugindrop&utm_medium=article&utm_campaign=robotic-bean-get-30-off-portatron-by-robotic-bean-the-discou&a_aid=69cb95abe1763&chan=art&data1=robotic-bean-get-30-off-portatron-by-robotic-bean-the-discou)
 
 ---
 

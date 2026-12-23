@@ -1,17 +1,577 @@
 {
-  "_note": "Top-of-article paid alternative for high-traffic free-plugin guides. reason = one fact from the Plugin Boutique listing (product_content.json), no comparison claims. First candidate that passes the live/price gates in src/lib/paidAlternative.mjs is shown; none passing = nothing rendered. best-free-choir-vst-plugins has no entry: the only paid choir product tracked (Spitfire Eric Whitacre Choir) has no Plugin Boutique product URL and is not health-verified.",
-  "best-free-plugins-fl-studio": { "free_reference": "Vital", "reviewed_on": "2026-12-24", "candidates": [
-    { "product": "u-he Hive 2", "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator." } ] },
-  "best-free-plugins-ableton": { "free_reference": "Vital", "reviewed_on": "2026-12-24", "candidates": [
-    { "product": "u-he Hive 2", "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator." } ] },
-  "best-free-synth-plugins": { "free_reference": "Vital", "reviewed_on": "2026-12-24", "candidates": [
-    { "product": "u-he Hive 2", "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator." } ] },
-  "best-free-strings-vst-plugins": { "free_reference": "the free strings in this guide", "reviewed_on": "2026-12-24", "candidates": [
-    { "product": "Native Instruments Action Strings 2", "reason": "Full-ensemble orchestral string sampling aimed at cinematic scoring." },
-    { "product": "Output Analog Strings", "reason": "Lists 500 presets, a dual-layer engine and dual arpeggiators." } ] },
-  "free-alternative-to-fabfilter-pro-q": { "free_reference": "the free EQs in this guide", "reviewed_on": "2026-12-24", "candidates": [
-    { "product": "Sonible smart:EQ 4", "reason": "Can set its EQ curve from a target profile (drums, bass, vocals) or a reference track you load." } ] },
-  "best-free-guitar-amp-vst": { "free_reference": "the free amp sims in this guide", "reviewed_on": "2026-12-24", "candidates": [
-    { "product": "Native Instruments Guitar Rig 7 Pro", "reason": "Lists guitar and bass amps, studio effects and pedals in one suite." },
-    { "product": "AmpliTube 5", "reason": "Lists up to 3 amps, 3 cabinets and 57 effects at once, and loading your own impulse responses." } ] }
+ "_note": "Paid options for the indexed free-plugin guides (list: src/lib/freeGuides.mjs). Candidates are paid products that were deal_health 'live' with a Plugin Boutique product URL on 2026-12-24; reason = one fact from the Plugin Boutique listing (product_content.json), no comparison claims. Category = Plugin Boutique category of the product. The first candidate that passes the live/price gates in src/lib/paidAlternative.mjs is shown (a product already in the article's price box or free-to-paid CTA is skipped); none passing = nothing rendered. _skipped lists the guides without an entry and why.",
+ "best-free-plugins-fl-studio": {
+  "free_reference": "Vital",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "u-he Hive 2",
+    "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator."
+   },
+   {
+    "product": "GForce Oddity3",
+    "reason": "Lists an analog-modelled synth with 1250+ presets."
+   },
+   {
+    "product": "WAVESTATION",
+    "reason": "Lists a reproduction of an advanced vector synthesis system."
+   }
+  ],
+  "category": "Synth"
+ },
+ "best-free-plugins-ableton": {
+  "free_reference": "Vital",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "u-he Hive 2",
+    "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator."
+   },
+   {
+    "product": "GForce Oddity3",
+    "reason": "Lists an analog-modelled synth with 1250+ presets."
+   },
+   {
+    "product": "WAVESTATION",
+    "reason": "Lists a reproduction of an advanced vector synthesis system."
+   }
+  ],
+  "category": "Synth"
+ },
+ "best-free-synth-plugins": {
+  "free_reference": "Vital",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "u-he Hive 2",
+    "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator."
+   },
+   {
+    "product": "GForce Oddity3",
+    "reason": "Lists an analog-modelled synth with 1250+ presets."
+   },
+   {
+    "product": "WAVESTATION",
+    "reason": "Lists a reproduction of an advanced vector synthesis system."
+   }
+  ],
+  "category": "Synth"
+ },
+ "best-free-strings-vst-plugins": {
+  "free_reference": "the free strings in this guide",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Native Instruments Action Strings 2",
+    "reason": "Full-ensemble orchestral string sampling aimed at cinematic scoring."
+   },
+   {
+    "product": "Output Analog Strings",
+    "reason": "Lists 500 presets, a dual-layer engine and dual arpeggiators."
+   }
+  ],
+  "category": "Strings"
+ },
+ "free-alternative-to-fabfilter-pro-q": {
+  "free_reference": "the free EQs in this guide",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Sonible smart:EQ 4",
+    "reason": "Can set its EQ curve from a target profile (drums, bass, vocals) or a reference track you load."
+   },
+   {
+    "product": "Minimal Audio Morph EQ",
+    "reason": "Lists 100+ presets and macro control."
+   },
+   {
+    "product": "UAD Pultec Passive EQ Collection",
+    "reason": "Lists the EQP-1A passive EQ, aimed at bass, synths and drums."
+   }
+  ],
+  "category": "EQ"
+ },
+ "best-free-guitar-amp-vst": {
+  "free_reference": "the free amp sims in this guide",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Native Instruments Guitar Rig 7 Pro",
+    "reason": "Lists guitar and bass amps, studio effects and pedals in one suite."
+   },
+   {
+    "product": "AmpliTube 5",
+    "reason": "Lists up to 3 amps, 3 cabinets and 57 effects at once, and loading your own impulse responses."
+   }
+  ],
+  "category": "Amp simulator"
+ },
+ "best-free-bass-synth-vst": {
+  "free_reference": "the free synths in this guide",
+  "category": "Synth",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Native Instruments Massive XL",
+    "reason": "Lists a preset generator that builds playable presets from an audio reference."
+   },
+   {
+    "product": "u-he Hive 2",
+    "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator."
+   },
+   {
+    "product": "GForce Oddity3",
+    "reason": "Lists an analog-modelled synth with 1250+ presets."
+   }
+  ]
+ },
+ "best-free-wavetable-synth-vst": {
+  "free_reference": "the free wavetable synths in this guide",
+  "category": "Synth",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "u-he Hive 2",
+    "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator."
+   },
+   {
+    "product": "GForce Oddity3",
+    "reason": "Lists an analog-modelled synth with 1250+ presets."
+   },
+   {
+    "product": "WAVESTATION",
+    "reason": "Lists a reproduction of an advanced vector synthesis system."
+   }
+  ]
+ },
+ "best-free-vst-plugins-2026": {
+  "free_reference": "Vital",
+  "category": "Synth",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "u-he Hive 2",
+    "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator."
+   },
+   {
+    "product": "GForce Oddity3",
+    "reason": "Lists an analog-modelled synth with 1250+ presets."
+   },
+   {
+    "product": "WAVESTATION",
+    "reason": "Lists a reproduction of an advanced vector synthesis system."
+   }
+  ]
+ },
+ "dexed-free-dx7-emulation": {
+  "free_reference": "Dexed",
+  "category": "Synth",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Native Instruments FM8",
+    "reason": "Lists FM synthesis as its sound engine."
+   },
+   {
+    "product": "u-he Hive 2",
+    "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator."
+   },
+   {
+    "product": "WAVESTATION",
+    "reason": "Lists a reproduction of an advanced vector synthesis system."
+   }
+  ]
+ },
+ "surge-xt-free-open-source-synth": {
+  "free_reference": "Surge XT",
+  "category": "Synth",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "u-he Hive 2",
+    "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator."
+   },
+   {
+    "product": "GForce Oddity3",
+    "reason": "Lists an analog-modelled synth with 1250+ presets."
+   },
+   {
+    "product": "WAVESTATION",
+    "reason": "Lists a reproduction of an advanced vector synthesis system."
+   }
+  ]
+ },
+ "free-alternative-to-omnisphere": {
+  "free_reference": "the free synths in this guide",
+  "category": "Synth",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "u-he Hive 2",
+    "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator."
+   },
+   {
+    "product": "GForce Oddity3",
+    "reason": "Lists an analog-modelled synth with 1250+ presets."
+   },
+   {
+    "product": "WAVESTATION",
+    "reason": "Lists a reproduction of an advanced vector synthesis system."
+   }
+  ]
+ },
+ "free-alternative-to-serum-vst": {
+  "free_reference": "the free synths in this guide",
+  "category": "Synth",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "u-he Hive 2",
+    "reason": "Lists three synth engines, an 8-step shape sequencer and an arpeggiator."
+   },
+   {
+    "product": "GForce Oddity3",
+    "reason": "Lists an analog-modelled synth with 1250+ presets."
+   },
+   {
+    "product": "WAVESTATION",
+    "reason": "Lists a reproduction of an advanced vector synthesis system."
+   }
+  ]
+ },
+ "best-free-eq-vst-plugins": {
+  "free_reference": "the free EQs in this guide",
+  "category": "EQ",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Sonible smart:EQ 4",
+    "reason": "Can set its EQ curve from a target profile (drums, bass, vocals) or a reference track you load."
+   },
+   {
+    "product": "Minimal Audio Morph EQ",
+    "reason": "Lists 100+ presets and macro control."
+   },
+   {
+    "product": "UAD Pultec Passive EQ Collection",
+    "reason": "Lists the EQP-1A passive EQ, aimed at bass, synths and drums."
+   }
+  ]
+ },
+ "best-free-compressor-vst-plugins": {
+  "free_reference": "the free compressors in this guide",
+  "category": "Compressor",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Waves CLA-76",
+    "reason": "Lists an ALL ratio mode and attack and release times that track drum dynamics."
+   },
+   {
+    "product": "Native Instruments Supercharger GT",
+    "reason": "Lists tube compression with saturation and character controls."
+   },
+   {
+    "product": "Minimal Audio Fuse Compressor",
+    "reason": "Lists a multi-band engine and a dynamic spectrum display."
+   }
+  ]
+ },
+ "best-free-multiband-compressor-vst": {
+  "free_reference": "the free multiband compressors in this guide",
+  "category": "Compressor",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Minimal Audio Fuse Compressor",
+    "reason": "Lists a multi-band engine and a dynamic spectrum display."
+   },
+   {
+    "product": "MC2000 Multi Band Compressor Native v7",
+    "reason": "Lists a multi-band compressor that emulates vintage and modern compressors."
+   },
+   {
+    "product": "Sonible smart:comp 3",
+    "reason": "Lists input riding that stabilizes level variations before compression."
+   }
+  ]
+ },
+ "best-free-reverb-vst-plugins": {
+  "free_reference": "the free reverbs in this guide",
+  "category": "Reverb",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Eventide Blackhole",
+    "reason": "Lists over 50 presets and settings for abstract spatial effects and drones."
+   },
+   {
+    "product": "Waves Abbey Road Reverb Plates",
+    "reason": "Lists all four reverb plates from Abbey Road Studios."
+   },
+   {
+    "product": "Walls",
+    "reason": "Lists six acoustics algorithms: Plate, Hall, Spring, Cosmic, Hex and Binary."
+   }
+  ]
+ },
+ "free-alternative-to-valhalla-reverb": {
+  "free_reference": "the free reverbs in this guide",
+  "category": "Reverb",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Eventide Blackhole",
+    "reason": "Lists over 50 presets and settings for abstract spatial effects and drones."
+   },
+   {
+    "product": "Waves Abbey Road Reverb Plates",
+    "reason": "Lists all four reverb plates from Abbey Road Studios."
+   },
+   {
+    "product": "Walls",
+    "reason": "Lists six acoustics algorithms: Plate, Hall, Spring, Cosmic, Hex and Binary."
+   }
+  ]
+ },
+ "best-free-delay-vst-plugins": {
+  "free_reference": "the free delays in this guide",
+  "category": "Delay",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Soundtoys EchoBoy",
+    "reason": "Lists tape delay modelled on the Ampex ATR-102, with Dual and Ping-Pong modes."
+   },
+   {
+    "product": "Native Instruments Replika XT",
+    "reason": "Lists a straightforward interface for dialing in delay sounds quickly."
+   },
+   {
+    "product": "Waves H-Delay",
+    "reason": "Lists delays from 1 to 3500 ms with sync to tempo."
+   }
+  ]
+ },
+ "best-free-chorus-flanger-vst": {
+  "free_reference": "the free chorus and flanger plugins in this guide",
+  "category": "Chorus / Flanger",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "UAD Studio D Chorus",
+    "reason": "Lists chorus aimed at guitars, drums and synths."
+   },
+   {
+    "product": "UAD Brigade Chorus Pedal",
+    "reason": "Lists analog-style chorus aimed at vocals, drums and pianos."
+   },
+   {
+    "product": "Minimal Audio Poly Flanger",
+    "reason": "Lists modulation effects that stay in key."
+   }
+  ]
+ },
+ "best-free-limiter-vst": {
+  "free_reference": "the free limiters in this guide",
+  "category": "Limiter",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Waves L1 Ultramaximizer",
+    "reason": "Lists True Peak limiting aimed at streaming-service loudness."
+   },
+   {
+    "product": "UAD 1176 Classic Limiter Collection",
+    "reason": "Lists All-Button and No Ratio modes."
+   },
+   {
+    "product": "UAD Fairchild Tube Limiter Collection",
+    "reason": "Lists a Fairchild tube limiter model."
+   }
+  ]
+ },
+ "best-free-mastering-plugins": {
+  "free_reference": "the free mastering plugins in this guide",
+  "category": "Mastering",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Waves L1 Ultramaximizer",
+    "reason": "Lists True Peak limiting aimed at streaming-service loudness."
+   },
+   {
+    "product": "LANDR Mastering Plugin PRO",
+    "reason": "Lists AI analysis for making masters in less time."
+   },
+   {
+    "product": "UAD Capitol Mastering Compressor",
+    "reason": "Lists a model of a hand-built mastering compressor that works with any audio interface."
+   }
+  ]
+ },
+ "best-free-saturation-vst-plugins": {
+  "free_reference": "the free saturation plugins in this guide",
+  "category": "Saturation",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Soundtoys Decapitator",
+    "reason": "Lists 5 models of studio hardware for analog saturation."
+   },
+   {
+    "product": "Waves Kramer Master Tape",
+    "reason": "Lists speed, bias and flux controls."
+   },
+   {
+    "product": "UAD Oxide Tape Recorder",
+    "reason": "Lists input and output controls for tape saturation and circuit overdrive."
+   }
+  ]
+ },
+ "best-free-tape-saturation-vst": {
+  "free_reference": "the free tape plugins in this guide",
+  "category": "Tape",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Waves Kramer Master Tape",
+    "reason": "Lists speed, bias and flux controls."
+   },
+   {
+    "product": "UAD Oxide Tape Recorder",
+    "reason": "Lists input and output controls for tape saturation and circuit overdrive."
+   },
+   {
+    "product": "Soundtoys Decapitator",
+    "reason": "Lists 5 models of studio hardware for analog saturation."
+   }
+  ]
+ },
+ "izotope-vinyl-free-lofi-plugin": {
+  "free_reference": "iZotope Vinyl",
+  "category": "Tape / lo-fi",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Native Instruments Tape Wobble",
+    "reason": "Lists lo-fi effects taken from Guitar Rig 7 Pro."
+   },
+   {
+    "product": "UAD Oxide Tape Recorder",
+    "reason": "Lists input and output controls for tape saturation and circuit overdrive."
+   }
+  ]
+ },
+ "best-free-vocal-vst-plugins": {
+  "free_reference": "the free vocal plugins in this guide",
+  "category": "Vocal",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Waves Vocal Rider",
+    "reason": "Lists automatic vocal level riding, with no manual automation curves to draw."
+   },
+   {
+    "product": "Soundtoys Little AlterBoy",
+    "reason": "Lists real-time pitch and formant shifting."
+   },
+   {
+    "product": "UAD Topline Vocal Suite",
+    "reason": "Lists a key and scale finder and a low-latency mode."
+   }
+  ]
+ },
+ "best-free-drum-plugins": {
+  "free_reference": "the free drum plugins in this guide",
+  "category": "Drums",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Skaka",
+    "reason": "Lists 12 parallel slots, each with its own instrument and pattern."
+   },
+   {
+    "product": "Native Instruments Battery 4",
+    "reason": "Lists a library aimed at electronic and urban styles."
+   },
+   {
+    "product": "IconDrum",
+    "reason": "Lists 100 sounds, plus produced kits."
+   }
+  ]
+ },
+ "best-free-plugins-hip-hop": {
+  "free_reference": "the free plugins in this guide",
+  "category": "Hip hop",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Native Instruments 24K Keys",
+    "reason": "Lists hip hop melodics inspired by early 2000s productions."
+   },
+   {
+    "product": "Native Instruments Battery 4",
+    "reason": "Lists a library aimed at electronic and urban styles."
+   }
+  ]
+ },
+ "best-free-brass-vst-plugins": {
+  "free_reference": "the free brass instruments in this guide",
+  "category": "Brass / winds",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Output Analog Brass and Winds",
+    "reason": "Lists 500+ presets and a 28 GB sound library."
+   }
+  ]
+ },
+ "best-free-woodwind-vst-plugins": {
+  "free_reference": "the free woodwind instruments in this guide",
+  "category": "Brass / winds",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Output Analog Brass and Winds",
+    "reason": "Lists 500+ presets and a 28 GB sound library."
+   }
+  ]
+ },
+ "best-free-piano-vst": {
+  "free_reference": "the free pianos in this guide",
+  "category": "Piano",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Arturia Piano V3",
+    "reason": "Lists a physical-modeling engine that needs no samples."
+   },
+   {
+    "product": "UAD Ravel Grand Piano",
+    "reason": "Lists a 6'11\" Steinway Model B."
+   }
+  ]
+ },
+ "free-alternative-to-kontakt": {
+  "free_reference": "Kontakt Player",
+  "category": "Sampler",
+  "reviewed_on": "2026-12-24",
+  "candidates": [
+   {
+    "product": "Native Instruments Kontakt 8",
+    "reason": "Lists a Factory Library with over 900 instruments."
+   }
+  ]
+ },
+ "_skipped": {
+  "best-free-choir-vst-plugins": "no candidate: the only paid choir product tracked (Spitfire Eric Whitacre Choir) is not health-verified and has no Plugin Boutique product URL",
+  "spitfire-labs-free-sample-library": "no candidate: no Spitfire product is live with a Plugin Boutique product URL",
+  "best-free-alternatives-to-waves": "no single category: the guide mixes EQ, compressor, reverb and utility plugins",
+  "best-free-vst-plugins-beginners": "no single category: beginner list across effects and instruments",
+  "free-plugins-vs-paid-worth-upgrading": "no single category: cross-category free-vs-paid comparison",
+  "best-free-daw-software-2026": "not a plugin category: free DAWs",
+  "best-free-lofi-sample-packs": "not a plugin category: free sample packs",
+  "best-free-sample-packs-2026": "not a plugin category: free sample packs"
+ }
 }

@@ -60,7 +60,7 @@ Addictive Drums 2 has been a consistent recommendation across production communi
 
 XLN Audio discounts don't run year-round, so 40% is a notable drop for this library. Verify current pricing on the product page — deals can change without notice.
 
-[Get Addictive Drums 2 Classic Rock Collection at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/70-Expansion-Packs/8235-Addictive-Drums-2-Classic-Rock-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=addictive-drums-2-classic-rock-collection-4ad4bc&chan=art&data1=addictive-drums-2-classic-rock-collection-4ad4bc)
+[Get Addictive Drums 2 Classic Rock Collection →](https://www.pluginboutique.com/product/1-Instruments/70-Expansion-Packs/8235-Addictive-Drums-2-Classic-Rock-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=addictive-drums-2-classic-rock-collection-4ad4bc&chan=art&data1=addictive-drums-2-classic-rock-collection-4ad4bc)
 
 ---
 
@@ -96,7 +96,7 @@ A: Plugin Boutique's standard refund terms apply — check their site directly f
 
 A 40% discount brings the Classic Rock Collection from ~~$169.00~~ down to **$101.40** — a $67.60 saving on a genre-focused library from one of the most trusted names in drum production.
 
-[Grab Addictive Drums 2 Classic Rock Collection for $101.40 at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/70-Expansion-Packs/8235-Addictive-Drums-2-Classic-Rock-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=addictive-drums-2-classic-rock-collection-4ad4bc&chan=art&data1=addictive-drums-2-classic-rock-collection-4ad4bc)
+[Grab Addictive Drums 2 Classic Rock Collection for $101.40 →](https://www.pluginboutique.com/product/1-Instruments/70-Expansion-Packs/8235-Addictive-Drums-2-Classic-Rock-Collection?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=addictive-drums-2-classic-rock-collection-4ad4bc&chan=art&data1=addictive-drums-2-classic-rock-collection-4ad4bc)
 
 ## Related Guides
 

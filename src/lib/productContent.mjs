@@ -8,6 +8,8 @@ export function dedupeChecks(items, compat = '') {
   return list(items).filter(item => {
     const key = normalized(item?.text);
     if (!key || seen.has(key) || compatibility.includes(key)) return false;
+    // Extraction sometimes cuts "included" mid-word ("d in V Collection"): not a readable item.
+    if (item.key === 'included_products' && /^[a-z](\s|$)/.test(item.text.trim())) return false;
     seen.add(key);
     return true;
   });

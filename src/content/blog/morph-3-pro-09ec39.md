@@ -53,7 +53,7 @@ For exact technical specifications, supported plugin formats, and full feature b
 
 A 45% discount is a substantial cut for a plugin at this price point, and it brings MORPH 3 PRO well under the $150 mark.
 
-[Check the current deal price on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/33-Modulator/12205-MORPH-3-PRO?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=morph-3-pro-09ec39&chan=art&data1=morph-3-pro-09ec39).
+[Check the current deal price](https://www.pluginboutique.com/product/2-Effects/33-Modulator/12205-MORPH-3-PRO?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=morph-3-pro-09ec39&chan=art&data1=morph-3-pro-09ec39).
 
 ## Alternatives at a Glance
 

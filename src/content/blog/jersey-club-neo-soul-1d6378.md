@@ -3,7 +3,7 @@ title: "40% Off Jersey Club Neo Soul — Hybrid Producer Sounds"
 description: "Jersey Club Neo Soul is currently promoted at 40% off, against a tracked regular price of $32.95. It is a preset product positioned around hybrid sounds..."
 pubDate: "2026-11-01T15:05:22Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/jersey-club-neo-soul/?a_aid=plugindrop&data1=jersey-club-neo-soul-1d6378&utm_source=plugindrop&utm_medium=article&utm_campaign=jersey-club-neo-soul-1d6378"
+affiliate: "https://www.adsrsounds.com/product/presets/jersey-club-neo-soul/?a_aid=plugindrop&data1=jersey-club-neo-soul-1d6378&utm_source=plugindrop&utm_medium=article&utm_campaign=jersey-club-neo-soul-1d6378&chan=art"
 heroImage: "/images/jersey-club-neo-soul-1d6378.jpg"
 score: 7.73
 rawScore: 7.73
@@ -16,7 +16,7 @@ draft: true
 ---
 If you only install one, make it Jersey Club Neo Soul — its hybrid-sound focus targets producers building Jersey Club and neo-soul-informed material.
 
-**TL;DR:** Jersey Club Neo Soul is currently promoted at 40% off, against a tracked regular price of ~~$32.95~~. It is a preset product positioned around hybrid sounds for producers working across club-driven rhythm and neo-soul-adjacent ideas. [View the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/jersey-club-neo-soul/?a_aid=plugindrop&data1=jersey-club-neo-soul-1d6378&utm_source=plugindrop&utm_medium=article&utm_campaign=jersey-club-neo-soul-1d6378).
+**TL;DR:** Jersey Club Neo Soul is currently promoted at 40% off, against a tracked regular price of ~~$32.95~~. It is a preset product positioned around hybrid sounds for producers working across club-driven rhythm and neo-soul-adjacent ideas. [View the deal](https://www.adsrsounds.com/product/presets/jersey-club-neo-soul/?a_aid=plugindrop&data1=jersey-club-neo-soul-1d6378&utm_source=plugindrop&utm_medium=article&utm_campaign=jersey-club-neo-soul-1d6378&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -74,7 +74,7 @@ A: The current promotion is presented as 40% off, with a tracked regular price o
 A: The source identifies Jersey Club Neo Soul as a preset product.
 
 **Q: Where can I buy Jersey Club Neo Soul?**  
-A: The active deal is available through ADSR Sounds. [See the current listing](https://www.adsrsounds.com/product/presets/jersey-club-neo-soul/?a_aid=plugindrop&data1=jersey-club-neo-soul-1d6378&utm_source=plugindrop&utm_medium=article&utm_campaign=jersey-club-neo-soul-1d6378).
+A: The active deal is available through ADSR Sounds. [See the current listing](https://www.adsrsounds.com/product/presets/jersey-club-neo-soul/?a_aid=plugindrop&data1=jersey-club-neo-soul-1d6378&utm_source=plugindrop&utm_medium=article&utm_campaign=jersey-club-neo-soul-1d6378&chan=art).
 
 ## Should you buy now?
 

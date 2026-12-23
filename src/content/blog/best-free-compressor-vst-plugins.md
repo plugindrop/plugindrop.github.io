@@ -245,7 +245,7 @@ Rough Rider 3 is a high-ratio, program-dependent compressor purpose-built to be 
 
 **Skip it if:** you want transparency or mastering glue — Rough Rider is voiced to pump and grab, which is fantastic on drums and dead wrong on a clean master bus.
 
-[→ Get Rough Rider 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/6100-Rough-Rider-3?a_aid=69cb95abe1763&chan=art&data1=best-free-compressor-vst-plugins) | [→ Download Rough Rider 3 Free](https://www.audiodamage.com/pages/free-and-legacy)
+[→ Download Rough Rider 3 Free](https://www.audiodamage.com/pages/free-and-legacy)
 
 ---
 

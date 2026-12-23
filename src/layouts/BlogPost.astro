@@ -66,6 +66,7 @@ import ArticleSalesHint from '../components/ArticleSalesHint.astro';
 import PaidAlternative from '../components/PaidAlternative.astro';
 import paidAlternativesMap from '../data/paid_alternatives.json';
 import { paidAlternative } from '../lib/paidAlternative.mjs';
+import { isFreeGuide, splitHtmlAtMidH2, midInsertIndex } from '../lib/freeGuides.mjs';
 import { topDealsBox, salesHint } from '../lib/articleTopDeals.mjs';
 import { nyActive, NY_HUB_PATH } from '../lib/seasonHub.mjs';
 import { priceUnconfirmed as _priceUnconfirmed, isListable, statusOf as _healthStatusOf } from '../lib/dealHealthStore.ts';
@@ -411,7 +412,12 @@ const _topDealPicks = _traffic || !_displayFacts ? [] : _guideParsed ? _guidePic
 const _topDeals = topDealsBox(_topDealPicks, Date.now(), { unconfirmed: _priceUnconfirmed });
 const _topDealLead = _topDeals?.deals[0] ?? null;
 const _salesHint = _guideParsed ? salesHint({ slug: currentSlug, picks: _topDealPicks, box: _topDeals, traffic: _traffic, hubActive: nyActive(Date.now()), hubPath: NY_HUB_PATH }) : null;
-const _paidAlt = _guideParsed && !_traffic ? paidAlternative(currentSlug, paidAlternativesMap, priceDataRaw, { now: Date.now(), statusOf: _healthStatusOf, unconfirmed: _priceUnconfirmed, excludeNames: _topDeals?.deals.map((d) => d.name) ?? [] }) : null;
+const _paidAlt = !_traffic ? paidAlternative(currentSlug, paidAlternativesMap, priceDataRaw, { now: Date.now(), statusOf: _healthStatusOf, unconfirmed: _priceUnconfirmed, excludeNames: [...(_topDeals?.deals.map((d) => d.name) ?? []), ...(freePaidModel ? [freePaidModel.name, freePaidModel.product, freePaidModel.key].filter(Boolean) : [])] }) : null;
+// One newsletter form in the middle of the free-plugin guides (never fixed / sticky).
+const _midNewsletter = !_traffic && isFreeGuide(currentSlug);
+const _legacyMid = _midNewsletter && !_guideParsed ? splitHtmlAtMidH2(await Astro.slots.render('default')) : null;
+// Too short for a mid-article block (or a layout branch without one): the guide keeps the end form instead.
+const _midPlaced = _midNewsletter && (_guideParsed ? midInsertIndex(_guideParsed.sections.length) >= 0 : !(_v4Parsed && _trackerMatch) && Boolean(_legacyMid));
 const productLD = (!_traffic && affiliate && dealPrice && !saleExpired && !saleLapsed && !_trackerSaysEnded && !_isFreePrice && _numericPrice && _numericPrice !== '0') ? {
 	"@context": "https://schema.org",
 	"@type": "Product",
@@ -1294,6 +1300,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 				{_guideParsed ? (
 					<GuideV4Body parsed={_guideParsed} traffic={_traffic} officialOnly={_trafficOfficial} officialUrl={officialUrl} trafficBrand={_trafficBrandPage} picks={_guidePicks} candidates={_alternativeCandidates} lastUpdated={priceData.last_updated} slug={currentSlug} writtenDate={(updatedDate ?? pubDate).toISOString().slice(0, 10)}>
 						<Fragment slot="header"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/posts/">Guides</a><span class="sep">/</span><span>{_composedTitle}</span></nav><div class="article-header"><h1>{_composedTitle}</h1><div class="meta"><span class="author-byline">By <a href="/about/" rel="author">SignalDrop</a></span><span class="date"><FormattedDate date={pubDate} /></span><span class="reading-time">{readingTime}</span></div></div>{_topDeals && <ArticleTopDeals box={_topDeals} slug={currentSlug} />}{_paidAlt && <PaidAlternative model={_paidAlt} />}{!_topDeals && !_paidAlt && _salesHint && <ArticleSalesHint hint={_salesHint} />}{!_traffic && (_showFactsTable || _showPlanTable || _showLegacyFactCard) && <details id="compare-table" class="quick-facts" open><summary>Quick facts</summary>{_showPlanTable ? <PlanTable vendorProducts={_currentVendorIds} kind={_catalog?.kind as 'comparison' | 'review'} /> : _showLegacyFactCard ? <LegacyFactCard vendorProduct={_legacyId!} /> : _compareModel.mode === 'table' ? <FactsTable model={_compareModel} /> : <VerifiedFactsList model={_compareModel} />}</details>}</Fragment>
+						{_midNewsletter && <Fragment slot="mid"><NewsletterForm placement="article-mid" slug={currentSlug} /></Fragment>}
 						<Fragment slot="footer">
 							{freePaidModel && <FreeToPaidCta model={freePaidModel} />}
 							<AuthorBox />
@@ -1416,6 +1423,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 					)}
 
 					{_topDeals && <ArticleTopDeals box={_topDeals} slug={currentSlug} />}
+					{_paidAlt && <PaidAlternative model={_paidAlt} />}
 
 					<!-- ON SALE NOW banner for when-does articles -->
 					{onSaleNow && (
@@ -1433,7 +1441,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 						<DealMath names={_catalogProducts} entries={_catalogProducts.map((name) => _allTrackerEntries[name])} />
 					</details>}
 					{_newerProduct && <NewerVersionNotice product={_newerProduct} />}
-					<slot />
+					{_legacyMid ? <><Fragment set:html={_legacyMid.head} /><NewsletterForm placement="article-mid" slug={currentSlug} /><Fragment set:html={_legacyMid.tail} /></> : <slot />}
 					{freePaidModel && <FreeToPaidCta model={freePaidModel} />}
 					{showInlineDeals && <section class="inline-deals" aria-label="On sale now"><p class="section-eyebrow">On sale now</p><div class="inline-card-grid">{saleCards.map(deal => <DealCard deal={deal} variant="grid" />)}</div></section>}
 					{_showFactCard && <section id="compare-table">
@@ -1480,7 +1488,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 					)}
 
 					{(guidePosts.length > 0 || crossGuides.length > 0) && !/## Related guides\b/i.test(rawBody) && <section class="related-guides" aria-label="Related guides"><h2>Related guides</h2><div class="inline-card-grid">{[...crossGuides, ...guidePosts.filter(post => !crossGuides.some(guide => guide.id === post.id))].slice(0, 3).map(post => <GuideCard post={post} />)}</div></section>}
-					{isEvergreen && <NewsletterForm />}
+					{(_midNewsletter ? !_midPlaced : isEvergreen) && <NewsletterForm placement="article-end" slug={currentSlug} />}
 
 					<AuthorBox />
 

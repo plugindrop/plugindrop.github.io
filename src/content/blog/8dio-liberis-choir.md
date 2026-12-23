@@ -112,7 +112,7 @@ If your work doesn't touch these contexts, Liberis is likely a pass. It is a spe
 
 Liberis has been one of six eligible titles in 8Dio's [Pick Any 3 Choirs for $69](https://8dio.com/) promotion. Its high, bright, youthful timbre contrasts with the deeper adult choirs in the same list, so a typical toolkit pairs it with one adult ensemble and one more specialized title.
 
-[→ Browse Liberis at Plugin Boutique](https://www.pluginboutique.com/search?q=liberis%20childrens%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-liberis-choir&chan=art&data1=8dio-liberis-choir)
+[→ Browse Liberis](https://www.pluginboutique.com/search?q=liberis%20childrens%20choir&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=8dio-liberis-choir&chan=art&data1=8dio-liberis-choir)
 
 ---
 

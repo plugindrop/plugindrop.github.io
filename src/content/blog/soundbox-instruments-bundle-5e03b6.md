@@ -40,7 +40,7 @@ Thirty-five percent off a bundle is a solid discount tier. Plugin Boutique occas
 
 Verify current pricing on the product page — promotional rates can expire without warning.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/13347-Soundbox-Instruments-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=soundbox-instruments-bundle-5e03b6&chan=art&data1=soundbox-instruments-bundle-5e03b6)
+[Check current price](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/13347-Soundbox-Instruments-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=soundbox-instruments-bundle-5e03b6&chan=art&data1=soundbox-instruments-bundle-5e03b6)
 
 ---
 
@@ -71,7 +71,7 @@ A: Check with Plugin Boutique's support team or the product page for any availab
 
 ## Where to Buy
 
- [Pick up the Soundbox Instruments Bundle at Plugin Boutique for $70.85.](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/13347-Soundbox-Instruments-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=soundbox-instruments-bundle-5e03b6&chan=art&data1=soundbox-instruments-bundle-5e03b6)
+ [Pick up the Soundbox Instruments Bundle for $70.85.](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/13347-Soundbox-Instruments-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=soundbox-instruments-bundle-5e03b6&chan=art&data1=soundbox-instruments-bundle-5e03b6)
 
 ---
 

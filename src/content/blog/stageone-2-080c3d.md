@@ -13,7 +13,7 @@ discount: "40% OFF"
 xText: "stageone 2 just dropped with 40% off—you rarely see discounts this good on a brand new release. redesigned workflow actually makes sense for how we work. absolute sleeper deal"
 draft: true
 ---
-**TL;DR:** StageOne 2 is currently 40% off at Plugin Boutique — down from ~~$249.00~~ to **$149.40**, saving you nearly $100 on a dedicated stereo width and spatial imaging plugin. That kind of discount on a $249 tool doesn't come around on a fixed schedule. [Grab the deal at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/10913-StageOne-2-?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=stageone-2-080c3d&chan=art&data1=stageone-2-080c3d)
+**TL;DR:** StageOne 2 is currently 40% off at Plugin Boutique — down from ~~$249.00~~ to **$149.40**, saving you nearly $100 on a dedicated stereo width and spatial imaging plugin. That kind of discount on a $249 tool doesn't come around on a fixed schedule. [Grab the deal →](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/10913-StageOne-2-?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=stageone-2-080c3d&chan=art&data1=stageone-2-080c3d)
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $249
@@ -59,7 +59,7 @@ The following are based on the product category and listing — verify complete 
 
 Forty percent off a $249 plugin is a legitimate saving — not a cosmetic markdown. Plugin Boutique runs periodic promotions across its catalogue, but this level of discount on a stereo width tool at this price tier isn't guaranteed to repeat on a predictable schedule. If StageOne 2 fits your workflow, the current window is worth taking seriously.
 
-[Get StageOne 2 at 40% off at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/10913-StageOne-2-?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=stageone-2-080c3d&chan=art&data1=stageone-2-080c3d)
+[Get StageOne 2 at 40% off →](https://www.pluginboutique.com/product/2-Effects/27-Stereo-Width/10913-StageOne-2-?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=stageone-2-080c3d&chan=art&data1=stageone-2-080c3d)
 
 ---
 

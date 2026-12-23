@@ -11,7 +11,7 @@ discount: "50% OFF"
 xText: "bundle math finally works on afro house. golden hour's per-pack cost is the play. if you're serious about building that sound this one checks out"
 draft: true
 ---
-**TL;DR:** Loopmasters is offering the Golden Hour – Afro House Bundle at 50% off its regular price — five premium Afro House sample packs in a single purchase totaling 4.27 GB of production-ready material. The bundle is priced at £79.95 GBP. [Grab it on Loopmasters](https://www.loopmasters.com/genres/181-Afro-House/products/20789-Golden-Hour-Afro-House-Bundle?utm_source=plugindrop&utm_medium=article&utm_campaign=loopmasters-releases-golden-hour-afro-house-bundle-076ac2) before the deal ends.
+**TL;DR:** Loopmasters is offering the Golden Hour – Afro House Bundle at 50% off its regular price — five premium Afro House sample packs in a single purchase totaling 4.27 GB of production-ready material. The bundle is priced at £79.95 GBP. [Grab it](https://www.loopmasters.com/genres/181-Afro-House/products/20789-Golden-Hour-Afro-House-Bundle?utm_source=plugindrop&utm_medium=article&utm_campaign=loopmasters-releases-golden-hour-afro-house-bundle-076ac2) before the deal ends.
 
 ---
 
@@ -51,7 +51,7 @@ Golden Hour – Afro House Bundle is a curated collection from Loopmasters bring
 
 Note: Verify current pricing on the product page — deals can change.
 
-[Claim the 50% bundle discount on Loopmasters](https://www.loopmasters.com/genres/181-Afro-House/products/20789-Golden-Hour-Afro-House-Bundle?utm_source=plugindrop&utm_medium=article&utm_campaign=loopmasters-releases-golden-hour-afro-house-bundle-076ac2)
+[Claim the 50% bundle discount](https://www.loopmasters.com/genres/181-Afro-House/products/20789-Golden-Hour-Afro-House-Bundle?utm_source=plugindrop&utm_medium=article&utm_campaign=loopmasters-releases-golden-hour-afro-house-bundle-076ac2)
 
 ---
 
@@ -87,7 +87,7 @@ A: Check the product page for exact format details, as available formats can var
 
 Five Afro House packs, 4.27 GB of content, at 50% off — that's roughly £16 per pack for professional-grade Loopmasters material. If Afro House is in your production rotation, this is a straightforward value call.
 
-[Get Golden Hour – Afro House Bundle on Loopmasters](https://www.loopmasters.com/genres/181-Afro-House/products/20789-Golden-Hour-Afro-House-Bundle?utm_source=plugindrop&utm_medium=article&utm_campaign=loopmasters-releases-golden-hour-afro-house-bundle-076ac2)
+[Get Golden Hour – Afro House Bundle](https://www.loopmasters.com/genres/181-Afro-House/products/20789-Golden-Hour-Afro-House-Bundle?utm_source=plugindrop&utm_medium=article&utm_campaign=loopmasters-releases-golden-hour-afro-house-bundle-076ac2)
 
 ## Related Guides
 

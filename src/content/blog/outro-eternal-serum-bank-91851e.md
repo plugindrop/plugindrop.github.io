@@ -3,7 +3,7 @@ title: "50% Off Outro Eternal Serum Bank — Outro Presets for Serum ($12)"
 description: "Outro Eternal Serum Bank is discounted 50% off its $12 regular price at ADSR Sounds. It's a Serum preset bank built around sounds for track endings rather..."
 pubDate: "2026-11-12T17:52:58Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/outro-eternal-serum-bank/?a_aid=plugindrop&data1=outro-eternal-serum-bank-91851e&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-eternal-serum-bank-91851e"
+affiliate: "https://www.adsrsounds.com/product/presets/outro-eternal-serum-bank/?a_aid=plugindrop&data1=outro-eternal-serum-bank-91851e&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-eternal-serum-bank-91851e&chan=art"
 heroImage: "/images/outro-eternal-serum-bank-91851e.jpg"
 score: 10.00
 rawScore: 10.95
@@ -15,7 +15,7 @@ saleExpiry: "2026-12-12"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Outro Eternal Serum Bank is discounted 50% off its ~~$12~~ regular price at [ADSR Sounds](https://www.adsrsounds.com/product/presets/outro-eternal-serum-bank/?a_aid=plugindrop&data1=outro-eternal-serum-bank-91851e&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-eternal-serum-bank-91851e). It's a Serum preset bank built around sounds for track endings rather than a general-purpose pack. At this price point, it's a low-risk pickup if outro and transition sounds are a gap in your library.
+**TL;DR:** Outro Eternal Serum Bank is discounted 50% off its ~~$12~~ regular price at [the product page](https://www.adsrsounds.com/product/presets/outro-eternal-serum-bank/?a_aid=plugindrop&data1=outro-eternal-serum-bank-91851e&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-eternal-serum-bank-91851e&chan=art). It's a Serum preset bank built around sounds for track endings rather than a general-purpose pack. At this price point, it's a low-risk pickup if outro and transition sounds are a gap in your library.
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -37,7 +37,7 @@ Skip this if you don't use Xfer Serum, since the presets won't load in another s
 
 ## Pricing and deal details
 
-ADSR Sounds has Outro Eternal Serum Bank at 50% off its regular $12 price. That's a modest starting price, so the discount mainly lowers the barrier for producers already curious about a focused, outro-specific pack. Check the [ADSR product page](https://www.adsrsounds.com/product/presets/outro-eternal-serum-bank/?a_aid=plugindrop&data1=outro-eternal-serum-bank-91851e&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-eternal-serum-bank-91851e) for current pricing before checkout, since sale windows can change.
+ADSR Sounds has Outro Eternal Serum Bank at 50% off its regular $12 price. That's a modest starting price, so the discount mainly lowers the barrier for producers already curious about a focused, outro-specific pack. Check the [ADSR product page](https://www.adsrsounds.com/product/presets/outro-eternal-serum-bank/?a_aid=plugindrop&data1=outro-eternal-serum-bank-91851e&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-eternal-serum-bank-91851e&chan=art) for current pricing before checkout, since sale windows can change.
 
 ## FAQ
 

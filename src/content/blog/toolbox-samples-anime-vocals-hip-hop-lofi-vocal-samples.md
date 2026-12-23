@@ -3,7 +3,7 @@ title: "40% Off Toolbox Samples Anime Vocals Hip Hop Lofi Vocal Samples"
 description: "If you only install one, make it Anime Vocals for a focused source of raw vocal material in hip hop and lofi sessions. The tracked price is $29, down from..."
 pubDate: "2026-11-01T00:48:27Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples/?a_aid=plugindrop&data1=toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples"
+affiliate: "https://www.adsrsounds.com/product/presets/toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples/?a_aid=plugindrop&data1=toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples&chan=art"
 heroImage: "/images/toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples.jpg"
 score: 6.83
 rawScore: 6.83
@@ -14,7 +14,7 @@ saleExpiry: "2026-12-01"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** If you only install one, make it Anime Vocals for a focused source of raw vocal material in hip hop and lofi sessions. The tracked price is $29, down from ~~$112~~, and [the ADSR Sounds deal page](https://www.adsrsounds.com/product/presets/toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples/?a_aid=plugindrop&data1=toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples) is where to check the current offer.
+**TL;DR:** If you only install one, make it Anime Vocals for a focused source of raw vocal material in hip hop and lofi sessions. The tracked price is $29, down from ~~$112~~, and [the ADSR Sounds deal page](https://www.adsrsounds.com/product/presets/toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples/?a_aid=plugindrop&data1=toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples&utm_source=plugindrop&utm_medium=article&utm_campaign=toolbox-samples-anime-vocals-hip-hop-lofi-vocal-samples&chan=art) is where to check the current offer.
 
 <div class="audio-embed">
 <audio controls style="width:100%">

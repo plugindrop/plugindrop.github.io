@@ -3,7 +3,7 @@ title: "50% Off What About Grooving Afro House Vocals Afro House Vocal"
 description: "The Grooving Afro House Vocals Construction Kit from ADSR Sounds is down to $29, a steep drop from its $112 regular price. PluginDrop has tracked this..."
 pubDate: "2026-11-03T18:55:13Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "bundle", "sample-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/what-about-grooving-afro-house-vocals-afro-house-vocal-construction-kit-collection/?a_aid=plugindrop&data1=what-about-grooving-afro-house-vocals-afro-house-vocal-const&utm_source=plugindrop&utm_medium=article&utm_campaign=what-about-grooving-afro-house-vocals-afro-house-vocal-const"
+affiliate: "https://www.adsrsounds.com/product/presets/what-about-grooving-afro-house-vocals-afro-house-vocal-construction-kit-collection/?a_aid=plugindrop&data1=what-about-grooving-afro-house-vocals-afro-house-vocal-const&utm_source=plugindrop&utm_medium=article&utm_campaign=what-about-grooving-afro-house-vocals-afro-house-vocal-const&chan=art"
 heroImage: "/images/what-about-grooving-afro-house-vocals-afro-house-vocal-const.jpg"
 score: 8.48
 rawScore: 8.48
@@ -14,7 +14,7 @@ saleExpiry: "2026-12-03"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** The Grooving Afro House Vocals Construction Kit from ADSR Sounds is down to $29, a steep drop from its ~~$112~~ regular price. PluginDrop has tracked this deal across 23 observations since November 2023, and $29 matches the lowest price recorded in that window. [Grab the bundle at ADSR Sounds](https://www.adsrsounds.com/product/presets/what-about-grooving-afro-house-vocals-afro-house-vocal-construction-kit-collection/?a_aid=plugindrop&data1=what-about-grooving-afro-house-vocals-afro-house-vocal-const&utm_source=plugindrop&utm_medium=article&utm_campaign=what-about-grooving-afro-house-vocals-afro-house-vocal-const).
+**TL;DR:** The Grooving Afro House Vocals Construction Kit from ADSR Sounds is down to $29, a steep drop from its ~~$112~~ regular price. PluginDrop has tracked this deal across 23 observations since November 2023, and $29 matches the lowest price recorded in that window. [Grab the bundle](https://www.adsrsounds.com/product/presets/what-about-grooving-afro-house-vocals-afro-house-vocal-construction-kit-collection/?a_aid=plugindrop&data1=what-about-grooving-afro-house-vocals-afro-house-vocal-const&utm_source=plugindrop&utm_medium=article&utm_campaign=what-about-grooving-afro-house-vocals-afro-house-vocal-const&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -55,7 +55,7 @@ A: The collection is built around Afro House vocal elements, which makes it a fi
 
 ## Should you buy now?
 
-At $29, this bundle sits at the lowest price PluginDrop has tracked across 23 observations since November 2023, matching the typical sale price and well under the $112 regular price. If you produce Afro House or adjacent styles and want ready-made vocal material for your next session, [this is a reasonable point to buy](https://www.adsrsounds.com/product/presets/what-about-grooving-afro-house-vocals-afro-house-vocal-construction-kit-collection/?a_aid=plugindrop&data1=what-about-grooving-afro-house-vocals-afro-house-vocal-const&utm_source=plugindrop&utm_medium=article&utm_campaign=what-about-grooving-afro-house-vocals-afro-house-vocal-const) rather than wait for a lower number that hasn't shown up in the tracked history.
+At $29, this bundle sits at the lowest price PluginDrop has tracked across 23 observations since November 2023, matching the typical sale price and well under the $112 regular price. If you produce Afro House or adjacent styles and want ready-made vocal material for your next session, [this is a reasonable point to buy](https://www.adsrsounds.com/product/presets/what-about-grooving-afro-house-vocals-afro-house-vocal-construction-kit-collection/?a_aid=plugindrop&data1=what-about-grooving-afro-house-vocals-afro-house-vocal-const&utm_source=plugindrop&utm_medium=article&utm_campaign=what-about-grooving-afro-house-vocals-afro-house-vocal-const&chan=art) rather than wait for a lower number that hasn't shown up in the tracked history.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

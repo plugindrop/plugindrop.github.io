@@ -56,7 +56,7 @@ Big Swarma is a modulation effect plugin sold through Plugin Boutique, categoriz
 
 Verify current pricing on the product page — deals can change.
 
-[Check current pricing and buy Big Swarma at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/33-Modulator/15680-Big-Swarma?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=big-swarma-52ed86&chan=art&data1=big-swarma-52ed86)
+[Check current pricing and buy Big Swarma →](https://www.pluginboutique.com/product/2-Effects/33-Modulator/15680-Big-Swarma?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=big-swarma-52ed86&chan=art&data1=big-swarma-52ed86)
 
 ---
 
@@ -92,7 +92,7 @@ A: Refund and returns policies for software purchases are governed by Plugin Bou
 
 Half price on a dedicated swarm modulation effect is a straightforward win if organic, evolving textures are part of your sound. At $29.50, the barrier to adding something genuinely different to your modulation toolkit is low.
 
-[Get Big Swarma for $29.50 at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/33-Modulator/15680-Big-Swarma?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=big-swarma-52ed86&chan=art&data1=big-swarma-52ed86)
+[Get Big Swarma for $29.50 →](https://www.pluginboutique.com/product/2-Effects/33-Modulator/15680-Big-Swarma?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=big-swarma-52ed86&chan=art&data1=big-swarma-52ed86)
 
 ## Related Guides
 

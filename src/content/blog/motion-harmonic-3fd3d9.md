@@ -55,7 +55,7 @@ Motion Harmonic is a plugin effect in the distortion and harmonic processing cat
 
 A 63% discount is a substantial cut. Sales of this depth don't appear regularly for most mid-tier plugins, so if Motion Harmonic is already on your radar, this is a meaningful entry point rather than a routine markdown.
 
-Verify current pricing on the product page — deals can change. [Pick it up at Plugin Boutique here.](https://www.pluginboutique.com/product/2-Effects/30-Distortion/10435-Motion-Harmonic?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=motion-harmonic-3fd3d9&chan=art&data1=motion-harmonic-3fd3d9)
+Verify current pricing on the product page — deals can change. [Pick it up here.](https://www.pluginboutique.com/product/2-Effects/30-Distortion/10435-Motion-Harmonic?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=motion-harmonic-3fd3d9&chan=art&data1=motion-harmonic-3fd3d9)
 
 ---
 
@@ -91,7 +91,7 @@ A: Refund and return terms vary; review Plugin Boutique's official policy on the
 
 Fifty dollars off brings a $79 harmonic motion plugin down to an impulse-buy price point. If animated distortion and harmonic texture design are part of your workflow — or you've been wanting to add that capability — this is the time to move.
 
-[Get Motion Harmonic for $29 at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/30-Distortion/10435-Motion-Harmonic?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=motion-harmonic-3fd3d9&chan=art&data1=motion-harmonic-3fd3d9)
+[Get Motion Harmonic for $29 →](https://www.pluginboutique.com/product/2-Effects/30-Distortion/10435-Motion-Harmonic?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=motion-harmonic-3fd3d9&chan=art&data1=motion-harmonic-3fd3d9)
 
 ## Related Guides
 

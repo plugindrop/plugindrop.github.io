@@ -20,7 +20,7 @@ draft: false
 | Free trial | Free for 30 days | FabFilter offers a 30-day evaluation of its plug-ins |
 | Existing FabFilter customers | Discounted (shown in your account) | FabFilter says existing customers see discounted prices when logged in |
 
-[Check the current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-fabfilter-pro-c-2)
+[Check the current price](https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=69cb95abe1763&chan=art&data1=cheapest-way-to-get-fabfilter-pro-c-2)
 
 ## What "cheapest" means for this plugin
 

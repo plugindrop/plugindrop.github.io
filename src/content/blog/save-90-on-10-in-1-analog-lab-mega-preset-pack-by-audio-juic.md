@@ -3,7 +3,7 @@ title: "30% Off Analog Lab Mega Pack — 10-in-1 Preset Bundle ($21)"
 description: "ADSR Sounds has the Analog Lab Mega Preset Pack by Audio Juice down to $21 from $29.99 for a limited time. That's 10 individual preset banks..."
 pubDate: "2026-08-07T14:54:29Z"
 tags: ["samples and presets", "sale", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/audio-juice-analog-lab-mega-pack-10-in-1-bundle/?a_aid=plugindrop&data1=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&utm_source=plugindrop&utm_medium=article&utm_campaign=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic#a_aid=rekkerd"
+affiliate: "https://www.adsrsounds.com/product/presets/audio-juice-analog-lab-mega-pack-10-in-1-bundle/?a_aid=plugindrop&data1=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&utm_source=plugindrop&utm_medium=article&utm_campaign=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&chan=art"
 heroImage: "/images/save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic.jpg"
 score: 6.83
 dealPrice: "$21"
@@ -13,7 +13,7 @@ draft: true
 saleExpiry: "2026-09-06"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** ADSR Sounds has the Analog Lab Mega Preset Pack by Audio Juice down to **$21** from ~~$29.99~~ for a limited time. That's 10 individual preset banks bundled together for Arturia's Analog Lab, working out to roughly $2.10 per pack. [Grab the bundle at ADSR Sounds](https://www.adsrsounds.com/product/presets/audio-juice-analog-lab-mega-pack-10-in-1-bundle/?a_aid=plugindrop&data1=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&utm_source=plugindrop&utm_medium=article&utm_campaign=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic#a_aid=rekkerd) before the sale window closes.
+**TL;DR:** ADSR Sounds has the Analog Lab Mega Preset Pack by Audio Juice down to **$21** from ~~$29.99~~ for a limited time. That's 10 individual preset banks bundled together for Arturia's Analog Lab, working out to roughly $2.10 per pack. [Grab the bundle](https://www.adsrsounds.com/product/presets/audio-juice-analog-lab-mega-pack-10-in-1-bundle/?a_aid=plugindrop&data1=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&utm_source=plugindrop&utm_medium=article&utm_campaign=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&chan=art) before the sale window closes.
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $29.99
@@ -53,7 +53,7 @@ Check the ADSR Sounds product page for the full list of included packs, patch co
 
 That works out to roughly $2.10 per preset pack across the bundle, versus buying each one separately. ADSR Sounds runs preset and sample bundle promotions regularly, but discount depth and duration vary by vendor and pack. Verify current pricing on the product page — deals can change.
 
-[Get the Analog Lab Mega Pack deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/audio-juice-analog-lab-mega-pack-10-in-1-bundle/?a_aid=plugindrop&data1=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&utm_source=plugindrop&utm_medium=article&utm_campaign=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic#a_aid=rekkerd)
+[Get the Analog Lab Mega Pack deal](https://www.adsrsounds.com/product/presets/audio-juice-analog-lab-mega-pack-10-in-1-bundle/?a_aid=plugindrop&data1=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&utm_source=plugindrop&utm_medium=article&utm_campaign=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&chan=art)
 
 ## Alternatives at a Glance
 
@@ -83,7 +83,7 @@ A: Refund and download policies vary by vendor and product type. Check ADSR Soun
 
 Ten Analog Lab preset packs for $21 instead of $29.99 is a straightforward way to expand your patch library without buying each pack separately. The discount is time-limited, so don't wait too long if you want it.
 
-[Get the Analog Lab Mega Preset Pack at ADSR Sounds](https://www.adsrsounds.com/product/presets/audio-juice-analog-lab-mega-pack-10-in-1-bundle/?a_aid=plugindrop&data1=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&utm_source=plugindrop&utm_medium=article&utm_campaign=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic#a_aid=rekkerd)
+[Get the Analog Lab Mega Preset Pack](https://www.adsrsounds.com/product/presets/audio-juice-analog-lab-mega-pack-10-in-1-bundle/?a_aid=plugindrop&data1=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&utm_source=plugindrop&utm_medium=article&utm_campaign=save-90-on-10-in-1-analog-lab-mega-preset-pack-by-audio-juic&chan=art)
 
 ## Is This Deal Worth It?
 

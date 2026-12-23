@@ -3,7 +3,7 @@ title: "50% Off m1d1 - Pop"
 description: "m1d1's Pop Raw is currently $99.99 $49.99 at ADSR Sounds, a 50% cut that lines up with the lowest price tracked for this product. If you work in pop..."
 pubDate: "2026-11-20T03:02:14Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/m1d1-pop/?a_aid=plugindrop&data1=m1d1-pop-a0384a&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-pop-a0384a"
+affiliate: "https://www.adsrsounds.com/product/presets/m1d1-pop/?a_aid=plugindrop&data1=m1d1-pop-a0384a&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-pop-a0384a&chan=art"
 heroImage: "/images/m1d1-pop-a0384a.jpg"
 score: 7.58
 rawScore: 7.58
@@ -17,7 +17,7 @@ draft: false
 ---
 At $49.99, m1d1's Pop Raw pack matches the lowest price tracked across 80 observations since October 29, 2023, so this is as good as the deal has gotten.
 
-**TL;DR:** m1d1's Pop Raw is currently ~~$99.99~~ $49.99 at ADSR Sounds, a 50% cut that lines up with the lowest price tracked for this product. If you work in pop production and want raw material to build from, this is priced at its historical floor right now. [Grab Pop Raw at ADSR Sounds](https://www.adsrsounds.com/product/presets/m1d1-pop/?a_aid=plugindrop&data1=m1d1-pop-a0384a&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-pop-a0384a).
+**TL;DR:** m1d1's Pop Raw is currently ~~$99.99~~ $49.99 at ADSR Sounds, a 50% cut that lines up with the lowest price tracked for this product. If you work in pop production and want raw material to build from, this is priced at its historical floor right now. [Grab Pop Raw](https://www.adsrsounds.com/product/presets/m1d1-pop/?a_aid=plugindrop&data1=m1d1-pop-a0384a&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-pop-a0384a&chan=art).
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
@@ -61,7 +61,7 @@ A: Based on price tracking, $49.99 is both the typical sale price and the lowest
 A: Specific content details, including format and compatibility, are listed on the ADSR Sounds product page.
 
 **Q: Where can I buy m1d1 Pop Raw?**
-A: It's available directly through [ADSR Sounds](https://www.adsrsounds.com/product/presets/m1d1-pop/?a_aid=plugindrop&data1=m1d1-pop-a0384a&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-pop-a0384a).
+A: It's available directly through [the product page](https://www.adsrsounds.com/product/presets/m1d1-pop/?a_aid=plugindrop&data1=m1d1-pop-a0384a&utm_source=plugindrop&utm_medium=article&utm_campaign=m1d1-pop-a0384a&chan=art).
 
 ## Should you buy now?
 

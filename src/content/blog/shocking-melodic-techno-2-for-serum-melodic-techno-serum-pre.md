@@ -3,7 +3,7 @@ title: "40% Off Shocking Melodic Techno 2 For Serum – Melodic Techno Serum Pre
 description: "Vandalism's *Shocking Melodic Techno 2 For Serum* is currently 40% off at ADSR Sounds — drop from $13.99 to $8.39. That's a full melodic..."
 pubDate: "2026-06-17T16:51:59Z"
 tags: ["sale", "preset-pack", "serum", "synth", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/vandalism-shocking-melodic-techno-2-for-serum/?a_aid=plugindrop&data1=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre"
+affiliate: "https://www.adsrsounds.com/product/presets/vandalism-shocking-melodic-techno-2-for-serum/?a_aid=plugindrop&data1=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&chan=art"
 heroImage: "/images/shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre.jpg"
 score: 9.83
 dealPrice: "$8.39"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-07-17"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Vandalism's *Shocking Melodic Techno 2 For Serum* is currently **40% off** at ADSR Sounds — drop from ~~$13.99~~ to **$8.39**. That's a full melodic techno preset and MIDI bundle for under $9. [Grab it at ADSR Sounds before the price resets.](https://www.adsrsounds.com/product/presets/vandalism-shocking-melodic-techno-2-for-serum/?a_aid=plugindrop&data1=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre)
+**TL;DR:** Vandalism's *Shocking Melodic Techno 2 For Serum* is currently **40% off** at ADSR Sounds — drop from ~~$13.99~~ to **$8.39**. That's a full melodic techno preset and MIDI bundle for under $9. [Grab it before the price resets.](https://www.adsrsounds.com/product/presets/vandalism-shocking-melodic-techno-2-for-serum/?a_aid=plugindrop&data1=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $13.99
@@ -60,7 +60,7 @@ Shocking Melodic Techno 2 is a preset and MIDI collection by **Vandalism**, a so
 
 Vandalism's packs are priced accessibly to begin with, so a 40% discount brings this into impulse-buy territory. Whether this sale price recurs frequently isn't something that can be stated with certainty — check the product page for current pricing if you're reading this after the sale window.
 
-[Get Shocking Melodic Techno 2 at ADSR Sounds for $8.39 →](https://www.adsrsounds.com/product/presets/vandalism-shocking-melodic-techno-2-for-serum/?a_aid=plugindrop&data1=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre)
+[Get Shocking Melodic Techno 2 for $8.39 →](https://www.adsrsounds.com/product/presets/vandalism-shocking-melodic-techno-2-for-serum/?a_aid=plugindrop&data1=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&chan=art)
 
 ---
 
@@ -96,7 +96,7 @@ A: Check ADSR Sounds' official site for their current terms on digital downloads
 
 40% off a melodic techno Serum bundle with MIDI included — at $8.39, this is a low-risk addition to any electronic producer's toolkit. Prices on sale items can revert without notice.
 
-[Lock in the 40% discount at ADSR Sounds →](https://www.adsrsounds.com/product/presets/vandalism-shocking-melodic-techno-2-for-serum/?a_aid=plugindrop&data1=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre)
+[Lock in the 40% discount →](https://www.adsrsounds.com/product/presets/vandalism-shocking-melodic-techno-2-for-serum/?a_aid=plugindrop&data1=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&utm_source=plugindrop&utm_medium=article&utm_campaign=shocking-melodic-techno-2-for-serum-melodic-techno-serum-pre&chan=art)
 
 ## Related Guides
 

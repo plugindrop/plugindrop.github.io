@@ -27,7 +27,7 @@ priceTrack:
 | TAL-Reverb-4 | Free | Vintage plate textures, lo-fi aesthetics | [Free Download](https://tal-software.com/products/tal-reverb-4) |
 | Valhalla VintageVerb | $50 | Classic studio hardware emulation | [Get It](https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/) |
 | FabFilter Pro-R 2 | $199 | Precision mixing, mastering, full sessions | [Get It](https://www.pluginboutique.com/product/2-Effects/17-Reverb/11576-FabFilter-Pro-R-2?a_aid=69cb95abe1763&chan=art&data1=best-ambient-music-plugins) |
-| Eventide Blackhole | ~$99 | Otherworldly, cinematic sound design | [Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/2855-Blackhole?a_aid=69cb95abe1763&chan=art&data1=best-reverb-plugins-2026) |
+| Eventide Blackhole | ~$99 | Otherworldly, cinematic sound design | [Eventide Blackhole](https://www.pluginboutique.com/product/2-Effects/17-Reverb/2855-Blackhole?a_aid=69cb95abe1763&chan=art&data1=best-reverb-plugins-2026) |
 
 ---
 
@@ -150,7 +150,7 @@ The Space knob and Decay knob interact in a way that feels genuinely intuitive, 
 
 If your work leans into cinematic tension, ambient music, or sound design that needs unusual spaces, its negative room sizes and gravity controls are aimed at exactly that.
 
-[→ Get Eventide Blackhole on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/2855-Blackhole?a_aid=69cb95abe1763&chan=art&data1=best-reverb-plugins-2026)
+[→ Get Eventide Blackhole](https://www.pluginboutique.com/product/2-Effects/17-Reverb/2855-Blackhole?a_aid=69cb95abe1763&chan=art&data1=best-reverb-plugins-2026)
 
 ---
 
@@ -163,7 +163,7 @@ If your work leans into cinematic tension, ambient music, or sound design that n
 | TAL-Reverb-4 | Free | Plate emulation | Warm vintage plate, minimal interface, lo-fi ready | [Download Free](https://tal-software.com/products/tal-reverb-4) |
 | Valhalla VintageVerb | $50 | Algorithmic/vintage | 22 reverbs, 3 color modes | [Get It](https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/) |
 | FabFilter Pro-R 2 | $199 | Algorithmic | Per-frequency decay control, built-in EQ, mastering-grade | [Get It](https://www.pluginboutique.com/product/2-Effects/17-Reverb/11576-FabFilter-Pro-R-2?a_aid=69cb95abe1763&chan=art&data1=best-ambient-music-plugins) |
-| Eventide Blackhole | ~$99 | Creative/hardware-based | Negative room sizes, gravity control, cinematic | [Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/17-Reverb/2855-Blackhole?a_aid=69cb95abe1763&chan=art&data1=best-reverb-plugins-2026) |
+| Eventide Blackhole | ~$99 | Creative/hardware-based | Negative room sizes, gravity control, cinematic | [Eventide Blackhole](https://www.pluginboutique.com/product/2-Effects/17-Reverb/2855-Blackhole?a_aid=69cb95abe1763&chan=art&data1=best-reverb-plugins-2026) |
 
 ---
 

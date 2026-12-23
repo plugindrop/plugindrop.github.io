@@ -168,11 +168,11 @@ Kilohearts is one of the more sale-friendly developers on this list — Phase Pl
 
 **Best for:** Sound designers who want modular-style patch building without hardware costs or a separate modular environment.
 
-[→ Get Phase Plant (via Plugin Boutique)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
+[→ Get Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
 
 ---
 
-[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
+[View Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
 
 ## Arturia Pigments 7
 
@@ -194,7 +194,7 @@ Arturia runs some of the most aggressive discount campaigns of any major plugin 
 
 **Best for:** Producers who want to combine synthesis types in one patch and learn modulation concepts through visual feedback.
 
-[→ Get Arturia Pigments 7 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
+[→ Get Arturia Pigments 7](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
 
 ---
 
@@ -243,7 +243,7 @@ Best suited for working producers who want genuine analog-style character and u-
 
 Last recorded sale: $99.00 on 2026-09-01.
 
-[View u-he Hive 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
+[View u-he Hive 2](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
 
 ## Serum
 
@@ -360,7 +360,7 @@ The overall selling point is authentic analog warmth and character that holds up
 
 Last recorded sale: $119.00 on 2026-09-01.
 
-[View u-he Diva on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
+[View u-he Diva](https://www.pluginboutique.com/product/1-Instruments/4-Synth/1396-Diva?a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
 
 ## u-he Zebra 2
 
@@ -382,7 +382,7 @@ Like Diva, Zebra 2 discounts are occasional and modest. If you're building a u-h
 
 **Best for:** Sound designers, film composers, and experimental producers who need maximum synthesis depth and a timeless, extensively battle-tested engine.
 
-[→ Get u-he Zebra 2 (via Plugin Boutique)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17180-Zebra-3?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-synth-vst-plugins-2026&chan=art&data1=best-synth-vst-plugins-2026)
+[→ Get u-he Zebra 3 (successor to Zebra 2)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17180-Zebra-3?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-synth-vst-plugins-2026&chan=art&data1=best-synth-vst-plugins-2026)
 
 ---
 
@@ -424,7 +424,7 @@ Arturia V Collection 11 — Upgrade from Pigments Alone
 
 Check [When Does Arturia V Collection Go On Sale?](/posts/when-does-arturia-v-collection-go-on-sale/) before paying full price for the bundle.
 
-[→ Get Arturia V Collection 11 on Plugin Boutique](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
+[→ Get Arturia V Collection 11](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=best-synth-vst-plugins-2026)
 
 ---
 

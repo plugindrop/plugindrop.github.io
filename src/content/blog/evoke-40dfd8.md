@@ -59,7 +59,7 @@ For full system requirements, supported DAWs, and activation method, verify on t
 
 > Verify current pricing on the product page — deals can change.
 
-[Get Evoke at 50% off on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/15793-Evoke?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=evoke-40dfd8&chan=art&data1=evoke-40dfd8)
+[Get Evoke at 50% off](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/15793-Evoke?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=evoke-40dfd8&chan=art&data1=evoke-40dfd8)
 
 ---
 
@@ -93,7 +93,7 @@ A: Deal end dates are not always published in advance. Pricing can revert at any
 
 ## Get the Deal
 
-Evoke at ~~$129.00~~ **$64.50** is a clean 50% off a dedicated vocal processing plugin — half price deals on single plugins at Plugin Boutique are worth acting on when they appear. [Lock in the discount on Plugin Boutique now.](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/15793-Evoke?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=evoke-40dfd8&chan=art&data1=evoke-40dfd8)
+Evoke at ~~$129.00~~ **$64.50** is a clean 50% off a dedicated vocal processing plugin — half price deals on single plugins at Plugin Boutique are worth acting on when they appear. [Lock in the discount now.](https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/15793-Evoke?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=evoke-40dfd8&chan=art&data1=evoke-40dfd8)
 
 ## Related Guides
 

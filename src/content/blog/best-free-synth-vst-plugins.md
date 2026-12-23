@@ -18,7 +18,7 @@ xText: "New guide: 14 Best Free Synth VST Plugins in 2026 (Wavetable, FM, Analo.
 | Plugin | Price | Best For | Get It |
 |--------|-------|----------|--------|
 | Vital | Free | Modern wavetable leads, pads, bass | [Free Download](https://vital.audio/) |
-| Surge XT | Free | Hybrid synthesis, deep sound design | [Free Download](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17453-Surge-XT?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-vst-plugins) |
+| Surge XT | Free | Hybrid synthesis, deep sound design | [Free Download](https://surge-synth-team.org/surge-xt/) |
 | Dexed | Free | DX7 FM patches, 80s electric pianos | — |
 | OB-Xd | Free | Synthwave pads, Oberheim analog leads | [Free Download](https://www.discodsp.com/obxd/) |
 | TAL-NoiseMaker | Free | Beginner-friendly analog sounds | [Free Download](https://www.pluginboutique.com/product/1-Instruments/4-Synth/429-TAL-NoiseMaker?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-vst-plugins) |
@@ -68,7 +68,7 @@ Surge XT is a deep hybrid synthesizer with three oscillators that each switch in
 
 **Best for:** Sound designers and producers who want a single free synth to cover everything
 
-[→ Download Surge XT Free](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17453-Surge-XT?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-vst-plugins)
+[→ Download Surge XT Free](https://surge-synth-team.org/surge-xt/)
 [→ Download direct from surge-synthesizer.github.io](https://surge-synthesizer.github.io/)
 
 ---
@@ -312,7 +312,7 @@ Magical8bitPlug 2 emulates classic NES and Game Boy sound chips with selectable 
 - **Price:** ~$199 (also included in Kilohearts subscription)
 - **Why upgrade:** Odin2 and Surge XT push free synthesis further than most people expect, but Phase Plant's visual modular architecture, deep integration with the Kilohearts snapin ecosystem, and the quality of its commercial preset library represent a step change for producers working at a professional level who want everything in one organized instrument.
 
-[→ Get Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-vst-plugins)
+[→ Get Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-vst-plugins)
 
 ---
 
@@ -324,7 +324,7 @@ Magical8bitPlug 2 emulates classic NES and Game Boy sound chips with selectable 
 - **Price:** ~$99
 - **Why upgrade:** If Tyrell N6 or Podolski converted you to u-he's sound quality, Hive 2 is the obvious next step — it adds a second oscillator type, more filter options, MPE support, and a full modulation matrix while keeping the same analog character that makes u-he instruments stand out. The price-to-quality ratio is the best in the paid synth market.
 
-[→ Get u-he Hive 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-vst-plugins)
+[→ Get u-he Hive 2](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-vst-plugins)
 
 ---
 
@@ -333,13 +333,13 @@ Magical8bitPlug 2 emulates classic NES and Game Boy sound chips with selectable 
 | Plugin | Price | Type | Highlights | Get It |
 |--------|-------|------|------------|--------|
 | Vital | Free | Wavetable | Spectral warping, drag-and-drop mod, built-in FX | [Vital (official)](https://vital.audio/) |
-| Surge XT | Free | Hybrid | Multiple oscillator modes, deep modulation, open source | [Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17453-Surge-XT?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-vst-plugins) |
+| Surge XT | Free | Hybrid | Multiple oscillator modes, deep modulation, open source | [Download Surge XT (free)](https://surge-synth-team.org/surge-xt/) |
 | Dexed | Free | FM (6-op) | DX7 SysEx compatible, 6-operator FM engine | — |
 | ZynAddSubFX | Free | Additive / Subtractive | PADsynth engine, deep harmonic control | [Developer](https://zynaddsubfx.sourceforge.io/) |
 | OB-Xd | Free | Virtual Analog | Oberheim filter, 12-voice polyphony, AAX support | [discodsp.com (official)](https://www.discodsp.com/obxd/) |
 | Helm | Free | Analog Hybrid | Step sequencer, visual modulation, beginner-friendly | [tytel.org (official)](https://tytel.org/helm/) |
 | Tyrell N6 | Free | Virtual Analog | u-he analog character, warm filter | — |
-| TAL-NoiseMaker | Free | Virtual Analog | 3 oscillators, onboard FX, easiest to learn | [Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/429-TAL-NoiseMaker?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-vst-plugins) |
+| TAL-NoiseMaker | Free | Virtual Analog | 3 oscillators, onboard FX, easiest to learn | [TAL-NoiseMaker](https://www.pluginboutique.com/product/1-Instruments/4-Synth/429-TAL-NoiseMaker?a_aid=69cb95abe1763&chan=art&data1=best-free-synth-vst-plugins) |
 | Synth1 | Free | Virtual Analog | 100,000+ community presets, Nord-inspired | — |
 | Charlatan | Free | Virtual Analog | Simple, stable, clean two-oscillator patches | [Developer](https://plugins4free.com/plugin/2285/) |
 | Podolski | Free | Virtual Analog | ZDF filter, u-he quality | [Free Download](https://u-he.com/products/podolski/) |

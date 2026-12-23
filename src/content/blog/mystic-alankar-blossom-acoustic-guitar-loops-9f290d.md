@@ -3,7 +3,7 @@ title: "40% Off Mystic Alankar Blossom — Acoustic Guitar Loops ($25)"
 description: "Mystic Alankar Blossom, a pack of acoustic guitar loops normally priced at $25, is currently 40% off at ADSR Sounds. If your sessions need ethereal..."
 pubDate: "2026-10-06T14:44:08Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/mystic-alankar-blossom-acoustic-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-blossom-acoustic-guitar-loops-9f290d&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-blossom-acoustic-guitar-loops-9f290d"
+affiliate: "https://www.adsrsounds.com/product/presets/mystic-alankar-blossom-acoustic-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-blossom-acoustic-guitar-loops-9f290d&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-blossom-acoustic-guitar-loops-9f290d&chan=art"
 heroImage: "/images/mystic-alankar-blossom-acoustic-guitar-loops-9f290d.jpg"
 score: 5.67
 rawScore: 5.67
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-05"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Mystic Alankar Blossom, a pack of acoustic guitar loops normally priced at ~~$25~~, is currently 40% off at ADSR Sounds. If your sessions need ethereal, organic guitar texture without tracking your own guitarist, it's worth a look while the discount holds. [Grab Mystic Alankar Blossom at 40% off](https://www.adsrsounds.com/product/presets/mystic-alankar-blossom-acoustic-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-blossom-acoustic-guitar-loops-9f290d&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-blossom-acoustic-guitar-loops-9f290d).
+**TL;DR:** Mystic Alankar Blossom, a pack of acoustic guitar loops normally priced at ~~$25~~, is currently 40% off at ADSR Sounds. If your sessions need ethereal, organic guitar texture without tracking your own guitarist, it's worth a look while the discount holds. [Grab Mystic Alankar Blossom at 40% off](https://www.adsrsounds.com/product/presets/mystic-alankar-blossom-acoustic-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-blossom-acoustic-guitar-loops-9f290d&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-blossom-acoustic-guitar-loops-9f290d&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -47,7 +47,7 @@ Acoustic guitar loops like these work best as texture and atmosphere, not as a l
 
 Mystic Alankar Blossom normally runs $25 at ADSR Sounds. The current deal takes 40% off that regular price, which puts it in low-risk, low-cost territory if the sound fits your workflow. Check the product page for current pricing before checkout, since storefront discounts can shift.
 
-[Get Mystic Alankar Blossom while the 40% deal is live](https://www.adsrsounds.com/product/presets/mystic-alankar-blossom-acoustic-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-blossom-acoustic-guitar-loops-9f290d&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-blossom-acoustic-guitar-loops-9f290d)
+[Get Mystic Alankar Blossom while the 40% deal is live](https://www.adsrsounds.com/product/presets/mystic-alankar-blossom-acoustic-guitar-loops/?a_aid=plugindrop&data1=mystic-alankar-blossom-acoustic-guitar-loops-9f290d&utm_source=plugindrop&utm_medium=article&utm_campaign=mystic-alankar-blossom-acoustic-guitar-loops-9f290d&chan=art)
 
 ## FAQ
 

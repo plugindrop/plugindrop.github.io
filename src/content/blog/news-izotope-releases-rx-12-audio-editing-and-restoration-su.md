@@ -10,7 +10,7 @@ draft: true
 heroImage: "/images/news-izotope-releases-rx-12-audio-editing-and-restoration-su_og.jpg"
 ---
 
-**TL;DR:** iZotope has released RX 12, the latest update to its audio repair and restoration platform. It adds machine learning-powered tools and expanded source separation across the module ecosystem. iZotope's store lists RX 12 Elements at $99, Standard at $399 and Advanced at $1,399. Elements suits basic voice cleanup. Standard suits music and project-studio work. Advanced suits post-production, broadcast and mastering. [→ Get iZotope RX 12 at Plugin Boutique](https://www.pluginboutique.com/search?q=izotope%20rx.html&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=news-izotope-releases-rx-12-audio-editing-and-restoration-su&chan=art&data1=news-izotope-releases-rx-12-audio-editing-and-restoration-su)
+**TL;DR:** iZotope has released RX 12, the latest update to its audio repair and restoration platform. It adds machine learning-powered tools and expanded source separation across the module ecosystem. iZotope's store lists RX 12 Elements at $99, Standard at $399 and Advanced at $1,399. Elements suits basic voice cleanup. Standard suits music and project-studio work. Advanced suits post-production, broadcast and mastering. [→ Get iZotope RX 12](https://www.pluginboutique.com/search?q=izotope%20rx.html&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=news-izotope-releases-rx-12-audio-editing-and-restoration-su&chan=art&data1=news-izotope-releases-rx-12-audio-editing-and-restoration-su)
 
 ---
 
@@ -85,7 +85,7 @@ iZotope also lists an RX Post Production Suite 9 bundle at $1,799. For upgrade t
 
 Pricing and availability notes here come from PluginDrop's own price history tracking of Plugin Boutique listings. Always verify current pricing before you buy, because promotions change.
 
-[→ Get iZotope RX 12 at Plugin Boutique](https://www.pluginboutique.com/search?q=izotope%20rx.html&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=news-izotope-releases-rx-12-audio-editing-and-restoration-su&chan=art&data1=news-izotope-releases-rx-12-audio-editing-and-restoration-su)
+[→ Get iZotope RX 12](https://www.pluginboutique.com/search?q=izotope%20rx.html&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=news-izotope-releases-rx-12-audio-editing-and-restoration-su&chan=art&data1=news-izotope-releases-rx-12-audio-editing-and-restoration-su)
 
 ---
 
@@ -148,7 +148,7 @@ A: It depends on whether you are a new buyer, an upgrader or waiting on a specif
 - Decide whether you need the RX modules as plugins in your DAW, the standalone editor, or both.
 - Compare the standalone price with any bundle that already includes RX 12 Advanced.
 
-[→ Check iZotope RX 12 at Plugin Boutique](https://www.pluginboutique.com/search?q=izotope%20rx.html&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=news-izotope-releases-rx-12-audio-editing-and-restoration-su&chan=art&data1=news-izotope-releases-rx-12-audio-editing-and-restoration-su)
+[→ Check iZotope RX 12](https://www.pluginboutique.com/search?q=izotope%20rx.html&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=news-izotope-releases-rx-12-audio-editing-and-restoration-su&chan=art&data1=news-izotope-releases-rx-12-audio-editing-and-restoration-su)
 
 ---
 

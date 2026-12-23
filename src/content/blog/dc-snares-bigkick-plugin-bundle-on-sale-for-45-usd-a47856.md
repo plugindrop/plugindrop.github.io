@@ -62,7 +62,7 @@ A: Yes. DC Snares supports drag-and-drop sample import across its four sound slo
 
 If kick and snare sound design is part of your workflow, the math on this bundle speaks for itself.
 
-[**Get the DC Snares & BigKick bundle for $45 at Plugin Boutique →**](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/12750-DC-Snares-BigKick-Bundle?utm_source=plugindrop&utm_medium=article&utm_campaign=dc-snares-bigkick-plugin-bundle-on-sale-for-45-usd-a47856&a_aid=69cb95abe1763&chan=art&data1=dc-snares-bigkick-plugin-bundle-on-sale-for-45-usd-a47856)
+[**Get the DC Snares & BigKick bundle for $45 →**](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/12750-DC-Snares-BigKick-Bundle?utm_source=plugindrop&utm_medium=article&utm_campaign=dc-snares-bigkick-plugin-bundle-on-sale-for-45-usd-a47856&a_aid=69cb95abe1763&chan=art&data1=dc-snares-bigkick-plugin-bundle-on-sale-for-45-usd-a47856)
 
 ---
 

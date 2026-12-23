@@ -3,7 +3,7 @@ title: "Black Octopus Tariiiqs — Conscious Hip Hop Vocal Pack"
 description: "The tracked regular price is $112, with 20 price observations recorded since 2023-11-19. This deal covers Black Octopus Tariiiqs Lyrically Conscious Hip..."
 pubDate: "2026-10-13T12:19:37Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pack-samples-loops/?a_aid=plugindrop&data1=black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pac&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pac"
+affiliate: "https://www.adsrsounds.com/product/presets/black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pack-samples-loops/?a_aid=plugindrop&data1=black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pac&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pac&chan=art"
 heroImage: "/images/black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pac.jpg"
 score: 5.67
 rawScore: 5.67
@@ -16,7 +16,7 @@ draft: true
 ---
 If you only install one, make it Tariiiqs Lyrically Conscious Hip Hop Vocal because this ADSR Sounds deal is focused on vocal material for conscious hip hop productions.
 
-**TL;DR:** The tracked regular price is ~~$112~~, with 20 price observations recorded since 2023-11-19. This deal covers Black Octopus Tariiiqs Lyrically Conscious Hip Hop Vocal at ADSR Sounds, aimed at producers seeking sample-ready vocal content for hip hop sessions. [Check the current deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pack-samples-loops/?a_aid=plugindrop&data1=black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pac&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pac).
+**TL;DR:** The tracked regular price is ~~$112~~, with 20 price observations recorded since 2023-11-19. This deal covers Black Octopus Tariiiqs Lyrically Conscious Hip Hop Vocal at ADSR Sounds, aimed at producers seeking sample-ready vocal content for hip hop sessions. [Check the current deal](https://www.adsrsounds.com/product/presets/black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pack-samples-loops/?a_aid=plugindrop&data1=black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pac&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-tariiiqs-lyrically-conscious-hip-hop-vocal-pac&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">

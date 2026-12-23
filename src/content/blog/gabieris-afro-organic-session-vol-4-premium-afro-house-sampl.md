@@ -3,7 +3,7 @@ title: "40% Off Gabieris Afro Organic Session Vol 4 Premium Afro House Sample Pa
 description: "Gabieris Afro Organic Session Vol 4 is currently 40% off at ADSR Sounds — down from $55 to $33, saving you $22 on a premium Afro House sample pack..."
 pubDate: "2026-06-18T04:41:25Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "sample-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/gabieris-afro-organic-session-vol-4-premium-afro-house-sample-pack/?a_aid=plugindrop&data1=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&utm_source=plugindrop&utm_medium=article&utm_campaign=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl"
+affiliate: "https://www.adsrsounds.com/product/presets/gabieris-afro-organic-session-vol-4-premium-afro-house-sample-pack/?a_aid=plugindrop&data1=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&utm_source=plugindrop&utm_medium=article&utm_campaign=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&chan=art"
 heroImage: "/images/gabieris-afro-organic-session-vol-4-premium-afro-house-sampl.jpg"
 score: 6.54
 dealPrice: "$33"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-07-18"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Gabieris Afro Organic Session Vol 4 is currently 40% off at ADSR Sounds — down from ~~$55~~ to **$33**, saving you $22 on a premium Afro House sample pack built around organic, authentic textures. [Grab it at ADSR Sounds while the deal is live.](https://www.adsrsounds.com/product/presets/gabieris-afro-organic-session-vol-4-premium-afro-house-sample-pack/?a_aid=plugindrop&data1=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&utm_source=plugindrop&utm_medium=article&utm_campaign=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl)
+**TL;DR:** Gabieris Afro Organic Session Vol 4 is currently 40% off at ADSR Sounds — down from ~~$55~~ to **$33**, saving you $22 on a premium Afro House sample pack built around organic, authentic textures. [Grab it while the deal is live.](https://www.adsrsounds.com/product/presets/gabieris-afro-organic-session-vol-4-premium-afro-house-sample-pack/?a_aid=plugindrop&data1=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&utm_source=plugindrop&utm_medium=article&utm_campaign=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $55
@@ -62,7 +62,7 @@ A 40% discount is a meaningful reduction for a dedicated premium sample pack —
 
 *Verify current pricing on the product page — deals can change.*
 
-[Get Gabieris Afro Organic Session Vol 4 for $33 at ADSR Sounds →](https://www.adsrsounds.com/product/presets/gabieris-afro-organic-session-vol-4-premium-afro-house-sample-pack/?a_aid=plugindrop&data1=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&utm_source=plugindrop&utm_medium=article&utm_campaign=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl)
+[Get Gabieris Afro Organic Session Vol 4 for $33 →](https://www.adsrsounds.com/product/presets/gabieris-afro-organic-session-vol-4-premium-afro-house-sample-pack/?a_aid=plugindrop&data1=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&utm_source=plugindrop&utm_medium=article&utm_campaign=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&chan=art)
 
 ---
 
@@ -95,7 +95,7 @@ A: This deal is available at ADSR Sounds.
 
 ## Get the Deal
 
-40% off a premium, genre-specific sample pack is worth paying attention to — $33 for production-ready Afro House content is a solid entry point. [Pick up Gabieris Afro Organic Session Vol 4 at ADSR Sounds before the price resets.](https://www.adsrsounds.com/product/presets/gabieris-afro-organic-session-vol-4-premium-afro-house-sample-pack/?a_aid=plugindrop&data1=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&utm_source=plugindrop&utm_medium=article&utm_campaign=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl)
+40% off a premium, genre-specific sample pack is worth paying attention to — $33 for production-ready Afro House content is a solid entry point. [Pick up Gabieris Afro Organic Session Vol 4 before the price resets.](https://www.adsrsounds.com/product/presets/gabieris-afro-organic-session-vol-4-premium-afro-house-sample-pack/?a_aid=plugindrop&data1=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&utm_source=plugindrop&utm_medium=article&utm_campaign=gabieris-afro-organic-session-vol-4-premium-afro-house-sampl&chan=art)
 
 ## Related Guides
 

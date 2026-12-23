@@ -39,7 +39,7 @@ SubLab XL is a dedicated bass synthesizer developed by Future Audio Workshop (FA
 
 ---
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/9354-SubLab-XL?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=sublab-xl-c3d902&chan=art&data1=sublab-xl-c3d902)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/4-Synth/9354-SubLab-XL?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=sublab-xl-c3d902&chan=art&data1=sublab-xl-c3d902)
 
 ---
 
@@ -75,7 +75,7 @@ A: It supports common plugin formats, but verify supported formats and DAW compa
 
 A dedicated bass synthesizer from a focused developer — 38% is a meaningful discount on a tool built for one specific job. If low-end is central to your productions, this is the kind of deal worth acting on.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/9354-SubLab-XL?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=sublab-xl-c3d902&chan=art&data1=sublab-xl-c3d902)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/4-Synth/9354-SubLab-XL?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=sublab-xl-c3d902&chan=art&data1=sublab-xl-c3d902)
 
 ---
 

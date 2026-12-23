@@ -51,7 +51,7 @@ If you've been on the fence, this deal structure suggests it's worth acting on n
 
 Note: Verify current pricing on the product page — deals can change.
 
-[Check the current price and claim the deal at Plugin Boutique.](https://www.pluginboutique.com/product/2-Effects/50-Mastering-/4181-Weiss-MM-1?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=weiss-mm-1-8ebf12&chan=art&data1=weiss-mm-1-8ebf12)
+[Check the current price and claim the deal.](https://www.pluginboutique.com/product/2-Effects/50-Mastering-/4181-Weiss-MM-1?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=weiss-mm-1-8ebf12&chan=art&data1=weiss-mm-1-8ebf12)
 
 ---
 

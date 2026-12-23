@@ -56,7 +56,7 @@ A 49% discount is a significant cut. Sales at this depth on Kontakt instruments 
 
 > **Note:** Verify current pricing on the product page — deals can change.
 
-[Check current pricing and buy at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15592-Eloy-Drums?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=eloy-drums-e9227e&chan=art&data1=eloy-drums-e9227e)
+[Check current pricing and buy →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15592-Eloy-Drums?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=eloy-drums-e9227e&chan=art&data1=eloy-drums-e9227e)
 
 ---
 
@@ -92,7 +92,7 @@ A: Eloy Drums Raw appears to be a separate or companion product in the same line
 
 Nearly half off a Kontakt drum instrument is a solid saving — $70.89 instead of the standard ~~$139.00~~. If drums are a gap in your sample library, this is worth a look.
 
-[Get Eloy Drums at 49% Off on Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15592-Eloy-Drums?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=eloy-drums-e9227e&chan=art&data1=eloy-drums-e9227e)
+[Get Eloy Drums at 49% Off →](https://www.pluginboutique.com/product/1-Instruments/55-Kontakt-Instrument/15592-Eloy-Drums?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=eloy-drums-e9227e&chan=art&data1=eloy-drums-e9227e)
 
 ## Related Guides
 

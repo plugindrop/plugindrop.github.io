@@ -62,7 +62,7 @@ Korg's software titles don't go on deep discount constantly — when they do, it
 
 Verify current pricing on the product page — deals can change.
 
-[Check the current deal at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11199-WAVESTATION?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=wavestation-e7d696&chan=art&data1=wavestation-e7d696)
+[Check the current deal →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11199-WAVESTATION?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=wavestation-e7d696&chan=art&data1=wavestation-e7d696)
 
 ---
 
@@ -98,7 +98,7 @@ A: WAVESTATION is a faithful recreation of the 1990 hardware. Wavestate Native i
 
 Half price on a Korg classic doesn't happen every week. At $49.00, WAVESTATION is priced well below what its sonic range is worth to ambient and electronic producers.
 
-[Grab WAVESTATION for $49.00 at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11199-WAVESTATION?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=wavestation-e7d696&chan=art&data1=wavestation-e7d696)
+[Grab WAVESTATION for $49.00 →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11199-WAVESTATION?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=wavestation-e7d696&chan=art&data1=wavestation-e7d696)
 
 ## Related Guides
 

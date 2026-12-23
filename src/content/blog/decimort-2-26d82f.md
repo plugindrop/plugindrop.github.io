@@ -54,7 +54,7 @@ Check the product page for the full plugin format list (VST/AU/AAX) and current 
 
 D16 Group plugins appear in Plugin Boutique promotions periodically, though exact frequency and discount depth vary by campaign.
 
-[See the current Decimort 2 price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/32-Bit-Crusher/2017-Decimort-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=decimort-2-26d82f&chan=art&data1=decimort-2-26d82f).
+[See the current Decimort 2 price](https://www.pluginboutique.com/product/2-Effects/32-Bit-Crusher/2017-Decimort-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=decimort-2-26d82f&chan=art&data1=decimort-2-26d82f).
 
 ## Alternatives at a Glance
 
@@ -81,7 +81,7 @@ A: This specific offer is listed at Plugin Boutique. Pricing elsewhere may diffe
 
 ## Get the Deal
 
-$35 instead of $59 is a 41% saving on Decimort 2 while the offer lasts. [Get Decimort 2 at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/32-Bit-Crusher/2017-Decimort-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=decimort-2-26d82f&chan=art&data1=decimort-2-26d82f).
+$35 instead of $59 is a 41% saving on Decimort 2 while the offer lasts. [Get Decimort 2](https://www.pluginboutique.com/product/2-Effects/32-Bit-Crusher/2017-Decimort-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=decimort-2-26d82f&chan=art&data1=decimort-2-26d82f).
 
 ## Is This Deal Worth It?
 

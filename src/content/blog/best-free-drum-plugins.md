@@ -234,7 +234,7 @@ Mac-only drum synth with six synthesis-based drum voices. Each voice uses physic
 
 **Skip it if:** you're on Windows or need a full acoustic kit — MiniSpillage is Mac/AU only, and it's a texture-and-character tool, not a drum-kit replacement.
 
-Looking for more options? [Browse drum plugins on Plugin Boutique](https://www.pluginboutique.com/deals?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-free-drum-plugins&chan=art&data1=best-free-drum-plugins) — they regularly feature free and discounted drum tools.
+Looking for more options? [Browse current plugin deals](https://www.pluginboutique.com/deals?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-free-drum-plugins&chan=art&data1=best-free-drum-plugins) — they regularly feature free and discounted drum tools.
 
 **For acoustic drums (rock/pop):** Start with SSD5.5 FREE and MT Power Drum Kit 2. Together they cover the realistic kit sound needed for most non-electronic production — SSD5.5 for detailed, mix-ready kits and MT Power for fast, groove-library-driven demos.
 
@@ -248,7 +248,7 @@ Also worth exploring: the [Spitfire LABS free instrument library](/posts/spitfir
 
 Free drum plugins get you a long way, but the paid heavyweights add deeply sampled multi-kit libraries, full mixer consoles, and enormous groove and MIDI collections. If free acoustic kits have hit their ceiling, or you want one library that covers rock, pop, metal, and electronic in mix-ready detail, these are the industry-standard upgrades. **Don't pay full retail** — we track these prices daily, and each one keeps returning to a much lower sale price. The numbers below are from our own tracking, not the sticker.
 
-If nothing is discounted today, wait — in our tracking these titles reliably come back around to their typical-sale prices. [Check current Plugin Boutique drum deals](https://www.pluginboutique.com/deals?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-free-drum-plugins&chan=art&data1=best-free-drum-plugins) to see what's live right now.
+If nothing is discounted today, wait — in our tracking these titles reliably come back around to their typical-sale prices. [Browse current plugin deals](https://www.pluginboutique.com/deals?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-free-drum-plugins&chan=art&data1=best-free-drum-plugins) to see what's live right now.
 
 **Q: What is the best free drum VST in 2026?**
 

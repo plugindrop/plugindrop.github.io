@@ -3,7 +3,7 @@ title: "Patchmaker 3300 Presets Anniversary Bundle Serum Presets"
 description: "The Patchmaker 3300 Presets Anniversary Bundle drops from $199 to $25 at ADSR Sounds, giving you 3,300 Serum presets for well under a cent each..."
 pubDate: "2026-07-22T19:25:08Z"
 tags: ["sale", "preset-pack", "serum", "synth", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/patchmaker-3300-presets-anniversary-bundle-serum-presets/?a_aid=plugindrop&data1=patchmaker-3300-presets-anniversary-bundle-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-3300-presets-anniversary-bundle-serum-presets"
+affiliate: "https://www.adsrsounds.com/product/presets/patchmaker-3300-presets-anniversary-bundle-serum-presets/?a_aid=plugindrop&data1=patchmaker-3300-presets-anniversary-bundle-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-3300-presets-anniversary-bundle-serum-presets&chan=art"
 heroImage: "/images/patchmaker-3300-presets-anniversary-bundle-serum-presets.jpg"
 score: 5.75
 dealPrice: "$25"
@@ -14,7 +14,7 @@ saleExpirySource: "fallback"
 ---
 If you produce with Xfer Serum and want a deep preset library without paying per-pack, this bundle is worth a look.
 
-**TL;DR:** The Patchmaker 3300 Presets Anniversary Bundle drops from ~~$199~~ to **$25** at ADSR Sounds, giving you 3,300 Serum presets for well under a cent each. That's roughly an 87% discount on one of the larger Serum preset collections currently listed at the store. [Grab the bundle at ADSR Sounds](https://www.adsrsounds.com/product/presets/patchmaker-3300-presets-anniversary-bundle-serum-presets/?a_aid=plugindrop&data1=patchmaker-3300-presets-anniversary-bundle-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-3300-presets-anniversary-bundle-serum-presets).
+**TL;DR:** The Patchmaker 3300 Presets Anniversary Bundle drops from ~~$199~~ to **$25** at ADSR Sounds, giving you 3,300 Serum presets for well under a cent each. That's roughly an 87% discount on one of the larger Serum preset collections currently listed at the store. [Grab the bundle](https://www.adsrsounds.com/product/presets/patchmaker-3300-presets-anniversary-bundle-serum-presets/?a_aid=plugindrop&data1=patchmaker-3300-presets-anniversary-bundle-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-3300-presets-anniversary-bundle-serum-presets&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -79,7 +79,7 @@ A: Digital products like preset packs are typically non-refundable once download
 
 ## Get the Deal
 
-3,300 Serum presets for $25 is a steep drop from the $199 regular price. [Get the Patchmaker 3300 Anniversary Bundle at ADSR Sounds](https://www.adsrsounds.com/product/presets/patchmaker-3300-presets-anniversary-bundle-serum-presets/?a_aid=plugindrop&data1=patchmaker-3300-presets-anniversary-bundle-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-3300-presets-anniversary-bundle-serum-presets) while the pricing is active.
+3,300 Serum presets for $25 is a steep drop from the $199 regular price. [Get the Patchmaker 3300 Anniversary Bundle](https://www.adsrsounds.com/product/presets/patchmaker-3300-presets-anniversary-bundle-serum-presets/?a_aid=plugindrop&data1=patchmaker-3300-presets-anniversary-bundle-serum-presets&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-3300-presets-anniversary-bundle-serum-presets&chan=art) while the pricing is active.
 
 ## Is This Deal Worth It?
 

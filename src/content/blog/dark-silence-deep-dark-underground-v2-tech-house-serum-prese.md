@@ -3,7 +3,7 @@ title: "Dark Silence Deep Dark Underground V2 Tech House Serum Presets"
 description: "Dark Silence Deep Dark Underground V2 Tech House Serum Presets is currently on sale for $19 (down from $34.99) at ADSR Sounds — nearly half off on a..."
 pubDate: "2026-05-19T18:15:43Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/dark-silence-deep-dark-underground-v2-tech-house-serum-presets/?a_aid=plugindrop&data1=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-silence-deep-dark-underground-v2-tech-house-serum-prese"
+affiliate: "https://www.adsrsounds.com/product/presets/dark-silence-deep-dark-underground-v2-tech-house-serum-presets/?a_aid=plugindrop&data1=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&chan=art"
 heroImage: "/images/dark-silence-deep-dark-underground-v2-tech-house-serum-prese.jpg"
 score: 7.56
 dealPrice: "$34.99"
@@ -13,7 +13,7 @@ draft: true
 saleExpiry: "2026-06-18"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Dark Silence Deep Dark Underground V2 Tech House Serum Presets is currently on sale for $19 (down from ~~$34.99~~) at ADSR Sounds — nearly half off on a dedicated underground tech house preset pack for Serum. If dark, warehouse-ready sound design is your target, this is a well-timed pickup. [Grab it at ADSR Sounds →](https://www.adsrsounds.com/product/presets/dark-silence-deep-dark-underground-v2-tech-house-serum-presets/?a_aid=plugindrop&data1=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-silence-deep-dark-underground-v2-tech-house-serum-prese)
+**TL;DR:** Dark Silence Deep Dark Underground V2 Tech House Serum Presets is currently on sale for $19 (down from ~~$34.99~~) at ADSR Sounds — nearly half off on a dedicated underground tech house preset pack for Serum. If dark, warehouse-ready sound design is your target, this is a well-timed pickup. [Grab it →](https://www.adsrsounds.com/product/presets/dark-silence-deep-dark-underground-v2-tech-house-serum-presets/?a_aid=plugindrop&data1=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $34.99
@@ -59,7 +59,7 @@ Dark Silence Deep Dark Underground V2 is the second volume in the Deep Dark Unde
 
 This sale brings the pack well under $20 — a low-risk entry point for any Serum user building out a dark tech house template. ADSR Sounds runs periodic promotions on preset packs; if this one has been sitting in your wishlist, the current price makes the decision easier.
 
-[Get Dark Silence Deep Dark Underground V2 at this price →](https://www.adsrsounds.com/product/presets/dark-silence-deep-dark-underground-v2-tech-house-serum-presets/?a_aid=plugindrop&data1=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-silence-deep-dark-underground-v2-tech-house-serum-prese)
+[Get Dark Silence Deep Dark Underground V2 at this price →](https://www.adsrsounds.com/product/presets/dark-silence-deep-dark-underground-v2-tech-house-serum-presets/?a_aid=plugindrop&data1=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&chan=art)
 
 ---
 
@@ -95,7 +95,7 @@ A: Check the official ADSR Sounds site for current terms — refund and license 
 
 Dark Silence Deep Dark Underground V2 is down to $19 from ~~$34.99~~ — about as straightforward a sale as you'll find on a genre-specific Serum pack. Dark tech house producers with Serum in their setup have a narrow window to lock this in.
 
-[Grab Dark Silence Deep Dark Underground V2 at ADSR Sounds →](https://www.adsrsounds.com/product/presets/dark-silence-deep-dark-underground-v2-tech-house-serum-presets/?a_aid=plugindrop&data1=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-silence-deep-dark-underground-v2-tech-house-serum-prese)
+[Grab Dark Silence Deep Dark Underground V2 →](https://www.adsrsounds.com/product/presets/dark-silence-deep-dark-underground-v2-tech-house-serum-presets/?a_aid=plugindrop&data1=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-silence-deep-dark-underground-v2-tech-house-serum-prese&chan=art)
 
 ## Related Guides
 

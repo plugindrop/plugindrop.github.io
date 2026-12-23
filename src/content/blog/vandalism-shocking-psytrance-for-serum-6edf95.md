@@ -3,7 +3,7 @@ title: "40% Off Vandalism Shocking Psytrance For Serum"
 description: "Vandalism's Shocking Psytrance for Serum is down 40% at ADSR Sounds — just $8.39 instead of $13.99. If you produce psytrance or dark trance and run..."
 pubDate: "2026-06-15T20:57:23Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/vandalism-shocking-psytrance-for-serum/?a_aid=plugindrop&data1=vandalism-shocking-psytrance-for-serum-6edf95&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-psytrance-for-serum-6edf95"
+affiliate: "https://www.adsrsounds.com/product/presets/vandalism-shocking-psytrance-for-serum/?a_aid=plugindrop&data1=vandalism-shocking-psytrance-for-serum-6edf95&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-psytrance-for-serum-6edf95&chan=art"
 heroImage: "/images/vandalism-shocking-psytrance-for-serum-6edf95.jpg"
 score: 10.00
 dealPrice: "$8.39"
@@ -12,7 +12,7 @@ discount: "40% OFF"
 xText: "40% off psytrance serum—these rarely drop this heavy. low-end motion design that actually cuts through mixes without fighting your bass"
 draft: true
 ---
-**TL;DR:** Vandalism's Shocking Psytrance for Serum is down 40% at ADSR Sounds — just $8.39 instead of ~~$13.99~~. If you produce psytrance or dark trance and run Xfer Serum, this is a low-risk pick-up at under $9. [Grab it here while the deal is live.](https://www.adsrsounds.com/product/presets/vandalism-shocking-psytrance-for-serum/?a_aid=plugindrop&data1=vandalism-shocking-psytrance-for-serum-6edf95&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-psytrance-for-serum-6edf95)
+**TL;DR:** Vandalism's Shocking Psytrance for Serum is down 40% at ADSR Sounds — just $8.39 instead of ~~$13.99~~. If you produce psytrance or dark trance and run Xfer Serum, this is a low-risk pick-up at under $9. [Grab it here while the deal is live.](https://www.adsrsounds.com/product/presets/vandalism-shocking-psytrance-for-serum/?a_aid=plugindrop&data1=vandalism-shocking-psytrance-for-serum-6edf95&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-psytrance-for-serum-6edf95&chan=art)
 
 ---
 
@@ -56,7 +56,7 @@ Vandalism is a well-established preset developer known for genre-specific sound 
 
 Note: Verify current pricing on the product page — deals can change.
 
-[Get Shocking Psytrance for Serum at $8.39 →](https://www.adsrsounds.com/product/presets/vandalism-shocking-psytrance-for-serum/?a_aid=plugindrop&data1=vandalism-shocking-psytrance-for-serum-6edf95&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-psytrance-for-serum-6edf95)
+[Get Shocking Psytrance for Serum at $8.39 →](https://www.adsrsounds.com/product/presets/vandalism-shocking-psytrance-for-serum/?a_aid=plugindrop&data1=vandalism-shocking-psytrance-for-serum-6edf95&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-psytrance-for-serum-6edf95&chan=art)
 
 ---
 
@@ -92,7 +92,7 @@ A: You'll need a compatible version of Serum installed. Check the product page f
 
 40% off brings Shocking Psytrance for Serum down to $8.39 — a fair price for a genre-specific preset pack if psytrance is part of your production workflow. The deal is live now at ADSR Sounds.
 
-[Claim the 40% discount at ADSR Sounds →](https://www.adsrsounds.com/product/presets/vandalism-shocking-psytrance-for-serum/?a_aid=plugindrop&data1=vandalism-shocking-psytrance-for-serum-6edf95&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-psytrance-for-serum-6edf95)
+[Claim the 40% discount →](https://www.adsrsounds.com/product/presets/vandalism-shocking-psytrance-for-serum/?a_aid=plugindrop&data1=vandalism-shocking-psytrance-for-serum-6edf95&utm_source=plugindrop&utm_medium=article&utm_campaign=vandalism-shocking-psytrance-for-serum-6edf95&chan=art)
 
 ## Related Guides
 

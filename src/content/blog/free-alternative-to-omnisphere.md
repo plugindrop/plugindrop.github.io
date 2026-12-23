@@ -141,7 +141,7 @@ ZynAddSubFX does not offer granular audio manipulation, sample import, or a mode
 
 - **Why upgrade:** Pigments 7 combines six synthesis types (Modal, Granular, Wavetable, Sample, Harmonic and Virtual Analog) in one instrument — covering the synthesis breadth that Omnisphere users rely on across multiple modes. The free alternatives each cover one or two engine types well. Pigments covers all of them.
 
-[→ Get Arturia Pigments 7 (via Plugin Boutique)](https://www.pluginboutique.com/search?q=V+Collection+11&a_aid=69cb95abe1763&chan=art&data1=free-alternative-to-omnisphere)
+[→ Get Arturia Pigments 7](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&chan=art&data1=free-alternative-to-omnisphere)
 
 ## How to choose
 

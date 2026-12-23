@@ -3,7 +3,7 @@ title: "96% Off Dark Cinematic 8-Pack — Atmospheric Film Scoring ($8)"
 description: "The Dark Cinematic 8 Pack Bundle by Black Octopus is discounted to $8, down from $194.79 at ADSR Sounds — a 96% cut that works out to roughly $1..."
 pubDate: "2026-08-08T12:54:44Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/dark-cinematic-8-pack-bundle-by-black-octopus/?a_aid=plugindrop&data1=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d"
+affiliate: "https://www.adsrsounds.com/product/presets/dark-cinematic-8-pack-bundle-by-black-octopus/?a_aid=plugindrop&data1=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&chan=art"
 heroImage: "/images/dark-cinematic-8-pack-bundle-by-black-octopus-ff024d.jpg"
 score: 6.21
 dealPrice: "$8"
@@ -11,7 +11,7 @@ originalPrice: "$194.79"
 discount: "96% OFF"
 draft: true
 ---
-**TL;DR:** The Dark Cinematic 8 Pack Bundle by Black Octopus is discounted to **$8**, down from ~~$194.79~~ at ADSR Sounds — a 96% cut that works out to roughly $1 per pack. If you score trailers, film, or dark ambient projects and want cinematic textures without paying full price for eight separate packs, this is worth a look. [Get the bundle at ADSR Sounds](https://www.adsrsounds.com/product/presets/dark-cinematic-8-pack-bundle-by-black-octopus/?a_aid=plugindrop&data1=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d) before the pricing reverts.
+**TL;DR:** The Dark Cinematic 8 Pack Bundle by Black Octopus is discounted to **$8**, down from ~~$194.79~~ at ADSR Sounds — a 96% cut that works out to roughly $1 per pack. If you score trailers, film, or dark ambient projects and want cinematic textures without paying full price for eight separate packs, this is worth a look. [Get the bundle](https://www.adsrsounds.com/product/presets/dark-cinematic-8-pack-bundle-by-black-octopus/?a_aid=plugindrop&data1=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&chan=art) before the pricing reverts.
 
 <div class="audio-embed">
 <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" title="96% Off Dark Cinematic 8-Pack — Atmospheric Film Scoring ($8) — audio demo" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2206302483&color=%23FF8C1A&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
@@ -45,7 +45,7 @@ The Dark Cinematic 8 Pack Bundle is a collection of eight sound-design packs fro
 
 Spread across eight packs, $194.79 regularly works out to about $24.35 per pack. At $8 for the full bundle, that's roughly $1 per pack — a steep drop from the per-pack rate. Verify current pricing on the product page, since deals like this can change or expire without notice.
 
-[Grab the Dark Cinematic 8 Pack Bundle for $8 at ADSR Sounds](https://www.adsrsounds.com/product/presets/dark-cinematic-8-pack-bundle-by-black-octopus/?a_aid=plugindrop&data1=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d)
+[Grab the Dark Cinematic 8 Pack Bundle for $8](https://www.adsrsounds.com/product/presets/dark-cinematic-8-pack-bundle-by-black-octopus/?a_aid=plugindrop&data1=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&chan=art)
 
 ## Alternatives at a Glance
 
@@ -75,7 +75,7 @@ A: Refund and return policies for digital sample content vary by store. Check AD
 
 Eight cinematic packs for $8 instead of $194.79 is a 96% discount that's hard to ignore if dark atmospheric content fits your workflow. Pricing like this doesn't tend to stick around.
 
-[Get the Dark Cinematic 8 Pack Bundle at ADSR Sounds](https://www.adsrsounds.com/product/presets/dark-cinematic-8-pack-bundle-by-black-octopus/?a_aid=plugindrop&data1=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d)
+[Get the Dark Cinematic 8 Pack Bundle](https://www.adsrsounds.com/product/presets/dark-cinematic-8-pack-bundle-by-black-octopus/?a_aid=plugindrop&data1=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&utm_source=plugindrop&utm_medium=article&utm_campaign=dark-cinematic-8-pack-bundle-by-black-octopus-ff024d&chan=art)
 
 ## Is This Deal Worth It?
 

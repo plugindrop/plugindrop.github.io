@@ -3,7 +3,7 @@ title: "40% Off Modeaudio Particulate Ambient Loops Sfx"
 description: "Modeaudio's Particulate Ambient Loops SFX is currently 40% off at ADSR Sounds — dropping from $19 to just $11.40. That's a solid entry price..."
 pubDate: "2026-05-15T16:38:14Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/modeaudio-particulate-ambient-loops-sfx/?a_aid=plugindrop&data1=modeaudio-particulate-ambient-loops-sfx-2a1c53&utm_source=plugindrop&utm_medium=article&utm_campaign=modeaudio-particulate-ambient-loops-sfx-2a1c53"
+affiliate: "https://www.adsrsounds.com/product/presets/modeaudio-particulate-ambient-loops-sfx/?a_aid=plugindrop&data1=modeaudio-particulate-ambient-loops-sfx-2a1c53&utm_source=plugindrop&utm_medium=article&utm_campaign=modeaudio-particulate-ambient-loops-sfx-2a1c53&chan=art"
 heroImage: "/images/modeaudio-particulate-ambient-loops-sfx-2a1c53.jpg"
 score: 6.06
 dealPrice: "$11.4"
@@ -12,7 +12,7 @@ discount: "40% OFF"
 xText: "40% off modeaudio's particulate ambient loops. granular textures sitting in a mix like butter, no clutter. rarely see discounts this good. essential for cinematic scoring work"
 draft: true
 ---
-**TL;DR:** Modeaudio's Particulate Ambient Loops SFX is currently **40% off** at ADSR Sounds — dropping from ~~$19~~ to just **$11.40**. That's a solid entry price for a dedicated atmospheric texture library from one of the more consistent sample pack makers in the game. [Grab it here while the deal is live.](https://www.adsrsounds.com/product/presets/modeaudio-particulate-ambient-loops-sfx/?a_aid=plugindrop&data1=modeaudio-particulate-ambient-loops-sfx-2a1c53&utm_source=plugindrop&utm_medium=article&utm_campaign=modeaudio-particulate-ambient-loops-sfx-2a1c53)
+**TL;DR:** Modeaudio's Particulate Ambient Loops SFX is currently **40% off** at ADSR Sounds — dropping from ~~$19~~ to just **$11.40**. That's a solid entry price for a dedicated atmospheric texture library from one of the more consistent sample pack makers in the game. [Grab it here while the deal is live.](https://www.adsrsounds.com/product/presets/modeaudio-particulate-ambient-loops-sfx/?a_aid=plugindrop&data1=modeaudio-particulate-ambient-loops-sfx-2a1c53&utm_source=plugindrop&utm_medium=article&utm_campaign=modeaudio-particulate-ambient-loops-sfx-2a1c53&chan=art)
 
 ---
 
@@ -51,7 +51,7 @@ A 40% discount on a pack in the $15–$20 price tier is worth paying attention t
 
 *Verify current pricing on the product page — deals can change.*
 
-[Get Particulate at the deal price on ADSR Sounds →](https://www.adsrsounds.com/product/presets/modeaudio-particulate-ambient-loops-sfx/?a_aid=plugindrop&data1=modeaudio-particulate-ambient-loops-sfx-2a1c53&utm_source=plugindrop&utm_medium=article&utm_campaign=modeaudio-particulate-ambient-loops-sfx-2a1c53)
+[Get Particulate at the deal price →](https://www.adsrsounds.com/product/presets/modeaudio-particulate-ambient-loops-sfx/?a_aid=plugindrop&data1=modeaudio-particulate-ambient-loops-sfx-2a1c53&utm_source=plugindrop&utm_medium=article&utm_campaign=modeaudio-particulate-ambient-loops-sfx-2a1c53&chan=art)
 
 ---
 
@@ -87,7 +87,7 @@ A: Check ADSR Sounds' official refund policy on their site, as terms on digital 
 
 40% off brings Particulate down to **$11.40** — a clean price for a focused ambient texture library with no activation headaches. If atmospheric sound design is part of your workflow, this is the kind of deal that's worth locking in.
 
-[Pick up Modeaudio Particulate on ADSR Sounds for $11.40 →](https://www.adsrsounds.com/product/presets/modeaudio-particulate-ambient-loops-sfx/?a_aid=plugindrop&data1=modeaudio-particulate-ambient-loops-sfx-2a1c53&utm_source=plugindrop&utm_medium=article&utm_campaign=modeaudio-particulate-ambient-loops-sfx-2a1c53)
+[Pick up Modeaudio Particulate for $11.40 →](https://www.adsrsounds.com/product/presets/modeaudio-particulate-ambient-loops-sfx/?a_aid=plugindrop&data1=modeaudio-particulate-ambient-loops-sfx-2a1c53&utm_source=plugindrop&utm_medium=article&utm_campaign=modeaudio-particulate-ambient-loops-sfx-2a1c53&chan=art)
 
 ## Related Guides
 

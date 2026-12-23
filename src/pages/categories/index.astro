@@ -10,6 +10,7 @@ import priceData from '../../data/price_history.json';
 import copy from '../../data/deal_copy.json';
 import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
+import { capGroupedNotes } from '../../lib/dealDisplay.mjs';
 import { isListable } from '../../lib/dealHealthStore.ts';
 import { siteStats } from '../../lib/siteStats.mjs';
 import { inferCategory } from '../../lib/categoryInference.mjs';
@@ -69,6 +70,7 @@ const entries = { ...bundles, ...plugins };
 const now = Date.now();
 const cards = buildDealPool(entries, [], now).map(deal => toCardModel(deal, { entries, priceData, now, videos, copy })).filter(card => !/^https?:\/\//.test(card.href) && isListable(card.key)); // store-direct cards excluded (CI check_card_bodies)
 const cardFor = (name: string) => cards.filter(card => card.category === name && card.image.src).slice(0, 2);
+const categoryPicks = capGroupedNotes(categories.map(category => cardFor(category.name)));
 const stats = siteStats(priceData);
 
 const pageTitle = 'Browse Plugins by Category | PluginDrop';
@@ -125,9 +127,9 @@ const pageDescription = `Browse ${totalTracked} tracked plugin and bundle prices
       <p class="page-intro">This page organizes the plugins and bundles in our price tracker by type, so you can browse products relevant to the kind of tool you need. Categories with a published price guide link to that guide; the others link to the filtered price tracker. The counts show how many products we currently track in each category, not how many exist on the market. The data comes from PluginDrop's own price tracking, which records prices from vendor and manufacturer product pages and sale announcements. See <a href="/how-we-track-prices/">how we track prices</a> for the methodology and its limits.</p>
 
       <div class="category-grid">
-        {categories.map((category) => <section class="category-group">
+        {categories.map((category, ci) => <section class="category-group">
           <a href={category.publishedSlug ? `/best/${category.publishedSlug}/` : `/plugin-prices/?category=${encodeURIComponent(category.name)}`} class="category-card"><p class="category-name">{category.name}</p><p class="category-meta">{category.count} products tracked →</p></a>
-          <div class="deal-grid">{cardFor(category.name).map(card => <DealCard deal={card} variant="compact" />)}</div>
+          <div class="deal-grid">{categoryPicks[ci].map(card => <DealCard deal={card} variant="compact" />)}</div>
         </section>)}
       </div>
 

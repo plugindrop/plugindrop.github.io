@@ -57,7 +57,7 @@ Pigments has built a reputation as one of Arturia's most flexible synths since i
 
 Arturia periodically runs sitewide and product-specific promotions through Plugin Boutique and its own store, so discounts on Pigments do surface a few times a year.
 
-[Check the current Pigments 7 price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pigments-7-05c0ed&chan=art&data1=pigments-7-05c0ed).
+[Check the current Pigments 7 price](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pigments-7-05c0ed&chan=art&data1=pigments-7-05c0ed).
 
 ## Alternatives at a Glance
 
@@ -85,7 +85,7 @@ A: Arturia often offers upgrade pricing for existing owners of previous Pigments
 
 ## Get the Deal
 
-$70 off a flagship synth is a solid saving if you've been considering Pigments. [Grab Pigments 7 at 35% off through Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pigments-7-05c0ed&chan=art&data1=pigments-7-05c0ed) while the promotion is live.
+$70 off a flagship synth is a solid saving if you've been considering Pigments. [Grab Pigments 7 at 35% off](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11867-Pigments-7?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pigments-7-05c0ed&chan=art&data1=pigments-7-05c0ed) while the promotion is live.
 
 ## Is This Deal Worth It?
 

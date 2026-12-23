@@ -47,7 +47,7 @@ heroImage: '/images/when-does-izotope-ozone-go-on-sale.jpg'
 > **Buying tip:** iZotope was acquired by NI in 2022 — sales now align with NI's Summer and BF schedule. The current version is Ozone 12 Advanced ($499). Ozone 11 Advanced (previous version, no longer sold at Plugin Boutique US) hit $99 in 2025 sales; those were historical deals, so check whether any retailer still has stock if Ozone 12 features aren't essential. Best Service, ADSR, and Gear4Music often undercut PB pricing.
 
 
-**[Check current price on Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=when-does-izotope-ozone-go-on-sale)**
+**[Check current price →](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=when-does-izotope-ozone-go-on-sale)**
 
 Plugin Boutique often matches official sale prices and gives you Virtual Cash back (typically 5%) on every purchase, redeemable on future orders.
 

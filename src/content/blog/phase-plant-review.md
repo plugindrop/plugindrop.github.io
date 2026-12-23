@@ -51,11 +51,11 @@ The **Snapin effects chain** processes the final signal and is where Phase Plant
 
 **Best for:** Sound designers who need cross-style synthesis in one instrument — scoring, electronic music, film sound, experimental production.
 
-[→ Get Phase Plant on Official Site (via Plugin Boutique)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=phase-plant-review)
+[→ Get Phase Plant on Official Site](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=phase-plant-review)
 
 ---
 
-[View Phase Plant on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=phase-plant-review)
+[View Phase Plant](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=phase-plant-review)
 
 ## The Free Tier
 
@@ -69,7 +69,7 @@ Kilohearts offers Phase Plant Essentials as a free download. It's a real synth, 
 
 You can build real sounds, export audio, and decide based on actual usage. Most competing synths give you either a time-limited demo or a crippled export. Phase Plant Essentials is neither.
 
-[→ Download Phase Plant Free (via Plugin Boutique)](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=phase-plant-review)
+[→ Download Phase Plant Free](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&chan=art&data1=phase-plant-review)
 
 ---
 
@@ -144,7 +144,7 @@ Sound-wise, the synth delivers a clear and flexible signal path through its thre
 
 Last recorded sale: $99.00 on 2026-09-01.
 
-[View u-he Hive 2 on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=phase-plant-review)
+[View u-he Hive 2](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5392-Hive-2?a_aid=69cb95abe1763&chan=art&data1=phase-plant-review)
 
 ## Verdict
 

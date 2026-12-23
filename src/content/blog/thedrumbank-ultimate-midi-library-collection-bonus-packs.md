@@ -3,7 +3,7 @@ title: "68% Off TheDrumBank Ultimate MIDI Library Collection + Bonus Packs"
 description: "TheDrumBank's Ultimate MIDI Library Collection is priced at $35 and ships with bonus MIDI packs bundled in for free. There's no separate charge for the..."
 pubDate: "2026-09-23T05:04:23Z"
 tags: ["sale", "midi", "hip-hop", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/thedrumbank-ultimate-midi-library-collection-bonus-packs/?a_aid=plugindrop&data1=thedrumbank-ultimate-midi-library-collection-bonus-packs&utm_source=plugindrop&utm_medium=article&utm_campaign=thedrumbank-ultimate-midi-library-collection-bonus-packs"
+affiliate: "https://www.adsrsounds.com/product/presets/thedrumbank-ultimate-midi-library-collection-bonus-packs/?a_aid=plugindrop&data1=thedrumbank-ultimate-midi-library-collection-bonus-packs&utm_source=plugindrop&utm_medium=article&utm_campaign=thedrumbank-ultimate-midi-library-collection-bonus-packs&chan=art"
 heroImage: "/images/thedrumbank-ultimate-midi-library-collection-bonus-packs.jpg"
 score: 6.50
 dealPrice: "$35.00"
@@ -11,7 +11,7 @@ originalPrice: "$110.00"
 discount: "68% OFF"
 draft: true
 ---
-**TL;DR:** TheDrumBank's Ultimate MIDI Library Collection is priced at $35 and ships with bonus MIDI packs bundled in for free. There's no separate charge for the extras, so the per-dollar value goes up the moment they're added to your cart. [Grab it at ADSR Sounds](https://www.adsrsounds.com/product/presets/thedrumbank-ultimate-midi-library-collection-bonus-packs/?a_aid=plugindrop&data1=thedrumbank-ultimate-midi-library-collection-bonus-packs&utm_source=plugindrop&utm_medium=article&utm_campaign=thedrumbank-ultimate-midi-library-collection-bonus-packs).
+**TL;DR:** TheDrumBank's Ultimate MIDI Library Collection is priced at $35 and ships with bonus MIDI packs bundled in for free. There's no separate charge for the extras, so the per-dollar value goes up the moment they're added to your cart. [Grab it](https://www.adsrsounds.com/product/presets/thedrumbank-ultimate-midi-library-collection-bonus-packs/?a_aid=plugindrop&data1=thedrumbank-ultimate-midi-library-collection-bonus-packs&utm_source=plugindrop&utm_medium=article&utm_campaign=thedrumbank-ultimate-midi-library-collection-bonus-packs&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -49,7 +49,7 @@ Check the official product page for the exact file count, genre tags, and folder
 
 The listing price is $35 for the Ultimate MIDI Library Collection with the bonus packs folded in. Because the bonus content doesn't carry its own price tag, the value comes from getting more material for the same $35 rather than a percentage markdown. Verify current pricing on the product page — deals and included bonus content can change.
 
-[Get the deal at ADSR Sounds](https://www.adsrsounds.com/product/presets/thedrumbank-ultimate-midi-library-collection-bonus-packs/?a_aid=plugindrop&data1=thedrumbank-ultimate-midi-library-collection-bonus-packs&utm_source=plugindrop&utm_medium=article&utm_campaign=thedrumbank-ultimate-midi-library-collection-bonus-packs).
+[Get the deal](https://www.adsrsounds.com/product/presets/thedrumbank-ultimate-midi-library-collection-bonus-packs/?a_aid=plugindrop&data1=thedrumbank-ultimate-midi-library-collection-bonus-packs&utm_source=plugindrop&utm_medium=article&utm_campaign=thedrumbank-ultimate-midi-library-collection-bonus-packs&chan=art).
 
 ## Alternatives at a Glance
 
@@ -79,7 +79,7 @@ A: Check the official product page or ADSR Sounds' license terms for details on 
 
 $35 gets you TheDrumBank's Ultimate MIDI Library Collection plus the bonus packs bundled in at no extra charge. That's the whole offer in one line.
 
-[Check it out at ADSR Sounds](https://www.adsrsounds.com/product/presets/thedrumbank-ultimate-midi-library-collection-bonus-packs/?a_aid=plugindrop&data1=thedrumbank-ultimate-midi-library-collection-bonus-packs&utm_source=plugindrop&utm_medium=article&utm_campaign=thedrumbank-ultimate-midi-library-collection-bonus-packs).
+[Check it out](https://www.adsrsounds.com/product/presets/thedrumbank-ultimate-midi-library-collection-bonus-packs/?a_aid=plugindrop&data1=thedrumbank-ultimate-midi-library-collection-bonus-packs&utm_source=plugindrop&utm_medium=article&utm_campaign=thedrumbank-ultimate-midi-library-collection-bonus-packs&chan=art).
 
 ## Is This Deal Worth It?
 

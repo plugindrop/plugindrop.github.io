@@ -265,7 +265,7 @@ Scaler 2 — Elevate your bass line composition
 
 - **Why upgrade:** The ten free synths above comprehensively cover synthesis capability, but Scaler 2 addresses a different gap: harmonic intelligence. It detects the key and scale of your session, suggests chord progressions and bass patterns suited to your track's tonality, and outputs MIDI you can route directly into any synthesizer on this list. Producers who find themselves recycling the same bass patterns benefit from Scaler 2 as a compositional tool — it is not a synthesizer replacement, but a workflow accelerator that pairs with every plugin here.
 
-[→ Get Scaler 2 on Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/70-Utility/6439-Scaler-2?a_aid=69cb95abe1763&chan=art&data1=best-free-bass-synth-vst)
+[→ Get Scaler 2](https://www.pluginboutique.com/product/3-Studio-Tools/70-Utility/6439-Scaler-2?a_aid=69cb95abe1763&chan=art&data1=best-free-bass-synth-vst)
 
 ---
 

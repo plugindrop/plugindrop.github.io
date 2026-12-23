@@ -3,7 +3,7 @@ title: "Massive Bundle"
 description: "The Massive Bundle is currently $20 at ADSR Sounds — a solid grab if you produce with Native Instruments Massive and want to fill out your preset library"
 pubDate: "2026-05-08T05:18:38Z"
 tags: ["sale", "preset-pack", "synth", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/massive-bundle/?a_aid=plugindrop&data1=massive-bundle-5fbdaa&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-bundle-5fbdaa"
+affiliate: "https://www.adsrsounds.com/product/presets/massive-bundle/?a_aid=plugindrop&data1=massive-bundle-5fbdaa&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-bundle-5fbdaa&chan=art"
 heroImage: "/images/massive-bundle-5fbdaa.jpg"
 score: 6.60
 dealPrice: "$20"
@@ -11,7 +11,7 @@ discount: "80% OFF"
 xText: "break down the per-plugin cost on this massive bundle and the math just works. value play that makes sense if you're building a toolkit"
 draft: true
 ---
-**TL;DR:** The Massive Bundle is currently $20 at ADSR Sounds — a solid grab if you produce with Native Instruments Massive and want to fill out your preset library fast. Original pricing varies, so verify savings on the product page before the deal ends. [Grab it here.](https://www.adsrsounds.com/product/presets/massive-bundle/?a_aid=plugindrop&data1=massive-bundle-5fbdaa&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-bundle-5fbdaa)
+**TL;DR:** The Massive Bundle is currently $20 at ADSR Sounds — a solid grab if you produce with Native Instruments Massive and want to fill out your preset library fast. Original pricing varies, so verify savings on the product page before the deal ends. [Grab it here.](https://www.adsrsounds.com/product/presets/massive-bundle/?a_aid=plugindrop&data1=massive-bundle-5fbdaa&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-bundle-5fbdaa&chan=art)
 
 ---
 
@@ -58,7 +58,7 @@ Since the original price isn't confirmed here, do the math yourself once you lan
 
 > **Note:** Verify current pricing on the product page — deals can change.
 
-[Get the Massive Bundle for $20 at ADSR Sounds →](https://www.adsrsounds.com/product/presets/massive-bundle/?a_aid=plugindrop&data1=massive-bundle-5fbdaa&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-bundle-5fbdaa)
+[Get the Massive Bundle for $20 →](https://www.adsrsounds.com/product/presets/massive-bundle/?a_aid=plugindrop&data1=massive-bundle-5fbdaa&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-bundle-5fbdaa&chan=art)
 
 ---
 
@@ -94,7 +94,7 @@ A: Check ADSR Sounds' official site for their current refund and download policy
 
 $20 for a ready-to-deploy Massive preset library is a strong value play — especially if you've been putting off filling out your sound design toolkit. Don't sleep on it if Massive is a regular part of your setup.
 
-[Pick up the Massive Bundle at ADSR Sounds for $20 →](https://www.adsrsounds.com/product/presets/massive-bundle/?a_aid=plugindrop&data1=massive-bundle-5fbdaa&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-bundle-5fbdaa)
+[Pick up the Massive Bundle for $20 →](https://www.adsrsounds.com/product/presets/massive-bundle/?a_aid=plugindrop&data1=massive-bundle-5fbdaa&utm_source=plugindrop&utm_medium=article&utm_campaign=massive-bundle-5fbdaa&chan=art)
 
 ## Related Guides
 

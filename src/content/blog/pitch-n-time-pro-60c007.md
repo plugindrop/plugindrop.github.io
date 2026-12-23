@@ -51,7 +51,7 @@ At $799 regular price, Pitch N Time Pro sits firmly in the professional tool tie
 
 > Verify current pricing on the product page — deals can change without notice.
 
-[Check the current deal price at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/5098-Pitch-N-Time-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pitch-n-time-pro-60c007&chan=art&data1=pitch-n-time-pro-60c007)
+[Check the current deal price →](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/5098-Pitch-N-Time-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pitch-n-time-pro-60c007&chan=art&data1=pitch-n-time-pro-60c007)
 
 ---
 
@@ -87,7 +87,7 @@ A: Verify current macOS/Windows compatibility and minimum specs on the official 
 
 $249 off a professional Serato plugin doesn't happen often — this is one of the sharper discounts you'll see on Pitch N Time Pro. If pitch shifting and time correction is part of your regular workflow, the current price makes a serious case for adding it to your toolkit.
 
-[Get Pitch N Time Pro at 31% off on Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/5098-Pitch-N-Time-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pitch-n-time-pro-60c007&chan=art&data1=pitch-n-time-pro-60c007)
+[Get Pitch N Time Pro at 31% off →](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/5098-Pitch-N-Time-Pro?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=pitch-n-time-pro-60c007&chan=art&data1=pitch-n-time-pro-60c007)
 
 ## Related Guides
 

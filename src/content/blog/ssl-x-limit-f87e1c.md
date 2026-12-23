@@ -53,7 +53,7 @@ Producers who need multiple limiting algorithms, detailed true-peak controls, or
 
 Plugin Boutique runs sales across its catalog regularly, and SSL's X-Series plugins have shown up in discounted bundles and promotions before. A 69% cut on a single plugin is a substantial markdown, so if X Limit fits your workflow, this is a reasonable price point to act on.
 
-[Get SSL X Limit at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/9371-SSL-X-Limit?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ssl-x-limit-f87e1c&chan=art&data1=ssl-x-limit-f87e1c).
+[Get SSL X Limit](https://www.pluginboutique.com/product/2-Effects/9-Limiter/9371-SSL-X-Limit?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=ssl-x-limit-f87e1c&chan=art&data1=ssl-x-limit-f87e1c).
 
 ## Alternatives at a Glance
 

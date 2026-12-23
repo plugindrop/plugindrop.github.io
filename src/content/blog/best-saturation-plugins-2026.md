@@ -132,7 +132,7 @@ It runs on macOS 10.12 or later, supporting both Intel and Apple Silicon (M1) pr
 
 Last recorded sale: $149.00 on 2026-11-15.
 
-[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
+[View FabFilter Saturn 2](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 [Watch FabFilter Saturn 2 demo](https://www.youtube.com/watch?v=LYwY8VTR1eE)
 
@@ -151,7 +151,7 @@ The plugin runs on both Windows and macOS and comes in VST, AAX, and AU formats.
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
+[View Soundtoys Decapitator](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 ## Klanghelm SDRR
 
@@ -176,7 +176,7 @@ SDRR models four distinct saturation types: tube, transistor, tape, and digi —
 | Tracked price | $27.00 |
 |---|---|
 
-[View Klanghelm SDRR on Plugin Boutique](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR&a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
+[View Klanghelm SDRR](https://www.pluginboutique.com/search?q=Klanghelm%20SDRR&a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 [Watch Klanghelm SDRR demo](https://www.youtube.com/watch?v=j1nNbQAXhYI)
 
@@ -198,7 +198,7 @@ The J37 models the Studer J37 tape machine used at Abbey Road Studios, accuratel
 
 **Best for:** Pop, rock, and indie producers who want specific vintage tape character rather than generic analog warmth.
 
-[→ Get Waves J37 Tape on Plugin Boutique](https://www.pluginboutique.com/search?q=waves%20j37%20tape&a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
+[→ Get Waves J37 Tape](https://www.pluginboutique.com/search?q=waves%20j37%20tape&a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 ---
 
@@ -220,7 +220,7 @@ RC-20 bundles six vintage degradation modules — noise, wobble, distortion, spa
 
 **Best for:** Electronic producers and beatmakers who want complete vintage aesthetic control over individual tracks or the mix bus.
 
-[→ Get RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
+[→ Get RC-20 Retro Color](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 ---
 
@@ -229,7 +229,7 @@ RC-20 bundles six vintage degradation modules — noise, wobble, distortion, spa
 
 Last recorded sale: $29.00 on 2026-10-17.
 
-[View XLN Audio RC-20 Retro Color on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
+[View XLN Audio RC-20 Retro Color](https://www.pluginboutique.com/product/2-Effects/44-Saturation/3016-RC-20-Retro-Color?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 [Watch XLN Audio RC-20 Retro Color demo](https://www.youtube.com/watch?v=tba_KPAzDvk)
 
@@ -251,7 +251,7 @@ MELLO-FI draws from the tape mechanics of the Mellotron — modeling the lo-fi c
 
 **Best for:** Ambient, shoegaze, lo-fi, and cinematic producers who want soft tape degradation as an emotional texture.
 
-[→ Get Arturia Tape MELLO-FI on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/8520-Tape-MELLO-FI?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
+[→ Get Arturia Tape MELLO-FI](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/8520-Tape-MELLO-FI?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 ---
 
@@ -272,7 +272,7 @@ The plug-in suits anyone mixing inside a DAW who wants genuine tape character ap
 
 Last recorded sale: $39.00 on 2026-10-30.
 
-[View Softube Tape on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/3416-Tape?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
+[View Softube Tape](https://www.pluginboutique.com/product/2-Effects/96-Tape-Emulation/3416-Tape?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 ## Tokyo Dawn Records Prism
 
@@ -292,7 +292,7 @@ TDR Prism takes a different approach than hardware emulators — it gives you di
 
 **Best for:** Mastering engineers who want transparent, quantified harmonic enhancement without coloration from hardware circuit modeling.
 
-[→ Get TDR Prism on Plugin Boutique](https://www.pluginboutique.com/search?q=tokyo%20dawn%20records%20prism&a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
+[→ Get TDR Prism](https://www.pluginboutique.com/search?q=tokyo%20dawn%20records%20prism&a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 ---
 
@@ -308,7 +308,7 @@ Soundtoys 5 — The Complete Analog Processing Toolkit
 
 - **Why upgrade:** If Decapitator is already in your chain, Soundtoys 5 adds EchoBoy, PrimalTap, FilterFreq, Crystallizer, and nine additional effect units — all sharing the same analog modeling philosophy and cohesion. The per-plugin cost drops significantly in the bundle, and the interaction between Soundtoys units across a session is difficult to replicate with plugins from different developers. Soundtoys runs sitewide sales a few times a year that bring this bundle down meaningfully — this is one worth timing rather than buying at full price on impulse.
 
-[→ Get Soundtoys 5 on Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/15254-Soundtoys-5-5?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
+[→ Get Soundtoys 5](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/15254-Soundtoys-5-5?a_aid=69cb95abe1763&chan=art&data1=best-saturation-plugins-2026)
 
 ---
 

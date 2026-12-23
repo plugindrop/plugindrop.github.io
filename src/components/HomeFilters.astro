@@ -2,7 +2,7 @@
 const { categories = [] } = Astro.props;
 const filters = [['all','All'],['ending','Ending soon'],['new-low','New lows'],['under-50','Under $50'],['under-20','Under $20'],['bundles','Bundles'],...categories.filter(c => c.toLowerCase() !== 'bundles').map(c => [c.toLowerCase(),c])];
 ---
-<div class="home-toolbar"><div class="home-filters" aria-label="Filter deals">{filters.map(([key,label],i) => <button type="button" data-filter-choice={key} aria-pressed={i===0 ? 'true':'false'}>{label}</button>)}</div><a class="free-filter-link" href="/free/">Free plugins</a><label class="sort-label">Sort <select aria-label="Sort deals"><option value="recommended">Recommended</option><option value="off">Biggest discount</option><option value="until">Ending soonest</option><option value="price">Lowest price</option><option value="low">New lows first</option></select></label></div>
+<div class="home-toolbar"><div class="home-filters" aria-label="Filter deals">{filters.map(([key,label],i) => <button type="button" data-filter-choice={key} aria-pressed={i===0 ? 'true':'false'}>{label}</button>)}<a class="free-filter-link" href="/free/">Free plugins</a></div><label class="sort-label">Sort <select aria-label="Sort deals"><option value="recommended">Recommended</option><option value="off">Biggest discount</option><option value="until">Ending soonest</option><option value="price">Lowest price</option><option value="low">New lows first</option></select></label></div>
 <script is:inline>
   const hydrate = item => item.querySelectorAll('[data-image-src]').forEach(holder => { const img = document.createElement('img'); img.src = holder.dataset.imageSrc; img.alt = ''; img.width = 640; img.height = 400; img.loading = 'lazy'; img.decoding = 'async'; holder.replaceWith(img); });
   const sortSelect = document.querySelector('[aria-label="Sort deals"]');
@@ -25,13 +25,15 @@ const filters = [['all','All'],['ending','Ending soon'],['new-low','New lows'],[
   }));
 </script>
 <style is:global>
-  .home-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-2) var(--sp-3);margin-bottom:var(--sp-3)}
-  .home-filters{display:flex;flex:1 1 100%;gap:var(--sp-2);overflow-x:auto;padding-bottom:var(--sp-1);scrollbar-width:thin}
+  .home-toolbar{display:flex;align-items:center;gap:var(--sp-3);margin-bottom:var(--sp-3)}
+  .home-filters{display:flex;align-items:center;flex:1 1 0;min-width:0;gap:var(--sp-2);overflow-x:auto;padding-bottom:var(--sp-1);scrollbar-width:thin}
   .home-filters button{flex:none;min-height:44px;padding:0 var(--sp-3);border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-card);color:var(--text-secondary);font:var(--fs-sm) var(--font-body);cursor:pointer}
   .home-filters button:hover{color:var(--text-primary)}
   .home-filters button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--c-buy-ink);font-weight:700}
   .home-toolbar button:focus-visible,.home-toolbar select:focus-visible,.free-filter-link:focus-visible{outline:2px solid var(--text-primary);outline-offset:2px}
   .free-filter-link,.sort-label{display:inline-flex;align-items:center;min-height:44px;font-size:var(--fs-sm);color:var(--text-secondary)}
-  .sort-label{margin-left:auto;gap:var(--sp-2)}
+  .free-filter-link{flex:none;padding:0 var(--sp-2);white-space:nowrap}
+  .sort-label{flex:none;margin-left:auto;gap:var(--sp-2)}
   .sort-label select{min-height:44px;padding:0 var(--sp-2);border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-card);color:var(--text-primary);font:inherit}
+  @media(max-width:680px){.home-toolbar{gap:var(--sp-2);margin-bottom:var(--sp-2)}.sort-label{gap:0;font-size:0}.sort-label select{font-size:var(--fs-sm)}}
 </style>

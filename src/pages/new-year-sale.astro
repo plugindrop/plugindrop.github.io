@@ -12,7 +12,7 @@ import { isDealRemoved } from '../lib/dealTrust.mjs';
 import { healthStatuses as health, priceUnconfirmed } from '../lib/dealHealthStore.ts';
 import { jstDate } from '../lib/bfWindow.mjs';
 import { enrichCardImage } from '../lib/cardImage.mjs';
-import { capRepeatedNotes } from '../lib/dealDisplay.mjs';
+import { capGroupedNotes } from '../lib/dealDisplay.mjs';
 import { pickHubDeals, hubIndexable, NY_HUB_PATH } from '../lib/seasonHub.mjs';
 
 // Same pool and removal rules as the home page; the hub then keeps only deals with an explicit live check and a backed list price.
@@ -25,8 +25,7 @@ const dealsByName = new Map(pool.map(deal => [deal.name, deal]));
 const model = (deal, section) => toCardModel(deal, { entries, priceData, now, copy, facts, health, section, source: 'newyear' });
 const cards = pool.map(deal => model(deal)).filter(card => !/^https?:\/\//.test(card.href) && !isDealRemoved(card.health) && !priceUnconfirmed.has(card.key) && !(card.until && card.until < todayIso));
 const picked = pickHubDeals(cards, { todayIso });
-const ending = capRepeatedNotes(picked.ending.map(card => model(dealsByName.get(card.key), 'nyend')));
-const top = capRepeatedNotes(picked.top.map(card => model(dealsByName.get(card.key), 'nytop')));
+const [ending, top] = capGroupedNotes([picked.ending.map(card => model(dealsByName.get(card.key), 'nyend')), picked.top.map(card => model(dealsByName.get(card.key), 'nytop'))]);
 await Promise.all([...ending, ...top].map(enrichCardImage));
 const indexable = hubIndexable(picked.total, now);
 const checked = new Date(`${priceData.last_updated}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });

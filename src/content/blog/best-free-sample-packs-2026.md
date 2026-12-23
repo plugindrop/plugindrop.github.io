@@ -50,7 +50,7 @@ What separates ADSR from raw community upload sites is the metadata quality. It 
 
 **Best for:** Producers building a first cross-genre sample library and anyone who needs accurate BPM/key metadata without manual tagging.
 
-[→ Browse ADSR Sounds Free Samples](https://www.adsrsounds.com/?a_aid=plugindrop&data1=best-free-sample-packs-2026)
+[→ Browse Free Samples](https://www.adsrsounds.com/?a_aid=plugindrop&data1=best-free-sample-packs-2026&chan=art)
 
 ---
 

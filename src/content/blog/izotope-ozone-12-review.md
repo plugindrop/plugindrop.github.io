@@ -48,7 +48,7 @@ In practice, Master Assistant gets you to a usable starting point in under 30 se
 
 **Best for:** Any producer who wants a professional starting point without mastering-specific training.
 
-[→ Get iZotope Ozone 12 on the Official Site (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
 
 ---
 
@@ -74,7 +74,7 @@ Matching to a reference track is built in via the Match EQ function, which analy
 
 **Best for:** Final-stage tonal shaping, correcting mix-level spectral imbalances, dynamic EQ on problem frequencies.
 
-[→ Get iZotope Ozone 12 on the Official Site (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
 
 ---
 
@@ -100,7 +100,7 @@ IRC IV handles transient-heavy material (drums, percussion-forward tracks) parti
 
 **Best for:** Achieving competitive loudness targets on any genre without obvious limiting artifacts.
 
-[→ Get iZotope Ozone 12 on the Official Site (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
 
 ---
 
@@ -126,7 +126,7 @@ The vectorscope and correlation meter built into the module give you real-time f
 
 **Best for:** Stereo width adjustment, mono compatibility checks, frequency-band imaging corrections.
 
-[→ Get iZotope Ozone 12 on the Official Site (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
 
 ---
 
@@ -152,7 +152,7 @@ This module is the most technically demanding part of Ozone to use well. In the 
 
 **Best for:** Controlling frequency-specific dynamics, managing genre-specific loudness challenges.
 
-[→ Get iZotope Ozone 12 on the Official Site (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
 
 ---
 
@@ -178,7 +178,7 @@ Used at low drive settings, the Vintage modules add character without obvious pr
 
 **Best for:** Adding analog warmth, softening harsh digital edges, genre-appropriate character processing.
 
-[→ Get iZotope Ozone 12 on the Official Site (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
 
 ---
 
@@ -204,7 +204,7 @@ The separation is not perfect on every source, and artifacts are audible on heav
 
 **Best for:** Last-minute mix corrections at the mastering stage, without access to stems.
 
-[→ Get iZotope Ozone 12 on the Official Site (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15503-Ozone-12-Advanced?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
 
 ---
 
@@ -225,7 +225,7 @@ Taken together, these features make it a tool many mastering and mixing engineer
 
 Last recorded sale: $149.00 on 2026-10-16.
 
-[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
+[View FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
 
 [Watch FabFilter Pro-L 2 demo](https://www.youtube.com/watch?v=RSQoMiZkuGI)
 
@@ -296,7 +296,7 @@ This article brings together publicly available product information. We have not
 | Tracked price | $905.00 |
 |---|---|
 
-[View iZotope Music Production Suite on Plugin Boutique](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
+[View iZotope Music Production Suite](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)
 
 [Watch iZotope Music Production Suite demo](https://www.youtube.com/watch?v=BbADT051Nuk)
 

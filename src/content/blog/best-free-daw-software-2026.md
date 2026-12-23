@@ -276,7 +276,7 @@ How we ranked these: rankings are based on publicly documented features, platfor
 
 A DAW (Digital Audio Workstation) is the software used to record, arrange, and mix music. "Free" here means no purchase required — either open-source, permanently free, or a free tier with no time limit. Trials and freemium plans with disabled export are excluded.
 
-When you are ready to expand with professional plugins, [Plugin Boutique](https://www.pluginboutique.com/categories/3-Studio-Tools?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-free-daw-software-2026&chan=art&data1=best-free-daw-software-2026) is the main marketplace for VSTs and instruments.
+When you are ready to expand with professional plugins, [the product page](https://www.pluginboutique.com/categories/3-Studio-Tools?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=best-free-daw-software-2026&chan=art&data1=best-free-daw-software-2026) is the main marketplace for VSTs and instruments.
 
 ## FAQ
 

@@ -39,7 +39,7 @@ TRITON Extreme is a software instrument plugin based on KORG's iconic TRITON Ext
 
 ---
 
-[Check the current price and grab the deal at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11203-TRITON-TRITON-Extreme?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=triton-triton-extreme-9e9e88&chan=art&data1=triton-triton-extreme-9e9e88)
+[Check the current price and grab the deal](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11203-TRITON-TRITON-Extreme?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=triton-triton-extreme-9e9e88&chan=art&data1=triton-triton-extreme-9e9e88)
 
 ---
 
@@ -72,7 +72,7 @@ A: Plugin Boutique's refund policy applies — check their terms directly at the
 
 A vintage workstation plugin with a sound library this deep is a deal worth acting on. 
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11203-TRITON-TRITON-Extreme?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=triton-triton-extreme-9e9e88&chan=art&data1=triton-triton-extreme-9e9e88)
+[Check current price](https://www.pluginboutique.com/product/1-Instruments/4-Synth/11203-TRITON-TRITON-Extreme?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=triton-triton-extreme-9e9e88&chan=art&data1=triton-triton-extreme-9e9e88)
 
 ---
 

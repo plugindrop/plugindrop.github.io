@@ -3,7 +3,7 @@ title: "91% Off Undead Dubstep — Dubstep Sound Design for Kontakt"
 description: "Undead Dubstep, the Figure and Contakt collaboration on Black Octopus Sound, is discounted 91% at ADSR Sounds against its $265.6 regular price. That's a..."
 pubDate: "2026-10-18T20:16:53Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/black-octopus-undead-dubstep-by-figure-and-contakt-samples-loops/?a_aid=plugindrop&data1=undead-dubstep-by-figure-and-contakt-aee955&utm_source=plugindrop&utm_medium=article&utm_campaign=undead-dubstep-by-figure-and-contakt-aee955"
+affiliate: "https://www.adsrsounds.com/product/presets/black-octopus-undead-dubstep-by-figure-and-contakt-samples-loops/?a_aid=plugindrop&data1=undead-dubstep-by-figure-and-contakt-aee955&utm_source=plugindrop&utm_medium=article&utm_campaign=undead-dubstep-by-figure-and-contakt-aee955&chan=art"
 heroImage: "/images/undead-dubstep-by-figure-and-contakt-aee955.jpg"
 score: 7.21
 rawScore: 7.21
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-17"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Undead Dubstep, the Figure and Contakt collaboration on Black Octopus Sound, is discounted 91% at ADSR Sounds against its ~~$265.6~~ regular price. That's a steep markdown for a Dubstep-focused Kontakt pack from two established names in bass music sound design. [Grab Undead Dubstep at ADSR Sounds](https://www.adsrsounds.com/product/presets/black-octopus-undead-dubstep-by-figure-and-contakt-samples-loops/?a_aid=plugindrop&data1=undead-dubstep-by-figure-and-contakt-aee955&utm_source=plugindrop&utm_medium=article&utm_campaign=undead-dubstep-by-figure-and-contakt-aee955) while the deal is live.
+**TL;DR:** Undead Dubstep, the Figure and Contakt collaboration on Black Octopus Sound, is discounted 91% at ADSR Sounds against its ~~$265.6~~ regular price. That's a steep markdown for a Dubstep-focused Kontakt pack from two established names in bass music sound design. [Grab Undead Dubstep](https://www.adsrsounds.com/product/presets/black-octopus-undead-dubstep-by-figure-and-contakt-samples-loops/?a_aid=plugindrop&data1=undead-dubstep-by-figure-and-contakt-aee955&utm_source=plugindrop&utm_medium=article&utm_campaign=undead-dubstep-by-figure-and-contakt-aee955&chan=art) while the deal is live.
 
 <div class="audio-embed">
 <audio controls style="width:100%">

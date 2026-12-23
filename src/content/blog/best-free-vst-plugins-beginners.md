@@ -78,7 +78,7 @@ Surge XT is an open-source hybrid synthesizer combining subtractive, FM, wavetab
 
 [→ Download Surge XT Free](https://surge-synthesizer.github.io/)
 
-[→ Get Surge XT on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/4-Synth/17453-Surge-XT?a_aid=69cb95abe1763&chan=art&data1=best-free-vst-plugins-beginners)
+[→ Download Surge XT (free)](https://surge-synth-team.org/surge-xt/)
 
 ---
 
@@ -194,7 +194,7 @@ Rough Rider 3 is the opposite of Kotelnikov — an aggressive, American-flavored
 
 [→ Download Rough Rider 3 Free](https://www.audiodamage.com/pages/free-and-legacy)
 
-[→ Get Rough Rider 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/8-Compressor/6100-Rough-Rider-3?a_aid=69cb95abe1763&chan=art&data1=best-free-vst-plugins-beginners)
+[→ Download Rough Rider 3 (free)](https://www.audiodamage.com/pages/roughrider3)
 
 ---
 
@@ -501,7 +501,7 @@ For those ready to move beyond free tools, this bundle represents the clearest u
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-free-vst-plugins-beginners)
+[View FabFilter Total Bundle](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=best-free-vst-plugins-beginners)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 

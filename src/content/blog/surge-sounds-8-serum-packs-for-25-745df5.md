@@ -3,7 +3,7 @@ title: "Surge Sounds — 8 Serum Packs for Bass, Leads, Plucks ($25)"
 description: "Surge Sounds is bundling 8 Serum preset packs into a single $25 bundle through ADSR Sounds. It's aimed at producers who already own Xfer Serum and want a..."
 pubDate: "2026-10-09T17:11:33Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/surge-sounds-8-serum-packs-for-25/?a_aid=plugindrop&data1=surge-sounds-8-serum-packs-for-25-745df5&utm_source=plugindrop&utm_medium=article&utm_campaign=surge-sounds-8-serum-packs-for-25-745df5"
+affiliate: "https://www.adsrsounds.com/product/presets/surge-sounds-8-serum-packs-for-25/?a_aid=plugindrop&data1=surge-sounds-8-serum-packs-for-25-745df5&utm_source=plugindrop&utm_medium=article&utm_campaign=surge-sounds-8-serum-packs-for-25-745df5&chan=art"
 heroImage: "/images/surge-sounds-8-serum-packs-for-25-745df5.jpg"
 score: 6.16
 rawScore: 6.16
@@ -12,7 +12,7 @@ saleExpiry: "2026-11-08"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Surge Sounds is bundling 8 Serum preset packs into a single $25 bundle through [ADSR Sounds](https://www.adsrsounds.com/product/presets/surge-sounds-8-serum-packs-for-25/?a_aid=plugindrop&data1=surge-sounds-8-serum-packs-for-25-745df5&utm_source=plugindrop&utm_medium=article&utm_campaign=surge-sounds-8-serum-packs-for-25-745df5). It's aimed at producers who already own Xfer Serum and want a fast way to stock up on presets without buying packs one at a time. Eight packs for one flat price is the whole pitch here.
+**TL;DR:** Surge Sounds is bundling 8 Serum preset packs into a single $25 bundle through [the product page](https://www.adsrsounds.com/product/presets/surge-sounds-8-serum-packs-for-25/?a_aid=plugindrop&data1=surge-sounds-8-serum-packs-for-25-745df5&utm_source=plugindrop&utm_medium=article&utm_campaign=surge-sounds-8-serum-packs-for-25-745df5&chan=art). It's aimed at producers who already own Xfer Serum and want a fast way to stock up on presets without buying packs one at a time. Eight packs for one flat price is the whole pitch here.
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -51,7 +51,7 @@ Skip it too if you only produce in genres these packs clearly don't cover, or if
 A: Yes. These are presets built for Serum, so you need a licensed copy of the synth to load and use them.
 
 **Q: Is this a one-time bundle price or a recurring sale?**
-A: The deal as described is 8 packs for $25. For current availability and whether the price is time-limited, check the [ADSR Sounds product page](https://www.adsrsounds.com/product/presets/surge-sounds-8-serum-packs-for-25/?a_aid=plugindrop&data1=surge-sounds-8-serum-packs-for-25-745df5&utm_source=plugindrop&utm_medium=article&utm_campaign=surge-sounds-8-serum-packs-for-25-745df5).
+A: The deal as described is 8 packs for $25. For current availability and whether the price is time-limited, check the [ADSR Sounds product page](https://www.adsrsounds.com/product/presets/surge-sounds-8-serum-packs-for-25/?a_aid=plugindrop&data1=surge-sounds-8-serum-packs-for-25-745df5&utm_source=plugindrop&utm_medium=article&utm_campaign=surge-sounds-8-serum-packs-for-25-745df5&chan=art).
 
 **Q: Can I buy the packs individually instead of the bundle?**
 A: That depends on how Surge Sounds and ADSR Sounds list the packs elsewhere; this bundle specifically combines all 8 into one $25 purchase.

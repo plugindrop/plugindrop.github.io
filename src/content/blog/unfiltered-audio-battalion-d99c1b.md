@@ -41,7 +41,7 @@ Unfiltered Audio Battalion is a drum machine synthesizer plugin developed by Unf
 
 ---
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Unfiltered+Audio+Battalion&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=unfiltered-audio-battalion-d99c1b&chan=art&data1=unfiltered-audio-battalion-d99c1b)
+[→ Check current price](https://www.pluginboutique.com/search?q=Unfiltered+Audio+Battalion&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=unfiltered-audio-battalion-d99c1b&chan=art&data1=unfiltered-audio-battalion-d99c1b)
 
 ---
 
@@ -71,7 +71,7 @@ A: Verify current DAW compatibility and system requirements directly on the prod
 
 **$112 off** a synthesis-driven drum machine from one of the more inventive names in the plugin space. At $91 versus a standard , the math is clear — and there's no guarantee this price holds.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Unfiltered+Audio+Battalion&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=unfiltered-audio-battalion-d99c1b&chan=art&data1=unfiltered-audio-battalion-d99c1b)
+[Check current price](https://www.pluginboutique.com/search?q=Unfiltered+Audio+Battalion&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=unfiltered-audio-battalion-d99c1b&chan=art&data1=unfiltered-audio-battalion-d99c1b)
 
 ---
 

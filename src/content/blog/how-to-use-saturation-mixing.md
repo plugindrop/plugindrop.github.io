@@ -55,7 +55,7 @@ The bias control is the most useful setting for mixing: turned toward the even p
 ## Step 2: Parallel Saturation — Maximum Control Without Commitment
 
 Parallel saturation is the same concept as parallel compression: you run the saturated signal alongside the dry signal and blend the two at a chosen ratio. The saturated parallel path adds harmonic content and density; the dry path preserves transient integrity and frequency balance. The blend ratio determines how much saturation character appears in the final result, and because you're blending rather than replacing, you can use more aggressive saturation settings on the wet signal without the risk of the full signal becoming distorted. This technique is especially useful on drums, because aggressive saturation on a kick drum can dull the transient and change the punch character — not a problem when the dry kick is preserved at full level. **Parallel saturation setup in any DAW:**
-1. Send the element (kick, drum bus, bass) to an auxiliary channel or duplicate the track. 2. Insert your saturation plugin on the auxiliary/duplicate path only. 3. Set the saturation drive aggressively — you can push it harder in parallel because the dry signal maintains transient integrity. 4. Mix the saturation return back into the channel bus at the desired blend. A starting point: 30–50% saturation blend for drums, 20–40% for bass, 10–30% for synths. It is not the most transparent option; it is aimed at producers who want saturation that contributes to the sonic identity of a track rather than just adding density invisibly. The Tone control is the most important setting after Style: it shifts the harmonic content brighter or darker and is the primary way to integrate the saturation into a mix without introducing harsh high-frequency content. The Mix knob provides built-in parallel blend, which means Decapitator can be used without external parallel routing — set drive aggressively and blend Mix to 30–50% for parallel-style results within the plugin. **Per-style recommendations:** Style A (Ampex) for warm tape character on full buses. Style N for transformer-like density on drums. Style T for aggressive, upper-harmonic presence on synths and guitars. Mix knob at 40–60% for parallel blend without external routing. [→ Get Soundtoys Decapitator (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
+1. Send the element (kick, drum bus, bass) to an auxiliary channel or duplicate the track. 2. Insert your saturation plugin on the auxiliary/duplicate path only. 3. Set the saturation drive aggressively — you can push it harder in parallel because the dry signal maintains transient integrity. 4. Mix the saturation return back into the channel bus at the desired blend. A starting point: 30–50% saturation blend for drums, 20–40% for bass, 10–30% for synths. It is not the most transparent option; it is aimed at producers who want saturation that contributes to the sonic identity of a track rather than just adding density invisibly. The Tone control is the most important setting after Style: it shifts the harmonic content brighter or darker and is the primary way to integrate the saturation into a mix without introducing harsh high-frequency content. The Mix knob provides built-in parallel blend, which means Decapitator can be used without external parallel routing — set drive aggressively and blend Mix to 30–50% for parallel-style results within the plugin. **Per-style recommendations:** Style A (Ampex) for warm tape character on full buses. Style N for transformer-like density on drums. Style T for aggressive, upper-harmonic presence on synths and guitars. Mix knob at 40–60% for parallel blend without external routing. [→ Get Soundtoys Decapitator](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
 
 ---
 
@@ -71,7 +71,7 @@ Tape saturation plugins (Waves J37, Slate Digital Virtual Tape Machines) are des
 
 The per-band approach is particularly useful on bass instruments where full-spectrum saturation can cause muddiness in the low end and harshness in the high end simultaneously. By saturating only the 80–400 Hz range, you generate the mid-range harmonics that translate bass to small speakers without affecting the sub content below or the high-frequency transient content above. **Setting for bass mid-range harmonic generation:** Band 1 (0 Hz – 80 Hz): No saturation, pass through.
 
-Band 2 (80 Hz – 400 Hz): Tube style, Drive 30–50%, Mix 50–70%. Band 3 (400 Hz – 20 kHz): No saturation or gentle tape style, Drive 10–15%, Mix 30%. [→ Get FabFilter Saturn 2 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
+Band 2 (80 Hz – 400 Hz): Tube style, Drive 30–50%, Mix 50–70%. Band 3 (400 Hz – 20 kHz): No saturation or gentle tape style, Drive 10–15%, Mix 30%. [→ Get FabFilter Saturn 2](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
 
 ---
 
@@ -83,7 +83,7 @@ Band 2 (80 Hz – 400 Hz): Tube style, Drive 30–50%, Mix 50–70%. Band 3 (400
 
 Saturation is the missing ingredient in many digital mixes that have technically correct EQ and compression but still lack warmth, density, or the feeling that elements belong together. It works by adding harmonic content that increases perceived loudness and presence without increasing peak levels — the same mechanism that makes analog recordings feel warm and full.
 
-Start with Klanghelm IVGI free on bass and drums to understand the effect before buying anything. When you need character-driven analog emulation, Soundtoys Decapitator's five circuit modes cover that use case. For surgical, multiband control over where saturation is applied in the frequency spectrum, FabFilter Saturn 2 is the most capable option available. [→ Get Soundtoys Decapitator (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
+Start with Klanghelm IVGI free on bass and drums to understand the effect before buying anything. When you need character-driven analog emulation, Soundtoys Decapitator's five circuit modes cover that use case. For surgical, multiband control over where saturation is applied in the frequency spectrum, FabFilter Saturn 2 is the most capable option available. [→ Get Soundtoys Decapitator](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
 
 ---
 
@@ -157,7 +157,7 @@ Specific style choices tend to suit specific jobs. The A style, modeled on Ampex
 
 Last recorded sale: $59.00 on 2026-10-21.
 
-[View Soundtoys Decapitator on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
+[View Soundtoys Decapitator](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
 
 ## FabFilter Saturn 2
 
@@ -179,7 +179,7 @@ The per-band approach is particularly useful on bass instruments where full-spec
 
 **Setting for bass mid-range harmonic generation:** Band 1 (0 Hz – 80 Hz): No saturation, pass through. Band 2 (80 Hz – 400 Hz): Tube style, Drive 30–50%, Mix 50–70%. Band 3 (400 Hz – 20 kHz): No saturation or gentle tape style, Drive 10–15%, Mix 30%.
 
-[→ Get FabFilter Saturn 2 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
+[→ Get FabFilter Saturn 2](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
 
 ---
 
@@ -219,7 +219,7 @@ Saturation is the missing ingredient in many digital mixes that have technically
 
 Start with Klanghelm IVGI free on bass and drums to understand the effect before buying anything. When you need character-driven analog emulation, Soundtoys Decapitator's five circuit modes cover that use case. For surgical, multiband control over where saturation is applied in the frequency spectrum, FabFilter Saturn 2 is the most capable option available.
 
-[→ Get Soundtoys Decapitator (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
+[→ Get Soundtoys Decapitator](https://www.pluginboutique.com/product/2-Effects/44-Saturation/1801-Decapitator?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
 
 ---
 
@@ -244,7 +244,7 @@ This guide brings together publicly available product information and prices tra
 
 Last recorded sale: $149.00 on 2026-11-15.
 
-[View FabFilter Saturn 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
+[View FabFilter Saturn 2](https://www.pluginboutique.com/product/2-Effects/30-Distortion/6423-FabFilter-Saturn-2?a_aid=69cb95abe1763&chan=art&data1=how-to-use-saturation-mixing)
 
 [Watch FabFilter Saturn 2 demo](https://www.youtube.com/watch?v=LYwY8VTR1eE)
 

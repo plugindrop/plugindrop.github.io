@@ -16,6 +16,8 @@ officialUrl: "https://www.waves.com/"
 
 **TL;DR:** Vocal Rider follows a vocal performance and adjusts its gain automatically to keep it sitting at a target level, then writes those moves as an automation track so there's no manual drawing of curves afterward. Because it works in real time with no added latency, it fits both studio sessions and live mixing, and it also removes the need for heavy compression that can squeeze the life out of a voice. It's built for vocals and voice in music, podcasts, and video narration, which makes it a practical pick for mixing engineers, podcast editors, and anyone handling live sound who wants a steady, audible vocal without constant manual fader or automation work.
 
+Tracked price history: [Waves Vocal Rider](/plugin-prices/waves-vocal-rider/).
+
 ## Keeping a vocal level steady without touching the mix
 <!-- role:intro -->
 <!-- pick:Waves Vocal Rider -->

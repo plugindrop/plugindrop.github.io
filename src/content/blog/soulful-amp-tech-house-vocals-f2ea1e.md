@@ -3,7 +3,7 @@ title: "50% Off Soulful &amp; Tech House Vocals"
 description: "Soulful & Tech House Vocals is on sale at ADSR Sounds, with PluginDrop tracking showing the price at $112 $29. That $29 price matches the lowest and..."
 pubDate: "2026-11-20T03:00:22Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e"
+affiliate: "https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e&chan=art"
 heroImage: "/images/soulful-amp-tech-house-vocals-f2ea1e.jpg"
 score: 7.58
 rawScore: 7.58
@@ -15,7 +15,7 @@ saleExpiry: "2026-12-20"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Soulful & Tech House Vocals is on sale at ADSR Sounds, with PluginDrop tracking showing the price at ~~$112~~ $29. That $29 price matches the lowest and typical sale price recorded across 31 observations since late 2023. [Get Soulful & Tech House Vocals at ADSR Sounds](https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e).
+**TL;DR:** Soulful & Tech House Vocals is on sale at ADSR Sounds, with PluginDrop tracking showing the price at ~~$112~~ $29. That $29 price matches the lowest and typical sale price recorded across 31 observations since late 2023. [Get Soulful & Tech House Vocals](https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e&chan=art).
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale
@@ -43,7 +43,7 @@ Skip this if your production style sits outside house and tech house, since the 
 
 ## Pricing and deal details
 
-PluginDrop has tracked Soulful & Tech House Vocals since November 19, 2023, logging 31 price observations over that span. The lowest price recorded in that window is $29, which matches the typical sale price also seen at $29. The regular price sits at $112. [Get it at ADSR Sounds](https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e) while the $29 price is live, and check the product page for the current price before buying, since sale windows can close without notice.
+PluginDrop has tracked Soulful & Tech House Vocals since November 19, 2023, logging 31 price observations over that span. The lowest price recorded in that window is $29, which matches the typical sale price also seen at $29. The regular price sits at $112. [Get it](https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e&chan=art) while the $29 price is live, and check the product page for the current price before buying, since sale windows can close without notice.
 
 ## FAQ
 

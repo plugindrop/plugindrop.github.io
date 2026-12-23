@@ -13,7 +13,7 @@ xText: "elastiquepitch v2.5 just dropped at 30% off. if you're doing any tempo o
 draft: true
 saleExpiry: "2023-11-19"
 ---
-**TL;DR:** zplane's ElastiquePitch V2.5 is currently ~~$175.00~~ **$122.50** at Plugin Boutique, a 30% discount. If you need real-time pitch shifting or correction built on zplane's élastique engine, this is a straightforward way to pick it up below list price. [Get ElastiquePitch V2.5 at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/4185-ElastiquePitch-V2-5?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=elastiquepitch-v2-5-7d3be3&chan=art&data1=elastiquepitch-v2-5-7d3be3).
+**TL;DR:** zplane's ElastiquePitch V2.5 is currently ~~$175.00~~ **$122.50** at Plugin Boutique, a 30% discount. If you need real-time pitch shifting or correction built on zplane's élastique engine, this is a straightforward way to pick it up below list price. [Get ElastiquePitch V2.5](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/4185-ElastiquePitch-V2-5?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=elastiquepitch-v2-5-7d3be3&chan=art&data1=elastiquepitch-v2-5-7d3be3).
 
 ## Price Context (tracked by PluginDrop)
 - Tracked since 2023-11-19 (13 observations)
@@ -52,7 +52,7 @@ ElastiquePitch V2.5 is a real-time pitch shifting and correction plugin from zpl
 
 Plugin Boutique regularly runs percentage-based sales across its effects catalog, and 30% is a solid discount for a specialized pitch-processing tool.
 
-[Check the current deal price on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/4185-ElastiquePitch-V2-5?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=elastiquepitch-v2-5-7d3be3&chan=art&data1=elastiquepitch-v2-5-7d3be3).
+[Check the current deal price](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/4185-ElastiquePitch-V2-5?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=elastiquepitch-v2-5-7d3be3&chan=art&data1=elastiquepitch-v2-5-7d3be3).
 
 ## Alternatives at a Glance
 
@@ -81,7 +81,7 @@ A: Plugins sold through Plugin Boutique are typically perpetual licenses, but co
 
 $52.50 off a real-time pitch correction plugin built on a well-established engine is a clear win if this fits your workflow. The 30% discount brings it down to $122.50 from $175.00.
 
-[Grab ElastiquePitch V2.5 at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/4185-ElastiquePitch-V2-5?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=elastiquepitch-v2-5-7d3be3&chan=art&data1=elastiquepitch-v2-5-7d3be3).
+[Grab ElastiquePitch V2.5](https://www.pluginboutique.com/product/2-Effects/35-Pitch-Shifter/4185-ElastiquePitch-V2-5?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=elastiquepitch-v2-5-7d3be3&chan=art&data1=elastiquepitch-v2-5-7d3be3).
 
 ## Is This Deal Worth It?
 

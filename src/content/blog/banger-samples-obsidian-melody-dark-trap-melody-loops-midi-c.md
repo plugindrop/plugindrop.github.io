@@ -3,7 +3,7 @@ title: "40% Off Banger Samples Obsidian Melody Dark Trap Melody Loops Midi Colle
 description: "Banger Samples' Obsidian Melody Dark Trap Melody Loops MIDI Collection is currently 40% off at ADSR Sounds — drop from $17 to $10.20. If dark..."
 pubDate: "2026-06-17T04:25:28Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/banger-samples-obsidian-melody-dark-trap-melody-loops-midi-collection/?a_aid=plugindrop&data1=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&utm_source=plugindrop&utm_medium=article&utm_campaign=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c"
+affiliate: "https://www.adsrsounds.com/product/presets/banger-samples-obsidian-melody-dark-trap-melody-loops-midi-collection/?a_aid=plugindrop&data1=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&utm_source=plugindrop&utm_medium=article&utm_campaign=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&chan=art"
 heroImage: "/images/banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c.jpg"
 score: 7.38
 dealPrice: "$10.2"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-07-17"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Banger Samples' Obsidian Melody Dark Trap Melody Loops MIDI Collection is currently **40% off** at ADSR Sounds — drop from ~~$17~~ to **$10.20**. If dark, cinematic trap melodies are in your workflow, this is a low-risk entry point. [Grab it at ADSR Sounds here.](https://www.adsrsounds.com/product/presets/banger-samples-obsidian-melody-dark-trap-melody-loops-midi-collection/?a_aid=plugindrop&data1=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&utm_source=plugindrop&utm_medium=article&utm_campaign=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c)
+**TL;DR:** Banger Samples' Obsidian Melody Dark Trap Melody Loops MIDI Collection is currently **40% off** at ADSR Sounds — drop from ~~$17~~ to **$10.20**. If dark, cinematic trap melodies are in your workflow, this is a low-risk entry point. [Grab it here.](https://www.adsrsounds.com/product/presets/banger-samples-obsidian-melody-dark-trap-melody-loops-midi-collection/?a_aid=plugindrop&data1=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&utm_source=plugindrop&utm_medium=article&utm_campaign=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $17
@@ -64,7 +64,7 @@ A 40% discount on a sub-$20 pack is a solid deal percentage — the absolute dol
 
 > **Note:** Verify current pricing on the product page — deals can change without notice.
 
-](https://www.adsrsounds.com/product/presets/banger-samples-obsidian-melody-dark-trap-melody-loops-midi-collection/?a_aid=plugindrop&data1=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&utm_source=plugindrop&utm_medium=article&utm_campaign=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c)
+](https://www.adsrsounds.com/product/presets/banger-samples-obsidian-melody-dark-trap-melody-loops-midi-collection/?a_aid=plugindrop&data1=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&utm_source=plugindrop&utm_medium=article&utm_campaign=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&chan=art)
 
 ---
 
@@ -99,7 +99,7 @@ A: Refund policies for digital downloads vary — check ADSR Sounds' official te
 
 ~~$17~~ down to **$10.20** — 40% off a dark trap MIDI and loop collection is a straightforward pickup if the genre fits your sound. The MIDI inclusion alone justifies the price at this discount level.
 
-[Grab the Obsidian Melody Collection at ADSR Sounds before the price resets.](https://www.adsrsounds.com/product/presets/banger-samples-obsidian-melody-dark-trap-melody-loops-midi-collection/?a_aid=plugindrop&data1=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&utm_source=plugindrop&utm_medium=article&utm_campaign=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c)
+[Grab the Obsidian Melody Collection before the price resets.](https://www.adsrsounds.com/product/presets/banger-samples-obsidian-melody-dark-trap-melody-loops-midi-collection/?a_aid=plugindrop&data1=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&utm_source=plugindrop&utm_medium=article&utm_campaign=banger-samples-obsidian-melody-dark-trap-melody-loops-midi-c&chan=art)
 
 ## Related Guides
 

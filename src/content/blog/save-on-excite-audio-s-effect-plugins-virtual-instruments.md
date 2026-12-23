@@ -51,7 +51,7 @@ A: Excite Audio plugins are available in VST, VST3, AU, and AAX formats with M1/
 
  
 
-[See all Excite Audio deals at Plugin Boutique →](https://www.pluginboutique.com/manufacturers/322-Excite-Audio?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=save-on-excite-audio-s-effect-plugins-virtual-instruments&chan=art&data1=save-on-excite-audio-s-effect-plugins-virtual-instruments)
+[See all Excite Audio deals →](https://www.pluginboutique.com/manufacturers/322-Excite-Audio?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=save-on-excite-audio-s-effect-plugins-virtual-instruments&chan=art&data1=save-on-excite-audio-s-effect-plugins-virtual-instruments)
 
 ---
 

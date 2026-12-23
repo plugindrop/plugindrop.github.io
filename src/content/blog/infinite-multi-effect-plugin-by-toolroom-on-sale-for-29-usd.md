@@ -47,7 +47,7 @@ Infinite is a relatively niche release tied to a label brand rather than a major
 
 Sales on label-branded plugins like this don't follow the predictable quarterly schedule of major developers like FabFilter or iZotope — deals tend to appear less frequently and may not last long. Verify current pricing on the product page, as deals can change without notice.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/9129-Infinite?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=infinite-multi-effect-plugin-by-toolroom-on-sale-for-29-usd&chan=art&data1=infinite-multi-effect-plugin-by-toolroom-on-sale-for-29-usd)
+[Check current price](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/9129-Infinite?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=infinite-multi-effect-plugin-by-toolroom-on-sale-for-29-usd&chan=art&data1=infinite-multi-effect-plugin-by-toolroom-on-sale-for-29-usd)
 
 ---
 
@@ -79,7 +79,7 @@ A: It is a general multi-effect plugin, but its presets and design are oriented 
 ## Where to Buy
 
 At $29, Infinite offers a label-branded, dance-music-focused multi-effect processor at a price that's easy to justify for any electronic producer. 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/9129-Infinite?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=infinite-multi-effect-plugin-by-toolroom-on-sale-for-29-usd&chan=art&data1=infinite-multi-effect-plugin-by-toolroom-on-sale-for-29-usd)
+[Check current price](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/9129-Infinite?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=infinite-multi-effect-plugin-by-toolroom-on-sale-for-29-usd&chan=art&data1=infinite-multi-effect-plugin-by-toolroom-on-sale-for-29-usd)
 
 ---
 

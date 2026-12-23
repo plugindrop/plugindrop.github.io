@@ -3,7 +3,7 @@ title: "Outro Neptune Serum Bank"
 description: "Outro's Neptune bank is a set of custom patches built for Xfer Serum, currently listed at $19 on ADSR Sounds. It's aimed at producers who want ready-made..."
 pubDate: "2026-09-23T04:24:11Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/outro-neptune-serum-bank/?a_aid=plugindrop&data1=outro-neptune-serum-bank-c16555&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-neptune-serum-bank-c16555"
+affiliate: "https://www.adsrsounds.com/product/presets/outro-neptune-serum-bank/?a_aid=plugindrop&data1=outro-neptune-serum-bank-c16555&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-neptune-serum-bank-c16555&chan=art"
 heroImage: "/images/outro-neptune-serum-bank-c16555.jpg"
 score: 8.98
 dealPrice: "$12"
@@ -11,7 +11,7 @@ saleExpiry: "2026-10-23"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Outro's Neptune bank is a set of custom patches built for Xfer Serum, currently listed at $19 on [ADSR Sounds](https://www.adsrsounds.com/product/presets/outro-neptune-serum-bank/?a_aid=plugindrop&data1=outro-neptune-serum-bank-c16555&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-neptune-serum-bank-c16555). It's aimed at producers who want ready-made Serum starting points instead of programming sounds from scratch. No expiration is listed for this pricing, so there's no countdown pressure either way.
+**TL;DR:** Outro's Neptune bank is a set of custom patches built for Xfer Serum, currently listed at $19 on [the product page](https://www.adsrsounds.com/product/presets/outro-neptune-serum-bank/?a_aid=plugindrop&data1=outro-neptune-serum-bank-c16555&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-neptune-serum-bank-c16555&chan=art). It's aimed at producers who want ready-made Serum starting points instead of programming sounds from scratch. No expiration is listed for this pricing, so there's no countdown pressure either way.
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -63,7 +63,7 @@ A: Preset packs from ADSR Sounds are generally licensed for use in your own prod
 
 ## Should you buy now?
 
-At $19, Outro Neptune Serum Bank is a low-cost way to add a batch of Serum patches to your library. Since no price history or countdown is tied to this listing, the buying decision comes down to whether you use Serum regularly and want more starting-point patches on hand rather than timing a discount. If that fits your workflow, [grab it from ADSR Sounds](https://www.adsrsounds.com/product/presets/outro-neptune-serum-bank/?a_aid=plugindrop&data1=outro-neptune-serum-bank-c16555&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-neptune-serum-bank-c16555).
+At $19, Outro Neptune Serum Bank is a low-cost way to add a batch of Serum patches to your library. Since no price history or countdown is tied to this listing, the buying decision comes down to whether you use Serum regularly and want more starting-point patches on hand rather than timing a discount. If that fits your workflow, [grab it](https://www.adsrsounds.com/product/presets/outro-neptune-serum-bank/?a_aid=plugindrop&data1=outro-neptune-serum-bank-c16555&utm_source=plugindrop&utm_medium=article&utm_campaign=outro-neptune-serum-bank-c16555&chan=art).
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

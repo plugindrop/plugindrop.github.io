@@ -3,7 +3,7 @@ title: "ADSR Drum Machine — Studio-Ready Drum Kits ($49)"
 description: "ADSR Drum Machine is on sale for $49 at ADSR Sounds. Regular pricing wasn't listed in this deal alert, so verify the current list price on the product..."
 pubDate: "2026-07-29T17:03:26Z"
 tags: ["sale", "vst-plugin", "drums", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/software/adsr-drum-machine/?a_aid=plugindrop&data1=adsr-drum-machine-15d967&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-15d967"
+affiliate: "https://www.adsrsounds.com/product/software/adsr-drum-machine/?a_aid=plugindrop&data1=adsr-drum-machine-15d967&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-15d967&chan=art"
 heroImage: "/images/adsr-drum-machine-15d967_comfyui.png"
 aiImage: true
 score: 5.01
@@ -11,7 +11,7 @@ dealPrice: "$49"
 xText: "adsr dropped a new drum machine today. if you care about percussion sound design, this is worth spending 15 minutes on"
 draft: true
 ---
-**TL;DR:** ADSR Drum Machine is on sale for **$49** at ADSR Sounds. Regular pricing wasn't listed in this deal alert, so verify the current list price on the product page to see your exact savings. If you produce hip-hop, trap, lo-fi, or electronic music and want a dedicated drum plugin without building a sample library from scratch, this is worth a look. [Get the deal at ADSR Sounds](https://www.adsrsounds.com/product/software/adsr-drum-machine/?a_aid=plugindrop&data1=adsr-drum-machine-15d967&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-15d967).
+**TL;DR:** ADSR Drum Machine is on sale for **$49** at ADSR Sounds. Regular pricing wasn't listed in this deal alert, so verify the current list price on the product page to see your exact savings. If you produce hip-hop, trap, lo-fi, or electronic music and want a dedicated drum plugin without building a sample library from scratch, this is worth a look. [Get the deal](https://www.adsrsounds.com/product/software/adsr-drum-machine/?a_aid=plugindrop&data1=adsr-drum-machine-15d967&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-15d967&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -55,7 +55,7 @@ Specific feature lists can change between product updates, so treat the followin
 
 ADSR Sounds runs regular promotions across its catalog, so $49 may or may not represent a deep discount depending on the plugin's normal list price. Verify current pricing on the product page — deals can change without notice.
 
-[Check the $49 price at ADSR Sounds](https://www.adsrsounds.com/product/software/adsr-drum-machine/?a_aid=plugindrop&data1=adsr-drum-machine-15d967&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-15d967).
+[Check the $49 price](https://www.adsrsounds.com/product/software/adsr-drum-machine/?a_aid=plugindrop&data1=adsr-drum-machine-15d967&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-15d967&chan=art).
 
 ## Alternatives at a Glance
 
@@ -85,7 +85,7 @@ A: Standard plugin formats work across most major DAWs, but verify exact compati
 
 $49 gets you ADSR Drum Machine right now at ADSR Sounds. Confirm the regular price on the product page to see exactly how much you're saving before checkout.
 
-[Grab ADSR Drum Machine for $49](https://www.adsrsounds.com/product/software/adsr-drum-machine/?a_aid=plugindrop&data1=adsr-drum-machine-15d967&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-15d967).
+[Grab ADSR Drum Machine for $49](https://www.adsrsounds.com/product/software/adsr-drum-machine/?a_aid=plugindrop&data1=adsr-drum-machine-15d967&utm_source=plugindrop&utm_medium=article&utm_campaign=adsr-drum-machine-15d967&chan=art).
 
 ## Is This Deal Worth It?
 

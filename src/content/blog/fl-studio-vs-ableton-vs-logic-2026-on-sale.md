@@ -43,7 +43,7 @@ Buy now if you make beats, trap, house, or any electronic music—FL Studio's st
 
 ## Where to Get It
 
-**Get FL Studio at the current sale price:** [Visit Plugin Boutique](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=fl-studio-vs-ableton-vs-logic-2026-on-sale)
+**Get FL Studio at the current sale price:** [Browse the plugin catalog](https://www.pluginboutique.com/?a_aid=69cb95abe1763&chan=art&data1=fl-studio-vs-ableton-vs-logic-2026-on-sale)
 
 ## FAQ
 

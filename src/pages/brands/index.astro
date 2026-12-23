@@ -7,6 +7,7 @@ import priceData from '../../data/price_history.json';
 import copy from '../../data/deal_copy.json';
 import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
+import { capGroupedNotes } from '../../lib/dealDisplay.mjs';
 import { isListable } from '../../lib/dealHealthStore.ts';
 import { siteStats, brandStats } from '../../lib/siteStats.mjs';
 const { trackingSince } = siteStats(priceData);
@@ -79,6 +80,8 @@ const brandSummaries: BrandSummary[] = [...groups.entries()]
     onSaleNow: stats.get(brand)!.onSaleNow,
   }))
   .sort((a, b) => a.brand.localeCompare(b.brand));
+// Two picks per brand; the same sentence is capped across the whole page, in display order.
+const brandPicks = capGroupedNotes(brandSummaries.map(b => cards.filter(card => card.brand === b.brand && card.image.src).slice(0, 2)));
 
 const pageTitle = 'Browse Plugin Deals by Brand | PluginDrop';
 const pageDescription = `Browse tracked VST/AU plugin prices and deals by manufacturer — ${brandSummaries.length} brands, updated daily.`;
@@ -139,17 +142,17 @@ const pageDescription = `Browse tracked VST/AU plugin prices and deals by manufa
       <p class="page-intro">This directory groups every plugin in our price tracker by manufacturer. A brand is listed once it has enough tracked products to give a useful picture of its pricing. Each brand page shows list prices, typical sale prices, and the lowest price we have recorded for each product, and the count on each card shows how many products are currently priced below their regular price. The data comes from PluginDrop's own price tracking, which records prices from vendor and manufacturer product pages and sale announcements. Brand listings describe what we track; they are not rankings or recommendations. See <a href="/how-we-track-prices/">how we track prices</a> for the methodology and its limits.</p>
 
       <div class="brand-grid">
-        {brandSummaries.map((b) => (
+        {brandSummaries.map((b, bi) => (
           <section class="brand-group"><a href={`/brands/${b.slug}/`} class="brand-card">
             <p class="brand-name">{b.brand}</p>
             <p class="brand-meta">
               {b.tracked} products tracked<span class="sale-flag"> · {b.onSaleNow} on sale now</span>
             </p>
-          </a><div class="deal-grid">{cards.filter(card => card.brand === b.brand && card.image.src).slice(0, 2).map(card => <DealCard deal={card} variant="compact" />)}</div></section>
+          </a><div class="deal-grid">{brandPicks[bi].map(card => <DealCard deal={card} variant="compact" />)}</div></section>
         ))}
       </div>
 
-      <p class="trust-line">Prices checked daily. Automated tracking since <span data-tracking-since={trackingSince ?? ''}>{trackingSince}</span>.</p>
+      <p class="trust-line">Automated tracking since <span data-tracking-since={trackingSince ?? ''}>{trackingSince}</span>.</p>
     </main>
     <Footer />
   </body>

@@ -24,9 +24,9 @@ noindex: true
 
 | Plugin | Price | Best For | Get It |
 |--------|-------|----------|--------|
-| FabFilter Pro-Q 3 | $179 | Precision EQ, mastering, surgical cuts | [Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron) |
-| iZotope Neutron 4 | Superseded by Neutron 5 ($299) | AI-assisted mixing, full channel strip | [Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron) |
-| FabFilter Total Bundle | ~$899 | Complete FabFilter plugin suite | [Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron) |
+| FabFilter Pro-Q 3 | $179 | Precision EQ, mastering, surgical cuts | [FabFilter Pro-Q 4 (successor to Pro-Q 3)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron) |
+| iZotope Neutron 4 | Superseded by Neutron 5 ($299) | AI-assisted mixing, full channel strip | [iZotope Neutron 5 (successor to Neutron 4)](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron) |
+| FabFilter Total Bundle | ~$899 | Complete FabFilter plugin suite | [FabFilter Total Bundle](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron) |
 
 ---
 
@@ -55,7 +55,7 @@ Mid/Side and Left/Right processing modes are included, as is an EQ Match functio
 
 **Best for:** Engineers who demand transparent, artifact-free EQ with total manual control over every parameter.
 
-[→ Get FabFilter Pro-Q 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
+[→ Get FabFilter Pro-Q 4 (successor to Pro-Q 3)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
 
 ---
 
@@ -74,7 +74,7 @@ The standout feature unique to Neutron 4 is the Unmask tool, which detects frequ
 
 **Best for:** Producers and mixing engineers who want AI-guided starting points, frequency conflict detection, and a complete channel strip in a single plugin.
 
-[→ Get iZotope Neutron 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
+[→ Get iZotope Neutron 5 (successor to Neutron 4)](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
 
 ---
 
@@ -138,7 +138,7 @@ iZotope Neutron 4 (superseded by Neutron 5, listed at $299 by iZotope) bundles a
 - **Price:** $179
 - **Why upgrade:** The trial version is fully functional but time-limited. Purchasing the full license removes all restrictions and delivers a permanent, professional-grade EQ that integrates across every major DAW and plugin format — the one EQ you'll use on every session for the rest of your career.
 
-[→ Get FabFilter Pro-Q 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
+[→ Get FabFilter Pro-Q 4 (successor to Pro-Q 3)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
 
 ---
 
@@ -150,7 +150,7 @@ iZotope Neutron 4 (superseded by Neutron 5, listed at $299 by iZotope) bundles a
 - **Price:** $249
 - **Why upgrade:** The free Neutron Elements tier lacks the full AI Track Assistant, the Unmask feature, dynamic EQ, the exciter module, and the transient shaper — the exact features that make Neutron 4 worth owning. Upgrading to full Neutron 4 unlocks the complete intelligent mixing ecosystem.
 
-[→ Get iZotope Neutron 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
+[→ Get iZotope Neutron 5 (successor to Neutron 4)](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
 
 ---
 
@@ -162,7 +162,7 @@ iZotope Neutron 4 (superseded by Neutron 5, listed at $299 by iZotope) bundles a
 - **Price:** ~$899
 - **Why upgrade:** If you already own Pro-Q 3 and want to stay within the FabFilter ecosystem, the Total Bundle adds Pro-C 3 (compressor), Pro-MB (multiband compressor), Pro-L 2 (limiter), Pro-DS (de-esser), Saturn 2 (saturation/distortion), Timeless 3 (delay), Volcano 3 (filter), and all remaining FabFilter titles in one package.
 
-[→ Get FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
+[→ Get FabFilter Total Bundle](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
 
 ---
 
@@ -213,7 +213,7 @@ Without question. Pro-Q 3 remains the industry-standard parametric EQ across pro
 
 For pure EQ performance, FabFilter Pro-Q 3 remains the uncontested benchmark in 2026 — the plugin that every other EQ is measured against and the first one loaded on sessions at major studios worldwide. But if you're building a complete mixing workflow from scratch and value AI-guided decisions, a full channel strip, and intelligent frequency management across an entire session, iZotope Neutron 4 delivers more capability per dollar than anything else in its class. Buy Pro-Q 3 if you need the best EQ. Buy Neutron 4 if you need the best mixing suite.
 
-[→ Get FabFilter Pro-Q 3 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron) | [→ Get iZotope Neutron 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
+[→ Get FabFilter Pro-Q 4 (successor to Pro-Q 3)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron) | [→ Get iZotope Neutron 5 (successor to Neutron 4)](https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=69cb95abe1763&chan=art&data1=fabfilter-pro-q-3-vs-izotope-neutron)
 
 ---
 

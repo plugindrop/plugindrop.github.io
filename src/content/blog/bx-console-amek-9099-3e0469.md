@@ -86,7 +86,7 @@ A: This sale has ended. See the product page for current pricing.
 
 ## Should you buy now?
 
-This sale has ended. See the product page for current pricing. [Check the current price and deal terms at Plugin Boutique](https://www.pluginboutique.com/search?q=bx+console+AMEK+9099&a_aid=69cb95abe1763&chan=art&data1=bx-console-amek-9099-3e0469&utm_source=plugindrop&utm_medium=article&utm_campaign=bx-console-amek-9099-3e0469).
+This sale has ended. See the product page for current pricing. [Check the current price and deal terms](https://www.pluginboutique.com/search?q=bx+console+AMEK+9099&a_aid=69cb95abe1763&chan=art&data1=bx-console-amek-9099-3e0469&utm_source=plugindrop&utm_medium=article&utm_campaign=bx-console-amek-9099-3e0469).
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

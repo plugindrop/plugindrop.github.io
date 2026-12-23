@@ -58,7 +58,7 @@ A 25% discount is a meaningful window. Plugin Boutique runs periodic sales, but 
 
 Verify current pricing on the product page — deals can change.
 
-[Get FUSER for $60 at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/11102-FUSER?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fuser-29eac0&chan=art&data1=fuser-29eac0)
+[Get FUSER for $60](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/11102-FUSER?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fuser-29eac0&chan=art&data1=fuser-29eac0)
 
 ---
 
@@ -92,7 +92,7 @@ A: Refund and return policies vary. Check Plugin Boutique's terms of service and
 
 ## Get the Deal
 
-Twenty dollars off a dynamics processor with sound design credentials is a straightforward win — especially when 25% sales on individual plugins don't come around constantly. [Lock in FUSER at $60 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/11102-FUSER?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fuser-29eac0&chan=art&data1=fuser-29eac0) before the deal window closes.
+Twenty dollars off a dynamics processor with sound design credentials is a straightforward win — especially when 25% sales on individual plugins don't come around constantly. [Lock in FUSER at $60](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/11102-FUSER?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fuser-29eac0&chan=art&data1=fuser-29eac0) before the deal window closes.
 
 ## Related Guides
 

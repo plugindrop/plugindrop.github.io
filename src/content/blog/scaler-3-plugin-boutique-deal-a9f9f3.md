@@ -38,7 +38,7 @@ Scaler 3 is a music theory plugin by Plugin Boutique and Scaler Music, designed 
 
 Plugin Boutique also runs a loyalty points system that can reduce the effective cost. **Check the product page for current pricing — Plugin Boutique runs periodic sales and bundle events.**
 
-[Check Scaler 3 at Plugin Boutique](https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/14563-Scaler-3?utm_source=plugindrop&utm_medium=article&utm_campaign=scaler-3-plugin-boutique-deal-a9f9f3&a_aid=69cb95abe1763&chan=art&data1=scaler-3-plugin-boutique-deal-a9f9f3)
+[Check Scaler 3](https://www.pluginboutique.com/product/3-Studio-Tools/93-Music-Theory-Tools/14563-Scaler-3?utm_source=plugindrop&utm_medium=article&utm_campaign=scaler-3-plugin-boutique-deal-a9f9f3&a_aid=69cb95abe1763&chan=art&data1=scaler-3-plugin-boutique-deal-a9f9f3)
 
 ---
 

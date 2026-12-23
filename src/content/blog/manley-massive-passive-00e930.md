@@ -50,7 +50,7 @@ Verify current pricing on the product page, as deals can change without notice.
 
 Verify current pricing on the product page — deals can change.
 
-[→ Get Manley Massive Passive for $49 at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/11498-Manley-Massive-Passive?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=manley-massive-passive-00e930&chan=art&data1=manley-massive-passive-00e930)
+[→ Get Manley Massive Passive for $49](https://www.pluginboutique.com/product/2-Effects/16-EQ/11498-Manley-Massive-Passive?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=manley-massive-passive-00e930&chan=art&data1=manley-massive-passive-00e930)
 
 ---
 

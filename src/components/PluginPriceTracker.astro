@@ -6,6 +6,7 @@ import { SITE_TITLE } from '../consts';
 import programmaticPages from '../data/programmatic_pages.json';
 import { formatPrice, pbLink } from '../lib/priceUtils';
 import { slugifyProduct } from '../lib/indexPolicy.mjs';
+import { composeTrackerTitle } from '../lib/headline.mjs';
 import { allRows, categoryCounts, developers, last_updated, onSaleCount, totalTracked, CATEGORIES, PAGE_SIZE, pageCount, trackerPagePath } from '../lib/priceTracker';
 
 interface Props {
@@ -20,7 +21,7 @@ const sections = [
   { id: 'bundles', title: 'Plugin Bundles', label: 'Bundle' },
 ].map(section => ({ ...section, rows: pageRows.filter(row => row.section === section.id) }));
 const categories = [...new Set([...CATEGORIES, ...categoryCounts.keys()])];
-const title = `Plugin Bundle Price Tracker — VST Bundle Price History${page > 1 ? ` (Page ${page})` : ''} | ${SITE_TITLE}`;
+const title = composeTrackerTitle(totalTracked, page, SITE_TITLE);
 
 function fableVerdictLabel(verdict: 'good' | 'ok' | 'bad' | 'none', onSale: boolean): string {
   if (verdict === 'none') return 'WAIT';
@@ -43,7 +44,7 @@ const pageLD = {
   <head>
     <BaseHead
       title={title}
-      description="Track current and historical prices for major VST plugin bundles at Plugin Boutique: FabFilter, NI Komplete, iZotope, Arturia, Waves, Soundtoys. Updated weekly."
+      description={`Current prices and sale history for ${totalTracked} VST plugins and bundles: FabFilter, NI Komplete, iZotope, Arturia, Waves, Soundtoys and more.`}
     />
     <script type="application/ld+json" set:html={JSON.stringify(pageLD)} />
     <style>

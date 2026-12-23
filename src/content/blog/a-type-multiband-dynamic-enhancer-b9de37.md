@@ -38,7 +38,7 @@ A Type Multiband Dynamic Enhancer is an audio enhancement plugin available throu
 
 ---
 
-[Check current pricing and get the deal at Plugin Boutique.](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/15130-A-Type-Multiband-Dynamic-Enhancer?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=a-type-multiband-dynamic-enhancer-b9de37&chan=art&data1=a-type-multiband-dynamic-enhancer-b9de37)
+[Check current pricing and get the deal.](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/15130-A-Type-Multiband-Dynamic-Enhancer?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=a-type-multiband-dynamic-enhancer-b9de37&chan=art&data1=a-type-multiband-dynamic-enhancer-b9de37)
 
 ---
 
@@ -69,7 +69,7 @@ A: Multiband dynamic enhancers are commonly used on both individual tracks and t
 
 ## Where to Buy
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/15130-A-Type-Multiband-Dynamic-Enhancer?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=a-type-multiband-dynamic-enhancer-b9de37&chan=art&data1=a-type-multiband-dynamic-enhancer-b9de37)
+[Check current price](https://www.pluginboutique.com/product/2-Effects/42-Enhancer/15130-A-Type-Multiband-Dynamic-Enhancer?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=a-type-multiband-dynamic-enhancer-b9de37&chan=art&data1=a-type-multiband-dynamic-enhancer-b9de37)
 
 ---
 

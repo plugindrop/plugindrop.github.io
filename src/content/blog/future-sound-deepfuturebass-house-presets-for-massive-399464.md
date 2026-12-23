@@ -3,7 +3,7 @@ title: "41% Off Future Sound Deepfuturebass House Presets For Massive"
 description: "Future Sound's Deepfuturebass House Presets for Massive is down 41% at ADSR Sounds — $39 $23.03. That's a solid discount on a dedicated deep future bass"
 pubDate: "2026-05-01T14:24:30Z"
 tags: ["sale", "preset-pack", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/massive-presets/future-sound-deepfuturebass-house-presets-for-massive/?a_aid=plugindrop&data1=future-sound-deepfuturebass-house-presets-for-massive-399464&utm_source=plugindrop&utm_medium=article&utm_campaign=future-sound-deepfuturebass-house-presets-for-massive-399464"
+affiliate: "https://www.adsrsounds.com/product/massive-presets/future-sound-deepfuturebass-house-presets-for-massive/?a_aid=plugindrop&data1=future-sound-deepfuturebass-house-presets-for-massive-399464&utm_source=plugindrop&utm_medium=article&utm_campaign=future-sound-deepfuturebass-house-presets-for-massive-399464&chan=art"
 heroImage: "/images/future-sound-deepfuturebass-house-presets-for-massive-399464.png"
 score: 8.04
 dealPrice: "$23.03"
@@ -12,7 +12,7 @@ discount: "41% OFF"
 xText: "these deepfuturebass presets for massive sit in a dark mix like butter — 41% off rn. rare price on something that actually works"
 draft: true
 ---
-**TL;DR:** Future Sound's Deepfuturebass House Presets for Massive is down 41% at ADSR Sounds — ~~$39~~ **$23.03**. That's a solid discount on a dedicated deep future bass and house preset library for NI Massive. [Grab the deal here.](https://www.adsrsounds.com/product/massive-presets/future-sound-deepfuturebass-house-presets-for-massive/?a_aid=plugindrop&data1=future-sound-deepfuturebass-house-presets-for-massive-399464&utm_source=plugindrop&utm_medium=article&utm_campaign=future-sound-deepfuturebass-house-presets-for-massive-399464)
+**TL;DR:** Future Sound's Deepfuturebass House Presets for Massive is down 41% at ADSR Sounds — ~~$39~~ **$23.03**. That's a solid discount on a dedicated deep future bass and house preset library for NI Massive. [Grab the deal here.](https://www.adsrsounds.com/product/massive-presets/future-sound-deepfuturebass-house-presets-for-massive/?a_aid=plugindrop&data1=future-sound-deepfuturebass-house-presets-for-massive-399464&utm_source=plugindrop&utm_medium=article&utm_campaign=future-sound-deepfuturebass-house-presets-for-massive-399464&chan=art)
 
 ---
 
@@ -51,7 +51,7 @@ A 41% discount is a meaningful cut for a preset pack at this price tier. ADSR So
 
 Note: Verify current pricing on the product page — deals can change.
 
-[Get the deal at ADSR Sounds](https://www.adsrsounds.com/product/massive-presets/future-sound-deepfuturebass-house-presets-for-massive/?a_aid=plugindrop&data1=future-sound-deepfuturebass-house-presets-for-massive-399464&utm_source=plugindrop&utm_medium=article&utm_campaign=future-sound-deepfuturebass-house-presets-for-massive-399464)
+[Get the deal](https://www.adsrsounds.com/product/massive-presets/future-sound-deepfuturebass-house-presets-for-massive/?a_aid=plugindrop&data1=future-sound-deepfuturebass-house-presets-for-massive-399464&utm_source=plugindrop&utm_medium=article&utm_campaign=future-sound-deepfuturebass-house-presets-for-massive-399464&chan=art)
 
 ---
 
@@ -85,7 +85,7 @@ A: Since these are presets for Massive, they work in any DAW that supports Massi
 
 ## Get the Deal
 
-41% off drops this genre-focused Massive library to just $23.03 — a straightforward price for deep future bass-ready sound design. [Grab the Deepfuturebass pack at ADSR Sounds before the deal expires.](https://www.adsrsounds.com/product/massive-presets/future-sound-deepfuturebass-house-presets-for-massive/?a_aid=plugindrop&data1=future-sound-deepfuturebass-house-presets-for-massive-399464&utm_source=plugindrop&utm_medium=article&utm_campaign=future-sound-deepfuturebass-house-presets-for-massive-399464)
+41% off drops this genre-focused Massive library to just $23.03 — a straightforward price for deep future bass-ready sound design. [Grab the Deepfuturebass pack before the deal expires.](https://www.adsrsounds.com/product/massive-presets/future-sound-deepfuturebass-house-presets-for-massive/?a_aid=plugindrop&data1=future-sound-deepfuturebass-house-presets-for-massive-399464&utm_source=plugindrop&utm_medium=article&utm_campaign=future-sound-deepfuturebass-house-presets-for-massive-399464&chan=art)
 
 ---
 

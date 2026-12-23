@@ -63,7 +63,7 @@ Half-price sales on flagship synths at this tier don't happen constantly. Kilohe
 
 > Verify current pricing on the product page — deals can change.
 
-[Get Phase Plant for $99 at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=phase-plant-226633&chan=art&data1=phase-plant-226633)
+[Get Phase Plant for $99 →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=phase-plant-226633&chan=art&data1=phase-plant-226633)
 
 ---
 
@@ -99,7 +99,7 @@ A: Refund terms vary — check Plugin Boutique's official policy before purchasi
 
 Phase Plant at ~~$199~~ **$99** is a 50% saving on a synthesis tool built for serious sound design. The multi-engine architecture and Snapin integration set it apart at this price point.
 
-[Claim 50% off Phase Plant at Plugin Boutique →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=phase-plant-226633&chan=art&data1=phase-plant-226633)
+[Claim 50% off Phase Plant →](https://www.pluginboutique.com/product/1-Instruments/4-Synth/5391-Phase-Plant?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=phase-plant-226633&chan=art&data1=phase-plant-226633)
 
 ## Related Guides
 

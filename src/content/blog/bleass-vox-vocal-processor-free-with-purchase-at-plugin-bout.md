@@ -57,7 +57,7 @@ This is a **June 2026 promotion** — BLEASS Vox is added to your account when y
 
 Note: Verify current pricing and deal eligibility on the product page — deals can change.
 
-**[Claim BLEASS Vox free with your next Plugin Boutique purchase →](https://www.pluginboutique.com/products/11909-BLEASS-Vox?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bleass-vox-vocal-processor-free-with-purchase-at-plugin-bout&chan=art&data1=bleass-vox-vocal-processor-free-with-purchase-at-plugin-bout)**
+**[Claim BLEASS Vox free with your next purchase →](https://www.pluginboutique.com/products/11909-BLEASS-Vox?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bleass-vox-vocal-processor-free-with-purchase-at-plugin-bout&chan=art&data1=bleass-vox-vocal-processor-free-with-purchase-at-plugin-bout)**
 
 ---
 
@@ -93,7 +93,7 @@ A: Supported plugin formats and system requirements are listed on the product pa
 
 Free is free — $39 back in your pocket just for making a purchase you were probably going to make anyway. June is the window; don't let it close without picking this up.
 
-**[Add BLEASS Vox to your cart for free at Plugin Boutique →](https://www.pluginboutique.com/products/11909-BLEASS-Vox?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bleass-vox-vocal-processor-free-with-purchase-at-plugin-bout&chan=art&data1=bleass-vox-vocal-processor-free-with-purchase-at-plugin-bout)**
+**[Add BLEASS Vox to your cart for free →](https://www.pluginboutique.com/products/11909-BLEASS-Vox?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=bleass-vox-vocal-processor-free-with-purchase-at-plugin-bout&chan=art&data1=bleass-vox-vocal-processor-free-with-purchase-at-plugin-bout)**
 
 ## Related Guides
 

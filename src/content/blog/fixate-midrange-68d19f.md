@@ -57,7 +57,7 @@ A 43% discount is a meaningful reduction — not the kind of token "10% off" sal
 
 *Verify current pricing on the product page — deals can change.*
 
-[Get Fixate Midrange for $79 at Plugin Boutique →](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17321-Fixate-Midrange?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fixate-midrange-68d19f&chan=art&data1=fixate-midrange-68d19f)
+[Get Fixate Midrange for $79 →](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17321-Fixate-Midrange?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fixate-midrange-68d19f&chan=art&data1=fixate-midrange-68d19f)
 
 ---
 
@@ -91,7 +91,7 @@ A: Check the product page for full license terms. Plugin Boutique typically list
 
 ## Get the Deal
 
-Forty-three percent off a specialized dynamics tool is a real discount — $60 saved, $79 out the door. [Grab Fixate Midrange at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17321-Fixate-Midrange?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fixate-midrange-68d19f&chan=art&data1=fixate-midrange-68d19f) while the sale price holds.
+Forty-three percent off a specialized dynamics tool is a real discount — $60 saved, $79 out the door. [Grab Fixate Midrange](https://www.pluginboutique.com/product/2-Effects/71-Dynamics-Processor/17321-Fixate-Midrange?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fixate-midrange-68d19f&chan=art&data1=fixate-midrange-68d19f) while the sale price holds.
 
 ## Related Guides
 

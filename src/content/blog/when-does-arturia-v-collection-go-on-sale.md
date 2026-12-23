@@ -48,7 +48,7 @@ heroImage: '/images/when-does-arturia-v-collection-go-on-sale.jpg'
 > **Buying tip:** Key insider tip: if you own even one Arturia product (including free Analog Lab), you may qualify for upgrade pricing that can bring V Collection down to $149. Arturia Week in January is often overlooked but consistently has the same prices as Summer/BF. Regular price for new users is $599; BF and Summer consistently hit $299.
 
 
-**[Check current price on Plugin Boutique →](https://www.pluginboutique.com/search?q=V+Collection&a_aid=69cb95abe1763&chan=art&data1=when-does-arturia-v-collection-go-on-sale)**
+**[Check current price →](https://www.pluginboutique.com/search?q=V+Collection&a_aid=69cb95abe1763&chan=art&data1=when-does-arturia-v-collection-go-on-sale)**
 
 Plugin Boutique often matches official sale prices and gives you Virtual Cash back (typically 5%) on every purchase, redeemable on future orders.
 

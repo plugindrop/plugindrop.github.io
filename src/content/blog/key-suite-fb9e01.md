@@ -57,7 +57,7 @@ A $110 saving on a keyboard instrument suite is meaningful — that's money that
 
 Note: Verify current pricing on the product page — deals can change without notice.
 
-[Get Key Suite at the sale price on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/16200-Key-Suite?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=key-suite-fb9e01&chan=art&data1=key-suite-fb9e01)
+[Get Key Suite at the sale price](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/16200-Key-Suite?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=key-suite-fb9e01&chan=art&data1=key-suite-fb9e01)
 
 ---
 
@@ -93,7 +93,7 @@ A: Plugin Boutique's refund and returns policy is listed in their store terms �
 
 $110 off a keyboard instrument bundle is a straightforward saving — the math is simple and the discount is real. If keyboard sounds are a gap in your current library, this is a reasonable window to close it.
 
-[Grab Key Suite at 33% off on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/16200-Key-Suite?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=key-suite-fb9e01&chan=art&data1=key-suite-fb9e01)
+[Grab Key Suite at 33% off](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/16200-Key-Suite?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=key-suite-fb9e01&chan=art&data1=key-suite-fb9e01)
 
 ## Related Guides
 

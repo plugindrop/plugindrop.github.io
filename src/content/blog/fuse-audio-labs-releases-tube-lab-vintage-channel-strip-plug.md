@@ -36,7 +36,7 @@ Tube Lab is a new vintage channel strip plugin from Fuse Audio Labs, a developer
 - **Sound designers and experimenters** — The flexible module routing lets you rearrange the signal chain, opening up creative processing options.
  Fuse Audio Labs is a smaller developer, so historical sale data is limited — this intro pricing window may be the best deal for the foreseeable future. A fully functional 14-day trial is also available if you want to test before committing.
 
-Verify current pricing on the product page — deals can change. [Check current price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17093-Tube-Lab?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fuse-audio-labs-releases-tube-lab-vintage-channel-strip-plug&chan=art&data1=fuse-audio-labs-releases-tube-lab-vintage-channel-strip-plug)
+Verify current pricing on the product page — deals can change. [Check current price](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/17093-Tube-Lab?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=fuse-audio-labs-releases-tube-lab-vintage-channel-strip-plug&chan=art&data1=fuse-audio-labs-releases-tube-lab-vintage-channel-strip-plug)
 
 ## Alternatives at a Glance
 

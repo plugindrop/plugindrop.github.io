@@ -3,7 +3,7 @@ title: "60% Off Wa Production What About Tech House District"
 description: "Wa Production's What About Tech House District is currently 60% off at ADSR Sounds — drop from $29.90 to just $11.96. That's a solid window to add a"
 pubDate: "2026-04-22T01:12:08Z"
 tags: ["sale", "preset-pack", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/wa-production-what-about-tech-house-district/?a_aid=plugindrop&data1=wa-production-what-about-tech-house-district-3aee6c&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-tech-house-district-3aee6c"
+affiliate: "https://www.adsrsounds.com/product/presets/wa-production-what-about-tech-house-district/?a_aid=plugindrop&data1=wa-production-what-about-tech-house-district-3aee6c&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-tech-house-district-3aee6c&chan=art"
 heroImage: "/images/wa-production-what-about-tech-house-district-3aee6c.jpg"
 score: 4.95
 dealPrice: "$11.96"
@@ -12,7 +12,7 @@ discount: "60% OFF"
 xText: "the preset depth on WA's new tech house pack is architectural. like actual production-level sound design. 60% off on a new drop — never happens"
 draft: true
 ---
-**TL;DR:** Wa Production's What About Tech House District is currently 60% off at ADSR Sounds — drop from ~~$29.90~~ to just **$11.96**. That's a solid window to add a genre-specific preset pack to your tech house toolkit without the full price tag. [Grab the deal here.](https://www.adsrsounds.com/product/presets/wa-production-what-about-tech-house-district/?a_aid=plugindrop&data1=wa-production-what-about-tech-house-district-3aee6c&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-tech-house-district-3aee6c)
+**TL;DR:** Wa Production's What About Tech House District is currently 60% off at ADSR Sounds — drop from ~~$29.90~~ to just **$11.96**. That's a solid window to add a genre-specific preset pack to your tech house toolkit without the full price tag. [Grab the deal here.](https://www.adsrsounds.com/product/presets/wa-production-what-about-tech-house-district/?a_aid=plugindrop&data1=wa-production-what-about-tech-house-district-3aee6c&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-tech-house-district-3aee6c&chan=art)
 
 ---
 
@@ -52,7 +52,7 @@ At 60% off, this is a meaningful discount rather than a token markdown. Wa Produ
 
 > Deals can change without notice. Verify current pricing on the product page before purchasing.
 
-[Get What About Tech House District at $11.96 →](https://www.adsrsounds.com/product/presets/wa-production-what-about-tech-house-district/?a_aid=plugindrop&data1=wa-production-what-about-tech-house-district-3aee6c&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-tech-house-district-3aee6c)
+[Get What About Tech House District at $11.96 →](https://www.adsrsounds.com/product/presets/wa-production-what-about-tech-house-district/?a_aid=plugindrop&data1=wa-production-what-about-tech-house-district-3aee6c&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-tech-house-district-3aee6c&chan=art)
 
 ---
 
@@ -88,7 +88,7 @@ A: Refund and return policies vary by store. Check ADSR Sounds' terms directly f
 
 60% off brings What About Tech House District down to under $12 — a low-risk entry point for a genre-specific preset pack from an established developer. If tech house is on your production agenda, now's a reasonable time to move.
 
-[Claim the 60% Off Deal at ADSR Sounds →](https://www.adsrsounds.com/product/presets/wa-production-what-about-tech-house-district/?a_aid=plugindrop&data1=wa-production-what-about-tech-house-district-3aee6c&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-tech-house-district-3aee6c)
+[Claim the 60% Off Deal →](https://www.adsrsounds.com/product/presets/wa-production-what-about-tech-house-district/?a_aid=plugindrop&data1=wa-production-what-about-tech-house-district-3aee6c&utm_source=plugindrop&utm_medium=article&utm_campaign=wa-production-what-about-tech-house-district-3aee6c&chan=art)
 
 ---
 

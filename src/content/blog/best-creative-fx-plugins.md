@@ -183,7 +183,7 @@ System requirements call for a 64-bit machine with at least 8GB of RAM, though 1
 
 Last recorded sale: $74.50 on 2026-11-15.
 
-[View Output Portal on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/45-Granular-FX/5458-Portal?a_aid=69cb95abe1763&chan=art&data1=best-creative-fx-plugins)
+[View Output Portal](https://www.pluginboutique.com/product/2-Effects/45-Granular-FX/5458-Portal?a_aid=69cb95abe1763&chan=art&data1=best-creative-fx-plugins)
 
 [Watch Output Portal demo](https://www.youtube.com/watch?v=-tEGqUbdE-w)
 
@@ -255,7 +255,7 @@ This is the single most important plugin on this list to time correctly. Paying 
 
 **Best for:** Producers ready to invest in a creative effects toolkit that handles every workflow, not just one use case.
 
-[→ Get Soundtoys 5 (via Plugin Boutique)](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/15254-Soundtoys-5-5?a_aid=69cb95abe1763&chan=art&data1=best-creative-fx-plugins)
+[→ Get Soundtoys 5](https://www.pluginboutique.com/product/81-Bundles/89-Complete-Collection/15254-Soundtoys-5-5?a_aid=69cb95abe1763&chan=art&data1=best-creative-fx-plugins)
 
 ---
 
@@ -299,7 +299,7 @@ Snap Heap runs as a plugin inside any digital audio workstation that supports th
 
 This is best suited to producers who would rather construct their own modular effects chains from individual building blocks than rely on a ready-made signal path, since the ceiling on what Snap Heap can do rises directly with how many additional snapins are added to it over time.
 
-[View Kilohearts Snap Heap on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/2397-Snap-Heap?a_aid=69cb95abe1763&chan=art&data1=best-creative-fx-plugins)
+[View Kilohearts Snap Heap](https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/2397-Snap-Heap?a_aid=69cb95abe1763&chan=art&data1=best-creative-fx-plugins)
 
 [Watch Kilohearts Snap Heap demo](https://www.youtube.com/watch?v=7No8ZX4S160)
 

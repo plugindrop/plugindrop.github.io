@@ -3,7 +3,7 @@ title: "40% Off Black Octopus Deep House For Serum 2"
 description: "Black Octopus's Deep House for Serum 2 preset pack is currently $23.97, well under the $249 regular price PluginDrop has tracked for this listing. That's..."
 pubDate: "2026-10-19T17:23:19Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/black-octopus-deep-house-for-serum-2/?a_aid=plugindrop&data1=black-octopus-deep-house-for-serum-2-52dd2a&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-deep-house-for-serum-2-52dd2a"
+affiliate: "https://www.adsrsounds.com/product/presets/black-octopus-deep-house-for-serum-2/?a_aid=plugindrop&data1=black-octopus-deep-house-for-serum-2-52dd2a&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-deep-house-for-serum-2-52dd2a&chan=art"
 heroImage: "/images/black-octopus-deep-house-for-serum-2-52dd2a.jpg"
 score: 7.15
 rawScore: 7.15
@@ -14,7 +14,7 @@ saleExpiry: "2026-11-18"
 saleExpirySource: "fallback"
 draft: true
 ---
-**TL;DR:** Black Octopus's Deep House for Serum 2 preset pack is currently $23.97, well under the ~~$249~~ regular price PluginDrop has tracked for this listing. That's close to the $99 lowest price recorded across 4 tracked observations, which is why the current price is flagged as a buy. Grab it at [ADSR Sounds](https://www.adsrsounds.com/product/presets/black-octopus-deep-house-for-serum-2/?a_aid=plugindrop&data1=black-octopus-deep-house-for-serum-2-52dd2a&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-deep-house-for-serum-2-52dd2a) while the discount is live.
+**TL;DR:** Black Octopus's Deep House for Serum 2 preset pack is currently $23.97, well under the ~~$249~~ regular price PluginDrop has tracked for this listing. That's close to the $99 lowest price recorded across 4 tracked observations, which is why the current price is flagged as a buy. Grab it at [the product page](https://www.adsrsounds.com/product/presets/black-octopus-deep-house-for-serum-2/?a_aid=plugindrop&data1=black-octopus-deep-house-for-serum-2-52dd2a&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-deep-house-for-serum-2-52dd2a&chan=art) while the discount is live.
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -45,7 +45,7 @@ It's also not the right pick if you need genre-specific sounds like aggressive l
 
 PluginDrop has tracked this listing since 2025-03-20 across 4 price observations. The lowest price recorded in that window is $99, against a $249 regular price, and the current $23.97 price sits close to that $99 floor. For context on how often synth-category deals like this appear, 7.4% of 27 tracked Synth products were on sale in October 2026.
 
-Check the product page for current pricing before you buy, since tracked prices can shift between observations. You can jump straight to the listing at [ADSR Sounds](https://www.adsrsounds.com/product/presets/black-octopus-deep-house-for-serum-2/?a_aid=plugindrop&data1=black-octopus-deep-house-for-serum-2-52dd2a&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-deep-house-for-serum-2-52dd2a).
+Check the product page for current pricing before you buy, since tracked prices can shift between observations. You can jump straight to the listing at [the product page](https://www.adsrsounds.com/product/presets/black-octopus-deep-house-for-serum-2/?a_aid=plugindrop&data1=black-octopus-deep-house-for-serum-2-52dd2a&utm_source=plugindrop&utm_medium=article&utm_campaign=black-octopus-deep-house-for-serum-2-52dd2a&chan=art).
 
 <!-- deal-context-alternatives:start -->
 ## Cheaper options in the same category right now

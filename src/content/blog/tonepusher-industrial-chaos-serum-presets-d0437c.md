@@ -3,7 +3,7 @@ title: "40% Off Tonepusher Industrial Chaos Serum Presets"
 description: "Tonepusher's Industrial Chaos Serum presets are currently 40% off at ADSR Sounds — dropping from $15 to $9. That's a solid entry point for a pack..."
 pubDate: "2026-05-14T04:30:15Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/tonepusher-industrial-chaos-serum-presets/?a_aid=plugindrop&data1=tonepusher-industrial-chaos-serum-presets-d0437c&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-industrial-chaos-serum-presets-d0437c"
+affiliate: "https://www.adsrsounds.com/product/presets/tonepusher-industrial-chaos-serum-presets/?a_aid=plugindrop&data1=tonepusher-industrial-chaos-serum-presets-d0437c&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-industrial-chaos-serum-presets-d0437c&chan=art"
 heroImage: "/images/tonepusher-industrial-chaos-serum-presets-d0437c.jpg"
 score: 8.76
 dealPrice: "$9"
@@ -14,7 +14,7 @@ draft: true
 saleExpiry: "2026-06-13"
 saleExpirySource: "fallback"
 ---
-**TL;DR:** Tonepusher's Industrial Chaos Serum presets are currently 40% off at ADSR Sounds — dropping from ~~$15~~ to **$9**. That's a solid entry point for a pack targeting dark, industrial, and experimental sound design. [Grab it here while the deal is live.](https://www.adsrsounds.com/product/presets/tonepusher-industrial-chaos-serum-presets/?a_aid=plugindrop&data1=tonepusher-industrial-chaos-serum-presets-d0437c&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-industrial-chaos-serum-presets-d0437c)
+**TL;DR:** Tonepusher's Industrial Chaos Serum presets are currently 40% off at ADSR Sounds — dropping from ~~$15~~ to **$9**. That's a solid entry point for a pack targeting dark, industrial, and experimental sound design. [Grab it here while the deal is live.](https://www.adsrsounds.com/product/presets/tonepusher-industrial-chaos-serum-presets/?a_aid=plugindrop&data1=tonepusher-industrial-chaos-serum-presets-d0437c&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-industrial-chaos-serum-presets-d0437c&chan=art)
 
 ## Price Context (tracked by PluginDrop)
 - Regular: $15
@@ -54,7 +54,7 @@ Industrial Chaos is a Serum preset pack from Tonepusher, designed around the dar
 
 At $9, this is a low-risk purchase for a specialized sound palette. Tonepusher doesn't run sales constantly, so a 40% discount is worth noting if industrial and dark electronic sounds are already on your radar. Verify current pricing on the product page — deals can change.
 
-[→ Get Tonepusher Industrial Chaos at $9 on ADSR Sounds](https://www.adsrsounds.com/product/presets/tonepusher-industrial-chaos-serum-presets/?a_aid=plugindrop&data1=tonepusher-industrial-chaos-serum-presets-d0437c&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-industrial-chaos-serum-presets-d0437c)
+[→ Get Tonepusher Industrial Chaos at $9](https://www.adsrsounds.com/product/presets/tonepusher-industrial-chaos-serum-presets/?a_aid=plugindrop&data1=tonepusher-industrial-chaos-serum-presets-d0437c&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-industrial-chaos-serum-presets-d0437c&chan=art)
 
 ## Alternatives at a Glance
 
@@ -84,7 +84,7 @@ A: Check ADSR Sounds' official refund policy on their website for current terms.
 
 40% off brings Industrial Chaos down to $9 — a low barrier for a focused, genre-specific Serum preset pack. If dark, gritty sound design is part of your workflow, this is a practical grab at the current price.
 
-[→ Pick up Tonepusher Industrial Chaos for $9 at ADSR Sounds](https://www.adsrsounds.com/product/presets/tonepusher-industrial-chaos-serum-presets/?a_aid=plugindrop&data1=tonepusher-industrial-chaos-serum-presets-d0437c&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-industrial-chaos-serum-presets-d0437c)
+[→ Pick up Tonepusher Industrial Chaos for $9](https://www.adsrsounds.com/product/presets/tonepusher-industrial-chaos-serum-presets/?a_aid=plugindrop&data1=tonepusher-industrial-chaos-serum-presets-d0437c&utm_source=plugindrop&utm_medium=article&utm_campaign=tonepusher-industrial-chaos-serum-presets-d0437c&chan=art)
 
 ## Related Guides
 

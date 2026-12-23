@@ -47,7 +47,7 @@ Mirror is a niche, somewhat specialized tool, so large-scale community threads a
 
 Exact current pricing varies — **verify the live price on the product page**, as deals can update. 
 
-[Check the current sale price at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/8658-Mirror?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=save-60-on-mirror-reverse-negative-delay-by-united-plugins&chan=art&data1=save-60-on-mirror-reverse-negative-delay-by-united-plugins)
+[Check the current sale price](https://www.pluginboutique.com/product/2-Effects/10-Delay/8658-Mirror?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=save-60-on-mirror-reverse-negative-delay-by-united-plugins&chan=art&data1=save-60-on-mirror-reverse-negative-delay-by-united-plugins)
 
 ---
 
@@ -83,7 +83,7 @@ A: United Plugins often offers trial versions of their plugins — check the Plu
 
 If the sound design angle appeals, now is a reasonable time to move on it.
 
-[Save 60% on Mirror at Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/10-Delay/8658-Mirror?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=save-60-on-mirror-reverse-negative-delay-by-united-plugins&chan=art&data1=save-60-on-mirror-reverse-negative-delay-by-united-plugins)
+[Save 60% on Mirror](https://www.pluginboutique.com/product/2-Effects/10-Delay/8658-Mirror?a_aid=69cb95abe1763&utm_source=affiliate-bot&utm_medium=article&utm_campaign=save-60-on-mirror-reverse-negative-delay-by-united-plugins&chan=art&data1=save-60-on-mirror-reverse-negative-delay-by-united-plugins)
 
 ---
 

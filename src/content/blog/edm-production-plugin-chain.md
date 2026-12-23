@@ -65,7 +65,7 @@ Applied at moderate Depth on individual synth tracks or a group bus, OTT adds pe
 
 OTT compresses everything including mud and resonances you don't want amplified. A precise EQ stage after multiband compression lets you remove problem frequencies, carve space for each element, and apply transparent linear phase or dynamic EQ on the mix bus without introducing new artifacts. This is where mix clarity is built, not salvaged. The mid/side processing mode per individual band — not just globally — gives precise control over the stereo field without phase artifacts, which is essential when dealing with the wide unison layers that Serum produces.
 
-The spectrum analyzer renders at high resolution in real time, making frequency masking between kick, bass, and lead visible rather than purely audible. **Best for:** Mix bus cleanup, carving subfrequency space for kick and bass, removing OTT-induced resonances, mid/side width control on synth groups. [→ Get FabFilter Pro-Q 4 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=edm-production-plugin-chain)
+The spectrum analyzer renders at high resolution in real time, making frequency masking between kick, bass, and lead visible rather than purely audible. **Best for:** Mix bus cleanup, carving subfrequency space for kick and bass, removing OTT-induced resonances, mid/side width control on synth groups. [→ Get FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=edm-production-plugin-chain)
 
 ---
 
@@ -182,7 +182,7 @@ Pro-Q 4 also adds spectral dynamics for more precise and efficient treatment of 
 
 Last recorded sale: $105.00 on 2025-11-22.
 
-[View FabFilter Pro-Q 4 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=edm-production-plugin-chain)
+[View FabFilter Pro-Q 4](https://www.pluginboutique.com/product/2-Effects/16-EQ/14125-FabFilter-Pro-Q-4?a_aid=69cb95abe1763&chan=art&data1=edm-production-plugin-chain)
 
 [Watch FabFilter Pro-Q 4 demo](https://www.youtube.com/watch?v=IXWkViqU2K8)
 
@@ -229,7 +229,7 @@ On the compatibility side, Pro-L 2 runs on macOS 10.12 or higher, supporting bot
 
 Last recorded sale: $149.00 on 2026-10-16.
 
-[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=edm-production-plugin-chain)
+[View FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=edm-production-plugin-chain)
 
 [Watch FabFilter Pro-L 2 demo](https://www.youtube.com/watch?v=RSQoMiZkuGI)
 
@@ -252,7 +252,7 @@ Taken together, the bundle gives producers a single, unified source for every st
 
 Last recorded sale: $1069.00 on 2026-11-14.
 
-[View FabFilter Total Bundle on Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=edm-production-plugin-chain)
+[View FabFilter Total Bundle](https://www.pluginboutique.com/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle?a_aid=69cb95abe1763&chan=art&data1=edm-production-plugin-chain)
 
 [Watch FabFilter Total Bundle demo](https://www.youtube.com/watch?v=I5oyKXSkHeI)
 

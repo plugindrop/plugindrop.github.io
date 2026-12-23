@@ -3,7 +3,7 @@ title: "Ni Fm8 Bundle Birthday Sale"
 description: "ADSR Sounds is running a Birthday Sale on the NI FM8 Bundle, cutting the price from $200.99 to $24.99 — a 20% discount off the listed regular price..."
 pubDate: "2026-07-24T10:49:12Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "bundle", "music-production"]
-affiliate: "https://www.adsrsounds.com/product/presets/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-19cb78&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-19cb78"
+affiliate: "https://www.adsrsounds.com/product/presets/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-19cb78&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-19cb78&chan=art"
 heroImage: "/images/ni-fm8-bundle-birthday-sale-19cb78.jpg"
 score: 7.95
 dealPrice: "$24.99"
@@ -13,7 +13,7 @@ xText: "fm8 sounds like absolutely nothing else once it clicks. ni's birthday bu
 draft: true
 saleExpiry: "2024-03-13"
 ---
-**TL;DR:** ADSR Sounds is running a Birthday Sale on the NI FM8 Bundle, cutting the price from ~~$200.99~~ to $24.99 — a 20% discount off the listed regular price. That works out to under $25 for a full preset collection built for Native Instruments' FM8 synth. [Grab the NI FM8 Bundle at ADSR Sounds](https://www.adsrsounds.com/product/presets/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-19cb78&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-19cb78) while the sale is live.
+**TL;DR:** ADSR Sounds is running a Birthday Sale on the NI FM8 Bundle, cutting the price from ~~$200.99~~ to $24.99 — a 20% discount off the listed regular price. That works out to under $25 for a full preset collection built for Native Instruments' FM8 synth. [Grab the NI FM8 Bundle](https://www.adsrsounds.com/product/presets/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-19cb78&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-19cb78&chan=art) while the sale is live.
 
 ## Price Context (tracked by PluginDrop)
 - Tracked since 2024-03-13 (28 observations)
@@ -57,7 +57,7 @@ Verify the exact preset count, bank names, and file format on the product page b
 
 The listing shows a $200.99 regular price with a 20% "Birthday Sale" discount bringing it to $24.99. That gap between the full list price and the sale price suggests this is a deep promotional cut rather than a routine markdown.
 
-[See the current price on ADSR Sounds](https://www.adsrsounds.com/product/presets/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-19cb78&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-19cb78)
+[See the current price](https://www.adsrsounds.com/product/presets/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-19cb78&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-19cb78&chan=art)
 
 ## Alternatives at a Glance
 
@@ -85,7 +85,7 @@ A: FM8 presets typically load through the synth's native browser or preset menu.
 
 ## Get the Deal
 
-Under $25 for a full FM8 preset bundle, down from a $200.99 list price, is a meaningful cut for anyone already running FM8. [Get the NI FM8 Bundle at ADSR Sounds](https://www.adsrsounds.com/product/presets/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-19cb78&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-19cb78) while the Birthday Sale pricing holds.
+Under $25 for a full FM8 preset bundle, down from a $200.99 list price, is a meaningful cut for anyone already running FM8. [Get the NI FM8 Bundle](https://www.adsrsounds.com/product/presets/ni-fm8-bundle-birthday-sale/?a_aid=plugindrop&data1=ni-fm8-bundle-birthday-sale-19cb78&utm_source=plugindrop&utm_medium=article&utm_campaign=ni-fm8-bundle-birthday-sale-19cb78&chan=art) while the Birthday Sale pricing holds.
 
 ## Is This Deal Worth It?
 

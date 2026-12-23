@@ -12,7 +12,7 @@ discount: "78% OFF"
 xText: "new plugin at 78% off is basically unheard of. sparkle 2 just broke that rule. if this thing hits, it's the deal of the season"
 draft: true
 ---
-**TL;DR:** SPARKLE 2 is currently **$31.9** (~~$141.9~~) at Plugin Boutique — that's 78% off and over $110 in savings on a premium virtual instrument. Sales of this magnitude don't typically stick around, so [check the current deal at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/9807-SPARKLE-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=sparkle-2-ead0e6&chan=art&data1=sparkle-2-ead0e6) while it's live.
+**TL;DR:** SPARKLE 2 is currently **$31.9** (~~$141.9~~) at Plugin Boutique — that's 78% off and over $110 in savings on a premium virtual instrument. Sales of this magnitude don't typically stick around, so [check the current deal](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/9807-SPARKLE-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=sparkle-2-ead0e6&chan=art&data1=sparkle-2-ead0e6) while it's live.
 
 ---
 
@@ -72,7 +72,7 @@ A: Refund eligibility for digital software varies — review Plugin Boutique's t
 
 ## Get the Deal
 
-78% off puts SPARKLE 2 at a price that's hard to argue with for any producer building out their virtual instrument collection. [Grab SPARKLE 2 at Plugin Boutique for $31.9](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/9807-SPARKLE-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=sparkle-2-ead0e6&chan=art&data1=sparkle-2-ead0e6) — and confirm the deal is still live before you click through.
+78% off puts SPARKLE 2 at a price that's hard to argue with for any producer building out their virtual instrument collection. [Grab SPARKLE 2 for $31.9](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/9807-SPARKLE-2?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=sparkle-2-ead0e6&chan=art&data1=sparkle-2-ead0e6) — and confirm the deal is still live before you click through.
 
 ## Related Guides
 

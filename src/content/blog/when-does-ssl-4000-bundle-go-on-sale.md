@@ -78,7 +78,7 @@ Neither requires you to pay full MSRP — both live on permanent sale cycles —
 
 > **Buying tip:** Waves SSL 4000 Bundle MSRP is $499, but like all Waves products it's on perpetual sale. The $129 BF flash deal and ~$116 at Plugin Discounts represent the real market price. Never buy at $499. Unlike some other Waves products, this bundle isn't down to $29 territory — the SSL 4000 name commands a higher floor price due to brand licensing and prestige.
 
-**[Check current price on Plugin Boutique →](https://www.pluginboutique.com/product/81-bundles/39-effects-bundles/13326-ssl-4000-series-console-bundle?a_aid=69cb95abe1763&chan=art&data1=when-does-ssl-4000-bundle-go-on-sale)**
+**[Check current price →](https://www.pluginboutique.com/product/81-bundles/39-effects-bundles/13326-ssl-4000-series-console-bundle?a_aid=69cb95abe1763&chan=art&data1=when-does-ssl-4000-bundle-go-on-sale)**
 
 Plugin Boutique often matches official sale prices and gives you Virtual Cash back (typically 5%) on every purchase, redeemable on future orders — effectively stacking a small discount on top of whatever sale price you catch.
 

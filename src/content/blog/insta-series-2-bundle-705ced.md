@@ -42,7 +42,7 @@ The Insta Series 2 Bundle is a multi-instrument collection available exclusively
 
 > Note: Verify current pricing on the product page — deals can change without notice.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17166-Insta-Series-2-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=insta-series-2-bundle-705ced&chan=art&data1=insta-series-2-bundle-705ced)
+[Check current price](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17166-Insta-Series-2-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=insta-series-2-bundle-705ced&chan=art&data1=insta-series-2-bundle-705ced)
 
 ---
 
@@ -73,7 +73,7 @@ A: Compatibility details vary by instrument format. Verify DAW and OS requiremen
 
 ##  Deals at this discount depth don't stick around long.
 
-[Check current price at Plugin Boutique](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17166-Insta-Series-2-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=insta-series-2-bundle-705ced&chan=art&data1=insta-series-2-bundle-705ced)
+[Check current price](https://www.pluginboutique.com/product/81-Bundles/58-Instrument-Bundles/17166-Insta-Series-2-Bundle?a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=insta-series-2-bundle-705ced&chan=art&data1=insta-series-2-bundle-705ced)
 
 ---
 

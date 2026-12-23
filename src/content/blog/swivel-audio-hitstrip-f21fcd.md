@@ -39,7 +39,7 @@ Hitstrip is a channel strip plugin developed by Swivel Audio, available through 
 
 ---
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Swivel+Audio+Hitstrip&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=swivel-audio-hitstrip-f21fcd&chan=art&data1=swivel-audio-hitstrip-f21fcd)
+[→ Check current price](https://www.pluginboutique.com/search?q=Swivel+Audio+Hitstrip&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=swivel-audio-hitstrip-f21fcd&chan=art&data1=swivel-audio-hitstrip-f21fcd)
 
 ---
 
@@ -72,7 +72,7 @@ A: Plugin Boutique lists system requirements per product. Verify platform suppor
 
 At $71 — down from a regular price of $172 — this is one of the steeper percentage discounts you'll see on a dedicated channel strip plugin from an independent developer. The 59% reduction brings it into impulse-buy territory for producers who've been considering adding a channel strip to their workflow.
 
-[→ Check current price at Plugin Boutique](https://www.pluginboutique.com/search?q=Swivel+Audio+Hitstrip&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=swivel-audio-hitstrip-f21fcd&chan=art&data1=swivel-audio-hitstrip-f21fcd)
+[→ Check current price](https://www.pluginboutique.com/search?q=Swivel+Audio+Hitstrip&a_aid=69cb95abe1763&utm_source=plugindrop&utm_medium=article&utm_campaign=swivel-audio-hitstrip-f21fcd&chan=art&data1=swivel-audio-hitstrip-f21fcd)
 
 ---
 

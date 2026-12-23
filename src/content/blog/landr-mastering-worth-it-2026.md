@@ -115,7 +115,7 @@ If you want LANDR's engine inside your DAW, look at its separate Mastering Plugi
 
 ## Final Thoughts
 
-LANDR Mastering suits producers who prioritize throughput and workflow simplicity, especially if they bundle distribution into the same plan. If you want to keep editing the processing yourself, or you compare lifetime cost, a one-time plugin purchase such as iZotope Ozone 12 is the alternative; on list prices it overtakes LANDR Studio's starting plan after about 27 months. [→ Get iZotope Ozone 12 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15507-Ozone-12-Standard?a_aid=69cb95abe1763&chan=art&data1=landr-mastering-worth-it-2026)
+LANDR Mastering suits producers who prioritize throughput and workflow simplicity, especially if they bundle distribution into the same plan. If you want to keep editing the processing yourself, or you compare lifetime cost, a one-time plugin purchase such as iZotope Ozone 12 is the alternative; on list prices it overtakes LANDR Studio's starting plan after about 27 months. [→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15507-Ozone-12-Standard?a_aid=69cb95abe1763&chan=art&data1=landr-mastering-worth-it-2026)
 
 ---
 
@@ -268,7 +268,7 @@ iZotope Ozone 12 — The most complete AI-assisted mastering suite for DAW users
 
 - **Why consider it:** It runs inside your DAW, so every setting stays editable.
 
-[→ Get iZotope Ozone 12 (via Plugin Boutique)](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15507-Ozone-12-Standard?a_aid=69cb95abe1763&chan=art&data1=landr-mastering-worth-it-2026)
+[→ Get iZotope Ozone 12](https://www.pluginboutique.com/product/2-Effects/52-Mastering-Suite/15507-Ozone-12-Standard?a_aid=69cb95abe1763&chan=art&data1=landr-mastering-worth-it-2026)
 
 ---
 
@@ -291,7 +291,7 @@ It suits anyone who already has a mastering chain in place and wants a limiter t
 
 Last recorded sale: $149.00 on 2026-10-16.
 
-[View FabFilter Pro-L 2 on Plugin Boutique](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=landr-mastering-worth-it-2026)
+[View FabFilter Pro-L 2](https://www.pluginboutique.com/product/2-Effects/9-Limiter/3955-FabFilter-Pro-L-2?a_aid=69cb95abe1763&chan=art&data1=landr-mastering-worth-it-2026)
 
 [Watch FabFilter Pro-L 2 demo](https://www.youtube.com/watch?v=RSQoMiZkuGI)
 
