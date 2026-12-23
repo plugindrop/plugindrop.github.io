@@ -63,6 +63,8 @@ Splice works on a different model: you spend credits on samples and keep the fil
 
 ### Output Arcade — the paid route for playable loop kits
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/E6yHsT5WBEQ" title="How to Use Arcade by Output | Full Walkthrough" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 - **Developer:** Output
 - **Price:** Subscription (check the product page for current pricing)
 - **Why upgrade:** A plain loop folder cannot be played from a keyboard, re-triggered live, or reshaped with macros inside one interface. Arcade packages that workflow and keeps the catalog updated. No affiliate link is available for this plugin. Visit Output's website to see current plans. ## Full Comparison Table

@@ -22,6 +22,8 @@ For MIDI work, Logic Pro offers more advanced tools such as a notation-style sco
 
 <!-- role:intro -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/xBk_GVgfm1Y" title="What&#x27;s new in Ableton Live 12.4? | Feature Overview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Logic Pro and Ableton Live suit different kinds of producers rather than one simply being better than the other. Logic Pro appeals most to people working exclusively on a Mac, since a single purchase unlocks a very large collection of built-in instruments and effects that would otherwise be expensive to put together piece by piece.
 
 Ableton Live is built with live performance and flexible, modular sound design in mind, particularly through its Max for Live environment, which lets producers build custom tools without writing traditional code. Ableton is offered in several tiers that scale up in track limits, editing depth, and included instruments and effects, while Logic Pro is sold as one single purchase that only runs on Mac hardware.

@@ -130,6 +130,8 @@ MJUC jr is a stripped-down version of Klanghelm's acclaimed MJUC vari-mu compres
 
 <!-- pick:TDR Nova -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/1CHFv4mWQYM" title="Introduction to NOVA and NOVA GE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 TDR Nova — Free Dynamic EQ That Handles De-essing and Beyond
 
 - **Developer:** Tokyo Dawn Records

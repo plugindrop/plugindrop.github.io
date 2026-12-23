@@ -35,6 +35,8 @@ The recommendations here are grounded in developer documentation and specs. This
 
 <!-- pick:Transient Master -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Pa5b2V8Eabs" title="TRANSIENT MASTER | Native Instruments" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Transient Master — a free starting point
 
 - **Developer:** Native Instruments

@@ -30,6 +30,8 @@ This guide lays out where each tool performs best, where each one has limits, an
 
 <!-- pick:Celemony Melodyne 5 -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/RkQ2l5TWqeY" title="Melodyne 5: The basic workflow" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Celemony Melodyne 5 — Non-destructive, object-based pitch editing
 
 - **Developer:** Celemony

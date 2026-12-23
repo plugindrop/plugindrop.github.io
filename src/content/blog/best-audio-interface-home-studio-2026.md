@@ -28,6 +28,8 @@ The Focusrite Scarlett 2i2 (4th Gen) is a two-input audio interface suited to ho
 
 <!-- pick:Focusrite Scarlett Solo (4th Gen) -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/fpQmwZZQTX8" title="Focusrite Scarlett 4th Gen – Range Overview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Focusrite Scarlett Solo (4th Gen) — The right entry point for most solo producers
 
 - **Manufacturer:** Focusrite

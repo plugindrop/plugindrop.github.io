@@ -27,6 +27,8 @@ This page is based on published specifications and price records. It does not as
 
 <!-- pick:Image-Line's Lifetime Free Updates -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/YQ3SxZ11n8s" title="FL STUDIO 21.2 | What&#x27;s New?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Image-Line's Lifetime Free Updates
 
 - **Developer:** Image-Line

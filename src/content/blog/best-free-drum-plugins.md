@@ -76,6 +76,8 @@ High-quality acoustic drum samples with multiple velocity layers and round-robin
 
 <!-- pick:3. Sitala by Decomposer -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/f1E29OngC_E" title="Sitala 3: six knobs, sixteen pads, and now acoustic drums" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 3. Sitala by Decomposer
 
 **Type: Sample-based drum machine | Best for: Hip-hop, lo-fi, beat-making**

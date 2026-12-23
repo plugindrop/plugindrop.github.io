@@ -31,6 +31,8 @@ Splice sells two kinds of plans: a monthly sample subscription called Splice Sou
 
 ## Splice Sounds: The Sample Subscription
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/2-aSL0X9t3M" title="Level Up Your Arrangements Using Splice Sounds" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 - **Developer:** Splice
 - **Plans listed:** Creator (about 200 monthly downloads) and Sounds (about 100 monthly downloads)
 - **Catalog:** Full access to 3M+ sounds on both plans

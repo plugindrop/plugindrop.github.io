@@ -102,6 +102,8 @@ MTS-ESP ODDSOUND microtuning support is also built in for players working outsid
 
 <!-- pick:Pianoteq 8 (Modartt) -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/sOIqPTNyyf0" title="Pianoteq 8 released" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Pianoteq 8 (Modartt) — the physical modeling benchmark
 
 - **Developer:** Modartt

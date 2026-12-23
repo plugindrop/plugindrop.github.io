@@ -56,6 +56,8 @@ Splice Sounds is the dominant sample subscription by library size, and the credi
 
 <!-- pick:Splice Sounds Subscription -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/2-aSL0X9t3M" title="Level Up Your Arrangements Using Splice Sounds" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Splice Sounds Subscription — Largest library, credit-based precision purchasing
 
 - **Developer:** Splice

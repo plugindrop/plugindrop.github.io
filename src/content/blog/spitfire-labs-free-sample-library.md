@@ -14,6 +14,8 @@ score: 1.68
 
 ## What Is Spitfire Audio LABS?
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/gInaq24GHf0" title="Composing With LABS Modular Piano" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 LABS is Spitfire Audio's free instrument collection. Spitfire is one of the top orchestral and cinematic sample library developers — their paid products (BBC Symphony Orchestra, Albion, Chamber Strings) are used in film, TV, and game scoring worldwide. LABS gives away curated instruments in a free player. New LABS instruments are added regularly.
 
 ## Key Features

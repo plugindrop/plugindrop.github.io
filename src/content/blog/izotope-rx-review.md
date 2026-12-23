@@ -32,6 +32,8 @@ The current version of this audio repair software is RX 12, not RX 11. It comes 
 
 <!-- pick:RX 12 Elements ($99) -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/c00olPRn6oA" title="Introducing iZotope RX 12, every audio project made flawless | iZotope" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Six plugins: De-click, De-clip, De-hum, De-reverb, Voice De-noise and the Repair Assistant.
 
 ## RX 12 Standard ($399)

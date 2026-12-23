@@ -21,6 +21,8 @@ updatedDate: "2026-11-15"
 ## G-Series bus compression with dry/wet control
 <!-- role:product -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/_MAhfOUnZpM" title="SSL Native Bus Compressor V6.2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 SSL Native Bus Compressor 2 brings the SSL G-Series center-section bus compressor approach into a native plug-in. In plain terms, it is designed to process a full mix or other combined signal rather than only one isolated source. The aim is to make the parts of that signal work together as one.
 
 The plug-in provides attack, release, and compression-ratio controls, giving producers specific controls over how compression responds. It also adds features not found on the original hardware: dry/wet signal blending for parallel processing and a sidechain highpass filter.

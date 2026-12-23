@@ -50,6 +50,8 @@ It's dense software. Expect a real learning curve, and the interface hasn't had 
 
 <!-- pick:Keyscape -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/slYbmxaBo-I" title="Introducing Keyscape" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Keyscape — the deep-sampled keyboard library
 
 - **Developer:** Spectrasonics

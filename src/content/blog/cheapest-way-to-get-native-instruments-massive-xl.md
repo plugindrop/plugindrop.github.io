@@ -12,6 +12,8 @@ We track Native Instruments Massive XL's price history directly, so this is what
 
 ## Standalone price history
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Clok_r58WeA" title="Introducing Massive XL | Native Instruments" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 | Route | Price | Notes |
 |-------|-------|-------|
 | Full price | $199 | Rarely the best route |

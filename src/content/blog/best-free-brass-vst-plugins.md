@@ -30,6 +30,8 @@ For home producers working today, convincing brass sounds carry more weight than
 
 <!-- pick:BBC Symphony Orchestra Discover -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/pwiLvezaWWg" title="Walkthrough: BBC Symphony Orchestra Discover" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 BBC Symphony Orchestra Discover — A free brass section recorded at Maida Vale
 
 - **Developer:** Spitfire Audio

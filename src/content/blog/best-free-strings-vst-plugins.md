@@ -52,6 +52,8 @@ LABS is not a single plugin but a growing catalog of free instruments distribute
 
 <!-- pick:BBC Symphony Orchestra Discover -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/pwiLvezaWWg" title="Walkthrough: BBC Symphony Orchestra Discover" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 BBC Symphony Orchestra Discover — A Full Orchestra at No Cost
 
 - **Developer:** Spitfire Audio

@@ -30,6 +30,8 @@ The guide that follows looks at ten different options in total, ranging from fre
 
 <!-- pick:BBCSO Discover -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/pwiLvezaWWg" title="Walkthrough: BBC Symphony Orchestra Discover" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 BBCSO Discover — Best free orchestral starting point, full stop
 
 - **Developer:** Spitfire Audio

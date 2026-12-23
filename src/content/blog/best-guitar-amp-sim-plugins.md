@@ -45,6 +45,8 @@ Research date: 2026-11-08. Reviewed 12 source URLs (forum: 1, press: 6, vendor_d
 
 <!-- pick:Guitar Rig 7 Pro -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/RRcTI_xrM3Q" title="Guitar Rig 7 Pro walkthrough | Native Instruments" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 ## IK Multimedia AmpliTube 5
 
 <!-- role:pick -->

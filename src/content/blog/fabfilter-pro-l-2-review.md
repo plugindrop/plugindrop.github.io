@@ -36,6 +36,8 @@ Streaming normalization fundamentally changed what a mastering limiter needs to 
 
 <!-- pick:The Core Interface -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/oMJeWXtJODc" title="Introduction to FabFilter Pro-L 2 Limiter" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 The Core Interface — Deceptively Simple, Massively Deep
 
 - **Developer:** FabFilter

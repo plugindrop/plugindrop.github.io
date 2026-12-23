@@ -22,6 +22,8 @@ Tracked price history: [Soundtoys Tremolator](/plugin-prices/soundtoys-tremolato
 <!-- role:intro -->
 <!-- pick:Soundtoys Tremolator -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/86evkjVbK-M" title="Tremolator - Rhythmic Auto-Gating" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Tremolator is a plugin built to recreate the tremolo effect found in classic hardware units, applying rhythmic volume changes to a signal. It works well on guitar and piano parts, letting you shape a pulsing level pattern without reaching for old gear.
 
 At the center of the plugin sits the auto-gate, a mode that switches the modulation wave to a square shape so the effect behaves more like a rhythmic cutoff than a gentle swell. You can turn this on when you want sharper, choppier movement instead of a rounder wave.

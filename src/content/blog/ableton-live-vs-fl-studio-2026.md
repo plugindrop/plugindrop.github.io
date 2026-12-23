@@ -28,6 +28,8 @@ FL Studio's lower cost doesn't mean it does less. Its Producer Edition bundle in
 
 <!-- pick:FL Studio -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/S6PSYkXmKnY" title="Welcome to FL Studio | Learn FL Studio" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 FL Studio — Pattern-Based, Piano Roll First
 
 FL Studio organizes music around patterns: short clips of MIDI or audio that you arrange on the Playlist. Every pattern has its own Piano Roll, which is a core part of its pattern workflow. The step sequencer handles drum programming quickly, and the visual, color-coded interface is approachable without being limiting for experienced producers.

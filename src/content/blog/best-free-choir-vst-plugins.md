@@ -59,6 +59,8 @@ The known limitation is articulation breadth. You get sustained pads, swells, an
 
 <!-- pick:BBC Symphony Orchestra Discover -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/pwiLvezaWWg" title="Walkthrough: BBC Symphony Orchestra Discover" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 BBC Symphony Orchestra Discover — A Full Orchestra With Choir Included, Free
 
 - **Developer:** Spitfire Audio

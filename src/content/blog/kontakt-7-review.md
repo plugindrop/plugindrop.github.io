@@ -44,6 +44,8 @@ If you searched for Kontakt 7, note that Native Instruments now sells Kontakt 8 
 
 <!-- pick:Kontakt 8 Player -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/bTbFEv_PCwI" title="What’s new in Kontakt 8 | Native Instruments" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 ## Kontakt 8
 
 <!-- role:pick -->

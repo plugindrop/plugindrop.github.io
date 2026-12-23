@@ -74,6 +74,8 @@ Reaper's ReaScript API supports Lua, Python, and EEL2, allowing users to automat
 
 <!-- pick:Ableton Live -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/xBk_GVgfm1Y" title="What&#x27;s new in Ableton Live 12.4? | Feature Overview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Ableton Live — The Benchmark for Electronic Music Workflow
 
 - **Developer:** Ableton AG

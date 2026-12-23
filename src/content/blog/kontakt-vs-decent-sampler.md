@@ -57,6 +57,8 @@ For bedroom producers, this is the most frictionless free sampler available in 2
 
 <!-- pick:Kontakt 8 -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/jzs1d_Wf1jM" title="How to use everything in Kontakt 8 | Native Instruments" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Kontakt 8 — What you're actually buying
 
 - **Developer:** Native Instruments

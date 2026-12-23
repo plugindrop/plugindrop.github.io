@@ -35,6 +35,8 @@ Taken together, these plugins show that a limited budget is no longer a real obs
 
 <!-- pick:TDR Kotelnikov -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Cpokm0j1DXQ" title="Introduction to Kotelnikov and Kotelnikov GE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 TDR Kotelnikov — The gold standard in free transparent compression
 
 - **Developer:** Tokyo Dawn Records

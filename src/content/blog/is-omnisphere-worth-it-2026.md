@@ -37,6 +37,8 @@ This guide is for producers seriously weighing the purchase: those working in sy
 
 ## What Omnisphere Is
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Gu44gDmhAzg" title="Introducing Omnisphere 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 > **Version note (checked 2026-10-01):** Spectrasonics' official Omnisphere page now lists Omnisphere 3 as the current version, replacing Omnisphere 2, with upgrades available to Omnisphere 1 and 2 owners and full backwards compatibility. The prices and details in this article were written for Omnisphere 2 and have not been re-verified for Omnisphere 3, so check the Spectrasonics webstore for current pricing. Spectrasonics' developer documentation confirms the engine supports over 14,000 factory patches, user-importable audio as oscillator sources, and the Hardware Synth Integration system covering hundreds of supported hardware synthesizers. The install footprint is approximately 64GB for the base library. This character is attributed to the quality of the underlying sample sources and Spectrasonics' proprietary psychoacoustic processing, rather than any single synthesis feature being technically unique. **Best for:** Film composers, sync licensing producers, ambient and cinematic electronic music producers. [spectrasonics.net (official)](https://www.spectrasonics.net/products/omnisphere/)
 
 ---

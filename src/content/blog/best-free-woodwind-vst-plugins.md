@@ -32,6 +32,8 @@ This guide is aimed at producers working in orchestral, cinematic, lo-fi, and hy
 
 <!-- pick:BBC Symphony Orchestra Discover -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/pwiLvezaWWg" title="Walkthrough: BBC Symphony Orchestra Discover" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 BBC Symphony Orchestra Discover — The Definitive Free Woodwind Starting Point
 
 - **Developer:** Spitfire Audio

@@ -28,6 +28,8 @@ It's worth separating two different things that often get grouped together under
 
 <!-- pick:Chow Tape Model -->
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/ISeYhK1hpyg" title="CHOW Tape Plugin Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 Chow Tape Model — Physics-based tape modeling the free tier shouldn't have
 
 **Developer facts:** os: [Windows 7](https://chowdsp.com/products.html); formats: [VST3, AU, CLAP, AAX](https://chowdsp.com/products.html).

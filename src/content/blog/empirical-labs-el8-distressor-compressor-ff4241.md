@@ -29,7 +29,7 @@ Dist 2 and Dist 3 modes sit alongside the ratio control, adding even-order or co
 A demo video titled "UAD's Swiss Army Knife | EL8 Distressor Compressor" walks through these controls. Activation runs through a free iLok account, using either iLok Cloud for online systems or a physical iLok USB for offline ones.
 
 <!-- deal-context-video:start -->
-<iframe src="https://www.youtube.com/embed/-pAuHW4qMpI" title="UAD&#x27;s Swiss Army Knife | EL8 Distressor Compressor" frameborder="0" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/eoYXElx35E4" title="Introducing the UAD Empirical Labs EL8 Distressor Plug-In" frameborder="0" allowfullscreen></iframe>
 
 *UAD's Swiss Army Knife | EL8 Distressor Compressor*
 <!-- deal-context-video:end -->

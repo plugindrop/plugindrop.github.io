@@ -17,6 +17,8 @@ This guide only lists free piano options whose "free" status we could confirm on
 
 ## The Picks
 
+<div class="video-embed"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/njEZAfT5RGY" title="How to use the free Kontakt Player | Native Instruments" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 | Plugin | Price | Type | Best for | Link |
 |--------|-------|------|----------|------|
 | Kontakt 8 Player (Piano Uno) | Free | Sampled concert grand | A ready-made grand piano in the free Kontakt Player | [Official Site](https://www.native-instruments.com/products/kontakt-player) |
