@@ -5,6 +5,12 @@ import { isPricePageIndexable, slugifyProduct } from './indexPolicy.mjs';
 import { listPriceTrust, healthOf, isDealRemoved } from './dealTrust.mjs';
 import { healthStatuses as health } from './dealHealthStore.ts';
 import { discountFloor } from './dealDisplay.mjs';
+import dealCopy from '../data/deal_copy.json';
+import productContent from '../data/product_content.json';
+import { taglineForProduct } from './dealCopy.mjs';
+import { detectBrand } from './brands.mjs';
+import { kindFor } from './cardSupport.mjs';
+import { trackerSection, productLine } from './trackerCard.mjs';
 
 // deal_health.json (missing or older than 48h -> ignored) comes from the shared store.
 
@@ -150,6 +156,7 @@ interface Row {
   lowestDate: string | null;
   searchText: string;
   ends: string | null;
+  line: string | null;
 }
 
 function buildRow(name: string, bundle: BundleData, isBundleSection: boolean): Row {
@@ -159,12 +166,15 @@ function buildRow(name: string, bundle: BundleData, isBundleSection: boolean): R
   const removed = isDealRemoved(status); // sale over or store link dead: show the regular price only
   const sale = removed ? null : (latest?.sale ?? null);
   const trust = listPriceTrust(bundle, regular ?? 0);
-  const developer = detectDeveloper(name, bundle.notes);
+  const developer = detectDeveloper(name, bundle.notes) ?? detectBrand(name, bundle.notes);
+  const category = bundle.category ?? inferCategory(name, bundle.notes, bundle.pb_url, isBundleSection);
+  const section = trackerSection({ inBundleMap: isBundleSection, category, kindId: kindFor({ pbUrl: bundle.pb_url, category })?.id });
   return {
     name,
     slug: slugifyProduct(name),
-    section: isBundleSection ? "bundles" : "individual",
-    category: bundle.category ?? inferCategory(name, bundle.notes, bundle.pb_url, isBundleSection),
+    section,
+    category,
+    line: productLine({ section, tagline: taglineForProduct(name, dealCopy), content: (productContent as Record<string, any>)[name], pbUrl: bundle.pb_url, category, health: status }),
     developer,
     bundle,
     current: sale ?? regular,

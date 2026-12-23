@@ -1,4 +1,5 @@
 ---
+import { listPriceTrust } from '../lib/dealTrust.mjs';
 import type { CollectionEntry } from 'astro:content';
 import { pdAttr } from '../lib/interestTaxonomy.mjs';
 import { isTagPageIndexable, slugifyTag } from '../lib/indexPolicy.mjs';
@@ -135,7 +136,7 @@ const dealSource = affiliate ? getDealSource(affiliate) : '';
 // static frontmatter copy. Exact-match only — see articleDeal.mjs.
 const priceData = priceDataRaw as { last_updated: string; bundles: Record<string, PriceEntry>; plugins?: Record<string, PriceEntry> };
 const _allTrackerEntries = { ...priceData.bundles, ...(priceData.plugins ?? {}) };
-const _maxLiveOff = Math.max(0, ...Object.values(_allTrackerEntries).filter(entry => dealState(entry, Date.now()) === 'live').map(entry => { const checked = [...(entry.history ?? [])].filter(row => ['auto_check', 'live_check'].includes(row.source)).sort((a,b) => a.date.localeCompare(b.date)).at(-1); return pctOff(checked?.sale ?? null, checked?.regular ?? null); }));
+const _maxLiveOff = Math.max(0, ...Object.values(_allTrackerEntries).filter(entry => dealState(entry, Date.now()) === 'live').map(entry => { const checked = [...(entry.history ?? [])].filter(row => ['auto_check', 'live_check'].includes(row.source)).sort((a,b) => a.date.localeCompare(b.date)).at(-1); return listPriceTrust(entry, checked?.regular ?? 0) === 'ok' ? pctOff(checked?.sale ?? null, checked?.regular ?? null) : 0; }));
 const _catalog = (postCatalogMap as Record<string, { kind: string; products: string[] }>)[currentSlug];
 const _catalogProducts = _catalog?.products ?? [];
 const _vendorIds = (postVendorMap as Record<string, string[]>)[currentSlug] ?? [];
@@ -1548,7 +1549,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 			</div>
 		) : (
 			<div class="sticky-cta sticky-cta-guide" id="sticky-cta">
-				<span class="sticky-title">{_maxLiveOff ? `Today's plugin deals: up to ${_maxLiveOff}% off` : 'Browse current plugin deals'}</span>
+				<span class="sticky-title">{_maxLiveOff ? `Deals up to ${_maxLiveOff}% off` : 'Plugin deals'}</span>
 				<a href={pbLink('/deals', 'chan=home', { medium: 'sticky', campaign: 'guide-cta', data1: `${currentSlug}-sticky-cta`, placement: 'sticky-guide' })} class="deal-cta-btn sticky-cta-link" target="_blank" rel="noopener sponsored">
 					Browse Deals →
 				</a>

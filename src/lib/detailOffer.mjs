@@ -5,7 +5,7 @@ import { badgeFor, discountFloor } from './dealDisplay.mjs';
 //   check        store price differs from our history: no price, no %, button reads "Check current price"
 //   ended        sale is over: no sale/buy prompt; the regular price is shown when known with one small secondary "View at regular price" link
 //   unavailable  store link is dead: no buy button, no price
-export function detailOfferModel({ trust, status = null, mismatch = false, verifiedLive = false, onSale = false, current = null, regular = null, healthRecord = null, searchOnly = false }) {
+export function detailOfferModel({ trust, status = null, mismatch = false, verifiedLive = false, onSale = false, current = null, regular = null, healthRecord = null, searchOnly = false, fresh = false }) {
   const ctaLabel = searchOnly ? 'Find current price' : 'Check current price';
   const none = { price: null, strike: null, pct: 0, note: '', offerAssertable: false };
   if (status === 'link_broken') return { ...none, state: 'unavailable', ctaLabel: null, statusLabel: 'Offer unavailable' };
@@ -19,5 +19,8 @@ export function detailOfferModel({ trust, status = null, mismatch = false, verif
   const claim = verifiedLive && onSale && price !== null && regular > price;
   const pct = claim && trust === 'ok' ? discountFloor(regular, price) : 0;
   const note = claim && trust !== 'ok' ? badgeFor({ trust, regular, current: price }).text : '';
-  return { state: 'buy', ctaLabel, statusLabel: '', price, strike: pct > 0 ? regular : null, pct, note, offerAssertable: price !== null && claim && trust === 'ok' };
+  // The latest check (verified, or recent enough) found it below list price: say so, with the list price.
+  const sale = (verifiedLive || fresh) && onSale && status !== 'unverified' && price !== null && regular > price
+    ? { list: regular, usually: trust === 'always_on_sale' } : null;
+  return { state: 'buy', ctaLabel, sale, statusLabel: '', price, strike: pct > 0 ? regular : null, pct, note, offerAssertable: price !== null && claim && trust === 'ok' };
 }

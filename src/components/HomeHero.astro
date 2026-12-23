@@ -115,16 +115,16 @@ const { slides = [], stages = [], next = [], headline = { count: 0, checked: '',
     .hero-stage{position:relative;grid-column:1;grid-row:1 / 4;height:auto;min-height:104px;padding:0;border-radius:var(--radius-sm);overflow:hidden}
     .hero-stage picture{position:absolute;inset:var(--sp-1);width:auto;height:auto}
     .hero-info{display:contents}
-    .hero-meta{grid-column:2;grid-row:1;align-self:end;flex-wrap:nowrap}
+    .hero-meta{grid-column:2;grid-row:1;align-self:end;flex-wrap:wrap}
     .hero-kicker{white-space:nowrap}
-    .hero-brand{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .hero-brand{white-space:normal}
     .hero-name{grid-column:2;grid-row:2;font-size:var(--fs-md);line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
     .hero-price{grid-column:2;grid-row:3;align-self:start}
     .hero-price strong{font-size:var(--fs-2xl)}
     .hero-price sup{font-size:var(--fs-md)}
     .hero-price s{font-size:var(--fs-md)}
     .hero-off{font-size:var(--fs-md)}
-    .hero-what{grid-column:1 / -1;grid-row:4;font-size:var(--fs-sm);line-height:20px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+    .hero-what{grid-column:1 / -1;grid-row:4;font-size:var(--fs-sm);line-height:20px}
     .hero-why{grid-column:1 / -1;grid-row:5;font-size:var(--fs-sm);line-height:20px}
     .hero-why li::before{top:7px}
     .hero-buy{grid-column:1 / -1;grid-row:6;min-height:48px;font-size:var(--fs-md)}

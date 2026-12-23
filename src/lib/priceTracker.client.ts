@@ -1,3 +1,6 @@
+import { utcIsoDate } from './dealDisplay.mjs';
+import { endsText } from './trackerCard.mjs';
+
 interface SearchRow {
   id: number;
   slug: string;
@@ -91,6 +94,18 @@ export function initializePriceTracker() {
     return descending ? -order : order;
   }
 
+  // The build date goes stale: recount the days left in the browser, and drop the sale button once a sale is over.
+  function refreshEnds(rows: Iterable<HTMLTableRowElement>) {
+    const today = utcIsoDate();
+    for (const row of rows) {
+      const label = row.querySelector<HTMLElement>('.ends-label[data-until]');
+      if (!label) continue;
+      label.textContent = endsText(label.dataset.until, today);
+      const button = row.querySelector('.cta-btn-sm');
+      if (button && label.textContent === 'Sale ended') button.textContent = 'View price';
+    }
+  }
+
   async function render() {
     const request = ++version;
     const query = search.value.trim().toLowerCase();
@@ -139,6 +154,7 @@ export function initializePriceTracker() {
         return { section: row.section, element };
       }));
       if (request !== version) return;
+      refreshEnds(rendered.map(row => row.element));
       for (const section of sections) {
         const elements = rendered.filter(row => row.section === section.id).map(row => row.element);
         section.body.replaceChildren(...elements);
@@ -214,5 +230,6 @@ export function initializePriceTracker() {
   for (const element of tracker.querySelectorAll<HTMLElement>('.tracker-toolbar, .tracker-presets')) {
     element.hidden = false;
   }
+  refreshEnds(sections.flatMap(section => section.original));
   void render();
 }
