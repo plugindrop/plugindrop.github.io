@@ -17,3 +17,10 @@ test('rejected copy remains absent', () => {
   const result = buildEmailDealSignals([{ name: 'Rejected', entry: {} }], [{ copyLine: null }], { bundles: {}, plugins: {} }, '2026-10-28T00:00:00Z');
   assert.equal(result.deals.Rejected.copyLine, null);
 });
+
+test('exclude drops deals the caller marks as removed', () => {
+  const pool = [{ name: 'Live', entry: {} }, { name: 'Ended', entry: {} }];
+  const models = [{ health: 'live' }, { health: 'ended' }];
+  const result = buildEmailDealSignals(pool, models, { bundles: {}, plugins: {} }, '2026-12-23T00:00:00Z', { exclude: (card) => card.health === 'ended' });
+  assert.deepEqual(Object.keys(result.deals), ['Live']);
+});

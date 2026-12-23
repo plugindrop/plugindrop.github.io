@@ -1,10 +1,12 @@
 import { siteStats } from './siteStats.mjs';
 
-export function buildEmailDealSignals(pool, models, priceData, generatedAt) {
+// `exclude(card)` drops deals that must not be promoted (ended, broken link, store price unconfirmed).
+export function buildEmailDealSignals(pool, models, priceData, generatedAt, { exclude = () => false } = {}) {
   const deals = {};
   for (let index = 0; index < pool.length; index++) {
     const deal = pool[index];
     const card = models[index];
+    if (exclude(card)) continue;
     deals[deal.name] = {
       brand: card.brand, product: card.product, category: card.category,
       copyLine: card.copyLine?.text ? {

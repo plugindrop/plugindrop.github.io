@@ -1,6 +1,7 @@
 // @ts-check
 
 import fs from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
@@ -16,6 +17,7 @@ import { noindexPricePagePaths } from './src/lib/indexPolicy.mjs';
 import yaml from 'js-yaml';
 import { sitemapLastmod } from './src/lib/sitemapLastmod.mjs';
 import { publicTagCounts, isIndexableTagUrl } from './src/lib/tagIndexPolicy.mjs';
+import deadOfferSweep from './src/lib/deadOfferSweep.mjs';
 
 // config.yaml の affiliate_links で "TEST" プレースホルダのドメイン（未承認・非収益）は含めない。
 // generator.py の承認済み判定（TESTプレースホルダなし＝承認済み）と揃える。
@@ -149,7 +151,7 @@ export default defineConfig({
 			if (lastmod) item.lastmod = lastmod;
 			return item;
 		},
-	})],
+	}), deadOfferSweep({ dataDir: fileURLToPath(new URL('./src/data/', import.meta.url)) })],
 	markdown: {
 		rehypePlugins: [
 			// 内部リンク（追跡製品名→/plugin-prices/）を先に張り、後段で外部リンク属性を付与

@@ -1,0 +1,12 @@
+---
+// Quiet pointer for guides whose picks have no confirmed Plugin Boutique price (see salesHint()).
+// States no price, discount or date, so it cannot go stale.
+const { hint } = Astro.props;
+---
+{hint && (
+	<p class="sales-hint" data-sales-hint><a href={hint.href}>{hint.text}<span aria-hidden="true"> →</span></a></p>
+)}
+<style>
+	.sales-hint { margin: 1rem 0 1.25rem; padding: 0.5rem 0.875rem; border-left: 3px solid var(--border); font-size: 0.9375rem; line-height: 1.4; color: var(--text-secondary); }
+	.sales-hint a { display: inline-block; padding: 0.5rem 0; min-height: 44px; box-sizing: border-box; color: var(--accent-light); }
+</style>

@@ -80,3 +80,26 @@ test('an always-on-sale list price never shows a discount percentage', () => {
   assert.equal(deal.regular, null);
   assert.equal(deal.current, 29.99);
 });
+
+import { salesHint, isFreeTopicSlug } from '../src/lib/articleTopDeals.mjs';
+
+test('salesHint appears only for a guide with picks and no price box, and states no price', () => {
+  const picks = [{ name: 'Vital' }];
+  assert.equal(salesHint({ slug: 'best-free-x', picks, box: null })?.href, '/plugin-prices/');
+  assert.equal(salesHint({ slug: 'best-free-x', picks, box: null, hubActive: true })?.href, '/new-year-sale/');
+  assert.equal(salesHint({ slug: 'best-free-x', picks, box: { deals: [{}] } }), null, 'box present: no hint');
+  assert.equal(salesHint({ slug: 'best-free-x', picks: [], box: null }), null, 'no picks: article does not present products');
+  assert.equal(salesHint({ slug: 'best-free-x', picks, box: null, traffic: true }), null);
+  assert.equal(salesHint({ slug: 'best-free-x', picks: undefined, box: null }), null);
+  assert.doesNotMatch(JSON.stringify(salesHint({ slug: 'best-free-x', picks, box: null })), /\$|%|\bends?\b/i);
+});
+
+test('salesHint is limited to free-plugin topics', () => {
+  const picks = [{}];
+  assert.equal(salesHint({ slug: 'arturia-v-collection-review', picks, box: null }), null);
+  assert.equal(salesHint({ slug: 'best-strings-vst-plugins', picks, box: null }), null);
+  assert.ok(salesHint({ slug: 'free-alternative-to-kontakt', picks, box: null }));
+  assert.equal(isFreeTopicSlug('best-free-choir-vst-plugins'), true);
+  assert.equal(isFreeTopicSlug('plugins-never-pay-full-price'), false);
+  assert.equal(isFreeTopicSlug(undefined), false);
+});

@@ -8,7 +8,8 @@ import priceData from '../../data/price_history.json';
 import dealCopy from '../../data/deal_copy.json';
 import { cardVideos as videos } from '../../data/visible_videos';
 import { buildDealPool, toCardModel } from '../../lib/homeDeals.mjs';
-import { isListable } from '../../lib/dealHealthStore.ts';
+import { isListable, statusOf } from '../../lib/dealHealthStore.ts';
+import { isDealRemoved } from '../../lib/dealTrust.mjs';
 import { siteStats, brandStats, MEASURED_SOURCES } from '../../lib/siteStats.mjs';
 const { trackingSince } = siteStats(priceData);
 import { isBrandPageIndexable, isPricePageIndexable, slugifyProduct } from '../../lib/indexPolicy.mjs';
@@ -139,6 +140,7 @@ interface Row {
   current: number | null;
   regular: number | null;
   onSale: boolean;
+  removed: boolean;
   off: number;
   allTimeLow: number | null;
   pbUrl: string;
@@ -160,6 +162,7 @@ const rows: Row[] = products
       current,
       regular: p.entry.typical_regular,
       onSale,
+      removed: isDealRemoved(statusOf(p.name)),
       off: onSale ? pctOff(p.entry.typical_sale, p.entry.typical_regular) : 0,
       allTimeLow: contradictory ? null : p.entry.all_time_low,
       pbUrl: p.entry.pb_url,
@@ -183,7 +186,7 @@ function buildSaleNote(brandName: string, tracked: number, typicallyDiscounted: 
   const onSaleCount = typicallyDiscounted;
   const ratio = onSaleCount / total;
   const avgOff = saleRows.length > 0
-    ? Math.round(saleRows.reduce((sum, r) => sum + r.off, 0) / saleRows.length)
+    ? Math.floor(saleRows.reduce((sum, r) => sum + r.off, 0) / saleRows.length)
     : 0;
 
   if (onSaleCount === 0) {
@@ -366,19 +369,19 @@ const itemListLD = {
                 </td>
                 <td>{r.category}</td>
                 <td class="mono">
-                  <span class={r.onSale ? 'price-current on-sale' : 'price-current'}>{formatPrice(r.current)}</span>
+                  {r.removed ? '—' : <span class={r.onSale ? 'price-current on-sale' : 'price-current'}>{formatPrice(r.current)}</span>}
                 </td>
                 <td class="mono">
-                  {r.onSale && r.regular !== null ? (
+                  {r.removed ? '—' : r.onSale && r.regular !== null ? (
                     <span class="price-regular-strike">{formatPrice(r.regular)}</span>
                   ) : (
                     formatPrice(r.regular)
                   )}
                 </td>
-                <td>{r.onSale && r.off > 0 ? <span class="off-badge">-{r.off}%</span> : '—'}</td>
+                <td>{!r.removed && r.onSale && r.off > 0 ? <span class="off-badge">-{r.off}%</span> : '—'}</td>
                 <td class="mono">{formatPrice(r.allTimeLow)}</td>
                 <td class="mono">{evidenceByName.get(r.name)?.saleShare ? `${evidenceByName.get(r.name)!.saleShare!.saleDays}/${evidenceByName.get(r.name)!.saleShare!.totalDays}` : '—'}</td>
-                <td class="mono">{evidenceByName.get(r.name)?.maxDiscount == null ? '—' : `${evidenceByName.get(r.name)!.maxDiscount}%`}</td>
+                <td class="mono">{r.removed || evidenceByName.get(r.name)?.maxDiscount == null ? '—' : `${evidenceByName.get(r.name)!.maxDiscount}%`}</td>
                 <td class="mono">{evidenceByName.get(r.name)?.lastSale ?? '—'}</td>
                 <td>
                   <a href={pbLink(r.pbUrl, 'chan=trk', { campaign: `brand-${slugifyProduct(brand)}`, data1: r.slug, placement: 'brand' })} class="cta-btn" target="_blank" rel="noopener sponsored">See deal</a>

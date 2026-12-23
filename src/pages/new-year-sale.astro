@@ -1,0 +1,88 @@
+---
+import { getCollection } from 'astro:content';
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import DealCard from '../components/DealCard.astro';
+import priceData from '../data/price_history.json';
+import copy from '../data/deal_copy.json';
+import facts from '../data/plugin_facts.json';
+import { buildDealPool, toCardModel } from '../lib/homeDeals.mjs';
+import { isDealRemoved } from '../lib/dealTrust.mjs';
+import { healthStatuses as health, priceUnconfirmed } from '../lib/dealHealthStore.ts';
+import { jstDate } from '../lib/bfWindow.mjs';
+import { enrichCardImage } from '../lib/cardImage.mjs';
+import { pickHubDeals, hubIndexable, NY_HUB_PATH } from '../lib/seasonHub.mjs';
+
+// Same pool and removal rules as the home page; the hub then keeps only deals with an explicit live check and a backed list price.
+const now = process.env.PD_BUILD_NOW ? Date.parse(process.env.PD_BUILD_NOW) : Date.now();
+const todayIso = jstDate(now);
+const entries = { ...priceData.bundles, ...priceData.plugins };
+const posts = (await getCollection('blog')).filter(p => !p.data.draft && !p.data.noindex && p.data.pubDate.valueOf() <= now);
+const pool = buildDealPool(entries, posts, now);
+const dealsByName = new Map(pool.map(deal => [deal.name, deal]));
+const model = (deal, section) => toCardModel(deal, { entries, priceData, now, copy, facts, health, section, source: 'newyear' });
+const cards = pool.map(deal => model(deal)).filter(card => !/^https?:\/\//.test(card.href) && !isDealRemoved(card.health) && !priceUnconfirmed.has(card.key) && !(card.until && card.until < todayIso));
+const picked = pickHubDeals(cards, { todayIso });
+const ending = picked.ending.map(card => model(dealsByName.get(card.key), 'nyend'));
+const top = picked.top.map(card => model(dealsByName.get(card.key), 'nytop'));
+await Promise.all([...ending, ...top].map(enrichCardImage));
+const indexable = hubIndexable(picked.total, now);
+const checked = new Date(`${priceData.last_updated}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const shortDate = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+const lastEnd = picked.endingTotal > 0 ? cards.filter(c => c.health === 'live' && c.until).map(c => c.until).sort().at(-1) : null;
+const title = `New Year plugin sales: ${picked.total} deals confirmed live`;
+const description = `${picked.total} plugin deals our store check confirms are live today, sorted by end date and by discount. Prices checked ${checked}.`;
+const ld = {
+  '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: `https://plugindrop.net${NY_HUB_PATH}`,
+  mainEntity: { '@type': 'ItemList', numberOfItems: ending.length + top.length, itemListElement: [...ending, ...top].map((card, i) => ({ '@type': 'ListItem', position: i + 1, name: card.key, url: `https://plugindrop.net${card.href}` })) },
+};
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <BaseHead title={title} description={description} noindex={!indexable} canonicalPath={NY_HUB_PATH} />
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</head>
+<body>
+  <a href="#main-content" class="sr-only">Skip to content</a>
+  <Header />
+  <main id="main-content" class="ny-main">
+    <h1>New Year plugin sales</h1>
+    <p class="ny-lede">{picked.total} deals are confirmed live in today's store check. Prices last checked {checked}. A percentage appears only where the list price is backed by our price history, and ended or unverifiable offers are left out. <a href="/how-we-track-prices/">How we track prices</a></p>
+    {ending.length > 0 && (
+      <section class="ny-section" aria-labelledby="ny-ending">
+        <div class="ny-heading"><h2 id="ny-ending">Ending soonest</h2><span>{picked.endingTotal > ending.length ? `${ending.length} of ${picked.endingTotal} dated deals` : `${ending.length} dated deals`}, ends {shortDate(picked.ending[0].until)} to {shortDate(picked.ending.at(-1).until)}</span></div>
+        <div class="ny-grid">{ending.map(card => <div class="ny-item"><DealCard deal={card} variant="tile" demo={false} /></div>)}</div>
+      </section>
+    )}
+    {top.length > 0 && (
+      <section class="ny-section" aria-labelledby="ny-top">
+        <div class="ny-heading"><h2 id="ny-top">Biggest discounts</h2><span>{ending.length > 0 ? 'Other live deals' : 'Live deals'}, deepest cut first</span></div>
+        <div class="ny-grid">{top.map(card => <div class="ny-item"><DealCard deal={card} variant="tile" demo={false} /></div>)}</div>
+      </section>
+    )}
+    {picked.total === 0 && <p class="ny-empty">No deal passes today's live check right now. <a href="/plugin-prices/">Browse the price tracker</a>.</p>}
+    <p class="ny-more"><a href="/#deals">All {cards.length} current deals</a> · <a href="/plugin-prices/">Price tracker</a> · <a href="/brands/">Shop by brand</a></p>
+  </main>
+  <Footer />
+  <script is:inline>document.querySelectorAll('[data-deal-card] a[href*="pluginboutique.com"]').forEach(link=>['click','auxclick','contextmenu'].forEach(t=>link.addEventListener(t,ev=>{if(ev.type==='auxclick'&&ev.button!==1)return;if(typeof pdSendEvent!=='function')return;const href=link.getAttribute('href')||'';const section=new URL(href).searchParams.get('data1')?.split('--').at(-1);if(!['nyend','nytop'].includes(section))return;pdSendEvent('affiliate_click',{link_url:href,link_text:link.textContent?.trim().slice(0,80),page_title:document.title,link_location:section,click_type:ev.type==='click'?'primary':ev.type==='auxclick'?'middle':'context'})},{passive:true})))</script>
+</body>
+</html>
+<style is:global>
+  .ny-main{max-width:1440px;margin:auto;padding:var(--sp-5) var(--sp-5) var(--sp-12)}
+  .ny-main h1{margin:0 0 var(--sp-2);font:600 var(--fs-2xl, 2rem) / 1.15 var(--font-display)}
+  .ny-lede{max-width:70ch;margin:0 0 var(--sp-6);font-size:var(--fs-md);line-height:1.6;color:var(--text-secondary)}
+  .ny-section{margin-top:var(--sp-8)}
+  .ny-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:var(--sp-1) var(--sp-3);margin-bottom:var(--sp-3);padding-bottom:var(--sp-2);border-bottom:1px solid var(--border)}
+  .ny-heading h2{margin:0;font:600 var(--fs-xl) / 1.15 var(--font-display)}
+  .ny-heading span{font-size:var(--fs-sm);color:var(--text-muted)}
+  .ny-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--sp-3)}
+  .ny-item{min-width:0}
+  .ny-empty{margin:var(--sp-6) 0;color:var(--text-secondary)}
+  .ny-more{margin:var(--sp-8) 0 0;padding-top:var(--sp-3);border-top:1px solid var(--border);font-size:var(--fs-sm);color:var(--text-muted)}
+  .ny-more a{display:inline-block;padding:var(--sp-2) 0}
+  @media(max-width:1280px){.ny-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  @media(max-width:1024px){.ny-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:680px){.ny-main{padding:var(--sp-3) var(--sp-2) var(--sp-8)}.ny-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-2)}}
+</style>

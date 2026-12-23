@@ -62,7 +62,9 @@ import { toCardModel } from '../lib/homeDeals.mjs';
 import { isPricePageIndexable, slugifyProduct } from '../lib/indexPolicy.mjs';
 import { dealsBoxLinks } from '../lib/dealsBoxLinks.mjs';
 import ArticleTopDeals from '../components/ArticleTopDeals.astro';
-import { topDealsBox } from '../lib/articleTopDeals.mjs';
+import ArticleSalesHint from '../components/ArticleSalesHint.astro';
+import { topDealsBox, salesHint } from '../lib/articleTopDeals.mjs';
+import { nyActive, NY_HUB_PATH } from '../lib/seasonHub.mjs';
 import { priceUnconfirmed as _priceUnconfirmed, isListable } from '../lib/dealHealthStore.ts';
 import { SITE_TITLE } from '../consts';
 import priceDataRaw from '../data/price_history.json';
@@ -401,6 +403,7 @@ const _topDealPicks = _traffic || !_displayFacts ? [] : _guideParsed ? _guidePic
 	: (_v4Parsed || _hasLegacyDealBox ? [] : _catalogProducts.map((name) => resolvePick(name, _guideData)).filter(Boolean));
 const _topDeals = topDealsBox(_topDealPicks, Date.now(), { unconfirmed: _priceUnconfirmed });
 const _topDealLead = _topDeals?.deals[0] ?? null;
+const _salesHint = _guideParsed ? salesHint({ slug: currentSlug, picks: _topDealPicks, box: _topDeals, traffic: _traffic, hubActive: nyActive(Date.now()), hubPath: NY_HUB_PATH }) : null;
 const productLD = (!_traffic && affiliate && dealPrice && !saleExpired && !saleLapsed && !_trackerSaysEnded && !_isFreePrice && _numericPrice && _numericPrice !== '0') ? {
 	"@context": "https://schema.org",
 	"@type": "Product",
@@ -1163,18 +1166,21 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 					const href = link.getAttribute('href') || '';
 					const isAffiliate = href.includes('a_aid=') || href.includes('?ref=') || href.includes('?affid=') || AFFILIATE_HOSTS.some(h => href.includes(h));
 					if (!isAffiliate && !link.classList.contains('deal-cta-btn') && !link.closest('.sticky-cta') && !link.closest('.top-deals')) return;
-					link.addEventListener('click', () => {
-						if (typeof gtag !== 'undefined') {
-							gtag('event', 'affiliate_click', {
+					(['click', 'auxclick', 'contextmenu'] as const).forEach((evType) => link.addEventListener(evType, (ev) => {
+						if (evType === 'auxclick' && (ev as MouseEvent).button !== 1) return;
+						const send = (window as any).pdSendEvent;
+						if (typeof send === 'function') {
+							send('affiliate_click', {
 								link_url: href,
 								link_text: link.textContent?.trim().slice(0, 80),
 								page_title: document.title,
 								link_location: link.classList.contains('deal-cta-btn') ? 'cta_box' :
 								               link.closest('.sticky-cta') ? 'sticky_cta' :
 								               link.closest('.top-deals') ? 'article_top' : 'body',
+								click_type: evType === 'click' ? 'primary' : evType === 'auxclick' ? 'middle' : 'context',
 							});
 						}
-					});
+					}, { passive: true }));
 				});
 				// Lead-product sticky bar: appears once, after the reader scrolled past half the page.
 				const leadBar = document.querySelector('.sticky-cta[data-reveal="late"]');
@@ -1277,7 +1283,7 @@ const showInlineDeals = (rawBody.match(/^## /gm) ?? []).length >= 5 && saleCards
 			<article>
 				{_guideParsed ? (
 					<GuideV4Body parsed={_guideParsed} traffic={_traffic} officialOnly={_trafficOfficial} officialUrl={officialUrl} trafficBrand={_trafficBrandPage} picks={_guidePicks} candidates={_alternativeCandidates} lastUpdated={priceData.last_updated} slug={currentSlug} writtenDate={(updatedDate ?? pubDate).toISOString().slice(0, 10)}>
-						<Fragment slot="header"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/posts/">Guides</a><span class="sep">/</span><span>{_composedTitle}</span></nav><div class="article-header"><h1>{_composedTitle}</h1><div class="meta"><span class="author-byline">By <a href="/about/" rel="author">SignalDrop</a></span><span class="date"><FormattedDate date={pubDate} /></span><span class="reading-time">{readingTime}</span></div></div>{_topDeals && <ArticleTopDeals box={_topDeals} slug={currentSlug} />}{!_traffic && (_showFactsTable || _showPlanTable || _showLegacyFactCard) && <details id="compare-table" class="quick-facts" open><summary>Quick facts</summary>{_showPlanTable ? <PlanTable vendorProducts={_currentVendorIds} kind={_catalog?.kind as 'comparison' | 'review'} /> : _showLegacyFactCard ? <LegacyFactCard vendorProduct={_legacyId!} /> : _compareModel.mode === 'table' ? <FactsTable model={_compareModel} /> : <VerifiedFactsList model={_compareModel} />}</details>}</Fragment>
+						<Fragment slot="header"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/posts/">Guides</a><span class="sep">/</span><span>{_composedTitle}</span></nav><div class="article-header"><h1>{_composedTitle}</h1><div class="meta"><span class="author-byline">By <a href="/about/" rel="author">SignalDrop</a></span><span class="date"><FormattedDate date={pubDate} /></span><span class="reading-time">{readingTime}</span></div></div>{_topDeals && <ArticleTopDeals box={_topDeals} slug={currentSlug} />}{!_topDeals && _salesHint && <ArticleSalesHint hint={_salesHint} />}{!_traffic && (_showFactsTable || _showPlanTable || _showLegacyFactCard) && <details id="compare-table" class="quick-facts" open><summary>Quick facts</summary>{_showPlanTable ? <PlanTable vendorProducts={_currentVendorIds} kind={_catalog?.kind as 'comparison' | 'review'} /> : _showLegacyFactCard ? <LegacyFactCard vendorProduct={_legacyId!} /> : _compareModel.mode === 'table' ? <FactsTable model={_compareModel} /> : <VerifiedFactsList model={_compareModel} />}</details>}</Fragment>
 						<Fragment slot="footer">
 							{freePaidModel && <FreeToPaidCta model={freePaidModel} />}
 							<AuthorBox />

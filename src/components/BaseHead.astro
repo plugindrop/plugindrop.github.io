@@ -6,6 +6,7 @@ import PersonalizationScript from './PersonalizationScript.astro';
 import { SITE_TITLE, SITE_TWITTER } from '../consts';
 import { stripMarkdownEmphasis } from '../lib/textUtils';
 import { resolveInternalFlag, tagPbHrefForInternal, resolveClickMeta } from '../lib/internalTraffic.mjs';
+import { pdClickKind, pdEventName, pdIsRepeat, pdGtagState, pdSafeParams, pdQueueRead, pdQueueAdd, pdReplayParams } from '../lib/clickQueue.mjs';
 
 interface Props {
 	title: string;
@@ -26,6 +27,7 @@ const plainDescription = stripMarkdownEmphasis(description);
 const internalTrafficScript = `${resolveInternalFlag.toString()}
 ${tagPbHrefForInternal.toString()}
 ${resolveClickMeta.toString()}
+${[pdClickKind, pdEventName, pdIsRepeat, pdGtagState, pdSafeParams, pdQueueRead, pdQueueAdd, pdReplayParams].map((f) => f.toString()).join('\n')}
 window.dataLayer = window.dataLayer || [];
 function gtag() { window.dataLayer.push(arguments); }
 gtag('js', new Date());
@@ -54,8 +56,31 @@ if (internalState.flag) {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', showInternal, { once: true });
   else showInternal();
 }
-document.addEventListener('click', function (ev) {
+var pdLastClick = null;
+// gtag unavailable (blocked script): keep the event in localStorage and replay it on a later page view.
+function pdSendEvent(name, params) {
+  var now = Date.now();
+  name = pdEventName(name, params);
+  if (pdGtagState(window) === 'failed') {
+    try { localStorage.setItem('pd_click_queue', pdQueueAdd(localStorage.getItem('pd_click_queue'), { n: name, p: params, t: now }, now)); } catch (e) { /* storage unavailable */ }
+    return;
+  }
+  params.transport_type = 'beacon';
+  gtag('event', name, params);
+}
+function pdFlushQueue() {
   try {
+    if (pdGtagState(window) !== 'loaded') return;
+    var now = Date.now();
+    var items = pdQueueRead(localStorage.getItem('pd_click_queue'), now);
+    localStorage.removeItem('pd_click_queue');
+    for (var i = 0; i < items.length; i++) gtag('event', items[i].n, pdReplayParams(items[i], now));
+  } catch (e) { /* storage unavailable */ }
+}
+function pdTrackLink(ev) {
+  try {
+    var kind = pdClickKind(ev.type, ev.button);
+    if (!kind) return;
     var a = ev.target && ev.target.closest && ev.target.closest('a[href]');
     if (!a) return;
     var url = new URL(a.href, location.href);
@@ -72,26 +97,35 @@ document.addEventListener('click', function (ev) {
     });
     if (!isPb) {
       if ((url.protocol === 'http:' || url.protocol === 'https:') && url.hostname !== location.hostname) {
-        var outData = { slug: meta.slug, page_type: meta.page_type, link_domain: url.hostname };
+        var outData = { slug: meta.slug, page_type: meta.page_type, link_domain: url.hostname, click_type: kind };
         if (internalState.flag) outData.traffic_type = 'internal';
-        gtag('event', 'outbound_nonpb', outData);
+        pdSendEvent('outbound_nonpb', outData);
       }
       return;
     }
-    var eventData = { slug: meta.slug, chan: meta.chan, placement: meta.placement, page_type: meta.page_type, link_data1: linkData1 };
+    var eventData = { slug: meta.slug, chan: meta.chan, placement: meta.placement, page_type: meta.page_type, link_data1: linkData1, click_type: kind };
     if (internalState.flag) {
       eventData.traffic_type = 'internal';
       a.href = tagPbHrefForInternal(a.href);
     }
-    gtag('event', 'pb_click', eventData);
-  } catch (e) { /* noop */ }
-}, { capture: true, passive: true });`;
+    var now = Date.now();
+    var key = kind + '|' + a.href;
+    if (pdIsRepeat(pdLastClick, key, now)) return;
+    pdLastClick = { key: key, at: now };
+    pdSendEvent('pb_click', eventData);
+  } catch (e) {
+    if (!window.__pdErrSent) { window.__pdErrSent = 1; try { gtag('event', 'pb_click_error', { page_type: location.pathname.split('/')[1] || 'home' }); } catch (e2) { /* noop */ } }
+  }
+}
+['click', 'auxclick', 'contextmenu'].forEach(function (t) { document.addEventListener(t, pdTrackLink, { capture: true, passive: true }); });
+window.pdFlushClickQueue = pdFlushQueue;
+pdFlushQueue();`;
 ---
 
 <meta charset="utf-8" />
 
 <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-X5T5VNEGW5"></script>
+<script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-X5T5VNEGW5" onload="window.__pdGtagLoaded=1;window.pdFlushClickQueue&&window.pdFlushClickQueue()" onerror="window.__pdGtagFailed=1"></script>
 <script is:inline set:html={internalTrafficScript} />
 
 <!-- Google AdSense: indexable pages only (noindex pages carry no ad tag) -->

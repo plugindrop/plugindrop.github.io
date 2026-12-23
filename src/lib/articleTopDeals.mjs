@@ -87,3 +87,21 @@ export function topDealsBox(picks, now, options) {
   const deals = selectTopDeals(picks, now, options);
   return deals.length ? { deals, hasLive: deals.some((d) => d.off !== null) } : null;
 }
+
+/**
+ * Quiet pointer shown instead of the price box when a guide really presents products
+ * (picks resolved) but none has a confirmed, fresh Plugin Boutique price. It states no
+ * price, discount or date. `hubActive` sends readers to the seasonal hub; otherwise the
+ * price tracker (the site's sale list) is the target. Returns null when it does not apply.
+ */
+/** True when the article is about free plugins (slug `best-free-*` / `free-*`), the only kind the "paid plugins too" pointer reads naturally on. */
+export function isFreeTopicSlug(slug) {
+  return /^(?:best-)?free-/.test(String(slug ?? ''));
+}
+
+export function salesHint({ slug, picks, box, traffic = false, hubActive = false, hubPath = '/new-year-sale/', fallbackPath = '/plugin-prices/' }) {
+  if (traffic || box || !isFreeTopicSlug(slug) || !Array.isArray(picks) || picks.length === 0) return null;
+  return hubActive
+    ? { href: hubPath, text: 'Looking for paid plugins too? See the New Year sales confirmed live today.', kind: 'hub' }
+    : { href: fallbackPath, text: 'Looking for paid plugins too? See which ones are on sale now.', kind: 'tracker' };
+}

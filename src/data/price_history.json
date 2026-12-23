@@ -19730,7 +19730,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -19739,7 +19740,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -19748,7 +19750,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-19",
@@ -19757,7 +19760,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -19766,7 +19770,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -19775,7 +19780,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -19784,7 +19790,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -19793,7 +19800,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -19802,7 +19810,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -19811,7 +19820,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -19820,7 +19830,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-28",
@@ -19829,7 +19840,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -19838,7 +19850,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -19847,7 +19860,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -19856,7 +19870,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -19865,7 +19880,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -19874,7 +19890,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -19883,7 +19900,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -19892,7 +19910,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -19901,7 +19920,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -19910,7 +19930,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -19919,7 +19940,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -19928,7 +19950,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -19937,7 +19960,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -19946,7 +19970,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -19955,7 +19980,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -19964,7 +19990,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -19973,7 +20000,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -19982,7 +20010,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-16",
@@ -19991,7 +20020,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-17",
@@ -20000,7 +20030,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-18",
@@ -20009,7 +20040,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-19",
@@ -20018,7 +20050,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-20",
@@ -20027,7 +20060,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-21",
@@ -20036,7 +20070,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-22",
@@ -20045,11 +20080,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/baby-audio-magic-switch.jpg",
-      "list_price_trust": "ok"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "Baby Audio Parallel Aggressor": {
       "pb_url": "/product/2-Effects/8-Compressor/6639-Parallel-Aggressor",
@@ -52221,7 +52258,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-16",
@@ -52230,7 +52268,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -52239,7 +52278,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -52248,7 +52288,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -52257,7 +52298,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -52266,7 +52308,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -52275,7 +52318,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -52284,7 +52328,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -52293,7 +52338,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -52302,7 +52348,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -52311,7 +52358,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-28",
@@ -52320,7 +52368,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -52329,7 +52378,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -52338,7 +52388,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -52347,7 +52398,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -52356,7 +52408,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -52365,7 +52418,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -52374,7 +52428,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -52383,7 +52438,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -52392,7 +52448,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -52401,7 +52458,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -52410,7 +52468,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -52419,7 +52478,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -52428,7 +52488,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -52437,7 +52498,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -52446,7 +52508,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -52455,7 +52518,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -52464,7 +52528,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -52473,7 +52538,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-16",
@@ -52482,7 +52548,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-17",
@@ -52491,7 +52558,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-18",
@@ -52500,7 +52568,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-19",
@@ -52509,7 +52578,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-20",
@@ -52518,7 +52588,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-21",
@@ -52527,7 +52598,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-22",
@@ -52536,11 +52608,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-surrealistic-mg-1-plus-synthesizer.jpg",
-      "list_price_trust": "ok"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "Cherry Audio Synthesizer Expander Module": {
       "pb_url": "/product/1-Instruments/4-Synth/12169-Synthesizer-Expander-Module",
@@ -52556,7 +52630,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-16",
@@ -52565,7 +52640,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -52574,7 +52650,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -52583,7 +52660,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -52592,7 +52670,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -52601,7 +52680,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -52610,7 +52690,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -52619,7 +52700,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -52628,7 +52710,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -52637,7 +52720,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -52646,7 +52730,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-28",
@@ -52655,7 +52740,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -52664,7 +52750,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -52673,7 +52760,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -52682,7 +52770,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -52691,7 +52780,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -52700,7 +52790,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -52709,7 +52800,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -52718,7 +52810,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -52727,7 +52820,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -52736,7 +52830,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -52745,7 +52840,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -52754,7 +52850,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -52763,7 +52860,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -52772,7 +52870,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -52781,7 +52880,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -52790,7 +52890,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -52799,7 +52900,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -52808,7 +52910,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-16",
@@ -52817,7 +52920,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-17",
@@ -52826,7 +52930,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-18",
@@ -52835,7 +52940,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-19",
@@ -52844,7 +52950,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-20",
@@ -52853,7 +52960,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-21",
@@ -52862,7 +52970,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-22",
@@ -52871,11 +52980,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-synthesizer-expander-module.jpg",
-      "list_price_trust": "ok"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "Cherry Audio Trident Mk III Synthesizer": {
       "pb_url": "/product/1-Instruments/4-Synth/15842-Trident-Mk-III-Synthesizer",
@@ -54528,7 +54639,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-16",
@@ -54537,7 +54649,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -54546,7 +54659,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -54555,7 +54669,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -54564,7 +54679,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -54573,7 +54689,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -54582,7 +54699,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -54591,7 +54709,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -54600,7 +54719,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -54609,7 +54729,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -54618,7 +54739,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-28",
@@ -54627,7 +54749,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -54636,7 +54759,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -54645,7 +54769,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -54654,7 +54779,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -54663,7 +54789,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -54672,7 +54799,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -54681,7 +54809,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -54690,7 +54819,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -54699,7 +54829,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -54708,7 +54839,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -54717,7 +54849,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -54726,7 +54859,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -54735,7 +54869,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -54744,7 +54879,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -54753,7 +54889,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -54762,7 +54899,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -54771,7 +54909,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -54780,7 +54919,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-16",
@@ -54789,7 +54929,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-17",
@@ -54798,7 +54939,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-18",
@@ -54807,7 +54949,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-19",
@@ -54816,7 +54959,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-20",
@@ -54825,7 +54969,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-21",
@@ -54834,7 +54979,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-22",
@@ -54843,11 +54989,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/cherry-audio-voltage-modular-nucleus.jpg",
-      "list_price_trust": "ok"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "Cherry Audio Wurlybird 140B": {
       "pb_url": "/product/1-Instruments/64-Virtual-Instruments/12636-Wurlybird-140B",
@@ -126315,7 +126463,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-16",
@@ -126324,7 +126473,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -126333,7 +126483,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -126342,7 +126493,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -126351,7 +126503,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -126360,7 +126513,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -126369,7 +126523,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -126378,7 +126533,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -126387,7 +126543,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -126396,7 +126553,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -126405,7 +126563,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-28",
@@ -126414,7 +126573,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -126423,7 +126583,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -126432,7 +126593,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -126441,7 +126603,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -126450,7 +126613,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -126459,7 +126623,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -126468,7 +126633,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -126477,7 +126643,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -126486,7 +126653,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -126495,7 +126663,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -126504,7 +126673,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -126513,7 +126683,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -126522,7 +126693,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -126531,7 +126703,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -126540,7 +126713,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -126549,7 +126723,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -126558,7 +126733,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -126567,7 +126743,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-16",
@@ -126576,7 +126753,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-17",
@@ -126585,7 +126763,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-18",
@@ -126594,7 +126773,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-19",
@@ -126603,7 +126783,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-20",
@@ -126612,7 +126793,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-21",
@@ -126621,7 +126803,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-22",
@@ -126630,11 +126813,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/minimal-audio-formant.jpg",
-      "list_price_trust": "ok"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "Minimal Audio Fuse Compressor": {
       "pb_url": "/product/2-Effects/8-Compressor/10984-Fuse-Compressor",
@@ -131189,7 +131374,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -131198,7 +131384,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -131207,7 +131394,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-19",
@@ -131216,7 +131404,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -131225,7 +131414,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -131234,7 +131424,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -131243,7 +131434,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -131252,7 +131444,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -131261,7 +131454,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -131270,7 +131464,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -131279,7 +131474,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -131288,7 +131484,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -131297,7 +131494,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -131306,7 +131504,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -131315,7 +131514,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -131324,7 +131524,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -131333,7 +131534,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -131342,7 +131544,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -131351,7 +131554,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -131360,7 +131564,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -131369,7 +131574,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -131378,7 +131584,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -131387,7 +131594,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -131396,7 +131604,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -131405,7 +131614,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -131414,7 +131624,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -131423,7 +131634,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -131432,7 +131644,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-16",
@@ -131441,7 +131654,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-17",
@@ -131450,7 +131664,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-18",
@@ -131459,7 +131674,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-19",
@@ -131468,7 +131684,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-20",
@@ -131477,7 +131694,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-21",
@@ -131486,7 +131704,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-22",
@@ -131495,11 +131714,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/minimal-audio-rift-feedback-lite.jpg",
-      "list_price_trust": "ok"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "Minimal Audio Rift Filter Lite": {
       "pb_url": "/product/2-Effects/19-Filter/7806-Rift-Filter-Lite",
@@ -132691,7 +132912,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-16",
@@ -132700,7 +132922,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -132709,7 +132932,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -132718,7 +132942,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -132727,7 +132952,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -132736,7 +132962,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -132745,7 +132972,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -132754,7 +132982,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -132763,7 +132992,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -132772,7 +133002,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -132781,7 +133012,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-28",
@@ -132790,7 +133022,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -132799,7 +133032,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -132808,7 +133042,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -132817,7 +133052,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -132826,7 +133062,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -132835,7 +133072,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -132844,7 +133082,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -132853,7 +133092,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -132862,7 +133102,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -132871,7 +133112,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -132880,7 +133122,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -132889,7 +133132,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -132898,7 +133142,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -132907,7 +133152,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -132916,7 +133162,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -132925,7 +133172,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -132934,7 +133182,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -132943,7 +133192,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-16",
@@ -132952,7 +133202,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-17",
@@ -132961,7 +133212,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-18",
@@ -132970,7 +133222,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-19",
@@ -132979,7 +133232,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-20",
@@ -132988,7 +133242,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-21",
@@ -132997,7 +133252,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-22",
@@ -133006,11 +133262,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/minimal-audio-squash.jpg",
-      "list_price_trust": "ok"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "Minimal Audio Swarm Reverb": {
       "pb_url": "/product/2-Effects/17-Reverb/11826-Swarm-Reverb",
@@ -234644,11 +234902,13 @@
           "date": "2026-07-10",
           "regular": 0,
           "sale": null,
-          "source": "research"
+          "source": "research",
+          "free": true
         }
       ],
       "category": "Synth",
-      "list_price_trust": "unverified"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "Voca": {
       "pb_url": "/product/2-Effects/54-Vocal-Processing/11095-Voca",
@@ -252745,7 +253005,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-16",
@@ -252754,7 +253015,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -252763,7 +253025,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -252772,7 +253035,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -252781,7 +253045,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -252790,7 +253055,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -252799,7 +253065,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -252808,7 +253075,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -252817,7 +253085,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -252826,7 +253095,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -252835,7 +253105,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-28",
@@ -252844,7 +253115,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -252853,7 +253125,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -252862,7 +253135,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -252871,7 +253145,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -252880,7 +253155,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -252889,7 +253165,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -252898,7 +253175,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -252907,7 +253185,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -252916,7 +253195,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -252925,7 +253205,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -252934,7 +253215,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -252943,7 +253225,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -252952,7 +253235,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -252961,7 +253245,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -252970,7 +253255,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -252979,7 +253265,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -252988,7 +253275,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -252997,11 +253285,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/izotope-ozone-eq.jpg",
-      "list_price_trust": "unverified"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "iZotope Tonal Balance Control 3": {
       "pb_url": "https://www.pluginboutique.com/product/3-Studio-Tools/79-Metering/16973-Tonal-Balance-Control-3",
@@ -260107,7 +260397,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -260116,7 +260407,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -260125,7 +260417,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-19",
@@ -260134,7 +260427,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -260143,7 +260437,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -260152,7 +260447,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -260161,7 +260457,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -260170,7 +260467,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -260179,7 +260477,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -260188,7 +260487,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -260197,7 +260497,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -260206,7 +260507,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -260215,7 +260517,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -260224,7 +260527,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -260233,7 +260537,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -260242,7 +260547,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -260251,7 +260557,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -260260,7 +260567,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -260269,7 +260577,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -260278,7 +260587,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -260287,7 +260597,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -260296,7 +260607,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -260305,7 +260617,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -260314,7 +260627,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -260323,7 +260637,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -260332,7 +260647,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -260341,7 +260657,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -260350,7 +260667,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-16",
@@ -260359,7 +260677,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-17",
@@ -260368,7 +260687,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-18",
@@ -260377,7 +260697,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-19",
@@ -260386,7 +260707,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-20",
@@ -260395,7 +260717,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-21",
@@ -260404,7 +260727,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-22",
@@ -260413,11 +260737,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/u-he-tyrelln6.jpg",
-      "list_price_trust": "ok"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "u-he Uhbik 2": {
       "pb_url": "/product/2-Effects/53-Multi-Effect-/15854-Uhbik-2",
@@ -261266,7 +261592,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -261275,7 +261602,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -261284,7 +261612,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-19",
@@ -261293,7 +261622,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -261302,7 +261632,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -261311,7 +261642,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -261320,7 +261652,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -261329,7 +261662,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -261338,7 +261672,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -261347,7 +261682,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -261356,7 +261692,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -261365,7 +261702,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -261374,7 +261712,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -261383,7 +261722,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -261392,7 +261732,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -261401,7 +261742,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -261410,7 +261752,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -261419,7 +261762,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -261428,7 +261772,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -261437,7 +261782,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -261446,7 +261792,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -261455,7 +261802,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -261464,7 +261812,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -261473,7 +261822,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -261482,7 +261832,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -261491,7 +261842,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -261500,7 +261852,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -261509,7 +261862,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-16",
@@ -261518,7 +261872,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-17",
@@ -261527,7 +261882,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-18",
@@ -261536,7 +261892,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-19",
@@ -261545,7 +261902,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-20",
@@ -261554,7 +261912,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-21",
@@ -261563,7 +261922,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-22",
@@ -261572,11 +261932,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/u-he-zebralette-3.jpg",
-      "list_price_trust": "ok"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "MetaTune": {
       "pb_url": "/product/2-Effects/54-Vocal-Processing/15799-MetaTune",
@@ -265931,7 +266293,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-16",
@@ -265940,7 +266303,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-17",
@@ -265949,7 +266313,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-18",
@@ -265958,7 +266323,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-20",
@@ -265967,7 +266333,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-21",
@@ -265976,7 +266343,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-23",
@@ -265985,7 +266353,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-24",
@@ -265994,7 +266363,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-25",
@@ -266003,7 +266373,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-26",
@@ -266012,7 +266383,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-27",
@@ -266021,7 +266393,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-28",
@@ -266030,7 +266403,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-29",
@@ -266039,7 +266413,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-11-30",
@@ -266048,7 +266423,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-01",
@@ -266057,7 +266433,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-02",
@@ -266066,7 +266443,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-03",
@@ -266075,7 +266453,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-04",
@@ -266084,7 +266463,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-05",
@@ -266093,7 +266473,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-06",
@@ -266102,7 +266483,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-07",
@@ -266111,7 +266493,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-08",
@@ -266120,7 +266503,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-09",
@@ -266129,7 +266513,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-10",
@@ -266138,7 +266523,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-11",
@@ -266147,7 +266533,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-12",
@@ -266156,7 +266543,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-13",
@@ -266165,7 +266553,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-14",
@@ -266174,7 +266563,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-15",
@@ -266183,7 +266573,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-16",
@@ -266192,7 +266583,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-17",
@@ -266201,7 +266593,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-18",
@@ -266210,7 +266603,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-19",
@@ -266219,7 +266613,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-20",
@@ -266228,7 +266623,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-21",
@@ -266237,7 +266633,8 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         },
         {
           "date": "2026-12-22",
@@ -266246,11 +266643,13 @@
           "source": "auto_check",
           "store": "plugin_boutique",
           "reg_src": "deal_only",
-          "cur": "USD"
+          "cur": "USD",
+          "free": true
         }
       ],
       "image": "/images/plugin-prices/ample-guitar-m-lite-ii.jpg",
-      "list_price_trust": "ok"
+      "list_price_trust": "unverified",
+      "free": true
     },
     "iZotope RX 12 Elements": {
       "pb_url": "/product/3-Studio-Tools/51-Audio-Restoration-/17210-RX-12-Elements",
