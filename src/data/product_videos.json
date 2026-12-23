@@ -4859,5 +4859,47 @@
     "channel": "u-he",
     "source": "pb_page",
     "official": true
+  },
+  "Eventide Sheen Machine": {
+    "video_id": "6nsr3O6641U",
+    "title": "Adding Brightness, Clarity and \"Air\" to Audio Tracks with Sheen Machine",
+    "channel": "Eventide Audio",
+    "source": "manual_verified",
+    "official": true
+  },
+  "XLN Audio Addictive Drums 2": {
+    "video_id": "Sc8vdKgS4p0",
+    "title": "This is Addictive Drums 2",
+    "channel": "XLN Audio",
+    "source": "manual_verified",
+    "official": true
+  },
+  "DrumsSSX Drum Remixer": {
+    "video_id": "iXtSTReZDqY",
+    "title": "DrumsSSX Demo",
+    "channel": "Fuse Audio Labs",
+    "source": "manual_verified",
+    "official": true
+  },
+  "ORANGE VOCODER IV": {
+    "video_id": "nSfZ_VYKmDE",
+    "title": "Zynaptiq Orange Vocoder IV Features And Sounds",
+    "channel": "Production Expert",
+    "source": "manual_verified",
+    "official": false
+  },
+  "VocAlign 7 Pro": {
+    "video_id": "_Kue8gAZisc",
+    "title": "Introducing VocAlign 7 | The Professional Standard of Vocal Alignment Redefined",
+    "channel": "Synchro Arts",
+    "source": "manual_verified",
+    "official": true
+  },
+  "VocAlign 7 Standard": {
+    "video_id": "_Kue8gAZisc",
+    "title": "Introducing VocAlign 7 | The Professional Standard of Vocal Alignment Redefined",
+    "channel": "Synchro Arts",
+    "source": "manual_verified",
+    "official": true
   }
 }

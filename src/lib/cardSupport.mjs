@@ -121,9 +121,48 @@ export function supportLine({ tagline, content } = {}) {
   return { text: null, source: null };
 }
 
-export function cardSupport({ tagline, content, pbUrl, category, health = null } = {}) {
+// What a bundle holds, read only from sourced text: the plugin_facts `included_quote` and the Plugin Boutique
+// product-page bullets. A count needs a leading "N plugins/effects/instruments/..." in that text; names are kept only
+// when the source itself lists them in parentheses or after a colon. Nothing is inferred; no match -> null.
+const COUNT_NOUN = /^(\d{1,3})\+?\s+((?:[A-Za-z-]+\s+){0,2}(?:plug-?ins?|effects?|instruments?|modules?|synths?|processors?|tools?|sections?))\b/i;
+const NAME_LIST_BREAK = /\b(?:with|plus|from|all|and more|etc)\b|[+.!]/i;
+const MAX_BUNDLE_NAMES = 3;
+
+function namesFrom(rest) {
+  const m = /^\s*(?:\(([^()]+)\)|:\s*(.+))/.exec(rest);
+  const raw = str(m?.[1] ?? m?.[2] ?? '');
+  if (!raw || NAME_LIST_BREAK.test(raw)) return [];
+  const names = raw.split(/\s*,\s*/).map(str).filter(Boolean);
+  // "A, B, C, D" are labels, not product names.
+  return names.length >= 2 && names.every(n => n.length >= 2 && n.length <= 28) ? names : [];
+}
+
+export function bundleContents({ facts, content } = {}) {
+  const sources = [];
+  if (facts?.included_quote && Number(facts.included_count) > 0) sources.push(str(facts.included_quote));
+  if (content?.status === 'ok') for (const f of list(content.features)) sources.push(str(f?.text));
+  for (const text of sources) {
+    const m = COUNT_NOUN.exec(text);
+    if (!m) continue;
+    return { count: Number(m[1]), noun: m[2].toLowerCase(), names: namesFrom(text.slice(m[0].length)) };
+  }
+  return null;
+}
+
+export function bundleContentsLine(c) {
+  if (!c) return null;
+  const head = `Includes ${c.count} ${c.noun}`;
+  if (!c.names.length) return head;
+  const shown = c.names.slice(0, MAX_BUNDLE_NAMES);
+  return `${head}: ${shown.join(', ')}${c.names.length > shown.length ? ' and more' : ''}`;
+}
+
+export function cardSupport({ tagline, content, pbUrl, category, health = null, facts = null } = {}) {
   const kind = kindFor({ pbUrl, category });
-  const line = supportLine({ tagline, content });
+  const contents = kind?.id?.startsWith('bundle') ? bundleContentsLine(bundleContents({ facts, content })) : null;
+  const base = supportLine({ tagline, content });
+  // A bare count keeps the product's own description after it; a named list stands alone.
+  const line = !contents ? base : contents.includes(':') || !base.text ? { text: contents, source: 'contents' } : { text: `${contents}. ${base.text}`, source: 'contents' };
   const text = line.text ?? kind?.gist ?? null;
   return {
     chip: kind?.chip ?? null,

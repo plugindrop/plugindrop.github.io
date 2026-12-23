@@ -53,7 +53,9 @@ export function resolvePick(name, data) {
   const content = data.productContent ?? {};
   const aliases = data.articleAliases ?? {};
   const brands = data.brandAliases ?? [];
-  let query = aliases[name] ?? name;
+  // Authors sometimes number the marker (`<!-- pick:1. Vital -->`); the list position is not part of the product name.
+  const bare = String(name).replace(/^\s*\d+[.)]\s+/, '');
+  let query = aliases[name] ?? aliases[bare] ?? bare;
   for (const brand of brands) {
     for (const prefix of brand.prefixes ?? []) {
       if (query.toLowerCase().startsWith(prefix.toLowerCase() + ' ')) query = brand.canonical + query.slice(prefix.length);

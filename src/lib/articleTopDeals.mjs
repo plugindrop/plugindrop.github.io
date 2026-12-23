@@ -93,6 +93,13 @@ export function topDealsBox(picks, now, options) {
  * (picks resolved) but none has a confirmed, fresh Plugin Boutique price. It states no
  * price, discount or date. `hubActive` sends readers to the seasonal hub; otherwise the
  * price tracker (the site's sale list) is the target. Returns null when it does not apply.
+ *
+ * Why only some free guides show it (checked against the 2026-12-24 build of the 36 `best-free-*` / `free-*` guides):
+ * - it is the fallback of the price box, never shown beside it: a guide with a confirmed fresh PB price gets the box (15 guides);
+ * - it needs a guide-format article with at least one resolved pick (a guide with no product in the price/free data, e.g. a list of sample-pack
+ *   sites or free DAWs, has nothing to point from, so it gets none);
+ * - the legacy-format `best-free-piano-vst` has no picks and gets none.
+ * Numbered pick markers (`pick:1. Vital`) used to resolve to nothing, which hid it on best-free-vst-plugins-2026 and best-free-drum-plugins (fixed in resolvePick).
  */
 /** True when the article is about free plugins (slug `best-free-*` / `free-*`), the only kind the "paid plugins too" pointer reads naturally on. */
 export function isFreeTopicSlug(slug) {

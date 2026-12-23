@@ -42,5 +42,9 @@
  "M1": {
   "decision": "show",
   "reason": "video 'The KORG M1 Experience' matches the KORG M1 plugin"
+ },
+ "VocAlign 7 Pro": {
+  "decision": "show",
+  "reason": "Synchro Arts official VocAlign 7 line intro; same video as VocAlign 7 Standard (edition-agnostic)"
  }
 }
