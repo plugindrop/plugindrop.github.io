@@ -989,11 +989,11 @@
     "official": false
   },
   "Empirical Labs EL8 Distressor Compressor": {
-    "video_id": "-pAuHW4qMpI",
-    "title": "UAD's Swiss Army Knife | EL8 Distressor Compressor",
-    "channel": "Plugin Boutique",
-    "source": "pb_page",
-    "official": false
+    "video_id": "eoYXElx35E4",
+    "title": "Introducing the UAD Empirical Labs EL8 Distressor Plug-In",
+    "channel": "Universal Audio",
+    "source": "manual_verified",
+    "official": true
   },
   "Essential Plugin Bundle": {
     "video_id": "2ggnE0uTOmg",
@@ -4450,10 +4450,10 @@
     "official": true
   },
   "Waves Vocal Rider": {
-    "video_id": "RMiDEzKv09o",
-    "title": "Intro to Waves Vocal Rider",
+    "video_id": "cq0N5gDo13U",
+    "title": "How to Quickly Achieve Perfect Vocal Levels – Vocal Rider Plugin Tutorial",
     "channel": "Waves Audio",
-    "source": "pb_page",
+    "source": "manual_verified",
     "official": true
   },
   "Wavesfactory Cassette": {
@@ -4536,11 +4536,11 @@
     "official": false
   },
   "Xfer Cthulhu": {
-    "video_id": "AS5IfPzQ__c",
-    "title": "Chord Presets Like You’ve Never Heard Before - Ripchord VST, Scaler, MPC Pad Perform, Xfer Cthulhu",
-    "channel": "Musician Paradise",
-    "score": 8,
-    "source": "yt_api_fill"
+    "video_id": "3t2yD1kX2_w",
+    "title": "Cthulhu VST/AU Demonstration",
+    "channel": "XferRecords",
+    "source": "manual_verified",
+    "official": true
   },
   "Xpand!2": {
     "video_id": "30mU3641JDk",
@@ -4667,11 +4667,11 @@
     "source": "yt_api_fill"
   },
   "iZotope RX 12 Standard": {
-    "video_id": "zzDeM_asejY",
-    "title": "Stem Separation - RX 12 vs RX 11 vs RX 10",
-    "channel": "Plugin Boutique",
-    "source": "pb_page",
-    "official": false
+    "video_id": "c00olPRn6oA",
+    "title": "Introducing iZotope RX 12, every audio project made flawless | iZotope",
+    "channel": "iZotope, Inc.",
+    "source": "manual_verified",
+    "official": true
   },
   "iZotope Tonal Balance Control 2": {
     "video_id": "l3A9xUkyuuI",
@@ -4899,6 +4899,13 @@
     "video_id": "_Kue8gAZisc",
     "title": "Introducing VocAlign 7 | The Professional Standard of Vocal Alignment Redefined",
     "channel": "Synchro Arts",
+    "source": "manual_verified",
+    "official": true
+  },
+  "Celemony Melodyne 5 Studio": {
+    "video_id": "RkQ2l5TWqeY",
+    "title": "Melodyne 5: The basic workflow",
+    "channel": "Celemony",
     "source": "manual_verified",
     "official": true
   }

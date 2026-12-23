@@ -174958,7 +174958,7 @@
       "list_price_trust": "unverified"
     },
     "Serum 2": {
-      "pb_url": "/search?q=Serum%202",
+      "pb_url": "https://xferrecords.com/products/serum-2",
       "typical_regular": 249,
       "typical_sale": null,
       "all_time_low": 99,
@@ -198700,8 +198700,8 @@
     },
     "Spitfire Eric Whitacre Choir": {
       "pb_url": "https://www.spitfireaudio.com/eric-whitacre-choir",
-      "typical_regular": 449,
-      "typical_sale": 270,
+      "typical_regular": 599.0,
+      "typical_sale": 419.0,
       "all_time_low": 359.0,
       "notes": "Flagship Spitfire choir library (also available via Splice Rent-to-Own). 30-40% off in Spitfire's major sales.",
       "category": "Vocal",
@@ -199042,7 +199042,7 @@
     "Spitfire Symphony Orchestra": {
       "pb_url": "https://www.spitfireaudio.com/spitfire-symphony-orchestra",
       "typical_regular": 629,
-      "typical_sale": 349,
+      "typical_sale": 440.0,
       "all_time_low": 377.0,
       "notes": "Spitfire's core full-orchestra library. Frequently 30-50% off in Spring/Summer/Black Friday sales; forum reports of ~half-price runs in 2025-2026.",
       "category": "Instrument",
@@ -229066,6 +229066,24 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2023-02-26",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-03-07",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-08-04",
+          "regular": 31.46,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/uad-waterfall-rotary-speaker.jpg",
@@ -235551,6 +235569,12 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2023-12-01",
+          "regular": 155.78,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/vps-avenger-2.jpg",

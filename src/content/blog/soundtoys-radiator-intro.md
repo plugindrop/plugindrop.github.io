@@ -16,6 +16,11 @@ officialUrl: "https://www.soundtoys.com/"
 
 **TL;DR:** Soundtoys Radiator is an analog modelled tube mixer with EQ, built around the idea of a dual drive tube input channel modeled after a classic 1960s hardware unit. It has independent input and output amplification stages each add their own character, so pushing either stage changes the signal before it reaches the other. The EQ side stays simple, with one knob for bass and another for treble, which makes it easy to shape a sound without much thinking. The coloration and hardware style noise it introduces suit producers working on bass or keys parts who want a mixer channel with some grit rather than a clean, transparent path. It fits well in a DAW session where someone wants an easy way to push a track through tube style drive and basic tone shaping without digging through a complicated interface.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/WzZxENu25U4" title="Soundtoys - Radiator - Tube Warmth For Your Mix" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## Radiator's dual drive design and EQ controls
 <!-- role:intro -->
 <!-- pick:Soundtoys Radiator -->

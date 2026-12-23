@@ -46,5 +46,25 @@
  "VocAlign 7 Pro": {
   "decision": "show",
   "reason": "Synchro Arts official VocAlign 7 line intro; same video as VocAlign 7 Standard (edition-agnostic)"
+ },
+ "Empirical Labs EL8 Distressor Compressor": {
+  "decision": "show",
+  "reason": "Universal Audio official intro of the UAD EL8 Distressor; also embedded on the PB product page"
+ },
+ "Waves Vocal Rider": {
+  "decision": "show",
+  "reason": "Waves Audio official Vocal Rider tutorial"
+ },
+ "Xfer Cthulhu": {
+  "decision": "show",
+  "reason": "XferRecords official Cthulhu demonstration"
+ },
+ "iZotope RX 12 Standard": {
+  "decision": "show",
+  "reason": "iZotope official RX 12 introduction (edition-agnostic)"
+ },
+ "Celemony Melodyne 5 Studio": {
+  "decision": "show",
+  "reason": "Celemony official Melodyne 5 basic workflow (edition-agnostic)"
  }
 }

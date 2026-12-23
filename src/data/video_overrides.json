@@ -119,10 +119,6 @@
   "hide": true,
   "reason": "review: manual (one-token product name; video is an unrelated marketing channel upload)"
  },
- "Empirical Labs EL8 Distressor Compressor": {
-  "hide": true,
-  "reason": "review: shared-video"
- },
  "Essential Plugin Bundle": {
   "hide": true,
   "reason": "unfit: no-token-overlap"
@@ -675,10 +671,6 @@
   "hide": true,
   "reason": "review: manual (generic mixing tutorial)"
  },
- "Waves Vocal Rider": {
-  "hide": true,
-  "reason": "review: older-than-15y"
- },
  "Wavesfactory Trackspacer": {
   "hide": true,
   "reason": "unfit: no-token-overlap"
@@ -686,10 +678,6 @@
  "X-DynEQ": {
   "hide": true,
   "reason": "unfit: no-token-overlap"
- },
- "Xfer Cthulhu": {
-  "hide": true,
-  "reason": "unfit: short-video"
  },
  "dime[ms]": {
   "hide": true,
@@ -706,10 +694,6 @@
  "iZotope Ozone 12 Advanced": {
   "hide": true,
   "reason": "review: low-overlap,shared-video"
- },
- "iZotope RX 12 Standard": {
-  "hide": true,
-  "reason": "unfit: negative-title"
  },
  "iZotope Trash": {
   "hide": true,
