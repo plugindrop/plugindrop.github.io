@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "bundles": {
     "Arturia FX Collection 6 Pro": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/16835-FX-Collection-6-PRO",
@@ -31164,6 +31164,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-24"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 9.0,
+          "regular": 129.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cinedream.jpg",
@@ -61832,6 +61841,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-25"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 90.3,
+          "regular": 129.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/db-30-drum-butter.jpg",
@@ -67368,6 +67386,15 @@
         },
         {
           "date": "2026-12-23",
+          "sale": 29.0,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-24",
           "sale": 29.0,
           "regular": 199.0,
           "source": "pb_deals_poll",
@@ -86735,6 +86762,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 279.0,
+          "regular": 799.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/excite-audio-bundle-crossgrade-from-any-excite-audio-product.jpg",
@@ -119294,6 +119330,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-27"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 49.99,
+          "regular": 99.99,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/m1.jpg",
@@ -175448,6 +175493,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 69.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/scaler-3.jpg",
@@ -186786,7 +186840,6 @@
           "cur": "USD"
         }
       ],
-      "noindex": true,
       "list_price_trust": "ok"
     },
     "Sonnox Oxford Limiter": {
@@ -204575,6 +204628,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 49.99,
+          "regular": 1499.92,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/total-vi-max-2.jpg",
@@ -219821,7 +219883,7 @@
       "image": "/images/plugin-prices/uad-manley-massive-passive.jpg",
       "image_lg": "/images/plugin-prices/uad-manley-massive-passive-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "ok"
+      "list_price_trust": "always_on_sale"
     },
     "UAD Manley Tube Preamp": {
       "pb_url": "/product/2-Effects/54-Vocal-Processing/11028-Manley-Tube-Preamp",
@@ -235885,6 +235947,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-25"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 44.0,
+          "regular": 89.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/vision-4x.jpg",
@@ -249769,7 +249840,6 @@
       ],
       "category": "Effects",
       "image": "/images/plugin-prices/xln-audio-rc-20-retro-color.jpg",
-      "noindex": true,
       "list_price_trust": "ok"
     },
     "XLN Audio XO": {
@@ -252063,6 +252133,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 29.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/xpand-2.jpg",
@@ -262868,6 +262947,15 @@
         },
         {
           "date": "2026-12-23",
+          "sale": 99.0,
+          "regular": 149.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-24",
           "sale": 99.0,
           "regular": 149.0,
           "source": "pb_deals_poll",
@@ -279956,6 +280044,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-07"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 29.99,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/amplitube-5.jpg",
@@ -283819,6 +283916,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-13"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 29.0,
+          "regular": 49.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/snapback.jpg",
@@ -286092,6 +286198,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-01"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 49.0,
+          "regular": 397.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/ssl-greatest-hits-bundle.jpg",
@@ -301783,6 +301898,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-12"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 19.0,
+          "regular": 39.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/rc-20-retro-color-v2-upgrade.jpg",
@@ -310894,6 +311018,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 9.0,
+          "regular": 129.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/virtual-pianist-vibe.jpg",
@@ -311860,6 +311993,15 @@
         },
         {
           "date": "2026-12-23",
+          "sale": 49.0,
+          "regular": 69.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-24",
           "sale": 49.0,
           "regular": 69.0,
           "source": "pb_deals_poll",
@@ -316778,6 +316920,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-08"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 29.0,
+          "regular": 60.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "article_slug": "tdr-limiter-6-ge-b26a0d",
@@ -319554,6 +319705,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 25.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "article_slug": "melodyne-5-essential-89fd15",
@@ -320685,6 +320845,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 75.0,
+          "regular": 248.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/melodyne-5-assistant-limited-time-offer.jpg",
@@ -321725,6 +321894,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-24",
+          "sale": 274.0,
+          "regular": 698.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/melodyne-5-studio-limited-time-offer.jpg",
@@ -322144,6 +322322,15 @@
         },
         {
           "date": "2026-12-23",
+          "sale": 49.0,
+          "regular": 149.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-24",
           "sale": 49.0,
           "regular": 149.0,
           "source": "pb_deals_poll",
