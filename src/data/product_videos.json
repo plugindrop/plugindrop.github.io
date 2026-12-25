@@ -467,6 +467,13 @@
     "source": "pb_page",
     "official": false
   },
+  "Celemony Melodyne 5 Studio": {
+    "video_id": "RkQ2l5TWqeY",
+    "title": "Melodyne 5: The basic workflow",
+    "channel": "Celemony",
+    "source": "manual_verified",
+    "official": true
+  },
   "Chain Pop Vol 1": {
     "video_id": "2Nxc97Dsnws",
     "title": "Chain-Pop Vol. 1 Preview (Serum presets & more!)",
@@ -939,6 +946,13 @@
     "source": "yt_api_fill",
     "official": false
   },
+  "DrumsSSX Drum Remixer": {
+    "video_id": "iXtSTReZDqY",
+    "title": "DrumsSSX Demo",
+    "channel": "Fuse Audio Labs",
+    "source": "manual_verified",
+    "official": true
+  },
   "DynOne": {
     "video_id": "UdUJyW5LwMI",
     "title": "DynOne 3 Dynamics Processor by Leapwing Audio | New Features NAMM 2020",
@@ -989,11 +1003,11 @@
     "official": false
   },
   "Empirical Labs EL8 Distressor Compressor": {
-    "video_id": "eoYXElx35E4",
-    "title": "Introducing the UAD Empirical Labs EL8 Distressor Plug-In",
-    "channel": "Universal Audio",
-    "source": "manual_verified",
-    "official": true
+    "video_id": "-pAuHW4qMpI",
+    "title": "UAD's Swiss Army Knife | EL8 Distressor Compressor",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "Essential Plugin Bundle": {
     "video_id": "2ggnE0uTOmg",
@@ -1199,6 +1213,13 @@
     "source": "pb_page",
     "official": true
   },
+  "Eventide Sheen Machine": {
+    "video_id": "6nsr3O6641U",
+    "title": "Adding Brightness, Clarity and \"Air\" to Audio Tracks with Sheen Machine",
+    "channel": "Eventide Audio",
+    "source": "manual_verified",
+    "official": true
+  },
   "Eventide ShimmerVerb": {
     "video_id": "T9MCwivHN10",
     "title": "Introducing Eventide ShimmerVerb Plug-in - Massive Reverb + Pitch Shifting (Audio Demo)",
@@ -1292,8 +1313,8 @@
     "official": false
   },
   "Excite Audio Bundle": {
-    "video_id": "APnJR6VaXYw",
-    "title": "The Sound of the Future | Evolve Elastic",
+    "video_id": "VzHX9utgS0Q",
+    "title": "This Multi Effects Rack is Next Level",
     "channel": "Plugin Boutique",
     "source": "pb_page",
     "official": false
@@ -2402,6 +2423,13 @@
     "title": "Chord Ideas To Start Songs | What’s New in Notes",
     "channel": "Future Audio Workshop",
     "source": "pb_page",
+    "official": false
+  },
+  "ORANGE VOCODER IV": {
+    "video_id": "nSfZ_VYKmDE",
+    "title": "Zynaptiq Orange Vocoder IV Features And Sounds",
+    "channel": "Production Expert",
+    "source": "manual_verified",
     "official": false
   },
   "Oberheim Matrix-12": {
@@ -4301,6 +4329,20 @@
     "source": "manual_verified",
     "official": false
   },
+  "VocAlign 7 Pro": {
+    "video_id": "_Kue8gAZisc",
+    "title": "Introducing VocAlign 7 | The Professional Standard of Vocal Alignment Redefined",
+    "channel": "Synchro Arts",
+    "source": "manual_verified",
+    "official": true
+  },
+  "VocAlign 7 Standard": {
+    "video_id": "_Kue8gAZisc",
+    "title": "Introducing VocAlign 7 | The Professional Standard of Vocal Alignment Redefined",
+    "channel": "Synchro Arts",
+    "source": "manual_verified",
+    "official": true
+  },
   "Voca": {
     "video_id": "iREEiZW9W1U",
     "title": "The New Best VST for Vocals??!!",
@@ -4491,6 +4533,13 @@
     "source": "pb_page",
     "official": false
   },
+  "XLN Audio Addictive Drums 2": {
+    "video_id": "Sc8vdKgS4p0",
+    "title": "This is Addictive Drums 2",
+    "channel": "XLN Audio",
+    "source": "manual_verified",
+    "official": true
+  },
   "XLN Audio Addictive Keys": {
     "video_id": "d-Ktx632YKQ",
     "title": "Addictive Keys - Live with Stephen Simmonds",
@@ -4667,11 +4716,11 @@
     "source": "yt_api_fill"
   },
   "iZotope RX 12 Standard": {
-    "video_id": "c00olPRn6oA",
-    "title": "Introducing iZotope RX 12, every audio project made flawless | iZotope",
-    "channel": "iZotope, Inc.",
-    "source": "manual_verified",
-    "official": true
+    "video_id": "zzDeM_asejY",
+    "title": "Stem Separation - RX 12 vs RX 11 vs RX 10",
+    "channel": "Plugin Boutique",
+    "source": "pb_page",
+    "official": false
   },
   "iZotope Tonal Balance Control 2": {
     "video_id": "l3A9xUkyuuI",
@@ -4858,55 +4907,6 @@
     "title": "Zebralette 3 – Docked from the Mothership",
     "channel": "u-he",
     "source": "pb_page",
-    "official": true
-  },
-  "Eventide Sheen Machine": {
-    "video_id": "6nsr3O6641U",
-    "title": "Adding Brightness, Clarity and \"Air\" to Audio Tracks with Sheen Machine",
-    "channel": "Eventide Audio",
-    "source": "manual_verified",
-    "official": true
-  },
-  "XLN Audio Addictive Drums 2": {
-    "video_id": "Sc8vdKgS4p0",
-    "title": "This is Addictive Drums 2",
-    "channel": "XLN Audio",
-    "source": "manual_verified",
-    "official": true
-  },
-  "DrumsSSX Drum Remixer": {
-    "video_id": "iXtSTReZDqY",
-    "title": "DrumsSSX Demo",
-    "channel": "Fuse Audio Labs",
-    "source": "manual_verified",
-    "official": true
-  },
-  "ORANGE VOCODER IV": {
-    "video_id": "nSfZ_VYKmDE",
-    "title": "Zynaptiq Orange Vocoder IV Features And Sounds",
-    "channel": "Production Expert",
-    "source": "manual_verified",
-    "official": false
-  },
-  "VocAlign 7 Pro": {
-    "video_id": "_Kue8gAZisc",
-    "title": "Introducing VocAlign 7 | The Professional Standard of Vocal Alignment Redefined",
-    "channel": "Synchro Arts",
-    "source": "manual_verified",
-    "official": true
-  },
-  "VocAlign 7 Standard": {
-    "video_id": "_Kue8gAZisc",
-    "title": "Introducing VocAlign 7 | The Professional Standard of Vocal Alignment Redefined",
-    "channel": "Synchro Arts",
-    "source": "manual_verified",
-    "official": true
-  },
-  "Celemony Melodyne 5 Studio": {
-    "video_id": "RkQ2l5TWqeY",
-    "title": "Melodyne 5: The basic workflow",
-    "channel": "Celemony",
-    "source": "manual_verified",
     "official": true
   }
 }
