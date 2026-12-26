@@ -1,7 +1,7 @@
 ---
-title: "FabFilter Pro-R 2 Reverb: Space, Vintage, Plate and Thickness Controls"
-description: "Pro-R 2 is a reverb plug-in with Decay Rate EQ for shaping decay across the frequency spectrum, plus Ducking for separating dry and wet signal levels. Space ranges from tiny rooms to vast arenas, Vintage brings bright hyper-real ambience, and Plate adds a metallic texture suited to drums and vocals, while Thickness adds program-dependent density and saturation. It also supports immersive audio up to 9.1.6 Dolby Atmos."
-pubDate: "2026-11-25T01:30:09.437469+00:00"
+title: "FabFilter Pro-R 2: Shape Reverb Decay with Space, Vintage, Plate and Thickness"
+description: "FabFilter Pro-R 2 is a reverb plug-in with immersive audio support up to 9.1.6 Dolby Atmos. Decay Rate EQ lets you shape reverb decay across the frequency spectrum using parametric EQ bands. Space moves between tiny boxes and vast arenas while matching decay time to the room model you choose. Vintage brings long, bright, hyper-real ambience, and Plate adds a metallic reverb texture suited to drums and vocals. Thickness adds program-dependent density and saturation, and a separate control lowers the wet signal while the dry signal is present."
+pubDate: "2026-12-26T01:39:59.038457+00:00"
 tags: ["evergreen", "fabfilter"]
 track: "traffic"
 generator: "evergreen_intro"
@@ -15,48 +15,47 @@ officialUrl: "https://www.fabfilter.com/"
 ---
 <!-- guide:v4 kind=review -->
 
-**TL;DR:** FabFilter Pro-R 2 is a reverb plug-in for producers and mixing engineers who want detailed control over room character, including immersive setups up to 9.1.6 Dolby Atmos. Its Decay Rate EQ lets you shape how the reverb decays across the frequency spectrum using parametric EQ bands, and it also offers a set of distinct room types. Space moves from tiny boxes to vast arenas while matching decay time to the room model you pick, Vintage brings long, bright, hyper-real ambience drawn from early digital reverb units, and Plate adds a metallic plate-reverb texture. Thickness adds program-dependent density, saturation, and compression, while Ducking lowers the wet signal whenever the dry signal is present, so the two don't have to compete. Together these options make it a practical choice for drums and vocals that call for plate reverb, and for mixes that need long, bright, hyper-real spatial ambience without digging through a long list of separate settings.
+**TL;DR:** Pro-R 2 is a reverb plug-in built for modern surround and immersive formats, with support up to 9.1.6 Dolby Atmos. At its center is a Decay Rate EQ, which lets you shape how reverb decays across different frequencies using parametric bands. The Space control moves between small and large room sizes while adjusting decay time to match, and separate character options cover a clean natural room sound, a long bright ambience drawing on early digital reverb units, and a metallic plate texture. A Thickness control adds density, saturation, and compression that respond to the incoming signal, and a Ducking control reduces the wet reverb while dry signal is present, helping the two stay apart. This plug-in suits mixing engineers and producers working on drums and vocals who want plate style reverb, as well as anyone building long, bright ambiences for a mix that needs spatial depth without losing clarity.
 
-
-<div class="video-embed">
-<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/YOPtf-3RSo4" title="FabFilter Pro-C 3 - 232 Presets" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
-</div>
-
-## What Pro-R 2 Does And How You Shape It
+## Pro-R 2 reverb engine and main controls
 <!-- role:intro -->
 <!-- pick:FabFilter Pro-R 2 -->
 
-Pro-R 2 is FabFilter's reverb plug-in, built to add space around a track. It supports immersive formats up to 9.1.6 Dolby Atmos, so the reverb can sit correctly in surround and object-based mixes as well as plain stereo ones.
+Pro-R 2 is a reverb plug-in built for mixing work in stereo and surround, with support up to 9.1.6 Dolby Atmos. At its center sits Decay Rate EQ, a set of parametric bands that let you shape how the reverb tail decays across the frequency range, so low end can clear out while high frequencies linger, or the other way around.
 
-At its center is the Decay Rate EQ, which lets you shape how long different frequencies ring out using parametric bands spread across the spectrum. A Space control moves from tiny rooms to vast halls, and decay time adjusts to match the size you pick.
+Space sets the size of the room, moving from small enclosures to large halls, and the decay time adjusts to match whichever room model is selected. Thickness adds density and saturation that respond to the input signal, giving the tail more body without reaching for a separate compressor. Ducking lowers the wet signal while the dry signal is present, so the reverb steps back during busier passages and comes forward again once things quiet down.
 
-Ducking control for effortless separation of dry and wet signals lowers the reverb while the source plays, then lets it return once the source stops. Thickness control for dialing in program-dependent density and saturation adds body to the tail. An Intelligent Auto Gate cleans up the reverb's ending, and Output level meters let you watch levels while you print the effect.
+On the output side, output level meters sit on the final stage for monitoring gain, and Intelligent Auto Gate manages low-level tails automatically, trimming unwanted buildup without manual gating.
 
-## Shaping the Space: How Pro-R 2's Controls Build the Reverb
+## How Pro-R 2's Named Controls Shape Reverb
 <!-- role:character -->
 
-Pro-R 2 brings together a handful of controls that shape the final sound of a reverb. Space sets the room size, moving from tiny boxes to vast arenas and matching decay time to the chosen room model, so you can move from a tight space to a wide hall. Decay Rate EQ shapes the reverb's decay across the frequency spectrum with parametric EQ bands. Thickness control adds program-dependent density and saturation to the tail, building a fuller reverb without changing the underlying room. Ducking control lowers the wet signal while the dry signal is present, so the reverb steps back during busier passages and returns once things settle. Used together, these controls suit drums and vocals, and mixes that call for long, bright ambiences.
+Decay Rate EQ lets you adjust how a reverb tail behaves across different frequencies, using parametric bands to treat the low end, midrange and highs on their own terms. Space moves between tiny rooms and vast arenas, matching decay time to the room model you pick. Thickness adds program dependent density and saturation, giving the tail more body without adding separate processing steps. Ducking lowers the wet signal while the dry signal is present, so the reverb steps back during busier parts of a performance and returns once things settle.
 
-## Dialing in a plate sound for drums and vocals
+Used together, these controls give a mix engineer a way to shape the character of a space rather than just its size. You can decide how long a tail lingers in certain frequency ranges, how dense or light it feels, and how much it shows up under a busy vocal or drum pass. None of this depends on switching presets or stacking extra plug-ins. It comes down to a small set of controls working on the same reverb signal from different angles.
+
+## Adding plate reverb character to drums and vocals in a mix
 <!-- role:workflow -->
 
-Say a producer wants a drum bus or a vocal take to sit in a reverb that feels like a classic metallic plate rather than a room or a hall. That is the situation Plate is built for in Pro-R 2, giving drums and vocals that evocative plate character without reaching for outboard gear. From there, the goal is to keep that reverb full without it turning muddy, so Thickness helps add body and density to the tail. Ducking keeps the wet signal out of the way while the dry hit or word is still sounding, so the plate effect does not smear the front of each hit or syllable. And since a plate character can still range from a tight slap to a bigger wash, Space lets the producer size that ambience to fit the drum or vocal moment without losing the plate identity.
+Someone finishing a mix might want a reverb that gives drums and vocals a bit of metallic shine without turning into a wash of ambience. Pro-R 2 offers a Plate option built for exactly that job, sitting apart from its natural room sound and its brighter Vintage character. The goal here is simple: add a defined, slightly textured space to a snare or a lead vocal so it sits forward in the mix instead of disappearing into a generic room. Because the plug-in treats this as one of its core room types, switching into it keeps the rest of the reverb engine, including its EQ and level controls, working the same way it does for any other space. That makes it easy to try Plate on a vocal or drum bus, compare it against other room choices, and settle on whichever gives the part the right amount of character before moving on to the next track in the session.
 
-## Who it fits, and who might go elsewhere
+## Who fits Pro-R 2 and who might choose differently
 <!-- role:verdict -->
 
-Pro-R 2 suits anyone mixing drums and vocals who wants a natural room sound as a default, with specific character on top. Engineers who need that metallic texture benefit directly, since Plate is built in rather than something to fake with EQ. Producers chasing long, bright ambience from older digital units get Vintage as a dedicated option, and the Decay Rate EQ lets anyone shape how the tail behaves across the frequency range without reaching for a separate tool. Space covers everything from a small room to a large hall, Thickness adds density when a mix needs more weight, and Ducking keeps the wet and dry signals from competing. A producer working in immersive formats should confirm their session matches what this plugin supports. Someone who only ever needs one simple room tone might find more here than they need, and could be better served by a simpler reverb.
+Pro-R 2 suits engineers mixing drums and vocals who want plate style reverb without assembling a full send chain. Space offers a simple way to move between small rooms and larger halls, and Decay Rate EQ lets someone shape how different frequencies fade over time, useful for fitting a tail under a vocal or around a snare. Vintage is aimed at long, hyper-real ambience, so a mixer building an expansive pad or vocal texture has a reason to reach for it.
 
-## Pro-R 2 Reverb Questions
+Someone who wants a quick, generic room sound might prefer a simpler reverb with fewer controls. Ducking and Thickness shape how wet and dry signals interact and how dense the tail feels, but a producer wanting a single knob reverb may not need that level of control. Pro-R 2 fits people who want to shape reverb character carefully rather than accept a fixed preset.
+
+## Common questions about FabFilter Pro-R 2
 <!-- role:faq -->
 
-Q: What does the Decay Rate EQ let you control in the reverb tail?
+Q: Does Pro-R 2 work with surround and immersive formats?
 
-A: It adds parametric EQ bands across the decay, so you can let certain frequency ranges ring on while others fade faster, rather than the whole tail decaying at one rate. You can combine that with Space, which scales from tiny rooms to vast arenas and matches decay time to whichever room you pick. Vintage and Plate are separate character options for the reverb itself. Vintage leans toward long, bright, hyper-real ambience, while Plate brings a metallic texture suited to drums and vocals.
+A: Yes. It handles immersive audio setups, including larger Dolby Atmos configurations, so it can sit comfortably in a modern post or music mix built around object-based or channel-based surround work.
 
-Q: How do Thickness and Ducking change the way the reverb sits in a mix?
+Q: What does the Ducking control actually do in a mix?
 
-A: Thickness adds program-dependent density, saturation, and compression to the reverb, making it feel more substantial without altering the room character you have chosen. Ducking works differently. It lowers the wet reverb whenever the original, un-reverberated sound is active, so the two do not compete for space. An Intelligent Auto Gate and output level meters round out the practical side, giving you a way to tame lingering tails automatically and keep track of overall output level.
+A: It manages the balance between the dry and wet parts of the reverb so the ambience steps back while the original signal is active, then returns once that signal clears. This helps keep a vocal or drum hit from getting buried in its own tail during busy passages.
 
 ## Method
 <!-- role:method -->

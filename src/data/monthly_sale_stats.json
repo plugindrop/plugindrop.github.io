@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "source": "price_history.json",
   "methodology_url": "/how-we-track-prices/",
   "min_month": "2026-07",
@@ -10,18 +10,18 @@
       "month": "2026-12",
       "label": "December 2026",
       "is_current": true,
-      "generated_at": "2026-12-25",
-      "observations": 11950,
+      "generated_at": "2026-12-26",
+      "observations": 12445,
       "products_tracked": 633,
       "products_on_sale": 531,
       "on_sale_pct": 83.9,
-      "avg_discount_pct": 55.5,
+      "avg_discount_pct": 55.7,
       "median_discount_pct": 51,
       "discount_buckets": {
         "1-19": 2,
         "20-39": 80,
-        "40-59": 251,
-        "60+": 198
+        "40-59": 248,
+        "60+": 201
       },
       "all_time_low_hits": 430,
       "deepest_discounts": [
@@ -34,6 +34,16 @@
           "pct_off": 99,
           "date": "2026-12-01",
           "pb_url": "/product/81-Bundles/89-Complete-Collection/16253-Thenatan-Full-Bundle"
+        },
+        {
+          "name": "Black Octopus Emotional 2 Step Garage Vol 2",
+          "slug": "black-octopus-emotional-2-step-garage-vol-2",
+          "category": "Other",
+          "regular": 665.08,
+          "sale": 15.0,
+          "pct_off": 98,
+          "date": "2026-12-25",
+          "pb_url": "https://www.adsrsounds.com/product/presets/black-octopus-emotional-2-step-garage-vol-2/"
         },
         {
           "name": "Chain Pop Vol 1",
@@ -164,16 +174,6 @@
           "pct_off": 92,
           "date": "2026-12-01",
           "pb_url": "/product/1-Instruments/64-Virtual-Instruments/5506-PHAT-2"
-        },
-        {
-          "name": "ROWDY 2",
-          "slug": "rowdy-2",
-          "category": "Other",
-          "regular": 119.0,
-          "sale": 9.0,
-          "pct_off": 92,
-          "date": "2026-12-01",
-          "pb_url": "/product/1-Instruments/64-Virtual-Instruments/6261-ROWDY-2"
         }
       ],
       "all_time_low_products": [
@@ -289,7 +289,7 @@
           "tracked": 484,
           "on_sale": 404,
           "on_sale_pct": 83.5,
-          "avg_discount_pct": 55.7
+          "avg_discount_pct": 56.0
         },
         {
           "category": "Synth",
@@ -396,7 +396,7 @@
           "tracked": 272,
           "on_sale": 235,
           "on_sale_pct": 86.4,
-          "avg_discount_pct": 56.7
+          "avg_discount_pct": 57.1
         },
         {
           "category": "Universal Audio",
@@ -612,7 +612,7 @@
       "vs_previous_month": {
         "month": "2026-11",
         "on_sale_pct_delta": -0.9,
-        "avg_discount_pct_delta": -0.9,
+        "avg_discount_pct_delta": -0.7,
         "products_tracked_delta": 23
       }
     },
@@ -620,7 +620,7 @@
       "month": "2026-11",
       "label": "November 2026",
       "is_current": false,
-      "generated_at": "2026-12-25",
+      "generated_at": "2026-12-26",
       "observations": 9797,
       "products_tracked": 610,
       "products_on_sale": 517,
@@ -633,7 +633,7 @@
         "40-59": 235,
         "60+": 206
       },
-      "all_time_low_hits": 444,
+      "all_time_low_hits": 440,
       "deepest_discounts": [
         {
           "name": "Thenatan Full Bundle",
@@ -1230,7 +1230,7 @@
       "month": "2026-10",
       "label": "October 2026",
       "is_current": false,
-      "generated_at": "2026-12-25",
+      "generated_at": "2026-12-26",
       "observations": 3527,
       "products_tracked": 526,
       "products_on_sale": 263,
@@ -1840,7 +1840,7 @@
       "month": "2026-09",
       "label": "September 2026",
       "is_current": false,
-      "generated_at": "2026-12-25",
+      "generated_at": "2026-12-26",
       "observations": 3560,
       "products_tracked": 503,
       "products_on_sale": 271,
@@ -2464,7 +2464,7 @@
       "month": "2026-08",
       "label": "August 2026",
       "is_current": false,
-      "generated_at": "2026-12-25",
+      "generated_at": "2026-12-26",
       "observations": 3566,
       "products_tracked": 419,
       "products_on_sale": 254,
@@ -3053,7 +3053,7 @@
       "month": "2026-07",
       "label": "July 2026",
       "is_current": false,
-      "generated_at": "2026-12-25",
+      "generated_at": "2026-12-26",
       "observations": 1963,
       "products_tracked": 285,
       "products_on_sale": 140,
