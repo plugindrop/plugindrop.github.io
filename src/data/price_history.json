@@ -11130,7 +11130,7 @@
       ],
       "category": "Synth",
       "image": "/images/plugin-prices/arturia-cs-80-v4.jpg",
-      "list_price_trust": "unverified"
+      "list_price_trust": "ok"
     },
     "Arturia Jup-8 V": {
       "pb_url": "/product/1-Instruments/4-Synth/7147-Jup-8-V",
@@ -27865,7 +27865,7 @@
       "image": "/images/plugin-prices/bloom-bass-impulse.jpg",
       "image_lg": "/images/plugin-prices/bloom-bass-impulse-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "ok"
+      "list_price_trust": "always_on_sale"
     },
     "Bloom Drum Breaks": {
       "pb_url": "/product/1-Instruments/64-Virtual-Instruments/11893-Bloom-Drum-Breaks",
@@ -147290,7 +147290,7 @@
       "image": "/images/plugin-prices/native-instruments-bouquet.jpg",
       "image_lg": "/images/plugin-prices/native-instruments-bouquet-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "unverified"
+      "list_price_trust": "always_on_sale"
     },
     "Native Instruments Discoteca Drums": {
       "pb_url": "/product/1-Instruments/55-Kontakt-Instrument/15862-Discoteca-Drums",
