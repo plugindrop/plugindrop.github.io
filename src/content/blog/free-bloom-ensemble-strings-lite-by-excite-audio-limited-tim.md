@@ -8,12 +8,11 @@ heroImage: "/images/free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim
 score: 10.00
 rawScore: 11.70
 productKey: "FREE: Bloom Ensemble Strings Lite"
-priceRecordPending: true
 dealPrice: "FREE"
 discount: "34% OFF"
 saleExpiry: "2027-01-27"
 saleExpirySource: "fallback"
-draft: true
+draft: false
 ---
 **TL;DR:** Excite Audio's Bloom Ensemble Strings Lite is free through the end of the year at Plugin Boutique, no catch mentioned beyond the deadline. It's a stripped-down entry into the Bloom series, built around 56 samples across 4 banks and 75 presets for orchestral string textures. Grab it from [Plugin Boutique](https://www.pluginboutique.com/search?q=Bloom+Ensemble+Strings+Lite&a_aid=69cb95abe1763&chan=art&data1=free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim&utm_source=plugindrop&utm_medium=article&utm_campaign=free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim) before the promotion ends.
 
