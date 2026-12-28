@@ -284761,6 +284761,12 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2025-07-15",
+          "regular": 29.74,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/walls.jpg",
