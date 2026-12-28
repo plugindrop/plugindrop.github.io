@@ -342943,7 +342943,9 @@
       "all_time_low": 99.0,
       "typical_sale": 99.5,
       "image": "/images/plugin-prices/rumble.jpg",
-      "list_price_trust": "unverified"
+      "list_price_trust": "unverified",
+      "image_lg": "/images/plugin-prices/rumble-lg.jpg",
+      "image_lg_width": 625
     },
     "Native Instruments Cremona Quartet Ensemble": {
       "pb_url": "/product/1-Instruments/55-Kontakt-Instrument/15912-Cremona-Quartet-Ensemble",
@@ -351493,7 +351495,10 @@
       ],
       "article_slug": "free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim",
       "all_time_low": 19.0,
-      "typical_sale": 19.0
+      "typical_sale": 19.0,
+      "image": "/images/plugin-prices/free-bloom-ensemble-strings-lite.jpg",
+      "image_lg": "/images/plugin-prices/free-bloom-ensemble-strings-lite-lg.jpg",
+      "image_lg_width": 625
     }
   }
 }

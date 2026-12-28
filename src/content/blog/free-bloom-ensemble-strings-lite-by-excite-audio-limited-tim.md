@@ -14,7 +14,7 @@ saleExpiry: "2027-01-27"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Excite Audio's Bloom Ensemble Strings Lite is free through the end of the year at Plugin Boutique, no catch mentioned beyond the deadline. It's a stripped-down entry into the Bloom series, built around 56 samples across 4 banks and 75 presets for orchestral string textures. Grab it from [Plugin Boutique](https://www.pluginboutique.com/search?q=Bloom+Ensemble+Strings+Lite&a_aid=69cb95abe1763&chan=art&data1=free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim&utm_source=plugindrop&utm_medium=article&utm_campaign=free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim) before the promotion ends.
+**TL;DR:** Excite Audio's Bloom Ensemble Strings Lite is free through the end of the year at Plugin Boutique, no catch mentioned beyond the deadline. It's a stripped-down entry into the Bloom series, built around 56 samples across 4 banks and 75 presets for orchestral string textures. Grab it from [Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/17039-Bloom-Ensemble-Strings-Lite?a_aid=69cb95abe1763&chan=art&data1=free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim&utm_source=plugindrop&utm_medium=article&utm_campaign=free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim) before the promotion ends.
 
 <div class="audio-embed">
 <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" title="FREE: Bloom Ensemble Strings Lite — Cinematic Orchestral Strings — audio demo" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%3Aplaylists%3A2211659468%3Fsecret_token%3Ds-L4K42GBA6F1&color=%235a2c2d&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
@@ -45,7 +45,7 @@ This sits naturally in the early sketching phase of a cinematic or hybrid orches
 
 ## How to claim it
 
-Head to the Plugin Boutique listing for Bloom Ensemble Strings Lite and add it to your cart while the price shows as free. The promotion runs through the end of the year, so there's a defined window to act in. Once claimed through your account, it should be available for download and authorization like any other Plugin Boutique title. Check the [Plugin Boutique page](https://www.pluginboutique.com/search?q=Bloom+Ensemble+Strings+Lite&a_aid=69cb95abe1763&chan=art&data1=free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim&utm_source=plugindrop&utm_medium=article&utm_campaign=free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim) for the current checkout steps.
+Head to the Plugin Boutique listing for Bloom Ensemble Strings Lite and add it to your cart while the price shows as free. The promotion runs through the end of the year, so there's a defined window to act in. Once claimed through your account, it should be available for download and authorization like any other Plugin Boutique title. Check the [Plugin Boutique page](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/17039-Bloom-Ensemble-Strings-Lite?a_aid=69cb95abe1763&chan=art&data1=free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim&utm_source=plugindrop&utm_medium=article&utm_campaign=free-bloom-ensemble-strings-lite-by-excite-audio-limited-tim) for the current checkout steps.
 
 <!-- deal-context-formats:start -->
 ## Formats and system requirements
