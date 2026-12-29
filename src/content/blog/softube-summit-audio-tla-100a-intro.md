@@ -17,6 +17,11 @@ officialUrl: "https://www.softube.com/"
 
 **TL;DR:** The TLA-100A is a compressor plug-in that controls dynamics with mild authority, keeping gain reduction gentle and natural sounding rather than strangled. A Saturation knob lets you blend in modeled output distortion when you want to drive the signal harder. It stays transparent at normal settings but can turn soft and warm if pushed. This makes it a good fit for mixers working on vocals and bass, for taming a spiky acoustic guitar part, or for adding glue to a drum buss or full mix. It's also easy to use, so reaching for it during a session doesn't take much setup.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/6CTycw2MU-4" title="Softube | Summit Audio TLA 100A | Sounds Like This (No Talking)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## TLA-100A Core Purpose and Controls
 <!-- role:intro -->
 <!-- pick:Softube Summit Audio TLA-100A -->

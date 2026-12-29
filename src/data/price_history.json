@@ -295112,6 +295112,12 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2025-04-16",
+          "regular": 37.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/73-jr-preamp.jpg",
@@ -295629,6 +295635,12 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2025-05-17",
+          "regular": 149.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/virtual-bassist-bundle-2.jpg",
@@ -296012,6 +296024,48 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2022-07-23",
+          "regular": 198.54,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2022-08-12",
+          "regular": 325.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-04-17",
+          "regular": 227.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-08-06",
+          "regular": 243.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-03-21",
+          "regular": 195.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-05-18",
+          "regular": 325.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-07-30",
+          "regular": 233.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/addictive-drums-2-custom-xl-collection.jpg",
@@ -296536,6 +296590,36 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2023-03-29",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-08-04",
+          "regular": 99.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-11-27",
+          "regular": 109.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-12-03",
+          "regular": 109.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-04-04",
+          "regular": 69.0,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/bus-processor.jpg",

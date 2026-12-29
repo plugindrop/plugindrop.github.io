@@ -17,6 +17,11 @@ officialUrl: "https://www.softube.com/"
 
 **TL;DR:** Weiss DS1-MK3 is a mastering plug-in that brings compression, limiting and de-essing together in one processor. It handles variable soft-knee compression, moving from gentle levelling to heavier control, and includes mid/side de-essing that treats the center and sides of a mix separately. The limiter section offers the original Weiss algorithm along with two further options, one of which is built for true-peak limiting. It can process audio at resolutions up to 32 bit/192 kHz and includes a waveform view for metering. This plug-in suits mastering engineers working on finished DAW material who need precise, transparent dynamics control across a session.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/vbmBG2Tu9qQ" title="Test - Mastering With Softube Weiss DS1 MK3 Plug-in" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## Weiss DS1-MK3: what it does and the controls you work with
 <!-- role:intro -->
 <!-- pick:Softube Weiss DS1-MK3 -->
