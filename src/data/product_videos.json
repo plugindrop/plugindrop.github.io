@@ -1495,6 +1495,13 @@
     "source": "pb_page",
     "official": false
   },
+  "GForce OB-E": {
+    "video_id": "4c1SaJR8jho",
+    "title": "Dubby OB-E - A demo of GForce's OB-E.",
+    "channel": "GForce Software",
+    "score": 9,
+    "source": "yt_api_fill"
+  },
   "GForce Oddity3": {
     "video_id": "6y5LeImYJo0",
     "title": "Introducing Oddity 3",
