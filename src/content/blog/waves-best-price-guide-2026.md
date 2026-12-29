@@ -43,8 +43,6 @@ This guide covers the full picture: how Waves bundles are tiered and what they a
 
 ### List Price vs. Sale Price — The Gap Is the Strategy
 
-<div class="video-embed"><iframe src="https://www.youtube.com/embed/6yRqFVeDP80" title="List Price vs. Sale Price — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-
 - **Developer:** Waves Audio
 - **Platforms:** Windows, macOS
 - **Formats:** VST3, AU, AAX
@@ -62,8 +60,6 @@ The important clarification is that "sale price" should be your mental benchmark
 ---
 
 ### Bundle Tiers — Gold, Platinum, and Beyond
-
-<div class="video-embed"><iframe src="https://www.youtube.com/embed/RHzQRIZEV3k" title="Bundle Tiers — sound demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 - **Developer:** Waves Audio
 - **Platforms:** Windows, macOS
