@@ -167843,6 +167843,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-29",
+          "sale": 74.5,
+          "regular": 149.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "category": "Effects",
@@ -261095,7 +261104,7 @@
       "image": "/images/plugin-prices/waves-puigtec-eqs.jpg",
       "image_lg": "/images/plugin-prices/waves-puigtec-eqs-lg.jpg",
       "image_lg_width": 600,
-      "list_price_trust": "unverified"
+      "list_price_trust": "always_on_sale"
     },
     "Waves Renaissance Reverb": {
       "pb_url": "/product/2-Effects/17-Reverb/13674-Renaissance-Reverb",
@@ -346346,7 +346355,7 @@
       "image": "/images/plugin-prices/melodyne-5-assistant-limited-time-offer.jpg",
       "image_lg": "/images/plugin-prices/melodyne-5-assistant-limited-time-offer-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "ok"
+      "list_price_trust": "always_on_sale"
     },
     "SSL Fusion Bundle": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/14036-SSL-Fusion-Bundle",
@@ -347552,7 +347561,7 @@
       "image": "/images/plugin-prices/melodyne-5-studio-limited-time-offer.jpg",
       "image_lg": "/images/plugin-prices/melodyne-5-studio-limited-time-offer-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "ok"
+      "list_price_trust": "always_on_sale"
     },
     "Melodyne 5 Assistant Upgrade from Melodyne Essential": {
       "pb_url": "/product/3-Studio-Tools/48-Audio-Editor/6459-Melodyne-5-Assistant-Upgrade-from-Melodyne-Essential",
@@ -348071,7 +348080,7 @@
       "image": "/images/plugin-prices/melodyne-5-assistant-upgrade-from-melodyne-essential.jpg",
       "image_lg": "/images/plugin-prices/melodyne-5-assistant-upgrade-from-melodyne-essential-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "ok"
+      "list_price_trust": "always_on_sale"
     },
     "Serato Sample": {
       "pb_url": "/product/1-Instruments/5-Sampler/4113-Serato-Sample",
