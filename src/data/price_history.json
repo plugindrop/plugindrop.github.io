@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "bundles": {
     "Arturia FX Collection 6 Pro": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/16835-FX-Collection-6-PRO",
@@ -34000,6 +34000,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-24"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 9.0,
+          "regular": 129.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cinedream.jpg",
@@ -74180,6 +74189,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 39.0,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/empirical-labs-el8-distressor-compressor.jpg",
@@ -94725,6 +94743,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 279.0,
+          "regular": 799.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/excite-audio-bundle-crossgrade-from-any-excite-audio-product.jpg",
@@ -184245,6 +184272,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-01"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 76.0,
+          "regular": 189.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/reveal-sound-spire.jpg",
@@ -191820,6 +191856,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-03"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 69.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/scaler-3.jpg",
@@ -205887,6 +205932,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 49.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/soundid-reference-for-headphones.jpg",
@@ -208861,6 +208915,15 @@
         },
         {
           "date": "2026-12-30",
+          "sale": 69.0,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-31",
           "sale": 69.0,
           "regular": 199.0,
           "source": "pb_deals_poll",
@@ -212071,6 +212134,15 @@
         },
         {
           "date": "2026-12-30",
+          "sale": 49.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
+        },
+        {
+          "date": "2026-12-31",
           "sale": 49.0,
           "regular": 99.0,
           "source": "pb_deals_poll",
@@ -223489,6 +223561,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 49.99,
+          "regular": 1499.92,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/total-vi-max-2.jpg",
@@ -242819,6 +242900,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 29.0,
+          "regular": 149.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/uad-moog-minimoog.jpg",
@@ -245644,7 +245734,7 @@
       "image": "/images/plugin-prices/uad-ruby-63-top-boost-amp.jpg",
       "image_lg": "/images/plugin-prices/uad-ruby-63-top-boost-amp-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "unverified"
+      "list_price_trust": "ok"
     },
     "UAD SSL 4000 E Channel Strip": {
       "pb_url": "/product/2-Effects/21-Channel-Strip/13324-SSL-4000-E-Channel-Strip",
@@ -257266,6 +257356,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-11"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 49.0,
+          "regular": 89.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/vision-4x.jpg",
@@ -275468,6 +275567,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 29.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/xpand-2.jpg",
@@ -306282,6 +306390,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-07"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 29.99,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/amplitube-5.jpg",
@@ -313259,6 +313376,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-01"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 49.0,
+          "regular": 397.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/ssl-greatest-hits-bundle.jpg",
@@ -331325,6 +331451,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-12"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 19.0,
+          "regular": 39.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/rc-20-retro-color-v2-upgrade.jpg",
@@ -341592,6 +341727,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-24"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 9.0,
+          "regular": 129.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/virtual-pianist-vibe.jpg",
@@ -342741,6 +342885,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 49.0,
+          "regular": 69.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/massive-xl-update-from-massive-x.jpg",
@@ -351858,6 +352011,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-30"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 25.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "article_slug": "melodyne-5-essential-89fd15",
@@ -353246,6 +353408,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-30"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 75.0,
+          "regular": 248.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/melodyne-5-assistant-limited-time-offer.jpg",
@@ -354489,6 +354660,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-30"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 274.0,
+          "regular": 698.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/melodyne-5-studio-limited-time-offer.jpg",
@@ -355027,6 +355207,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-30"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 49.0,
+          "regular": 149.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/melodyne-5-assistant-upgrade-from-melodyne-essential.jpg",
@@ -356839,7 +357028,7 @@
       "image": "/images/plugin-prices/paradise-guitar-studio-v2.jpg",
       "image_lg": "/images/plugin-prices/paradise-guitar-studio-v2-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "unverified"
+      "list_price_trust": "always_on_sale"
     },
     "Native Instruments Electric Keys Timber Duo": {
       "pb_url": "/product/1-Instruments/55-Kontakt-Instrument/16678-Electric-Keys-Timber-Duo",
