@@ -15,7 +15,7 @@ saleExpiry: "2027-01-30"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Evolve Dark Matter is down to $39 at Plugin Boutique, a 34% cut from the ~~$59~~ regular price. PluginDrop has tracked this instrument since December 13, 2026 across 15 observations, and $39 matches the lowest price recorded in that window. [Check current pricing at Plugin Boutique](https://www.pluginboutique.com/search?q=Evolve+Dark+Matter&a_aid=69cb95abe1763&chan=art&data1=evolve-dark-matter-547230&utm_source=plugindrop&utm_medium=article&utm_campaign=evolve-dark-matter-547230).
+**TL;DR:** Evolve Dark Matter is down to $39 at Plugin Boutique, a 34% cut from the ~~$59~~ regular price. PluginDrop has tracked this instrument since December 13, 2026 across 15 observations, and $39 matches the lowest price recorded in that window. [Check current pricing at Plugin Boutique](https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/17324-Evolve-Dark-Matter?a_aid=69cb95abe1763&chan=art&data1=evolve-dark-matter-547230&utm_source=plugindrop&utm_medium=article&utm_campaign=evolve-dark-matter-547230).
 
 <!-- deal-context-sale-windows:start -->
 ## Last three times this went on sale

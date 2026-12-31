@@ -366531,7 +366531,10 @@
       ],
       "article_slug": "dawesome-love-2-1d715f",
       "all_time_low": 41.0,
-      "typical_sale": 41.0
+      "typical_sale": 41.0,
+      "image": "/images/plugin-prices/dawesome-love-2.jpg",
+      "image_lg": "/images/plugin-prices/dawesome-love-2-lg.jpg",
+      "image_lg_width": 625
     },
     "Deep Waters 2": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/17419-Deep-Waters-2",
@@ -366549,7 +366552,10 @@
       ],
       "article_slug": "deep-waters-2-c434be",
       "all_time_low": 19.5,
-      "typical_sale": 19.5
+      "typical_sale": 19.5,
+      "image": "/images/plugin-prices/deep-waters-2.jpg",
+      "image_lg": "/images/plugin-prices/deep-waters-2-lg.jpg",
+      "image_lg_width": 625
     }
   }
 }
