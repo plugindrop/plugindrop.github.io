@@ -16,6 +16,11 @@ officialUrl: "https://www.softube.com/"
 
 **TL;DR:** Softube Trident A-Range models channel 15 from the Trident A-Range console at Sweet Silence Studio B in Denmark, and its four bands interact in ways that are not always predictable. It was producer Flemming Rasmussen's preferred channel for recording lead vocals, and he also used it on solo and rhythm guitars for Metallica's "Ride The Lightning" and "Master of Puppets", as well as on Ritchie Blackmore's guitar for Rainbow's "Difficult to Cure" and "Bent Out of Shape". This history makes it a fitting choice for anyone mixing rock recordings who wants that same channel's character available on vocals or guitars. A producer working on a DAW session might reach for it when they want the kind of varied, less predictable interaction between bands that analog consoles are known for allowing during mixing. It suits engineers who track or mix guitar parts and lead vocals and want a single channel strip with that specific history behind it.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/ojDAXCA5kPk" title="Softube | TRIDENT A-Range EQ | Sounds Like This (No Talking)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## Trident A-Range's Channel and What Carries Over
 <!-- role:intro -->
 <!-- pick:Softube Trident A-Range -->
