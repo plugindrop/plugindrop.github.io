@@ -320832,6 +320832,18 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-12"
+        },
+        {
+          "date": "2025-01-20",
+          "regular": 59.99,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-06-07",
+          "regular": 59.99,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/icondrum.jpg",
@@ -321835,6 +321847,18 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
+        },
+        {
+          "date": "2025-06-27",
+          "regular": 57.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-07-15",
+          "regular": 57.51,
+          "sale": null,
+          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/phrasebox-2.jpg",

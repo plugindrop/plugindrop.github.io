@@ -15018,5 +15018,55 @@
     "maker_quote": "Textures (TX) - Textural strings designed to sit in the background of a track.",
     "maker_quote_source_url": "https://www.pluginboutique.com/product/1-Instruments/64-Virtual-Instruments/17039-Bloom-Ensemble-Strings-Lite",
     "maker_quote_retrieved": "2026-12-29"
+  },
+  "Dawesome LOVE 2": {
+    "pbProductId": "16914",
+    "brand": null,
+    "product": "Dawesome LOVE 2",
+    "category": null,
+    "tagline": "Granular engine with six effect slots for textured, breathing sound",
+    "source_url": "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/16914-Dawesome-LOVE-2",
+    "retrieved": "2027-01-01",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/16914-Dawesome-LOVE-2",
+    "tagline_source_quote": "a musically tuned granular engine shapes particles and motion",
+    "tagline_checked": "2027-01-01",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 1,
+    "maker_quote": "LOVE 2 transforms ordinary audio into something tangible and alive.",
+    "maker_quote_source_url": "https://www.pluginboutique.com/product/2-Effects/53-Multi-Effect-/16914-Dawesome-LOVE-2",
+    "maker_quote_retrieved": "2027-01-01"
+  },
+  "Deep Waters 2": {
+    "pbProductId": "17419",
+    "brand": null,
+    "product": "Deep Waters 2",
+    "category": null,
+    "tagline": "Blend water-based reverb spaces with a 2D morph pad",
+    "source_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/17419-Deep-Waters-2",
+    "retrieved": "2027-01-01",
+    "machine_checks": {
+      "quote_in_source": true,
+      "grounded_noun": true,
+      "lint_pass": true
+    },
+    "tagline_source_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/17419-Deep-Waters-2",
+    "tagline_source_quote": "Place up to four nodes on the pad, move the cursor between them, and blend different reverbs in real time",
+    "tagline_checked": "2027-01-01",
+    "tagline_model": "claude-sonnet (cli)",
+    "status": "ok",
+    "reject_reason": null,
+    "validator_version": 2,
+    "attempts": 2,
+    "maker_quote": "Instead of choosing one static reverb, Deep Waters 2 lets you build a small map of spaces.",
+    "maker_quote_source_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/17419-Deep-Waters-2",
+    "maker_quote_retrieved": "2027-01-01"
   }
 }
