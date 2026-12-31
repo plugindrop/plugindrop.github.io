@@ -8,13 +8,12 @@ heroImage: "/images/dawesome-love-2-1d715f.jpg"
 score: 8.78
 rawScore: 8.78
 productKey: "Dawesome LOVE 2"
-priceRecordPending: true
 dealPrice: "$41.00"
 originalPrice: "$69.00"
 discount: "41% OFF"
 saleExpiry: "2027-01-30"
 saleExpirySource: "fallback"
-draft: true
+draft: false
 ---
 **TL;DR:** Dawesome LOVE 2 is discounted 41% off its regular ~~$69~~ price at Plugin Boutique. It's a granular multi-effect plugin built around configurable effect slots and curated sound modules, aimed at producers who want deep sound-mangling tools in one plugin. [Check current pricing on Dawesome LOVE 2 at Plugin Boutique](https://www.pluginboutique.com/search?q=Dawesome+LOVE+2&a_aid=69cb95abe1763&chan=art&data1=dawesome-love-2-1d715f&utm_source=plugindrop&utm_medium=article&utm_campaign=dawesome-love-2-1d715f).
 
