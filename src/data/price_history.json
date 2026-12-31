@@ -40428,7 +40428,7 @@
       "image": "/images/plugin-prices/cherry-audio-ds-2-synthesizer.jpg",
       "image_lg": "/images/plugin-prices/cherry-audio-ds-2-synthesizer-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "ok"
     },
     "Cherry Audio Dreamsynth": {
       "pb_url": "/product/1-Instruments/4-Synth/8856-Dreamsynth",
@@ -43155,7 +43155,7 @@
       "image": "/images/plugin-prices/cherry-audio-ensoniq-esq-1-synthesizer.jpg",
       "image_lg": "/images/plugin-prices/cherry-audio-ensoniq-esq-1-synthesizer-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "ok"
     },
     "Cherry Audio Filtomika": {
       "pb_url": "/product/2-Effects/19-Filter/14150-Filtomika",
@@ -43796,7 +43796,7 @@
       "image": "/images/plugin-prices/cherry-audio-filtomika.jpg",
       "image_lg": "/images/plugin-prices/cherry-audio-filtomika-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "ok"
     },
     "Cherry Audio GX-80": {
       "pb_url": "https://www.pluginboutique.com/product/1-Instruments/4-Synth/10001-GX-80-Synthesizer",
@@ -53388,7 +53388,7 @@
       "image": "/images/plugin-prices/cherry-audio-p-10-synthesizer.jpg",
       "image_lg": "/images/plugin-prices/cherry-audio-p-10-synthesizer-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "ok"
     },
     "Cherry Audio PS 3300": {
       "pb_url": "/product/1-Instruments/4-Synth/11377-PS-3300",
@@ -94101,6 +94101,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-31"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 359.0,
+          "regular": 799.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/excite-audio-bundle.jpg",
@@ -172094,6 +172103,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 74.5,
+          "regular": 149.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "category": "Effects",
@@ -312830,6 +312848,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-13"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 29.0,
+          "regular": 49.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/snapback.jpg",
@@ -352968,7 +352995,7 @@
       "image": "/images/plugin-prices/cycles-and-spots-chaos.jpg",
       "all_time_low": 8.5,
       "typical_sale": 10.0,
-      "list_price_trust": "unverified",
+      "list_price_trust": "ok",
       "image_lg": "/images/plugin-prices/cycles-and-spots-chaos-lg.jpg",
       "image_lg_width": 1000
     },
@@ -353250,7 +353277,7 @@
       "image": "/images/plugin-prices/osaka-sound-love-song.jpg",
       "all_time_low": 9.98,
       "typical_sale": 9.98,
-      "list_price_trust": "unverified",
+      "list_price_trust": "ok",
       "image_lg": "/images/plugin-prices/osaka-sound-love-song-lg.jpg",
       "image_lg_width": 500
     },
@@ -362069,6 +362096,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-11"
+        },
+        {
+          "date": "2026-12-31",
+          "sale": 39.0,
+          "regular": 59.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/evolve-dark-matter.jpg",
