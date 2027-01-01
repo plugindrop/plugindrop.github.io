@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "bundles": {
     "Arturia FX Collection 6 Pro": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/16835-FX-Collection-6-PRO",
@@ -34377,6 +34377,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-24"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 9.0,
+          "regular": 129.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/cinedream.jpg",
@@ -75100,6 +75109,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 39.0,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/empirical-labs-el8-distressor-compressor.jpg",
@@ -94206,6 +94224,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 359.0,
+          "regular": 799.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/excite-audio-bundle.jpg",
@@ -95795,6 +95822,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-31"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 279.0,
+          "regular": 799.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/excite-audio-bundle-crossgrade-from-any-excite-audio-product.jpg",
@@ -172431,6 +172467,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 74.5,
+          "regular": 149.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "category": "Effects",
@@ -186350,6 +186395,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-01"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 76.0,
+          "regular": 189.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/reveal-sound-spire.jpg",
@@ -193971,6 +194025,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-03"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 69.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/scaler-3.jpg",
@@ -208238,6 +208301,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 49.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/soundid-reference-for-headphones.jpg",
@@ -211267,6 +211339,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 69.0,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/soundtoys-decapitator.jpg",
@@ -214536,6 +214617,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-05"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 49.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/soundtoys-little-alterboy.jpg",
@@ -216930,7 +217020,7 @@
       "image": "/images/plugin-prices/soundtoys-radiator.jpg",
       "image_lg": "/images/plugin-prices/soundtoys-radiator-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "unverified"
+      "list_price_trust": "ok"
     },
     "Soundtoys Sie Q": {
       "pb_url": "/product/2-Effects/16-EQ/4717-Sie-Q",
@@ -217330,7 +217420,7 @@
       "image": "/images/plugin-prices/soundtoys-sie-q.jpg",
       "image_lg": "/images/plugin-prices/soundtoys-sie-q-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "unverified"
+      "list_price_trust": "always_on_sale"
     },
     "Soundtoys SpaceBlender": {
       "pb_url": "/product/2-Effects/17-Reverb/14961-SpaceBlender",
@@ -217730,7 +217820,7 @@
       "image": "/images/plugin-prices/soundtoys-spaceblender.jpg",
       "image_lg": "/images/plugin-prices/soundtoys-spaceblender-lg.jpg",
       "image_lg_width": 625,
-      "list_price_trust": "unverified"
+      "list_price_trust": "always_on_sale"
     },
     "Soundtoys SuperPlate": {
       "pb_url": "/product/2-Effects/17-Reverb/10583-SuperPlate",
@@ -226113,6 +226203,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-04"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 49.99,
+          "regular": 1499.92,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/total-vi-max-2.jpg",
@@ -245718,6 +245817,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 29.0,
+          "regular": 149.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/uad-moog-minimoog.jpg",
@@ -260283,6 +260391,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-11"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 49.0,
+          "regular": 89.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/vision-4x.jpg",
@@ -278809,6 +278926,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-10"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 29.0,
+          "regular": 99.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/xpand-2.jpg",
@@ -310016,6 +310142,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-07"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 29.99,
+          "regular": 199.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/amplitube-5.jpg",
@@ -314454,6 +314589,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-13"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 29.0,
+          "regular": 49.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/snapback.jpg",
@@ -317117,6 +317261,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-01"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 49.0,
+          "regular": 397.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/ssl-greatest-hits-bundle.jpg",
@@ -335555,6 +335708,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-12"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 19.0,
+          "regular": 39.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/rc-20-retro-color-v2-upgrade.jpg",
@@ -346022,6 +346184,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-24"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 9.0,
+          "regular": 129.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/virtual-pianist-vibe.jpg",
@@ -347199,6 +347370,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-31"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 49.0,
+          "regular": 69.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/massive-xl-update-from-massive-x.jpg",
@@ -364401,6 +364581,15 @@
           "store": "plugin_boutique",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2027-01-01",
+          "sale": 39.0,
+          "regular": 59.0,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/evolve-dark-matter.jpg",
@@ -366534,7 +366723,8 @@
       "typical_sale": 41.0,
       "image": "/images/plugin-prices/dawesome-love-2.jpg",
       "image_lg": "/images/plugin-prices/dawesome-love-2-lg.jpg",
-      "image_lg_width": 625
+      "image_lg_width": 625,
+      "list_price_trust": "unverified"
     },
     "Deep Waters 2": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/17419-Deep-Waters-2",
@@ -366555,7 +366745,8 @@
       "typical_sale": 19.5,
       "image": "/images/plugin-prices/deep-waters-2.jpg",
       "image_lg": "/images/plugin-prices/deep-waters-2-lg.jpg",
-      "image_lg_width": 625
+      "image_lg_width": 625,
+      "list_price_trust": "unverified"
     }
   }
 }
