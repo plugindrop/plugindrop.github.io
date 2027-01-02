@@ -11,19 +11,19 @@
       "label": "January 2027",
       "is_current": true,
       "generated_at": "2027-01-02",
-      "observations": 488,
-      "products_tracked": 473,
-      "products_on_sale": 264,
-      "on_sale_pct": 55.8,
-      "avg_discount_pct": 54.0,
-      "median_discount_pct": 51.0,
+      "observations": 521,
+      "products_tracked": 482,
+      "products_on_sale": 271,
+      "on_sale_pct": 56.2,
+      "avg_discount_pct": 53.8,
+      "median_discount_pct": 50,
       "discount_buckets": {
         "1-19": 1,
-        "20-39": 42,
-        "40-59": 130,
-        "60+": 91
+        "20-39": 41,
+        "40-59": 139,
+        "60+": 90
       },
-      "all_time_low_hits": 176,
+      "all_time_low_hits": 180,
       "deepest_discounts": [
         {
           "name": "TOTAL VI MAX 2",
@@ -286,10 +286,10 @@
       "by_category": [
         {
           "category": "Other",
-          "tracked": 375,
-          "on_sale": 211,
-          "on_sale_pct": 56.3,
-          "avg_discount_pct": 54.3
+          "tracked": 383,
+          "on_sale": 218,
+          "on_sale_pct": 56.9,
+          "avg_discount_pct": 54.1
         },
         {
           "category": "Synth",
@@ -313,18 +313,18 @@
           "avg_discount_pct": 53.8
         },
         {
+          "category": "Bundle",
+          "tracked": 9,
+          "on_sale": 3,
+          "on_sale_pct": 33.3,
+          "avg_discount_pct": 51
+        },
+        {
           "category": "Compressor",
           "tracked": 9,
           "on_sale": 5,
           "on_sale_pct": 55.6,
           "avg_discount_pct": 57.6
-        },
-        {
-          "category": "Bundle",
-          "tracked": 8,
-          "on_sale": 3,
-          "on_sale_pct": 37.5,
-          "avg_discount_pct": 51
         },
         {
           "category": "EQ",
@@ -393,10 +393,10 @@
       "by_brand": [
         {
           "category": "Other",
-          "tracked": 204,
-          "on_sale": 109,
-          "on_sale_pct": 53.4,
-          "avg_discount_pct": 53.6
+          "tracked": 209,
+          "on_sale": 114,
+          "on_sale_pct": 54.5,
+          "avg_discount_pct": 53.3
         },
         {
           "category": "Universal Audio",
@@ -414,8 +414,8 @@
         },
         {
           "category": "Native Instruments",
-          "tracked": 37,
-          "on_sale": 37,
+          "tracked": 39,
+          "on_sale": 39,
           "on_sale_pct": 100.0,
           "avg_discount_pct": 49.8
         },
@@ -469,14 +469,14 @@
           "avg_discount_pct": 50
         },
         {
-          "category": "FabFilter",
-          "tracked": 6,
+          "category": "iZotope",
+          "tracked": 8,
           "on_sale": 0,
           "on_sale_pct": 0.0,
           "avg_discount_pct": 0.0
         },
         {
-          "category": "iZotope",
+          "category": "FabFilter",
           "tracked": 6,
           "on_sale": 0,
           "on_sale_pct": 0.0,
@@ -604,9 +604,9 @@
       ],
       "vs_previous_month": {
         "month": "2026-12",
-        "on_sale_pct_delta": -28.4,
-        "avg_discount_pct_delta": -1.7,
-        "products_tracked_delta": -167
+        "on_sale_pct_delta": -26.8,
+        "avg_discount_pct_delta": -1.6,
+        "products_tracked_delta": -158
       }
     },
     {
@@ -616,17 +616,17 @@
       "generated_at": "2027-01-02",
       "observations": 15445,
       "products_tracked": 640,
-      "products_on_sale": 539,
-      "on_sale_pct": 84.2,
-      "avg_discount_pct": 55.7,
+      "products_on_sale": 531,
+      "on_sale_pct": 83.0,
+      "avg_discount_pct": 55.4,
       "median_discount_pct": 51,
       "discount_buckets": {
         "1-19": 2,
         "20-39": 82,
-        "40-59": 251,
-        "60+": 204
+        "40-59": 248,
+        "60+": 199
       },
-      "all_time_low_hits": 438,
+      "all_time_low_hits": 430,
       "deepest_discounts": [
         {
           "name": "Thenatan Full Bundle",
@@ -639,26 +639,6 @@
           "pb_url": "/product/81-Bundles/89-Complete-Collection/16253-Thenatan-Full-Bundle"
         },
         {
-          "name": "Black Octopus Emotional 2 Step Garage Vol 2",
-          "slug": "black-octopus-emotional-2-step-garage-vol-2",
-          "category": "Other",
-          "regular": 665.08,
-          "sale": 15.0,
-          "pct_off": 98,
-          "date": "2026-12-25",
-          "pb_url": "https://www.adsrsounds.com/product/presets/black-octopus-emotional-2-step-garage-vol-2/"
-        },
-        {
-          "name": "Chain Pop Vol 1",
-          "slug": "chain-pop-vol-1",
-          "category": "Other",
-          "regular": 869.0,
-          "sale": 20.0,
-          "pct_off": 98,
-          "date": "2026-12-02",
-          "pb_url": "https://www.adsrsounds.com/product/presets/chain-pop-vol-1/"
-        },
-        {
           "name": "TOTAL VI MAX 2",
           "slug": "total-vi-max-2",
           "category": "Other",
@@ -667,16 +647,6 @@
           "pct_off": 97,
           "date": "2026-12-01",
           "pb_url": "/product/81-Bundles/97-Various-Category/16798-TOTAL-VI-MAX-2"
-        },
-        {
-          "name": "FUSION",
-          "slug": "fusion",
-          "category": "Other",
-          "regular": 460.84,
-          "sale": 20.0,
-          "pct_off": 96,
-          "date": "2026-12-18",
-          "pb_url": "https://www.adsrsounds.com/product/presets/fusion-hybrid-serum-presets/"
         },
         {
           "name": "Baby Audio Crystalline",
@@ -777,6 +747,36 @@
           "pct_off": 92,
           "date": "2026-12-01",
           "pb_url": "/product/1-Instruments/64-Virtual-Instruments/5506-PHAT-2"
+        },
+        {
+          "name": "ROWDY 2",
+          "slug": "rowdy-2",
+          "category": "Other",
+          "regular": 119.0,
+          "sale": 9.0,
+          "pct_off": 92,
+          "date": "2026-12-01",
+          "pb_url": "/product/1-Instruments/64-Virtual-Instruments/6261-ROWDY-2"
+        },
+        {
+          "name": "ROYAL 2",
+          "slug": "royal-2",
+          "category": "Other",
+          "regular": 119.0,
+          "sale": 9.0,
+          "pct_off": 92,
+          "date": "2026-12-01",
+          "pb_url": "/product/1-Instruments/64-Virtual-Instruments/6257-ROYAL-2"
+        },
+        {
+          "name": "SOLID 2",
+          "slug": "solid-2",
+          "category": "Other",
+          "regular": 119.0,
+          "sale": 9.0,
+          "pct_off": 92,
+          "date": "2026-12-01",
+          "pb_url": "/product/1-Instruments/64-Virtual-Instruments/5507-SOLID-2"
         }
       ],
       "all_time_low_products": [
@@ -786,13 +786,6 @@
           "sale": 39.0,
           "all_time_low": 39.0,
           "date": "2026-12-01"
-        },
-        {
-          "name": "Chain Pop Vol 1",
-          "slug": "chain-pop-vol-1",
-          "sale": 20.0,
-          "all_time_low": 20.0,
-          "date": "2026-12-02"
         },
         {
           "name": "TOTAL VI MAX 2",
@@ -884,15 +877,22 @@
           "sale": 49.99,
           "all_time_low": 49.99,
           "date": "2026-12-01"
+        },
+        {
+          "name": "UAD Vibe Analog Machines",
+          "slug": "uad-vibe-analog-machines",
+          "sale": 10.0,
+          "all_time_low": 10.0,
+          "date": "2026-12-01"
         }
       ],
       "by_category": [
         {
           "category": "Other",
           "tracked": 491,
-          "on_sale": 412,
-          "on_sale_pct": 83.9,
-          "avg_discount_pct": 56.0
+          "on_sale": 404,
+          "on_sale_pct": 82.3,
+          "avg_discount_pct": 55.6
         },
         {
           "category": "Synth",
@@ -997,9 +997,9 @@
         {
           "category": "Other",
           "tracked": 279,
-          "on_sale": 243,
-          "on_sale_pct": 87.1,
-          "avg_discount_pct": 57.0
+          "on_sale": 235,
+          "on_sale_pct": 84.2,
+          "avg_discount_pct": 56.4
         },
         {
           "category": "Universal Audio",
@@ -1215,7 +1215,7 @@
       "vs_previous_month": {
         "month": "2026-11",
         "on_sale_pct_delta": -0.6,
-        "avg_discount_pct_delta": -0.7,
+        "avg_discount_pct_delta": -1.0,
         "products_tracked_delta": 30
       }
     },
@@ -1226,17 +1226,17 @@
       "generated_at": "2027-01-02",
       "observations": 9797,
       "products_tracked": 610,
-      "products_on_sale": 517,
-      "on_sale_pct": 84.8,
+      "products_on_sale": 510,
+      "on_sale_pct": 83.6,
       "avg_discount_pct": 56.4,
-      "median_discount_pct": 51,
+      "median_discount_pct": 51.0,
       "discount_buckets": {
         "1-19": 3,
         "20-39": 73,
-        "40-59": 235,
-        "60+": 206
+        "40-59": 229,
+        "60+": 205
       },
-      "all_time_low_hits": 439,
+      "all_time_low_hits": 435,
       "deepest_discounts": [
         {
           "name": "Thenatan Full Bundle",
@@ -1247,16 +1247,6 @@
           "pct_off": 99,
           "date": "2026-11-01",
           "pb_url": "/product/81-Bundles/89-Complete-Collection/16253-Thenatan-Full-Bundle"
-        },
-        {
-          "name": "Chain Pop Vol 1",
-          "slug": "chain-pop-vol-1",
-          "category": "Other",
-          "regular": 869.0,
-          "sale": 20.0,
-          "pct_off": 98,
-          "date": "2026-11-24",
-          "pb_url": "https://www.adsrsounds.com/product/presets/chain-pop-vol-1/"
         },
         {
           "name": "TOTAL VI MAX 2",
@@ -1387,6 +1377,16 @@
           "pct_off": 92,
           "date": "2026-11-11",
           "pb_url": "/product/1-Instruments/64-Virtual-Instruments/6261-ROWDY-2"
+        },
+        {
+          "name": "ROYAL 2",
+          "slug": "royal-2",
+          "category": "Other",
+          "regular": 119.0,
+          "sale": 9.0,
+          "pct_off": 92,
+          "date": "2026-11-11",
+          "pb_url": "/product/1-Instruments/64-Virtual-Instruments/6257-ROYAL-2"
         }
       ],
       "all_time_low_products": [
@@ -1396,13 +1396,6 @@
           "sale": 39.0,
           "all_time_low": 39.0,
           "date": "2026-11-01"
-        },
-        {
-          "name": "Chain Pop Vol 1",
-          "slug": "chain-pop-vol-1",
-          "sale": 20.0,
-          "all_time_low": 20.0,
-          "date": "2026-11-24"
         },
         {
           "name": "TOTAL VI MAX 2",
@@ -1494,14 +1487,21 @@
           "sale": 9.0,
           "all_time_low": 9.0,
           "date": "2026-11-11"
+        },
+        {
+          "name": "SOLID 2",
+          "slug": "solid-2",
+          "sale": 9.0,
+          "all_time_low": 9.0,
+          "date": "2026-11-11"
         }
       ],
       "by_category": [
         {
           "category": "Other",
           "tracked": 458,
-          "on_sale": 391,
-          "on_sale_pct": 85.4,
+          "on_sale": 384,
+          "on_sale_pct": 83.8,
           "avg_discount_pct": 57.1
         },
         {
@@ -1607,9 +1607,9 @@
         {
           "category": "Other",
           "tracked": 252,
-          "on_sale": 226,
-          "on_sale_pct": 89.7,
-          "avg_discount_pct": 58.1
+          "on_sale": 219,
+          "on_sale_pct": 86.9,
+          "avg_discount_pct": 58.2
         },
         {
           "category": "Universal Audio",
@@ -1824,7 +1824,7 @@
       ],
       "vs_previous_month": {
         "month": "2026-10",
-        "on_sale_pct_delta": 34.8,
+        "on_sale_pct_delta": 33.6,
         "avg_discount_pct_delta": -0.7,
         "products_tracked_delta": 84
       }

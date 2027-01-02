@@ -356186,89 +356186,122 @@
         },
         {
           "date": "2026-12-01",
-          "regular": 16.95,
-          "sale": 8.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 16.95,
+          "sale_rejected": 8.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-03",
-          "regular": 16.95,
-          "sale": 8.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 16.95,
+          "sale_rejected": 8.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-04",
-          "regular": 16.95,
-          "sale": 8.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 16.95,
+          "sale_rejected": 8.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-05",
-          "regular": 16.95,
-          "sale": 8.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 16.95,
+          "sale_rejected": 8.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-25",
-          "regular": 16.95,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 16.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-26",
-          "regular": 16.95,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 16.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-28",
-          "regular": 16.95,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 16.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-29",
-          "regular": 16.95,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 16.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-30",
-          "regular": 16.95,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 16.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-31",
-          "regular": 16.95,
+          "regular": null,
           "sale": 15.0,
+          "source": "auto_check",
+          "store": "adsr_sounds",
+          "reg_src": "page",
+          "cur": "USD",
+          "regular_rejected": 16.95,
+          "rejected_reason": "other_product_card_2027-01-02"
+        },
+        {
+          "date": "2027-01-02",
+          "regular": 28.95,
+          "sale": 14.48,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
@@ -356276,159 +356309,208 @@
         }
       ],
       "article_slug": "raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa",
-      "all_time_low": 8.48,
+      "all_time_low": 14.48,
       "typical_sale": 16.98,
       "image": "/images/plugin-prices/raw-gemz-edm-rewind.jpg",
       "image_lg": "/images/plugin-prices/raw-gemz-edm-rewind-lg.jpg",
       "image_lg_width": 1000,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "always_on_sale",
+      "all_time_low_rejected": 8.48
     },
     "FUSION": {
       "pb_url": "https://www.adsrsounds.com/product/presets/fusion-hybrid-serum-presets/",
       "history": [
         {
           "date": "2026-11-16",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-17",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-18",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-20",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-21",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-23",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-24",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-25",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-26",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-27",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-29",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-30",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-01",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-03",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-04",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-05",
-          "regular": 29.99,
-          "sale": 15.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "sale_rejected": 15.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-18",
@@ -356482,26 +356564,41 @@
         },
         {
           "date": "2026-12-29",
-          "regular": 29.99,
+          "regular": null,
           "sale": 25.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-30",
-          "regular": 29.99,
+          "regular": null,
           "sale": 25.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-31",
-          "regular": 29.99,
+          "regular": null,
           "sale": 25.0,
+          "source": "auto_check",
+          "store": "adsr_sounds",
+          "reg_src": "page",
+          "cur": "USD",
+          "regular_rejected": 29.99,
+          "rejected_reason": "other_product_card_2027-01-02"
+        },
+        {
+          "date": "2027-01-02",
+          "regular": 24.99,
+          "sale": 12.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
@@ -356509,12 +356606,14 @@
         }
       ],
       "article_slug": "fusion-hybrid-serum-presets-3b1308",
-      "all_time_low": 15.0,
-      "typical_sale": 15.0,
+      "all_time_low": 12.5,
+      "typical_sale": 20.0,
       "image": "/images/plugin-prices/fusion.jpg",
       "image_lg": "/images/plugin-prices/fusion-lg.jpg",
       "image_lg_width": 600,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "always_on_sale",
+      "all_time_low_rejected": 15.0,
+      "typical_sale_rejected": 15.0
     },
     "Waves": {
       "pb_url": "https://www.pluginboutique.com/search?q=Waves",
@@ -357263,179 +357362,242 @@
       "history": [
         {
           "date": "2026-11-18",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-20",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-21",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-23",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-24",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-25",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-26",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-27",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-29",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-30",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-02",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-03",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-04",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-05",
-          "regular": 29.0,
-          "sale": 14.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "sale_rejected": 14.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-25",
-          "regular": 29.0,
+          "regular": null,
           "sale": 8.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-26",
-          "regular": 29.0,
+          "regular": null,
           "sale": 8.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-28",
-          "regular": 29.0,
+          "regular": null,
           "sale": 8.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-29",
-          "regular": 29.0,
+          "regular": null,
           "sale": 8.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-30",
-          "regular": 29.0,
+          "regular": null,
           "sale": 8.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-31",
-          "regular": 29.0,
+          "regular": null,
           "sale": 8.5,
+          "source": "auto_check",
+          "store": "adsr_sounds",
+          "reg_src": "page",
+          "cur": "USD",
+          "regular_rejected": 29.0,
+          "rejected_reason": "other_product_card_2027-01-02"
+        },
+        {
+          "date": "2027-01-02",
+          "regular": 12.0,
+          "sale": 6.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
@@ -357443,12 +357605,13 @@
         }
       ],
       "article_slug": "dubstep-drums-04170b",
-      "all_time_low": 8.5,
-      "typical_sale": 14.5,
+      "all_time_low": 6.0,
+      "typical_sale": 8.5,
       "image": "/images/plugin-prices/dubstep-drums.jpg",
       "image_lg": "/images/plugin-prices/dubstep-drums-lg.jpg",
       "image_lg_width": 500,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "always_on_sale",
+      "typical_sale_rejected": 14.5
     },
     "TDR Limiter 6 GE": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/9-Limiter/4654-TDR-Limiter-6-GE",
@@ -358318,170 +358481,230 @@
       "history": [
         {
           "date": "2026-11-20",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-21",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-23",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-24",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-25",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-26",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-27",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-29",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-30",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-02",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-03",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-04",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-05",
-          "regular": 20.95,
-          "sale": 10.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "sale_rejected": 10.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-25",
-          "regular": 20.95,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-26",
-          "regular": 20.95,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-28",
-          "regular": 20.95,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-29",
-          "regular": 20.95,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-30",
-          "regular": 20.95,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-31",
-          "regular": 20.95,
+          "regular": null,
           "sale": 15.0,
+          "source": "auto_check",
+          "store": "adsr_sounds",
+          "reg_src": "page",
+          "cur": "USD",
+          "regular_rejected": 20.95,
+          "rejected_reason": "other_product_card_2027-01-02"
+        },
+        {
+          "date": "2027-01-02",
+          "regular": 12.95,
+          "sale": 6.48,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
@@ -358489,12 +358712,14 @@
         }
       ],
       "article_slug": "soulful-amp-tech-house-vocals-f2ea1e",
-      "all_time_low": 10.48,
-      "typical_sale": 10.48,
+      "all_time_low": 6.48,
+      "typical_sale": 15.0,
       "image": "/images/plugin-prices/soulful-amp-tech-house-vocals.jpg",
       "image_lg": "/images/plugin-prices/soulful-amp-tech-house-vocals-lg.jpg",
       "image_lg_width": 500,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "always_on_sale",
+      "all_time_low_rejected": 10.48,
+      "typical_sale_rejected": 10.48
     },
     "m1d1": {
       "pb_url": "https://www.adsrsounds.com/product/presets/m1d1-pop/",
@@ -358810,170 +359035,230 @@
       "history": [
         {
           "date": "2026-11-20",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-21",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-23",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-24",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-25",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-26",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-27",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-29",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-30",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-02",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-03",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-04",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-06",
-          "regular": 19.0,
-          "sale": 9.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "sale_rejected": 9.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-25",
-          "regular": 19.0,
+          "regular": null,
           "sale": 12.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-26",
-          "regular": 19.0,
+          "regular": null,
           "sale": 12.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-28",
-          "regular": 19.0,
+          "regular": null,
           "sale": 12.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-29",
-          "regular": 19.0,
+          "regular": null,
           "sale": 12.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-31",
-          "regular": 19.0,
+          "regular": null,
           "sale": 12.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2027-01-01",
-          "regular": 19.0,
+          "regular": null,
           "sale": 12.5,
+          "source": "auto_check",
+          "store": "adsr_sounds",
+          "reg_src": "page",
+          "cur": "USD",
+          "regular_rejected": 19.0,
+          "rejected_reason": "other_product_card_2027-01-02"
+        },
+        {
+          "date": "2027-01-02",
+          "regular": 37.99,
+          "sale": 19.99,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
@@ -358981,12 +359266,14 @@
         }
       ],
       "article_slug": "patchmaker-500-massive-x-presets-ff076e",
-      "all_time_low": 9.5,
-      "typical_sale": 9.5,
+      "all_time_low": 12.5,
+      "typical_sale": 12.5,
       "image": "/images/plugin-prices/patchmaker-500-massive-x-presets.jpg",
       "image_lg": "/images/plugin-prices/patchmaker-500-massive-x-presets-lg.jpg",
       "image_lg_width": 500,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "always_on_sale",
+      "all_time_low_rejected": 9.5,
+      "typical_sale_rejected": 9.5
     },
     "UFX REVERB Version 2": {
       "pb_url": "https://www.pluginboutique.com/product/2-Effects/17-Reverb/14101-UFX-REVERB-Version-2",
@@ -359560,134 +359847,182 @@
       "history": [
         {
           "date": "2026-11-23",
-          "regular": 44.95,
-          "sale": 22.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "sale_rejected": 22.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-24",
-          "regular": 44.95,
-          "sale": 22.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "sale_rejected": 22.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-25",
-          "regular": 44.95,
-          "sale": 22.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "sale_rejected": 22.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-26",
-          "regular": 44.95,
-          "sale": 22.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "sale_rejected": 22.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-27",
-          "regular": 44.95,
-          "sale": 22.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "sale_rejected": 22.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-29",
-          "regular": 44.95,
-          "sale": 22.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "sale_rejected": 22.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-30",
-          "regular": 44.95,
-          "sale": 22.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "sale_rejected": 22.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-05",
-          "regular": 44.95,
-          "sale": 22.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "sale_rejected": 22.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-06",
-          "regular": 44.95,
-          "sale": 22.48,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "sale_rejected": 22.48,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-25",
-          "regular": 44.95,
+          "regular": null,
           "sale": 14.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-26",
-          "regular": 44.95,
+          "regular": null,
           "sale": 14.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-28",
-          "regular": 44.95,
+          "regular": null,
           "sale": 14.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-29",
-          "regular": 44.95,
+          "regular": null,
           "sale": 14.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-31",
-          "regular": 44.95,
+          "regular": null,
           "sale": 14.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2027-01-01",
-          "regular": 44.95,
+          "regular": null,
           "sale": 14.5,
+          "source": "auto_check",
+          "store": "adsr_sounds",
+          "reg_src": "page",
+          "cur": "USD",
+          "regular_rejected": 44.95,
+          "rejected_reason": "other_product_card_2027-01-02"
+        },
+        {
+          "date": "2027-01-02",
+          "regular": 24.95,
+          "sale": 12.48,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
@@ -359696,11 +360031,12 @@
       ],
       "article_slug": "classic-house-vocals-timeless-90s-vocal-house-essentials",
       "image": "/images/plugin-prices/classic-house-vocals.jpg",
-      "all_time_low": 14.5,
-      "typical_sale": 22.48,
+      "all_time_low": 12.48,
+      "typical_sale": 14.5,
       "image_lg": "/images/plugin-prices/classic-house-vocals-lg.jpg",
       "image_lg_width": 1000,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "always_on_sale",
+      "typical_sale_rejected": 22.48
     },
     "Cycles and Spots Chaos": {
       "pb_url": "https://www.adsrsounds.com/product/presets/cycles-and-spots-chaos-chiptune-16-bit-melodies/",
@@ -360289,143 +360625,194 @@
       "history": [
         {
           "date": "2026-11-23",
-          "regular": 23.0,
-          "sale": 11.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "sale_rejected": 11.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-24",
-          "regular": 23.0,
-          "sale": 11.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "sale_rejected": 11.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-25",
-          "regular": 23.0,
-          "sale": 11.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "sale_rejected": 11.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-26",
-          "regular": 23.0,
-          "sale": 11.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "sale_rejected": 11.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-27",
-          "regular": 23.0,
-          "sale": 11.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "sale_rejected": 11.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-29",
-          "regular": 23.0,
-          "sale": 11.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "sale_rejected": 11.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-30",
-          "regular": 23.0,
-          "sale": 11.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "sale_rejected": 11.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-02",
-          "regular": 23.0,
-          "sale": 11.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "sale_rejected": 11.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-03",
-          "regular": 23.0,
-          "sale": 11.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "sale_rejected": 11.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-05",
-          "regular": 23.0,
-          "sale": 11.5,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "sale_rejected": 11.5,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-25",
-          "regular": 23.0,
+          "regular": null,
           "sale": 9.48,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-26",
-          "regular": 23.0,
+          "regular": null,
           "sale": 9.48,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-28",
-          "regular": 23.0,
+          "regular": null,
           "sale": 9.48,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-29",
-          "regular": 23.0,
+          "regular": null,
           "sale": 9.48,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-31",
-          "regular": 23.0,
+          "regular": null,
           "sale": 9.48,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2027-01-01",
-          "regular": 23.0,
+          "regular": null,
           "sale": 9.48,
+          "source": "auto_check",
+          "store": "adsr_sounds",
+          "reg_src": "page",
+          "cur": "USD",
+          "regular_rejected": 23.0,
+          "rejected_reason": "other_product_card_2027-01-02"
+        },
+        {
+          "date": "2027-01-02",
+          "regular": 20.0,
+          "sale": 10.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
@@ -360435,10 +360822,11 @@
       "article_slug": "outrun-ep-1-for-serum-4743ca",
       "image": "/images/plugin-prices/outrun-ep-1.jpg",
       "all_time_low": 9.48,
-      "typical_sale": 11.5,
+      "typical_sale": 9.48,
       "image_lg": "/images/plugin-prices/outrun-ep-1-lg.jpg",
       "image_lg_width": 500,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "always_on_sale",
+      "typical_sale_rejected": 11.5
     },
     "Serum": {
       "pb_url": "https://www.pluginboutique.com/search?q=Serum&a_aid=69cb95abe1763&chan=art&data1=serum-vs-phase-plant-2026-on-sale",
@@ -362032,251 +362420,344 @@
       "history": [
         {
           "date": "2026-11-24",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-25",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-26",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-27",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-29",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-11-30",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-02",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-03",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-05",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-07",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-08",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-09",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-10",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-11",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-12",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-14",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-15",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-17",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-18",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-20",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-21",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-22",
-          "regular": 869.0,
-          "sale": 20.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 20.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-24",
-          "regular": 869.0,
-          "sale": 25.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 25.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-25",
-          "regular": 869.0,
-          "sale": 25.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 25.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-27",
-          "regular": 869.0,
-          "sale": 25.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 25.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-28",
-          "regular": 869.0,
-          "sale": 25.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 25.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-30",
-          "regular": 869.0,
-          "sale": 25.0,
+          "regular": null,
+          "sale": null,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 25.0,
+          "rejected_reason": "other_product_card_2027-01-02"
         },
         {
           "date": "2026-12-31",
-          "regular": 869.0,
-          "sale": 25.0,
+          "regular": null,
+          "sale": null,
+          "source": "auto_check",
+          "store": "adsr_sounds",
+          "reg_src": "page",
+          "cur": "USD",
+          "regular_rejected": 869.0,
+          "sale_rejected": 25.0,
+          "rejected_reason": "other_product_card_2027-01-02"
+        },
+        {
+          "date": "2027-01-02",
+          "regular": 27.0,
+          "sale": 13.5,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
@@ -362284,12 +362765,14 @@
         }
       ],
       "article_slug": "chain-pop-vol-1-ac4ebe",
-      "all_time_low": 20.0,
-      "typical_sale": 20.0,
+      "all_time_low": 13.5,
+      "typical_sale": 13.5,
       "image": "/images/plugin-prices/chain-pop-vol-1.jpg",
       "image_lg": "/images/plugin-prices/chain-pop-vol-1-lg.jpg",
       "image_lg_width": 500,
-      "list_price_trust": "always_on_sale"
+      "list_price_trust": "always_on_sale",
+      "all_time_low_rejected": 20.0,
+      "typical_sale_rejected": 20.0
     },
     "FREE: ValhallaSupermassive v6.0": {
       "pb_url": "https://valhalladsp.com/shop/reverb/valhalla-supermassive/",
