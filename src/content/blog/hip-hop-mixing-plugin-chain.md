@@ -323,7 +323,7 @@ This guide brings together publicly available product information and prices tra
 | Tracked price | $905.00 |
 |---|---|
 
-[View iZotope Music Production Suite](https://www.pluginboutique.com/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
+[View iZotope Music Production Suite](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/18433-Music-Production-Suite-10?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)
 
 [Watch iZotope Music Production Suite demo](https://www.youtube.com/watch?v=BbADT051Nuk)
 

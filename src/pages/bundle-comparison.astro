@@ -3,7 +3,10 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { SITE_TITLE } from '../consts';
-import { pbLink } from '../lib/priceUtils';
+import { formatPrice, pbLink } from '../lib/priceUtils';
+import { bundleRows } from '../lib/bundleComparison.mjs';
+import { statusOf } from '../lib/dealHealthStore.ts';
+import catalog from '../data/price_history.json';
 
 const pb = (path: string, campaign: string) =>
   pbLink(path, 'chan=trk', { medium: 'bundle-comparison', campaign, data1: `bundle-comparison-${campaign}`, placement: 'bundle-cmp' });
@@ -11,11 +14,11 @@ const pb = (path: string, campaign: string) =>
 interface Bundle {
   name: string;
   maker: string;
-  regularPrice: number;
-  salePrice?: number;
+  catalogKey: string;
+  campaign: string;
+  minimumCount?: boolean;
   plugins: number;
   category: string;
-  pbUrl: string;
   highlight: string;
   tier: "essentials" | "professional" | "ultimate";
 }
@@ -23,104 +26,103 @@ interface Bundle {
 const BUNDLES: Bundle[] = [
   {
     name: "FabFilter Total Bundle",
+    catalogKey: "FabFilter Total Bundle",
     maker: "FabFilter",
-    regularPrice: 1069,
     plugins: 14,
     category: "Mixing & Mastering",
-    pbUrl: pb("/product/1-Instruments/57-Complete-Collection/16649-FabFilter-Total-Bundle", "fabfilter-total"),
+    campaign: "fabfilter-total",
     highlight: "All 14 FabFilter plugins — Pro-Q 3, Pro-C 2, Saturn 2 and more",
     tier: "professional",
   },
   {
     name: "FabFilter Creative Bundle",
+    catalogKey: "FabFilter Creative Bundle",
     maker: "FabFilter",
-    regularPrice: 389,
     plugins: 5,
     category: "Creative FX",
-    pbUrl: pb("/product/81-Bundles/58-Instrument-Bundles/8394-FabFilter-Creative-Bundle", "fabfilter-creative"),
+    campaign: "fabfilter-creative",
     highlight: "Saturn 2, Timeless 3, Volcano 3 — FX for sound design",
     tier: "essentials",
   },
   {
     name: "Soundtoys 5.5",
+    catalogKey: "Soundtoys 5.5",
     maker: "Soundtoys",
-    regularPrice: 599,
-    salePrice: 299,
     plugins: 18,
     category: "Creative FX",
-    pbUrl: pb("/product/81-Bundles/89-Complete-Collection/15254-Soundtoys-5-5", "soundtoys-5"),
+    campaign: "soundtoys-5",
     highlight: "EchoBoy, Decapitator, PrimalTap — best creative FX bundle",
     tier: "professional",
   },
   {
-    name: "iZotope Music Production Suite",
+    name: "iZotope Music Production Suite 10",
+    catalogKey: "iZotope Music Production Suite 10",
     maker: "iZotope",
-    regularPrice: 905,
-    plugins: 9,
+    plugins: 15,
     category: "Mixing & Mastering",
-    pbUrl: pb("/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite", "izotope-mps"),
-    highlight: "Ozone, Neutron, Nectar, RX — full production stack",
+    campaign: "izotope-mps",
+    highlight: "Ozone 12 Advanced, Nectar 5, Neutron 5, RX 12 Standard",
     tier: "ultimate",
   },
   {
-    name: "NI Komplete 15 Standard",
+    name: "NI Komplete 26 Standard",
+    catalogKey: "NI Komplete 26 Standard",
     maker: "Native Instruments",
-    regularPrice: 659,
-    plugins: 38,
+    plugins: 80,
+    minimumCount: true,
     category: "Instruments & FX",
-    pbUrl: pb("/product/81-Bundles/97-Various-Category/13188-KOMPLETE-15-Standard", "komplete-15"),
-    highlight: "Massive X, Kontakt 7, Reaktor 6 — best instrument bundle for producers",
+    campaign: "komplete-26",
+    highlight: "Kontakt 8, Massive X, Absynth 6 and Guitar Rig 7 Pro",
     tier: "professional",
   },
   {
-    name: "NI Komplete 15 Ultimate",
+    name: "NI Komplete 26 Ultimate",
+    catalogKey: "NI Komplete 26 Ultimate",
     maker: "Native Instruments",
-    regularPrice: 1319,
-    plugins: 135,
+    plugins: 150,
+    minimumCount: true,
     category: "Instruments & FX",
-    pbUrl: pb("/product/81-Bundles/97-Various-Category/13187-KOMPLETE-15-Ultimate", "komplete-15-ultimate"),
-    highlight: "135+ plugins including Kontakt libraries, synths, FX — complete studio",
+    campaign: "komplete-26-ultimate",
+    highlight: "Adds LCO Producer Strings, Cremona Quartet Ensemble and Claire",
     tier: "ultimate",
   },
   {
     name: "Arturia V Collection 11",
+    catalogKey: "Arturia V Collection 11 Pro",
     maker: "Arturia",
-    regularPrice: 699,
     plugins: 45,
     category: "Vintage Synths",
-    pbUrl: pb("/product/81-Bundles/58-Instrument-Bundles/14665-V-Collection-11-Pro", "arturia-v11"),
+    campaign: "arturia-v11",
     highlight: "45 vintage synth & keyboard emulations — best value for keys players",
     tier: "professional",
   },
   {
     name: "Arturia FX Collection 6",
+    catalogKey: "Arturia FX Collection 6 Pro",
     maker: "Arturia",
-    regularPrice: 499,
     plugins: 40,
     category: "Creative FX",
-    pbUrl: pb("/product/81-Bundles/39-Effects-Bundles/16835-FX-Collection-6-PRO", "arturia-fx6"),
+    campaign: "arturia-fx6",
     highlight: "40+ analog-modeled FX — best price per plugin in its category",
     tier: "professional",
   },
   {
     name: "Waves Gold Bundle",
+    catalogKey: "Waves Gold Bundle",
     maker: "Waves",
-    regularPrice: 799,
-    salePrice: 100,
     plugins: 36,
     category: "Mixing",
-    pbUrl: pb("/product/81-Bundles/97-Various-Category/12534-Gold-Bundle", "waves-gold"),
+    campaign: "waves-gold",
     highlight: "Classic SSL, L1, CLA compressors — workhorse mixing bundle",
     tier: "essentials",
   },
   {
     name: "Waves Platinum Bundle",
+    catalogKey: "Waves Platinum Bundle",
     maker: "Waves",
-    regularPrice: 1999,
-    salePrice: 130,
     plugins: 65,
     category: "Mixing",
-    pbUrl: pb("/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle", "waves-platinum"),
+    campaign: "waves-platinum",
     highlight: "Everything in Gold plus H-Series, IR-L, TransX",
     tier: "professional",
   },
@@ -132,11 +134,14 @@ function pppClass(ppp: number): string {
   return 'ppp-high';
 }
 
-const bundlesWithPPP = BUNDLES.map(b => {
-  const effectivePrice = b.salePrice ?? b.regularPrice;
+const bundlesWithPPP = bundleRows(BUNDLES, catalog, statusOf, Date.now()).map(b => {
+  const { effectivePrice } = b;
   const pricePerPlugin = Math.round(effectivePrice / b.plugins);
   return { ...b, effectivePrice, pricePerPlugin, pppClass: pppClass(pricePerPlugin) };
 }).sort((a, b) => a.pricePerPlugin - b.pricePerPlugin);
+
+const latestObservation = bundlesWithPPP.map(b => b.observedOn).sort().at(-1);
+const summary = 'Compare plugin bundles ranked by cost per plugin.';
 
 const breadcrumbLD = {
   "@context": "https://schema.org",
@@ -150,8 +155,8 @@ const breadcrumbLD = {
 const itemListLD = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Plugin Bundle Price Comparison 2026",
-  "description": "10 major plugin bundles ranked by cost per plugin",
+  "name": "Plugin Bundle Price Comparison",
+  "description": summary,
   "numberOfItems": bundlesWithPPP.length,
   "itemListElement": bundlesWithPPP.map((b, i) => ({
     "@type": "ListItem",
@@ -177,8 +182,8 @@ const itemListLD = {
 <html lang="en">
   <head>
     <BaseHead
-      title={`Plugin Bundle Price Comparison 2026 — Cost Per Plugin Ranked | ${SITE_TITLE}`}
-      description="Compare 10 major plugin bundles by price per plugin: FabFilter, NI Komplete, iZotope, Arturia, Waves, Soundtoys. Updated 2026 pricing with affiliate links."
+      title={`Plugin Bundle Price Comparison — Cost Per Plugin Ranked | ${SITE_TITLE}`}
+      description={summary}
     />
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLD)} />
     <script type="application/ld+json" set:html={JSON.stringify(itemListLD)} />
@@ -260,21 +265,20 @@ const itemListLD = {
     <Header />
     <main id="main-content">
       <div class="page-header">
-        <h1>Plugin Bundle Price Comparison 2026</h1>
-        <p>
-          Compare 10 major plugin bundles ranked by cost per plugin.
-          FabFilter, NI Komplete, iZotope, Arturia, Waves, Soundtoys — updated for 2026.
-        </p>
-        <p class="updated">Prices confirmed May 2026 via Plugin Boutique. Sale prices not guaranteed.</p>
+        <h1>Plugin Bundle Price Comparison</h1>
+        <p>Compare {bundlesWithPPP.length} plugin bundles ranked by cost per plugin.</p>
+        {latestObservation
+          ? <p class="updated">Latest price observation: <time datetime={latestObservation}>{latestObservation}</time> via Plugin Boutique.</p>
+          : <p class="updated">No recent prices available.</p>}
       </div>
 
       <div class="filter-bar" id="filter-bar">
         <button class="filter-btn active" data-cat="all">All</button>
-        <button class="filter-btn" data-cat="Mixing & Mastering">Mixing</button>
-        <button class="filter-btn" data-cat="Creative FX">Creative FX</button>
-        <button class="filter-btn" data-cat="Instruments & FX">NI</button>
-        <button class="filter-btn" data-cat="Vintage Synths">Synths</button>
-        <button class="filter-btn" data-cat="Mixing">Waves</button>
+        {bundlesWithPPP.some(b => b.category === 'Mixing & Mastering') && <button class="filter-btn" data-cat="Mixing & Mastering">Mixing</button>}
+        {bundlesWithPPP.some(b => b.category === 'Creative FX') && <button class="filter-btn" data-cat="Creative FX">Creative FX</button>}
+        {bundlesWithPPP.some(b => b.category === 'Instruments & FX') && <button class="filter-btn" data-cat="Instruments & FX">NI</button>}
+        {bundlesWithPPP.some(b => b.category === 'Vintage Synths') && <button class="filter-btn" data-cat="Vintage Synths">Synths</button>}
+        {bundlesWithPPP.some(b => b.category === 'Mixing') && <button class="filter-btn" data-cat="Mixing">Waves</button>}
       </div>
 
       <div class="table-wrap">
@@ -295,6 +299,7 @@ const itemListLD = {
                   <td>
                     <span class="bundle-name">{b.name}</span>
                     <span class="bundle-maker">{b.maker}</span>
+                    <div class="bundle-highlight">{b.highlight}</div>
                   </td>
                   <td>
                     <span class={`tier-badge tier-${b.tier}`}>{b.tier}</span>
@@ -302,21 +307,21 @@ const itemListLD = {
                   <td class="price-col">
                     {b.salePrice ? (
                       <Fragment>
-                        <span class="price-main">${b.salePrice}</span>
+                        <span class="price-main">{formatPrice(b.salePrice)}</span>
                         <br />
-                        <span class="price-regular">${b.regularPrice}</span>
+                        <span class="price-regular">{formatPrice(b.regularPrice)}</span>
                       </Fragment>
                     ) : (
-                      <span class="price-main">${b.regularPrice}</span>
+                      <span class="price-main">{formatPrice(b.effectivePrice)}</span>
                     )}
                   </td>
-                  <td class="price-col">{b.plugins}</td>
+                  <td class="price-col">{b.plugins}{b.minimumCount ? '+' : ''}</td>
                   <td class="ppp">
                     <span class={`ppp-value ${b.pppClass}`}>${b.pricePerPlugin}</span>
                   </td>
                   <td>
-                    <a href={b.pbUrl} class="cta-link" target="_blank" rel="noopener sponsored">
-                      View Deal
+                    <a href={pb(b.pbUrl, b.campaign)} class="cta-link" data-regular-link={b.ended || undefined} target="_blank" rel="noopener sponsored">
+                      View at Plugin Boutique
                     </a>
                   </td>
                 </tr>
@@ -330,8 +335,7 @@ const itemListLD = {
         <p>
           <strong>$/plugin</strong> divides the bundle price by the number of included plugins.
           Lower is better — but plugin count alone doesn't tell the full story.
-          A bundle with 3 flagship synths at $15/plugin may deliver more value than
-          one with 130 samples at $4/plugin.
+          For counts marked with a plus sign, the estimate uses the published minimum.
         </p>
         <p>
           <strong>Tier labels:</strong> Essentials = beginner-friendly starting points.
@@ -346,19 +350,18 @@ const itemListLD = {
       <div class="explainer">
         <h2>Which Bundle Should You Buy?</h2>
         <p>
-          <strong>Just starting out:</strong> Waves Gold ($399, 36 plugins, $11/plugin) covers every basic mixing need.
+          <strong>Just starting out:</strong> Waves Gold covers every basic mixing need.
           Alternatively, FabFilter Creative Bundle if you focus on sound design.
         </p>
         <p>
-          <strong>Mixing & mastering focus:</strong> FabFilter Total Bundle or iZotope Music Production Suite.
+          <strong>Mixing & mastering focus:</strong> FabFilter Total Bundle or iZotope Music Production Suite 10.
           Both cover EQ, compression, limiting, and mid-side processing at a professional level.
         </p>
         <p>
-          <strong>Instrument-heavy producers:</strong> NI Komplete 15 Standard is the clearest value —
-          38 instruments and effects including Kontakt 7 and Massive X for $599.
+          <strong>Instrument-heavy producers:</strong> Komplete 26 Standard includes Kontakt 8 and Massive X.
         </p>
         <p>
-          <strong>Vintage synth players:</strong> Arturia V Collection 11 at $599 for 45 vintage keyboard
+          <strong>Vintage synth players:</strong> Arturia V Collection 11 with 45 vintage keyboard
           emulations is unmatched for keys-based production.
         </p>
       </div>
