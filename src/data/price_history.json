@@ -4546,6 +4546,60 @@
       ],
       "category": "Bundle",
       "list_price_trust": "unverified"
+    },
+    "iZotope Music Production Suite 10": {
+      "pb_url": "/product/81-Bundles/39-Effects-Bundles/18433-Music-Production-Suite-10",
+      "typical_regular": 799,
+      "typical_sale": null,
+      "all_time_low": null,
+      "notes": "validated bundle registration 2027-01-02",
+      "category": null,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "regular": 799,
+          "sale": null,
+          "source": "live_check",
+          "store": "plugin_boutique",
+          "cur": "USD"
+        }
+      ]
+    },
+    "NI Komplete 26 Standard": {
+      "pb_url": "/product/81-Bundles/97-Various-Category/17256-Komplete-26-Standard",
+      "typical_regular": 549,
+      "typical_sale": null,
+      "all_time_low": null,
+      "notes": "validated bundle registration 2027-01-02",
+      "category": null,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "regular": 549,
+          "sale": 274,
+          "source": "live_check",
+          "store": "plugin_boutique",
+          "cur": "USD"
+        }
+      ]
+    },
+    "NI Komplete 26 Ultimate": {
+      "pb_url": "/product/81-Bundles/97-Various-Category/17259-Komplete-26-Ultimate",
+      "typical_regular": 1249,
+      "typical_sale": null,
+      "all_time_low": null,
+      "notes": "validated bundle registration 2027-01-02",
+      "category": null,
+      "history": [
+        {
+          "date": "2027-01-02",
+          "regular": 1249,
+          "sale": 622,
+          "source": "live_check",
+          "store": "plugin_boutique",
+          "cur": "USD"
+        }
+      ]
     }
   },
   "plugins": {
@@ -279468,6 +279522,90 @@
       "notes": "Regular $99 at XLN Audio & Plugin Boutique. Frequent deep discounts: $49 (Rekkerd, through Aug 12 2026) and $39 on Plugin Boutique (through Jun 14 2026). One price-tracker listed an outlier low of ~$17.28 (Mar 2023) — excluded here as unconfirmed/likely anomalous. / auto-crawl 2026-08-02",
       "history": [
         {
+          "date": "2022-06-17",
+          "regular": 99.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2022-08-14",
+          "regular": 99.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-05-19",
+          "regular": 99.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-10-02",
+          "regular": 99.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-01-18",
+          "regular": 99.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-04-17",
+          "regular": 69.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-08-06",
+          "regular": 64.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-10-11",
+          "regular": 99.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-01-16",
+          "regular": 99.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-02-07",
+          "regular": 70.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-03-03",
+          "regular": 99.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-04-22",
+          "regular": 49.97,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-05-02",
+          "regular": 99.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-06-07",
+          "regular": 99.95,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
           "date": "2026-07-10",
           "regular": 99,
           "sale": null,
@@ -279971,90 +280109,6 @@
           "store": "plugin_boutique",
           "reg_src": "typical",
           "cur": "USD"
-        },
-        {
-          "date": "2022-06-17",
-          "regular": 99.95,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2022-08-14",
-          "regular": 99.95,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2023-05-19",
-          "regular": 99.95,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2023-10-02",
-          "regular": 99.95,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-01-18",
-          "regular": 99.95,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-04-17",
-          "regular": 69.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-08-06",
-          "regular": 64.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-10-11",
-          "regular": 99.95,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-01-16",
-          "regular": 99.95,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-02-07",
-          "regular": 70.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-03-03",
-          "regular": 99.95,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-04-22",
-          "regular": 49.97,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-05-02",
-          "regular": 99.95,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-06-07",
-          "regular": 99.95,
-          "sale": null,
-          "source": "wayback"
         }
       ],
       "category": "Effects",
@@ -308565,6 +308619,48 @@
       "category": null,
       "history": [
         {
+          "date": "2022-07-23",
+          "regular": 198.54,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2022-08-12",
+          "regular": 325.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-04-17",
+          "regular": 227.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-08-06",
+          "regular": 243.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-03-21",
+          "regular": 195.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-05-18",
+          "regular": 325.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-07-30",
+          "regular": 233.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
           "date": "2026-10-04",
           "regular": 359.0,
           "sale": 215.4,
@@ -308932,48 +309028,6 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
-        },
-        {
-          "date": "2022-07-23",
-          "regular": 198.54,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2022-08-12",
-          "regular": 325.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-04-17",
-          "regular": 227.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-08-06",
-          "regular": 243.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-03-21",
-          "regular": 195.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-05-18",
-          "regular": 325.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-07-30",
-          "regular": 233.0,
-          "sale": null,
-          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/addictive-drums-2-custom-xl-collection.jpg",
@@ -333754,6 +333808,54 @@
       "category": null,
       "history": [
         {
+          "date": "2022-06-21",
+          "regular": 55.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-02-03",
+          "regular": 55.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2023-06-02",
+          "regular": 29.65,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-04-23",
+          "regular": 55.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2024-11-07",
+          "regular": 51.04,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-05-22",
+          "regular": 59.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-06-11",
+          "regular": 35.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-08-15",
+          "regular": 58.51,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
           "date": "2026-11-01",
           "regular": 59.0,
           "sale": 35.0,
@@ -334246,54 +334348,6 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-03"
-        },
-        {
-          "date": "2022-06-21",
-          "regular": 55.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2023-02-03",
-          "regular": 55.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2023-06-02",
-          "regular": 29.65,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-04-23",
-          "regular": 55.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2024-11-07",
-          "regular": 51.04,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-05-22",
-          "regular": 59.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-06-11",
-          "regular": 35.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-08-15",
-          "regular": 58.51,
-          "sale": null,
-          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/devastor-2.jpg",
@@ -334309,6 +334363,12 @@
       "notes": "auto-crawl 2026-11-01",
       "category": null,
       "history": [
+        {
+          "date": "2022-04-08",
+          "regular": 15.82,
+          "sale": null,
+          "source": "wayback"
+        },
         {
           "date": "2026-11-01",
           "regular": 36.0,
@@ -334765,12 +334825,6 @@
           "store": "plugin_boutique",
           "reg_src": "deal_only",
           "cur": "USD"
-        },
-        {
-          "date": "2022-04-08",
-          "regular": 15.82,
-          "sale": null,
-          "source": "wayback"
         }
       ],
       "image": "/images/plugin-prices/digitalis.jpg",
@@ -356332,48 +356386,53 @@
         },
         {
           "date": "2026-12-18",
-          "regular": 460.84,
+          "regular": null,
           "sale": 20.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 460.84
         },
         {
           "date": "2026-12-19",
-          "regular": 460.84,
+          "regular": null,
           "sale": 20.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 460.84
         },
         {
           "date": "2026-12-24",
-          "regular": 460.84,
+          "regular": null,
           "sale": 25.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 460.84
         },
         {
           "date": "2026-12-26",
-          "regular": 460.84,
+          "regular": null,
           "sale": 25.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 460.84
         },
         {
           "date": "2026-12-27",
-          "regular": 460.84,
+          "regular": null,
           "sale": 25.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 460.84
         },
         {
           "date": "2026-12-29",
@@ -360562,30 +360621,33 @@
         },
         {
           "date": "2026-12-25",
-          "regular": 665.08,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 665.08
         },
         {
           "date": "2026-12-26",
-          "regular": 665.08,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 665.08
         },
         {
           "date": "2026-12-28",
-          "regular": 665.08,
+          "regular": null,
           "sale": 15.0,
           "source": "auto_check",
           "store": "adsr_sounds",
           "reg_src": "page",
-          "cur": "USD"
+          "cur": "USD",
+          "regular_rejected": 665.08
         },
         {
           "date": "2026-12-29",
