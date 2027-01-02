@@ -1,6 +1,6 @@
 ---
 title: "50% Off Classic House Vocals – Timeless 90s Vocal House"
-description: "Classic House Vocals is on sale at ADSR Sounds, with the price matching the lowest point PluginDrop has tracked since November 2023. Regular price is..."
+description: "Classic House Vocals was listed at $12.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $24.95."
 pubDate: "2026-11-21T15:53:04Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
 affiliate: "https://www.adsrsounds.com/product/presets/undergrnd-sounds-classic-house-vocals-samples/?a_aid=plugindrop&data1=classic-house-vocals-timeless-90s-vocal-house-essentials&utm_source=plugindrop&utm_medium=article&utm_campaign=classic-house-vocals-timeless-90s-vocal-house-essentials&chan=art"
@@ -8,20 +8,15 @@ heroImage: "/images/classic-house-vocals-timeless-90s-vocal-house-essentials.jpg
 score: 8.78
 rawScore: 8.78
 productKey: "Classic House Vocals"
-dealPrice: "$22.48"
-originalPrice: "$44.95"
+dealPrice: "$12.48"
+originalPrice: "$24.95"
 discount: "50% OFF"
 saleExpiry: "2026-12-21"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Classic House Vocals is on sale at ADSR Sounds, with the price matching the lowest point PluginDrop has tracked since November 2023. Regular price is ~~$112~~, and the current ask lines up with the $29 typical sale price seen across 33 tracked observations. [Grab Classic House Vocals](https://www.adsrsounds.com/product/presets/undergrnd-sounds-classic-house-vocals-samples/?a_aid=plugindrop&data1=classic-house-vocals-timeless-90s-vocal-house-essentials&utm_source=plugindrop&utm_medium=article&utm_campaign=classic-house-vocals-timeless-90s-vocal-house-essentials&chan=art) while the discount holds.
+**TL;DR:** Classic House Vocals was listed at $12.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of ~~$24.95~~. [Grab Classic House Vocals](https://www.adsrsounds.com/product/presets/undergrnd-sounds-classic-house-vocals-samples/?a_aid=plugindrop&data1=classic-house-vocals-timeless-90s-vocal-house-essentials&utm_source=plugindrop&utm_medium=article&utm_campaign=classic-house-vocals-timeless-90s-vocal-house-essentials&chan=art).
 
-<!-- deal-context-sale-windows:start -->
-## Last three times this went on sale
-- 2026-11-20 → 2026-11-21: as low as $29
-- 2026-11-11 → 2026-11-18: as low as $29
-<!-- deal-context-sale-windows:end -->
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -44,7 +39,7 @@ Producers building tracks in a classic or tech house style can use these phrases
 
 ## Pricing and deal details
 
-PluginDrop has tracked this product since 2023-11-19 across 33 separate observations. The lowest price recorded in that window is $29, and that figure also matches the typical sale price, meaning the current deal sits at the historical floor rather than a middling discount. The regular price is listed at $112, so a $29 sale represents a meaningful drop from list.
+Classic House Vocals was listed at $12.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $24.95.
 
 Check the product page for current pricing before buying, since sale windows can close without notice.
 
@@ -56,11 +51,11 @@ Check the product page for current pricing before buying, since sale windows can
 
 ## FAQ
 
-**Q: Is Classic House Vocals currently on sale?**
-A: Yes, ADSR Sounds has the price reduced from the $112 regular price, down near the $29 level that PluginDrop's tracking identifies as the historical low.
+**Q: Was Classic House Vocals on sale?**
+A: When we checked on January 2, 2027, ADSR Sounds listed it at $12.48 against a regular price of $24.95.
 
-**Q: Is $29 a good price for this pack?**
-A: Based on 33 tracked observations since November 2023, $29 matches both the lowest price recorded and the typical sale price, so it's not a weaker-than-usual discount.
+**Q: Is $12.48 a good price for this pack?**
+A: It was 50% off the $24.95 regular price when we checked on January 2, 2027.
 
 **Q: What genres is Classic House Vocals meant for?**
 A: It's built around 90s vocal house, making it most relevant to producers working in house, garage, or disco-influenced styles.
@@ -70,7 +65,7 @@ A: Visit the ADSR Sounds product page directly, since sale pricing can change wi
 
 ## Should you buy now?
 
-Given that the current price aligns with the $29 lowest price PluginDrop has tracked across 33 observations since November 2023, and that figure also matches the $29 typical sale price rather than sitting above it, this is a reasonable time to buy for anyone who already knows they want 90s-style vocal house material. Waiting is unlikely to land a meaningfully better price than the tracked floor, since $29 is already the bottom of the range recorded against the $112 regular price.
+At $12.48 against a $24.95 regular price on January 2, 2027, this is a reasonable time to buy for anyone who already knows they want 90s-style vocal house material. Check the product page first, since the price may have changed.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

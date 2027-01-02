@@ -1,6 +1,6 @@
 ---
 title: "50% Off FUSION — Hybrid Serum Presets for Sound Design"
-description: "FUSION, a hybrid preset pack for Xfer Serum, is currently 50% off its $29.99 regular price at ADSR Sounds. It's aimed at producers who want ready-made..."
+description: "FUSION was listed at $12.50 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $24.99."
 pubDate: "2026-11-16T08:41:50Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
 affiliate: "https://www.adsrsounds.com/product/presets/fusion-hybrid-serum-presets/?a_aid=plugindrop&data1=fusion-hybrid-serum-presets-3b1308&utm_source=plugindrop&utm_medium=article&utm_campaign=fusion-hybrid-serum-presets-3b1308&chan=art"
@@ -8,16 +8,16 @@ heroImage: "/images/fusion-hybrid-serum-presets-3b1308.jpg"
 score: 10.00
 rawScore: 10.50
 productKey: "FUSION"
-dealPrice: "$15"
-originalPrice: "$29.99"
+dealPrice: "$12.50"
+originalPrice: "$24.99"
 discount: "50% OFF"
 saleExpiry: "2026-12-16"
 saleExpirySource: "fallback"
 draft: false
 ---
-If you already build sounds in Xfer Serum and want more hybrid textures without designing every patch from scratch, FUSION is worth a look while it's discounted.
+If you already build sounds in Xfer Serum and want more hybrid textures without designing every patch from scratch, FUSION is worth a look.
 
-**TL;DR:** FUSION, a hybrid preset pack for Xfer Serum, is currently 50% off its ~~$29.99~~ regular price at ADSR Sounds. It's aimed at producers who want ready-made hybrid synth sounds rather than building patches from an init state. [Grab FUSION at 50% off](https://www.adsrsounds.com/product/presets/fusion-hybrid-serum-presets/?a_aid=plugindrop&data1=fusion-hybrid-serum-presets-3b1308&utm_source=plugindrop&utm_medium=article&utm_campaign=fusion-hybrid-serum-presets-3b1308&chan=art).
+**TL;DR:** FUSION, a hybrid preset pack for Xfer Serum, was listed at $12.50 at ADSR Sounds when we checked on January 2, 2027, 50% off its ~~$24.99~~ regular price. It's aimed at producers who want ready-made hybrid synth sounds rather than building patches from an init state. [Grab FUSION](https://www.adsrsounds.com/product/presets/fusion-hybrid-serum-presets/?a_aid=plugindrop&data1=fusion-hybrid-serum-presets-3b1308&utm_source=plugindrop&utm_medium=article&utm_campaign=fusion-hybrid-serum-presets-3b1308&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -41,7 +41,7 @@ Skip FUSION if you don't own or plan to use Xfer Serum, since these presets are 
 
 ## Pricing and deal details
 
-ADSR Sounds currently has FUSION at 50% off its ~~$29.99~~ regular price. That's the pricing detail available here, so check the product page for the exact current total before buying. [Get FUSION while the 50% deal is live](https://www.adsrsounds.com/product/presets/fusion-hybrid-serum-presets/?a_aid=plugindrop&data1=fusion-hybrid-serum-presets-3b1308&utm_source=plugindrop&utm_medium=article&utm_campaign=fusion-hybrid-serum-presets-3b1308&chan=art).
+FUSION was listed at $12.50 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $24.99. Check the product page for the exact current total before buying. [View FUSION](https://www.adsrsounds.com/product/presets/fusion-hybrid-serum-presets/?a_aid=plugindrop&data1=fusion-hybrid-serum-presets-3b1308&utm_source=plugindrop&utm_medium=article&utm_campaign=fusion-hybrid-serum-presets-3b1308&chan=art).
 
 ## FAQ
 
@@ -51,15 +51,15 @@ A: FUSION is a hybrid preset pack for Xfer Serum, combining synth and sound-desi
 **Q: Do I need Xfer Serum to use these presets?**
 A: Yes. FUSION is a preset bank, not a standalone plugin, so it only works if you already have Xfer Serum installed.
 
-**Q: How much is FUSION discounted right now?**
-A: It's listed at 50% off its regular $29.
+**Q: How much was FUSION discounted?**
+A: On January 2, 2027 it was $12.50, 50% off its regular $24.99.
 
 **Q: Where can I buy FUSION at this price?**
-A: ADSR Sounds is the store currently running the 50% off deal on FUSION.
+A: ADSR Sounds is the store where we checked this price on January 2, 2027.
 
 ## Should you buy now?
 
-Based on the available tracking, FUSION's regular price is $29.99, and it's currently discounted 50% at ADSR Sounds. If you already use Serum and want more hybrid preset variety, the current discount is a reasonable time to buy rather than wait for a deeper cut. If Serum isn't part of your setup, the discount doesn't change the fact that this pack won't be useful to you.
+On January 2, 2027, FUSION was $12.50 against a regular price of $24.99 at ADSR Sounds. If you already use Serum and want more hybrid preset variety, that is a reasonable price to buy at. If Serum isn't part of your setup, the discount doesn't change the fact that this pack won't be useful to you.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

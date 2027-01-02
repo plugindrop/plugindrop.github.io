@@ -1,6 +1,6 @@
 ---
 title: "50% Off Dubstep Drums — Drum Samples for Dubstep Beats"
-description: "ADSR Sounds is running a 50% discount on Dubstep Drums, cutting the regular $29 price in half for a limited time. If you build bass music and need raw..."
+description: "Dubstep Drums was listed at $6 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $12."
 pubDate: "2026-11-18T19:39:16Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
 affiliate: "https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b&chan=art"
@@ -8,14 +8,14 @@ heroImage: "/images/dubstep-drums-04170b.jpg"
 score: 7.58
 rawScore: 7.58
 productKey: "Dubstep Drums"
-dealPrice: "$14.5"
-originalPrice: "$29"
+dealPrice: "$6"
+originalPrice: "$12"
 discount: "50% OFF"
 saleExpiry: "2026-12-18"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** ADSR Sounds is running a 50% discount on Dubstep Drums, cutting the regular ~~$29~~ price in half for a limited time. If you build bass music and need raw, genre-specific drum hits without digging through generic sample packs, this is worth a look. [Check the deal](https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b&chan=art).
+**TL;DR:** Dubstep Drums was listed at $6 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of ~~$12~~. If you build bass music and need raw, genre-specific drum hits without digging through generic sample packs, this is worth a look. [Check the deal](https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -36,12 +36,12 @@ They're also useful for reinforcing weak spots in an existing beat. A producer w
 
 ## Pricing and deal details
 
-- Regular price: $29
-- Current offer: 50% off at ADSR Sounds
+- Regular price: $12
+- Price on January 2, 2027: $6 (50% off) at ADSR Sounds
 
-That discount applies directly against the standard $29 list price, so the savings scale with however long ADSR Sounds keeps the sale live. Check the product page for current pricing and any time limit on the offer, since sale windows on sample packs can close without much notice.
+Check the product page for current pricing and any time limit on the offer, since sale windows on sample packs can close without much notice.
 
-[Get Dubstep Drums at 50% off](https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b&chan=art) while the discount is active.
+[Check the current price of Dubstep Drums](https://www.adsrsounds.com/product/presets/dubstep-drums/?a_aid=plugindrop&data1=dubstep-drums-04170b&utm_source=plugindrop&utm_medium=article&utm_campaign=dubstep-drums-04170b&chan=art).
 
 ## Skip it if
 
@@ -59,14 +59,14 @@ A: It's a sample pack of raw drum hits from ADSR Sounds, built for dubstep and b
 A: It's a sample-based product rather than a standalone plugin, so the samples load into a sampler, drum rack, or audio track in your DAW.
 
 **Q: How much is the discount?**
-A: ADSR Sounds is offering 50% off the regular $29 price for Dubstep Drums during the current sale.
+A: When we checked on January 2, 2027, ADSR Sounds listed Dubstep Drums at $6, 50% off the regular $12 price.
 
 **Q: Where can I check exact specs like format or sample rate?**
 A: The product page at ADSR Sounds lists those details for Dubstep Drums.
 
 ## Should you buy now?
 
-The deal is straightforward: 50% off a $29 sample pack, so the math favors buying while the discount from ADSR Sounds is live rather than waiting. If you're already working in dubstep or bass music and need drum material built for the genre, the regular $29 price plus a 50% cut makes this a low-risk pickup now rather than a maybe-later purchase.
+At $6 against a regular price of $12 on January 2, 2027, the math was in the buyer's favor. If you're already working in dubstep or bass music and need drum material built for the genre, this is a low-risk pickup. Check the product page first, since the price may have changed.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

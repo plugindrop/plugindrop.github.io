@@ -1,6 +1,6 @@
 ---
-title: "50% Off Patchmaker 500 Massive X Presets"
-description: "Patchmaker 500 Massive X Presets is priced at $15, down from the regular $39, matching the lowest price we've tracked since 2026-10-25. That $15 price has..."
+title: "47% Off Patchmaker 500 Massive X Presets"
+description: "Patchmaker 500 Massive X Presets was listed at $19.99 at ADSR Sounds when we checked on January 2, 2027, 47% off the regular price of $37.99."
 pubDate: "2026-11-20T08:02:57Z"
 tags: ["sale", "preset-pack", "synth", "music-production"]
 affiliate: "https://www.adsrsounds.com/product/presets/patchmaker-500-massive-x-presets/?a_aid=plugindrop&data1=patchmaker-500-massive-x-presets-ff076e&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-500-massive-x-presets-ff076e&chan=art"
@@ -8,22 +8,17 @@ heroImage: "/images/patchmaker-500-massive-x-presets-ff076e.jpg"
 score: 8.70
 rawScore: 8.70
 productKey: "Patchmaker 500 Massive X Presets"
-dealPrice: "$9.5"
-originalPrice: "$19"
-discount: "50% OFF"
+dealPrice: "$19.99"
+originalPrice: "$37.99"
+discount: "47% OFF"
 saleExpiry: "2026-12-20"
 saleExpirySource: "fallback"
 draft: false
 ---
-If you use Massive X, $15 for a dedicated preset bank is worth a look — it's the lowest price PluginDrop has tracked for this listing.
+If you use Massive X, this dedicated preset bank at $19.99 (checked January 2, 2027) is worth a look.
 
-**TL;DR:** Patchmaker 500 Massive X Presets is priced at $15, down from the regular ~~$39~~, matching the lowest price we've tracked since 2026-10-25. That $15 price has also shown up as the typical sale price across 11 logged observations, so it's a consistent deal rather than a one-off flash sale. [Get Patchmaker 500](https://www.adsrsounds.com/product/presets/patchmaker-500-massive-x-presets/?a_aid=plugindrop&data1=patchmaker-500-massive-x-presets-ff076e&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-500-massive-x-presets-ff076e&chan=art) while it's active.
+**TL;DR:** Patchmaker 500 Massive X Presets was listed at $19.99 at ADSR Sounds when we checked on January 2, 2027, 47% off the regular price of ~~$37.99~~. [Get Patchmaker 500](https://www.adsrsounds.com/product/presets/patchmaker-500-massive-x-presets/?a_aid=plugindrop&data1=patchmaker-500-massive-x-presets-ff076e&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-500-massive-x-presets-ff076e&chan=art).
 
-<!-- deal-context-sale-windows:start -->
-## Last three times this went on sale
-- 2026-11-11 → 2026-11-18: as low as $15
-- 2026-10-25 → 2026-10-25: as low as $15
-<!-- deal-context-sale-windows:end -->
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -44,7 +39,7 @@ Producers who already own Massive X but feel stuck with the factory library are 
 
 ## Pricing and deal details
 
-Patchmaker 500 Massive X Presets is currently $15, down from the regular $39. PluginDrop has tracked this listing since 2026-10-25 across 11 observations, and $15 is both the lowest price we've recorded and the typical sale price, so this discount isn't a rare dip below the norm. It's where the sale price usually lands. Check the product page for current pricing before buying, since store promotions can change without notice.
+Patchmaker 500 Massive X Presets was listed at $19.99 at ADSR Sounds when we checked on January 2, 2027, 47% off the regular price of $37.99. Check the product page for current pricing before buying, since store promotions can change without notice.
 
 ## Skip it if
 
@@ -59,14 +54,14 @@ A: It's a preset bank designed for Native Instruments' Massive X synthesizer, so
 A: Yes. The presets load into Massive X, so the synth itself is a separate requirement from the preset bank.
 
 **Q: How big is the current discount?**
-A: The bank is priced at $15, down from the regular $39. That $15 price matches both the lowest and the typical sale price PluginDrop has tracked across 11 observations since 2026-10-25.
+A: On January 2, 2027 the bank was $19.99, 47% off the regular $37.99.
 
 **Q: Where can I check current details before buying?**
 A: The ADSR Sounds product page has the full listing. It's worth a check for current pricing before you buy.
 
 ## Should you buy now?
 
-Buying now makes sense based on the tracking data alone. At $15, this matches the lowest price and the typical sale price PluginDrop has recorded across 11 observations since 2026-10-25, so waiting for a deeper discount hasn't paid off historically for this listing. [Get Patchmaker 500 Massive X Presets](https://www.adsrsounds.com/product/presets/patchmaker-500-massive-x-presets/?a_aid=plugindrop&data1=patchmaker-500-massive-x-presets-ff076e&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-500-massive-x-presets-ff076e&chan=art) while the $15 price holds.
+If you work in Massive X, $19.99 against a $37.99 regular price (checked January 2, 2027) is a reasonable price. [Get Patchmaker 500 Massive X Presets](https://www.adsrsounds.com/product/presets/patchmaker-500-massive-x-presets/?a_aid=plugindrop&data1=patchmaker-500-massive-x-presets-ff076e&utm_source=plugindrop&utm_medium=article&utm_campaign=patchmaker-500-massive-x-presets-ff076e&chan=art) and confirm the price on the product page.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

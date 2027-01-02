@@ -1,6 +1,6 @@
 ---
-title: "50% Off Outrun EP 1 — Retro Synthwave Sounds for Serum ($23)"
-description: "Outrun EP 1 for Serum is on sale at ADSR Sounds, 50% off its $23 regular price. The pack is aimed at producers working in synthwave and outrun-style music..."
+title: "50% Off Outrun EP 1 — Retro Synthwave Sounds for Serum ($20)"
+description: "Outrun EP 1 for Serum was listed at $10 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $20."
 pubDate: "2026-11-23T08:17:40Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
 affiliate: "https://www.adsrsounds.com/product/presets/outrun-ep-1-for-serum/?a_aid=plugindrop&data1=outrun-ep-1-for-serum-4743ca&utm_source=plugindrop&utm_medium=article&utm_campaign=outrun-ep-1-for-serum-4743ca&chan=art"
@@ -9,16 +9,16 @@ aiImage: true
 score: 10.00
 rawScore: 13.20
 productKey: "Outrun EP 1"
-dealPrice: "$11.5"
-originalPrice: "$23"
+dealPrice: "$10"
+originalPrice: "$20"
 discount: "50% OFF"
 saleExpiry: "2026-12-23"
 saleExpirySource: "fallback"
 draft: false
 ---
-If you only grab one Serum preset pack this week, make it Outrun EP 1 — the 50% discount brings it well off its $23 regular price.
+If you only grab one Serum preset pack, Outrun EP 1 is a candidate: it was 50% off its $20 regular price on January 2, 2027.
 
-**TL;DR:** Outrun EP 1 for Serum is on sale at ADSR Sounds, 50% off its $23 regular price. The pack is aimed at producers working in synthwave and outrun-style music who want ready-made Serum presets instead of building patches from scratch. [Grab Outrun EP 1 for Serum](https://www.adsrsounds.com/product/presets/outrun-ep-1-for-serum/?a_aid=plugindrop&data1=outrun-ep-1-for-serum-4743ca&utm_source=plugindrop&utm_medium=article&utm_campaign=outrun-ep-1-for-serum-4743ca&chan=art).
+**TL;DR:** Outrun EP 1 for Serum was listed at $10 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $20. The pack is aimed at producers working in synthwave and outrun-style music who want ready-made Serum presets instead of building patches from scratch. [Grab Outrun EP 1 for Serum](https://www.adsrsounds.com/product/presets/outrun-ep-1-for-serum/?a_aid=plugindrop&data1=outrun-ep-1-for-serum-4743ca&utm_source=plugindrop&utm_medium=article&utm_campaign=outrun-ep-1-for-serum-4743ca&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -37,7 +37,7 @@ A preset pack like this earns its place at the sound-selection stage, before arr
 
 ## Pricing and deal details
 
-Outrun EP 1 for Serum is marked down 50% from its $23 regular price at ADSR Sounds. That's the pricing data tracked for this deal; check the product page for current pricing and any time limits before buying.
+Outrun EP 1 for Serum was listed at $10 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $20. Check the product page for current pricing and any time limits before buying.
 
 ## Skip it if
 
@@ -52,14 +52,14 @@ A: It's a preset bank for Xfer Serum built around synthwave and outrun-style sou
 A: Yes. The presets load into Xfer Serum, so you need a working copy of the synth to use the pack.
 
 **Q: How much is the discount?**
-A: The pack is 50% off its $23 regular price at ADSR Sounds.
+A: On January 2, 2027 it was $10, 50% off the $20 regular price at ADSR Sounds.
 
 **Q: What genres does Outrun EP 1 work best for?**
 A: It's built around synthwave and outrun-style sounds, making it a fit for retro-electronic and synth-driven productions.
 
 ## Should you buy now?
 
-At 50% off the $23 regular price, Outrun EP 1 for Serum is priced well below its normal rate right now, and those are the two concrete numbers tracked for this deal. If the synthwave and outrun sound palette fits your work and you're already on Serum, this is a reasonable point to buy rather than wait. [Grab Outrun EP 1 for Serum](https://www.adsrsounds.com/product/presets/outrun-ep-1-for-serum/?a_aid=plugindrop&data1=outrun-ep-1-for-serum-4743ca&utm_source=plugindrop&utm_medium=article&utm_campaign=outrun-ep-1-for-serum-4743ca&chan=art).
+At $10 against a $20 regular price on January 2, 2027, Outrun EP 1 for Serum was priced well below its normal rate. If the synthwave and outrun sound palette fits your work and you're already on Serum, this is a reasonable point to buy. [Grab Outrun EP 1 for Serum](https://www.adsrsounds.com/product/presets/outrun-ep-1-for-serum/?a_aid=plugindrop&data1=outrun-ep-1-for-serum-4743ca&utm_source=plugindrop&utm_medium=article&utm_campaign=outrun-ep-1-for-serum-4743ca&chan=art).
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 
