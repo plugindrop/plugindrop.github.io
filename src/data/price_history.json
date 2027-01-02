@@ -4532,7 +4532,7 @@
     },
     "iZotope Music Production Suite": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/18433-Music-Production-Suite-10",
-      "typical_regular": 905,
+      "typical_regular": 799,
       "typical_sale": 499,
       "all_time_low": 362,
       "notes": "Regular price $999 (iZotope direct) / $905 at PB. Sale prices 40-50% off. ATL $362 (Aug 2023, Bestservice). Apr 2026: $678 at Gear4music.",
@@ -4554,7 +4554,8 @@
         }
       ],
       "category": "Bundle",
-      "list_price_trust": "unverified"
+      "list_price_trust": "unverified",
+      "typical_regular_rejected": 905
     },
     "iZotope Music Production Suite 10": {
       "pb_url": "/product/81-Bundles/39-Effects-Bundles/18433-Music-Production-Suite-10",
@@ -232696,6 +232697,15 @@
           "regular": 179,
           "sale": null,
           "source": "research"
+        },
+        {
+          "date": "2027-01-02",
+          "regular": 179.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/toontrack-ezdrummer-3.jpg",
@@ -266000,6 +266010,15 @@
           "store": "vendor",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2027-01-01",
+          "regular": 50.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "list_price_trust": "unverified"
@@ -266071,6 +266090,15 @@
           "store": "vendor",
           "reg_src": "page",
           "cur": "USD"
+        },
+        {
+          "date": "2027-01-01",
+          "regular": 50.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "list_price_trust": "unverified"
@@ -266135,6 +266163,15 @@
         },
         {
           "date": "2026-12-29",
+          "regular": 50.0,
+          "sale": null,
+          "source": "vendor_scrape",
+          "store": "vendor",
+          "reg_src": "page",
+          "cur": "USD"
+        },
+        {
+          "date": "2027-01-01",
           "regular": 50.0,
           "sale": null,
           "source": "vendor_scrape",
