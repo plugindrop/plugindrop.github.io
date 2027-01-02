@@ -29,7 +29,7 @@
     "\\b(?:currently|right now|today)\\b.{0,40}\\b(?:\\d+% off|\\$\\d+)",
     "\\bGrab it for\\b", "\\bDeal Price\\b", "\\bYou Save\\b",
     "\\breasonable time to buy\\b",
-    "\\b(?:sale live now|on sale now|deal is live|offer is live)\\b"
+    "\\b(?:sale live now|on sale now(?!\\s*:\\s*none confirmed)|deal is live|offer is live)\\b"
   ],
   "tagline_banned": ["\\b(?:best|amazing|incredible|legendary|iconic|must-have|essential|stunning|lush|warm|punchy|fat|world-class|ultimate|perfect|game-chang\\w*|pristine|huge|massive|transparent|mastering.grade|confidence|professional(?:.quality)?|louder|deeper|bright|present|extreme|smooth|clean)\\b", "[$€£]\\s*\\d", "\\d+\\s*%"],
   "rarity_banned": ["all-time low", "lowest price ever", "best price ever", "lowest in 12 months", "\\brare\\b(?!.*\\d)"],
