@@ -4531,7 +4531,7 @@
       "list_price_trust": "always_on_sale"
     },
     "iZotope Music Production Suite": {
-      "pb_url": "/meta_product/81-Bundles/39-Effects-Bundles/13854-iZotope-Music-Production-Suite",
+      "pb_url": "/product/81-Bundles/39-Effects-Bundles/18433-Music-Production-Suite-10",
       "typical_regular": 905,
       "typical_sale": 499,
       "all_time_low": 362,
@@ -4542,6 +4542,15 @@
           "regular": 905,
           "sale": null,
           "source": "live_check"
+        },
+        {
+          "date": "2027-01-02",
+          "regular": 799,
+          "sale": null,
+          "source": "live_check",
+          "store": "plugin_boutique",
+          "cur": "USD",
+          "source_url": "https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/18433-Music-Production-Suite-10"
         }
       ],
       "category": "Bundle",
