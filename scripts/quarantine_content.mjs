@@ -57,12 +57,12 @@ export function hasBannedRenderedTagline(html) {
 }
 
 export function hasExpiredRenderedSale(html, today) {
-  const ld = [...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)];
-  const expired = ld.some(match => [...match[1].matchAll(/"priceValidUntil"\s*:\s*"(\d{4}-\d{2}-\d{2})"/g)].some(date => date[1] < today));
-  if (!expired) return false;
   const article = html.replace(/<!--[\s\S]*?-->/g, '')
     .replace(/<section\b[^>]*\sclass=(?:["'](?:[^"']*\s)?(?:inline-deals|cheapest)(?=\s|["'])[^"']*["']|(?:inline-deals|cheapest)(?=[\s>]))[^>]*>[\s\S]*?<\/section>/gi, '')
     .replace(/<aside\b[^>]*\sclass=(?:["'](?:[^"']*\s)?top-deals(?=\s|["'])[^"']*["']|top-deals(?=[\s>]))[^>]*>[\s\S]*?<\/aside>/gi, '');
+  const ld = [...article.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)];
+  const expired = ld.some(match => [...match[1].matchAll(/"priceValidUntil"\s*:\s*"(\d{4}-\d{2}-\d{2})"/g)].some(date => date[1] < today));
+  if (!expired) return false;
   return /\b(?:sale live now|on sale now(?!\s*:\s*none confirmed)|deal is live|offer is live)\b/i.test(article);
 }
 

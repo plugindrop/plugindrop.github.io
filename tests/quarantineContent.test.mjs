@@ -54,4 +54,5 @@ test('rendered sale checks ignore template sections and comments', async () => {
     + '<aside class="top-deals other">On sale now</aside><section class="cheapest">On sale now</section>';
   assert.equal(hasExpiredRenderedSale(schema + template, '2027-01-02'), false);
   assert.equal(hasExpiredRenderedSale(schema + template + '<p>On sale now for $29</p>', '2027-01-02'), true);
+  assert.equal(hasExpiredRenderedSale('<!--' + schema + '--><p>On sale now for $29</p>', '2027-01-02'), false);
 });
