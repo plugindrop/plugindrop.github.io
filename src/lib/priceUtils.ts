@@ -89,15 +89,22 @@ export function pbLink(path: string, extraParams = '', ctx?: { medium?: string; 
 // if one was recorded, else regular), falling back to the typical sale/regular
 // figures only when there's no history at all yet. Mirrors the convention
 // already used by plugin-prices.astro (row.current = sale ?? regular).
+export function latestPriceRow(entry: PriceEntry): HistoryEntry | undefined {
+  return entry.history.reduce<HistoryEntry | undefined>(
+    (latest, row) => !latest || (row.date ?? '') >= (latest.date ?? '') ? row : latest,
+    undefined,
+  );
+}
+
 export function currentPriceOf(entry: PriceEntry): number | null {
-  const latest = entry.history.at(-1);
+  const latest = latestPriceRow(entry);
   const latestVal = latest ? (latest.sale ?? (latest.reg_src === 'typical' ? entry.typical_regular : latest.regular)) : null;
   return latestVal ?? entry.typical_sale ?? entry.typical_regular ?? null;
 }
 
 // "Regular" price paired with currentPriceOf — same latest-snapshot-first logic.
 export function regularPriceOf(entry: PriceEntry): number | null {
-  const latest = entry.history.at(-1);
+  const latest = latestPriceRow(entry);
   return (latest?.reg_src === 'typical' ? entry.typical_regular : latest?.regular) ?? entry.typical_regular ?? null;
 }
 
