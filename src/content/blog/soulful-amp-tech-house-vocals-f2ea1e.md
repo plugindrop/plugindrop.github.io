@@ -1,6 +1,6 @@
 ---
-title: "50% Off Soulful &amp; Tech House Vocals"
-description: "Soulful & Tech House Vocals was listed at $6.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $12.95."
+title: "49% Off Soulful &amp; Tech House Vocals"
+description: "Soulful & Tech House Vocals was listed at $6.48 at ADSR Sounds when we checked on January 2, 2027, 49% off the regular price of $12.95."
 pubDate: "2026-11-20T03:00:22Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
 affiliate: "https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e&chan=art"
@@ -10,12 +10,12 @@ rawScore: 7.58
 productKey: "Soulful &amp; Tech House Vocals"
 dealPrice: "$6.48"
 originalPrice: "$12.95"
-discount: "50% OFF"
+discount: "49% OFF"
 saleExpiry: "2026-12-20"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Soulful & Tech House Vocals was listed at $6.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of ~~$12.95~~. [Get Soulful & Tech House Vocals](https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e&chan=art).
+**TL;DR:** Soulful & Tech House Vocals was listed at $6.48 at ADSR Sounds when we checked on January 2, 2027, 49% off the regular price of ~~$12.95~~. [Get Soulful & Tech House Vocals](https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e&chan=art).
 
 
 <div class="audio-embed">
@@ -39,7 +39,7 @@ Skip this if your production style sits outside house and tech house, since the 
 
 ## Pricing and deal details
 
-Soulful & Tech House Vocals was listed at $6.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $12.95. [Get it](https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e&chan=art), and check the product page for the current price before buying, since sale windows can close without notice.
+Soulful & Tech House Vocals was listed at $6.48 at ADSR Sounds when we checked on January 2, 2027, 49% off the regular price of $12.95. [Get it](https://www.adsrsounds.com/product/presets/soulful-tech-house-vocals/?a_aid=plugindrop&data1=soulful-amp-tech-house-vocals-f2ea1e&utm_source=plugindrop&utm_medium=article&utm_campaign=soulful-amp-tech-house-vocals-f2ea1e&chan=art), and check the product page for the current price before buying, since sale windows can close without notice.
 
 ## FAQ
 
@@ -57,7 +57,7 @@ A: On January 2, 2027 the price was $6.48 against a $12.95 regular price.
 
 ## Should you buy now?
 
-At $6.48 against a $12.95 regular price on January 2, 2027, the pack was half price. Check the product page first, since the price may have changed.
+At $6.48 against a $12.95 regular price on January 2, 2027, the pack was 49% off. Check the product page first, since the price may have changed.
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

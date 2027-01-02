@@ -1,6 +1,6 @@
 ---
-title: "50% Off RAW GEMZ EDM Rewind — Festival EDM Presets ($14.48)"
-description: "RAW GEMZ EDM Rewind was listed at $14.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $28.95."
+title: "49% Off RAW GEMZ EDM Rewind — Festival EDM Presets ($14.48)"
+description: "RAW GEMZ EDM Rewind was listed at $14.48 at ADSR Sounds when we checked on January 2, 2027, 49% off the regular price of $28.95."
 pubDate: "2026-11-16T08:36:27Z"
 tags: ["sale", "preset-pack", "serum", "synth", "music-production"]
 affiliate: "https://www.adsrsounds.com/product/presets/resonance-sound-raw-gemz-edm-rewind-vol-1-for-serum-2/?a_aid=plugindrop&data1=raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa&utm_source=plugindrop&utm_medium=article&utm_campaign=raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa&chan=art"
@@ -10,12 +10,12 @@ rawScore: 14.50
 productKey: "RAW GEMZ EDM Rewind"
 dealPrice: "$14.48"
 originalPrice: "$28.95"
-discount: "50% OFF"
+discount: "49% OFF"
 saleExpiry: "2026-12-16"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** RAW GEMZ' EDM REWIND Vol.1 for Serum 2 was listed at $14.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the ~~$28.95~~ regular price. [Grab it](https://www.adsrsounds.com/product/presets/resonance-sound-raw-gemz-edm-rewind-vol-1-for-serum-2/?a_aid=plugindrop&data1=raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa&utm_source=plugindrop&utm_medium=article&utm_campaign=raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa&chan=art).
+**TL;DR:** RAW GEMZ' EDM REWIND Vol.1 for Serum 2 was listed at $14.48 at ADSR Sounds when we checked on January 2, 2027, 49% off the ~~$28.95~~ regular price. [Grab it](https://www.adsrsounds.com/product/presets/resonance-sound-raw-gemz-edm-rewind-vol-1-for-serum-2/?a_aid=plugindrop&data1=raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa&utm_source=plugindrop&utm_medium=article&utm_campaign=raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa&chan=art).
 
 <div class="audio-embed">
 <audio controls style="width:100%">
@@ -37,7 +37,7 @@ It also works as a reference point during the mixing stage. If a patch from the 
 
 ## Pricing and deal details
 
-RAW GEMZ EDM Rewind was listed at $14.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $28.95. Check the product page for current pricing before buying, since listings can change.
+RAW GEMZ EDM Rewind was listed at $14.48 at ADSR Sounds when we checked on January 2, 2027, 49% off the regular price of $28.95. Check the product page for current pricing before buying, since listings can change.
 
 ## Skip it if
 
@@ -71,7 +71,7 @@ A: It's positioned for festival-style EDM, covering the lead, pluck, and bass so
 
 ## Should you buy now?
 
-At $14.48 against a $28.95 regular price on January 2, 2027, the pack was half price. [Check current availability](https://www.adsrsounds.com/product/presets/resonance-sound-raw-gemz-edm-rewind-vol-1-for-serum-2/?a_aid=plugindrop&data1=raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa&utm_source=plugindrop&utm_medium=article&utm_campaign=raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa&chan=art).
+At $14.48 against a $28.95 regular price on January 2, 2027, the pack was 49% off. [Check current availability](https://www.adsrsounds.com/product/presets/resonance-sound-raw-gemz-edm-rewind-vol-1-for-serum-2/?a_aid=plugindrop&data1=raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa&utm_source=plugindrop&utm_medium=article&utm_campaign=raw-gemz-edm-rewind-vol-1-for-serum-2-festival-edm-preset-pa&chan=art).
 
 *Disclosure: This post contains affiliate links. We may earn a commission at no extra cost to you.*
 

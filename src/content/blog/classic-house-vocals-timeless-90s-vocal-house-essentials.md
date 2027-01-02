@@ -1,6 +1,6 @@
 ---
-title: "50% Off Classic House Vocals – Timeless 90s Vocal House"
-description: "Classic House Vocals was listed at $12.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $24.95."
+title: "49% Off Classic House Vocals – Timeless 90s Vocal House"
+description: "Classic House Vocals was listed at $12.48 at ADSR Sounds when we checked on January 2, 2027, 49% off the regular price of $24.95."
 pubDate: "2026-11-21T15:53:04Z"
 tags: ["sale", "preset-pack", "sample-pack-deal", "music-production"]
 affiliate: "https://www.adsrsounds.com/product/presets/undergrnd-sounds-classic-house-vocals-samples/?a_aid=plugindrop&data1=classic-house-vocals-timeless-90s-vocal-house-essentials&utm_source=plugindrop&utm_medium=article&utm_campaign=classic-house-vocals-timeless-90s-vocal-house-essentials&chan=art"
@@ -10,12 +10,12 @@ rawScore: 8.78
 productKey: "Classic House Vocals"
 dealPrice: "$12.48"
 originalPrice: "$24.95"
-discount: "50% OFF"
+discount: "49% OFF"
 saleExpiry: "2026-12-21"
 saleExpirySource: "fallback"
 draft: false
 ---
-**TL;DR:** Classic House Vocals was listed at $12.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of ~~$24.95~~. [Grab Classic House Vocals](https://www.adsrsounds.com/product/presets/undergrnd-sounds-classic-house-vocals-samples/?a_aid=plugindrop&data1=classic-house-vocals-timeless-90s-vocal-house-essentials&utm_source=plugindrop&utm_medium=article&utm_campaign=classic-house-vocals-timeless-90s-vocal-house-essentials&chan=art).
+**TL;DR:** Classic House Vocals was listed at $12.48 at ADSR Sounds when we checked on January 2, 2027, 49% off the regular price of ~~$24.95~~. [Grab Classic House Vocals](https://www.adsrsounds.com/product/presets/undergrnd-sounds-classic-house-vocals-samples/?a_aid=plugindrop&data1=classic-house-vocals-timeless-90s-vocal-house-essentials&utm_source=plugindrop&utm_medium=article&utm_campaign=classic-house-vocals-timeless-90s-vocal-house-essentials&chan=art).
 
 
 <div class="audio-embed">
@@ -39,7 +39,7 @@ Producers building tracks in a classic or tech house style can use these phrases
 
 ## Pricing and deal details
 
-Classic House Vocals was listed at $12.48 at ADSR Sounds when we checked on January 2, 2027, 50% off the regular price of $24.95.
+Classic House Vocals was listed at $12.48 at ADSR Sounds when we checked on January 2, 2027, 49% off the regular price of $24.95.
 
 Check the product page for current pricing before buying, since sale windows can close without notice.
 
@@ -55,7 +55,7 @@ Check the product page for current pricing before buying, since sale windows can
 A: When we checked on January 2, 2027, ADSR Sounds listed it at $12.48 against a regular price of $24.95.
 
 **Q: Is $12.48 a good price for this pack?**
-A: It was 50% off the $24.95 regular price when we checked on January 2, 2027.
+A: It was 49% off the $24.95 regular price when we checked on January 2, 2027.
 
 **Q: What genres is Classic House Vocals meant for?**
 A: It's built around 90s vocal house, making it most relevant to producers working in house, garage, or disco-influenced styles.

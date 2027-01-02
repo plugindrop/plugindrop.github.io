@@ -23,7 +23,7 @@
         "40-59": 139,
         "60+": 90
       },
-      "all_time_low_hits": 180,
+      "all_time_low_hits": 182,
       "deepest_discounts": [
         {
           "name": "TOTAL VI MAX 2",
@@ -1214,8 +1214,8 @@
       ],
       "vs_previous_month": {
         "month": "2026-11",
-        "on_sale_pct_delta": -0.6,
-        "avg_discount_pct_delta": -1.0,
+        "on_sale_pct_delta": -0.4,
+        "avg_discount_pct_delta": -1.1,
         "products_tracked_delta": 30
       }
     },
@@ -1226,14 +1226,14 @@
       "generated_at": "2027-01-02",
       "observations": 9797,
       "products_tracked": 610,
-      "products_on_sale": 510,
-      "on_sale_pct": 83.6,
-      "avg_discount_pct": 56.4,
-      "median_discount_pct": 51.0,
+      "products_on_sale": 509,
+      "on_sale_pct": 83.4,
+      "avg_discount_pct": 56.5,
+      "median_discount_pct": 51,
       "discount_buckets": {
         "1-19": 3,
         "20-39": 73,
-        "40-59": 229,
+        "40-59": 228,
         "60+": 205
       },
       "all_time_low_hits": 435,
@@ -1500,8 +1500,8 @@
         {
           "category": "Other",
           "tracked": 458,
-          "on_sale": 384,
-          "on_sale_pct": 83.8,
+          "on_sale": 383,
+          "on_sale_pct": 83.6,
           "avg_discount_pct": 57.1
         },
         {
@@ -1607,8 +1607,8 @@
         {
           "category": "Other",
           "tracked": 252,
-          "on_sale": 219,
-          "on_sale_pct": 86.9,
+          "on_sale": 218,
+          "on_sale_pct": 86.5,
           "avg_discount_pct": 58.2
         },
         {
@@ -1824,8 +1824,8 @@
       ],
       "vs_previous_month": {
         "month": "2026-10",
-        "on_sale_pct_delta": 33.6,
-        "avg_discount_pct_delta": -0.7,
+        "on_sale_pct_delta": 33.4,
+        "avg_discount_pct_delta": -0.6,
         "products_tracked_delta": 84
       }
     },
