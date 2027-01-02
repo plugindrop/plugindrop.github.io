@@ -35,8 +35,12 @@ export function salePattern(entry, { openNow = true } = {}) {
   const medianGap = median(episodes.map((e) => e.daysSincePrevious).filter((d) => d !== null));
   const last = { low: latest.low, start: latest.start, end: latest.end, ongoing: openNow && latest.end === lastCheck };
   const label = windowMonths === WINDOW_MONTHS ? `the last ${WINDOW_MONTHS} months` : `the ${windowMonths} months`;
+  // Prefer the last sale check on the same day without changing historical episode lows.
+  const currentSale = last.ongoing && measuredPriceChecks({
+    history: entry.history.filter(row => row.date === lastCheck).reverse(),
+  })[0]?.sale;
   const lastLine = latest.low === null ? null
-    : last.ongoing ? `Last sale: ${money(latest.low)}, still on sale at our latest check (${day(lastCheck)}).`
+    : last.ongoing ? `Last sale: ${money(currentSale)}, still on sale at our latest check (${day(lastCheck)}).`
       : latest.end === lastCheck ? `Last sale we recorded: ${money(latest.low)}, seen ${latest.start === latest.end ? day(latest.end) : `${day(latest.start)} to ${day(latest.end)}`}.`
         : `Last sale: ${money(latest.low)}, ended ${day(latest.end)}.`;
   const summary = [

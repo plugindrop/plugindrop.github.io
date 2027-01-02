@@ -39,3 +39,8 @@ test('ownLowBefore boundaries: equal tie, merged gap, and invalid sale rows',()=
   assert.equal(ownLowBefore({history:[row('2026-10-01',30),row('2026-10-03',30),row('2026-10-16',20)]},now),null);
   assert.equal(ownLowBefore({history:[row('2026-06-01',100),row('2026-07-01',null),row('2026-10-16',20)]},now),null);
 });
+
+test('a price rebound within a sale rules out low badges', () => {
+  const entry = { history: [row('2026-06-01', 99), row('2026-07-01', null), row('2026-10-16', 39), row('2026-10-17', 99)] };
+  assert.equal(rarityTag(entry, now), null);
+});

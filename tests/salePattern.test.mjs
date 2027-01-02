@@ -49,3 +49,9 @@ test('when every month in the window had a sale the sentence says so', () => {
   const p = salePattern(entryOf([row('2026-10-01', 70), row('2026-10-05', null), row('2026-11-01', 70), row('2026-11-05', null), row('2026-12-01', 70), row('2026-12-05', null)]));
   assert.match(p.summary, /^On sale in each of the 3 months we tracked \(Oct, Nov, Dec\)\./);
 });
+
+test('an ongoing sale reports the latest price and retains its historical low', () => {
+  const entry = entryOf([...history.slice(0, 12), row('2026-12-02', 99)]);
+  assert.match(salePattern(entry).summary, /\$99\.00, still on sale/);
+  assert.match(salePattern(entry, { openNow: false }).summary, /\$50\.00/);
+});
