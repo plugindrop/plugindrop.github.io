@@ -320,7 +320,7 @@ The hip-hop mixing plugin chain documented here — FabFilter Pro-Q 4 for EQ, OT
 
 This guide brings together publicly available product information and prices tracked by PluginDrop. We have not tested these products hands-on. See our [editorial policy](/editorial-policy/) for how we assess sources.
 
-| Tracked price | $905.00 |
+| Tracked price | $799.00 |
 |---|---|
 
 [View iZotope Music Production Suite](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/18433-Music-Production-Suite-10?a_aid=69cb95abe1763&chan=art&data1=hip-hop-mixing-plugin-chain)

@@ -13,10 +13,13 @@ export function bundleRows(defs, catalog, statusOf, now) {
     if (!Number.isFinite(age) || age < 0 || age > MAX_AGE_MS || (latest.cur && latest.cur !== 'USD')) return [];
 
     const regularPrice = regularPriceOf(entry);
-    const current = status === 'ended' ? regularPrice : currentPriceOf(entry);
+    // `until` is the last day of the sale; after it the sale price is history.
+    const expired = latest.sale != null && !!latest.until && latest.until.slice(0, 10) < new Date(now).toISOString().slice(0, 10);
+    const ended = status === 'ended' || expired;
+    const current = ended ? regularPrice : currentPriceOf(entry);
     if (!Number.isFinite(current) || current <= 0) return [];
 
     const salePrice = regularPrice != null && current < regularPrice ? current : null;
-    return [{ ...def, regularPrice, salePrice, effectivePrice: current, pbUrl: entry.pb_url, observedOn: latest.date, ended: status === 'ended' }];
+    return [{ ...def, regularPrice, salePrice, effectivePrice: current, pbUrl: entry.pb_url, observedOn: latest.date, ended }];
   });
 }

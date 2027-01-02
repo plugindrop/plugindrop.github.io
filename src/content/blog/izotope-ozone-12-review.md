@@ -293,7 +293,7 @@ A: Master Assistant is genuinely useful as a starting point generator — it sav
 
 This article brings together publicly available product information. We have not tested the product hands-on. Prices come from PluginDrop's tracking. See our [editorial policy](/editorial-policy/) for how we assess sources.
 
-| Tracked price | $905.00 |
+| Tracked price | $799.00 |
 |---|---|
 
 [View iZotope Music Production Suite](https://www.pluginboutique.com/product/81-Bundles/39-Effects-Bundles/18433-Music-Production-Suite-10?a_aid=69cb95abe1763&chan=art&data1=izotope-ozone-12-review)

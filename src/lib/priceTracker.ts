@@ -1,6 +1,6 @@
 import priceData from '../data/price_history.json';
 import { inferCategory } from './categoryInference.mjs';
-import { dealScoreNumeric, isSearchUrl, sparklinePoints } from './priceUtils';
+import { dealScoreNumeric, isSearchUrl, latestPriceRow, sparklinePoints } from './priceUtils';
 import { isPricePageIndexable, slugifyProduct } from './indexPolicy.mjs';
 import { listPriceTrust, healthOf, isDealRemoved } from './dealTrust.mjs';
 import { healthStatuses as health } from './dealHealthStore.ts';
@@ -160,7 +160,7 @@ interface Row {
 }
 
 function buildRow(name: string, bundle: BundleData, isBundleSection: boolean): Row {
-  const latest = bundle.history.at(-1);
+  const latest = latestPriceRow(bundle);
   const regular = (latest?.reg_src === 'typical' ? bundle.typical_regular : latest?.regular) ?? null;
   const status = healthOf(health, name);
   const removed = isDealRemoved(status); // sale over or store link dead: show the regular price only
