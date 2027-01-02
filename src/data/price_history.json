@@ -137985,6 +137985,15 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2027-01-07"
+        },
+        {
+          "date": "2027-01-02",
+          "sale": 49.99,
+          "regular": 199.99,
+          "source": "pb_deals_poll",
+          "store": "plugin_boutique",
+          "reg_src": "page",
+          "cur": "USD"
         }
       ],
       "image": "/images/plugin-prices/modo-bass-2.jpg",
