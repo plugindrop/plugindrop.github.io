@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01",
+  "generated_at": "2027-01-02",
   "source": "price_history.json",
   "methodology_url": "/how-we-track-prices/",
   "min_month": "2026-07",
@@ -7,10 +7,613 @@
   "skipped_months": [],
   "months": [
     {
+      "month": "2027-01",
+      "label": "January 2027",
+      "is_current": true,
+      "generated_at": "2027-01-02",
+      "observations": 488,
+      "products_tracked": 473,
+      "products_on_sale": 264,
+      "on_sale_pct": 55.8,
+      "avg_discount_pct": 54.0,
+      "median_discount_pct": 51.0,
+      "discount_buckets": {
+        "1-19": 1,
+        "20-39": 42,
+        "40-59": 130,
+        "60+": 91
+      },
+      "all_time_low_hits": 176,
+      "deepest_discounts": [
+        {
+          "name": "TOTAL VI MAX 2",
+          "slug": "total-vi-max-2",
+          "category": "Other",
+          "regular": 1499.92,
+          "sale": 49.99,
+          "pct_off": 97,
+          "date": "2027-01-01",
+          "pb_url": "/product/81-Bundles/97-Various-Category/16798-TOTAL-VI-MAX-2"
+        },
+        {
+          "name": "CINEDREAM",
+          "slug": "cinedream",
+          "category": "Other",
+          "regular": 129.0,
+          "sale": 9.0,
+          "pct_off": 93,
+          "date": "2027-01-01",
+          "pb_url": "/product/1-Instruments/64-Virtual-Instruments/14697-CINEDREAM"
+        },
+        {
+          "name": "Virtual Pianist VIBE",
+          "slug": "virtual-pianist-vibe",
+          "category": "Other",
+          "regular": 129.0,
+          "sale": 9.0,
+          "pct_off": 93,
+          "date": "2027-01-01",
+          "pb_url": "/product/1-Instruments/64-Virtual-Instruments/10074-Virtual-Pianist-VIBE"
+        },
+        {
+          "name": "Waves Platinum Bundle",
+          "slug": "waves-platinum-bundle",
+          "category": "Bundle",
+          "regular": 1999.0,
+          "sale": 129.99,
+          "pct_off": 93,
+          "date": "2027-01-01",
+          "pb_url": "/product/81-Bundles/84-Mix-Master/12542-Platinum-Bundle"
+        },
+        {
+          "name": "DANDY",
+          "slug": "dandy",
+          "category": "Other",
+          "regular": 119.0,
+          "sale": 9.0,
+          "pct_off": 92,
+          "date": "2027-01-01",
+          "pb_url": "/product/1-Instruments/64-Virtual-Instruments/6618-DANDY"
+        },
+        {
+          "name": "SSL Greatest Hits Bundle",
+          "slug": "ssl-greatest-hits-bundle",
+          "category": "Other",
+          "regular": 397.0,
+          "sale": 49.0,
+          "pct_off": 88,
+          "date": "2027-01-01",
+          "pb_url": "/product/81-Bundles/39-Effects-Bundles/15730-SSL-Greatest-Hits-Bundle"
+        },
+        {
+          "name": "AmpliTube 5",
+          "slug": "amplitube-5",
+          "category": "Other",
+          "regular": 199.0,
+          "sale": 29.99,
+          "pct_off": 85,
+          "date": "2027-01-01",
+          "pb_url": "/product/2-Effects/18-Amp-Simulator/12669-AmpliTube-5"
+        },
+        {
+          "name": "Waves Vocal Rider",
+          "slug": "waves-vocal-rider",
+          "category": "Vocal",
+          "regular": 199.0,
+          "sale": 34.99,
+          "pct_off": 82,
+          "date": "2027-01-01",
+          "pb_url": "/product/2-Effects/54-Vocal-Processing/13721-Vocal-Rider"
+        },
+        {
+          "name": "Continuum",
+          "slug": "continuum",
+          "category": "Other",
+          "regular": 79.0,
+          "sale": 15.0,
+          "pct_off": 81,
+          "date": "2027-01-01",
+          "pb_url": "/product/2-Effects/10-Delay/17713-Continuum"
+        },
+        {
+          "name": "Relooper",
+          "slug": "relooper",
+          "category": "Other",
+          "regular": 79.0,
+          "sale": 15.0,
+          "pct_off": 81,
+          "date": "2027-01-01",
+          "pb_url": "/product/2-Effects/53-Multi-Effect-/17077-Relooper"
+        },
+        {
+          "name": "UAD Dream 65 Reverb Amp",
+          "slug": "uad-dream-65-reverb-amp",
+          "category": "Other",
+          "regular": 149.0,
+          "sale": 29.0,
+          "pct_off": 81,
+          "date": "2027-01-01",
+          "pb_url": "/product/2-Effects/18-Amp-Simulator/13321-UAD-Dream-65-Reverb-Amp"
+        },
+        {
+          "name": "UAD Electra 88 Vintage Keyboard Studio",
+          "slug": "uad-electra-88-vintage-keyboard-studio",
+          "category": "Other",
+          "regular": 149.0,
+          "sale": 29.0,
+          "pct_off": 81,
+          "date": "2027-01-01",
+          "pb_url": "/product/1-Instruments/64-Virtual-Instruments/10563-Electra-88-Vintage-Keyboard-Studio"
+        },
+        {
+          "name": "UAD Lion 68 Super Lead Amp",
+          "slug": "uad-lion-68-super-lead-amp",
+          "category": "Other",
+          "regular": 149.0,
+          "sale": 29.0,
+          "pct_off": 81,
+          "date": "2027-01-01",
+          "pb_url": "/product/2-Effects/18-Amp-Simulator/13323-UAD-Lion-68-Super-Lead-Amp"
+        },
+        {
+          "name": "UAD Moog Minimoog",
+          "slug": "uad-moog-minimoog",
+          "category": "Other",
+          "regular": 149.0,
+          "sale": 29.0,
+          "pct_off": 81,
+          "date": "2027-01-01",
+          "pb_url": "/product/1-Instruments/64-Virtual-Instruments/10188-Moog-Minimoog"
+        },
+        {
+          "name": "UAD Opal Morphing Synth",
+          "slug": "uad-opal-morphing-synth",
+          "category": "Other",
+          "regular": 149.0,
+          "sale": 29.0,
+          "pct_off": 81,
+          "date": "2027-01-01",
+          "pb_url": "/product/1-Instruments/4-Synth/10189-Opal-Morphing-Synth"
+        }
+      ],
+      "all_time_low_products": [
+        {
+          "name": "TOTAL VI MAX 2",
+          "slug": "total-vi-max-2",
+          "sale": 49.99,
+          "all_time_low": 49.99,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "CINEDREAM",
+          "slug": "cinedream",
+          "sale": 9.0,
+          "all_time_low": 9.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Virtual Pianist VIBE",
+          "slug": "virtual-pianist-vibe",
+          "sale": 9.0,
+          "all_time_low": 9.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "DANDY",
+          "slug": "dandy",
+          "sale": 9.0,
+          "all_time_low": 9.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "SSL Greatest Hits Bundle",
+          "slug": "ssl-greatest-hits-bundle",
+          "sale": 49.0,
+          "all_time_low": 49.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "AmpliTube 5",
+          "slug": "amplitube-5",
+          "sale": 29.99,
+          "all_time_low": 29.99,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Continuum",
+          "slug": "continuum",
+          "sale": 15.0,
+          "all_time_low": 15.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Relooper",
+          "slug": "relooper",
+          "sale": 15.0,
+          "all_time_low": 15.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "UAD Dream 65 Reverb Amp",
+          "slug": "uad-dream-65-reverb-amp",
+          "sale": 29.0,
+          "all_time_low": 29.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "UAD Electra 88 Vintage Keyboard Studio",
+          "slug": "uad-electra-88-vintage-keyboard-studio",
+          "sale": 29.0,
+          "all_time_low": 29.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "UAD Lion 68 Super Lead Amp",
+          "slug": "uad-lion-68-super-lead-amp",
+          "sale": 29.0,
+          "all_time_low": 29.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "UAD Moog Minimoog",
+          "slug": "uad-moog-minimoog",
+          "sale": 29.0,
+          "all_time_low": 29.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "UAD Opal Morphing Synth",
+          "slug": "uad-opal-morphing-synth",
+          "sale": 29.0,
+          "all_time_low": 29.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "UAD Ravel Grand Piano",
+          "slug": "uad-ravel-grand-piano",
+          "sale": 29.0,
+          "all_time_low": 29.0,
+          "date": "2027-01-01"
+        },
+        {
+          "name": "UAD Ruby 63 Top Boost Amp",
+          "slug": "uad-ruby-63-top-boost-amp",
+          "sale": 29.0,
+          "all_time_low": 29.0,
+          "date": "2027-01-01"
+        }
+      ],
+      "by_category": [
+        {
+          "category": "Other",
+          "tracked": 375,
+          "on_sale": 211,
+          "on_sale_pct": 56.3,
+          "avg_discount_pct": 54.3
+        },
+        {
+          "category": "Synth",
+          "tracked": 18,
+          "on_sale": 7,
+          "on_sale_pct": 38.9,
+          "avg_discount_pct": 51.9
+        },
+        {
+          "category": "Effects",
+          "tracked": 14,
+          "on_sale": 7,
+          "on_sale_pct": 50.0,
+          "avg_discount_pct": 52.9
+        },
+        {
+          "category": "Instrument",
+          "tracked": 13,
+          "on_sale": 9,
+          "on_sale_pct": 69.2,
+          "avg_discount_pct": 53.8
+        },
+        {
+          "category": "Compressor",
+          "tracked": 9,
+          "on_sale": 5,
+          "on_sale_pct": 55.6,
+          "avg_discount_pct": 57.6
+        },
+        {
+          "category": "Bundle",
+          "tracked": 8,
+          "on_sale": 3,
+          "on_sale_pct": 37.5,
+          "avg_discount_pct": 51
+        },
+        {
+          "category": "EQ",
+          "tracked": 8,
+          "on_sale": 5,
+          "on_sale_pct": 62.5,
+          "avg_discount_pct": 52
+        },
+        {
+          "category": "Saturation",
+          "tracked": 8,
+          "on_sale": 4,
+          "on_sale_pct": 50.0,
+          "avg_discount_pct": 59
+        },
+        {
+          "category": "Reverb",
+          "tracked": 5,
+          "on_sale": 3,
+          "on_sale_pct": 60.0,
+          "avg_discount_pct": 48.3
+        },
+        {
+          "category": "Drums",
+          "tracked": 3,
+          "on_sale": 3,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 40.7
+        },
+        {
+          "category": "Mastering",
+          "tracked": 3,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "Utility",
+          "tracked": 3,
+          "on_sale": 1,
+          "on_sale_pct": 33.3,
+          "avg_discount_pct": 40
+        },
+        {
+          "category": "Vocal",
+          "tracked": 3,
+          "on_sale": 3,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 61
+        },
+        {
+          "category": "Delay",
+          "tracked": 2,
+          "on_sale": 2,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 53.5
+        },
+        {
+          "category": "Limiter",
+          "tracked": 1,
+          "on_sale": 1,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 39
+        }
+      ],
+      "by_brand": [
+        {
+          "category": "Other",
+          "tracked": 204,
+          "on_sale": 109,
+          "on_sale_pct": 53.4,
+          "avg_discount_pct": 53.6
+        },
+        {
+          "category": "Universal Audio",
+          "tracked": 58,
+          "on_sale": 57,
+          "on_sale_pct": 98.3,
+          "avg_discount_pct": 62.8
+        },
+        {
+          "category": "Cherry Audio",
+          "tracked": 43,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "Native Instruments",
+          "tracked": 37,
+          "on_sale": 37,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 49.8
+        },
+        {
+          "category": "Eventide",
+          "tracked": 17,
+          "on_sale": 2,
+          "on_sale_pct": 11.8,
+          "avg_discount_pct": 50.5
+        },
+        {
+          "category": "Minimal Audio",
+          "tracked": 15,
+          "on_sale": 15,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 40.7
+        },
+        {
+          "category": "Baby Audio",
+          "tracked": 14,
+          "on_sale": 5,
+          "on_sale_pct": 35.7,
+          "avg_discount_pct": 55
+        },
+        {
+          "category": "Kilohearts",
+          "tracked": 10,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "Sonible",
+          "tracked": 10,
+          "on_sale": 10,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 43.7
+        },
+        {
+          "category": "Arturia",
+          "tracked": 9,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "Output",
+          "tracked": 8,
+          "on_sale": 8,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 50
+        },
+        {
+          "category": "FabFilter",
+          "tracked": 6,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "iZotope",
+          "tracked": 6,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "XLN Audio",
+          "tracked": 4,
+          "on_sale": 1,
+          "on_sale_pct": 25.0,
+          "avg_discount_pct": 40
+        },
+        {
+          "category": "Excite Audio",
+          "tracked": 3,
+          "on_sale": 3,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 51.3
+        },
+        {
+          "category": "GForce",
+          "tracked": 3,
+          "on_sale": 3,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 50
+        },
+        {
+          "category": "Heavyocity",
+          "tracked": 3,
+          "on_sale": 3,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 57.3
+        },
+        {
+          "category": "Soundtoys",
+          "tracked": 3,
+          "on_sale": 3,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 55.3
+        },
+        {
+          "category": "Waves",
+          "tracked": 3,
+          "on_sale": 3,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 85
+        },
+        {
+          "category": "Wavesfactory",
+          "tracked": 3,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "Cableguys",
+          "tracked": 2,
+          "on_sale": 1,
+          "on_sale_pct": 50.0,
+          "avg_discount_pct": 10
+        },
+        {
+          "category": "Slate Digital",
+          "tracked": 2,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "Softube",
+          "tracked": 2,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "u-he",
+          "tracked": 2,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "AudioThing",
+          "tracked": 1,
+          "on_sale": 1,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 43
+        },
+        {
+          "category": "KV331",
+          "tracked": 1,
+          "on_sale": 1,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 51
+        },
+        {
+          "category": "Relab",
+          "tracked": 1,
+          "on_sale": 1,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 63
+        },
+        {
+          "category": "Reveal Sound",
+          "tracked": 1,
+          "on_sale": 1,
+          "on_sale_pct": 100.0,
+          "avg_discount_pct": 60
+        },
+        {
+          "category": "Sonnox",
+          "tracked": 1,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        },
+        {
+          "category": "UVI",
+          "tracked": 1,
+          "on_sale": 0,
+          "on_sale_pct": 0.0,
+          "avg_discount_pct": 0.0
+        }
+      ],
+      "vs_previous_month": {
+        "month": "2026-12",
+        "on_sale_pct_delta": -28.4,
+        "avg_discount_pct_delta": -1.7,
+        "products_tracked_delta": -167
+      }
+    },
+    {
       "month": "2026-12",
       "label": "December 2026",
       "is_current": false,
-      "generated_at": "2027-01-01",
+      "generated_at": "2027-01-02",
       "observations": 15445,
       "products_tracked": 640,
       "products_on_sale": 539,
@@ -620,7 +1223,7 @@
       "month": "2026-11",
       "label": "November 2026",
       "is_current": false,
-      "generated_at": "2027-01-01",
+      "generated_at": "2027-01-02",
       "observations": 9797,
       "products_tracked": 610,
       "products_on_sale": 517,
@@ -1230,7 +1833,7 @@
       "month": "2026-10",
       "label": "October 2026",
       "is_current": false,
-      "generated_at": "2027-01-01",
+      "generated_at": "2027-01-02",
       "observations": 3527,
       "products_tracked": 526,
       "products_on_sale": 263,
@@ -1840,7 +2443,7 @@
       "month": "2026-09",
       "label": "September 2026",
       "is_current": false,
-      "generated_at": "2027-01-01",
+      "generated_at": "2027-01-02",
       "observations": 3560,
       "products_tracked": 503,
       "products_on_sale": 271,
@@ -2464,7 +3067,7 @@
       "month": "2026-08",
       "label": "August 2026",
       "is_current": false,
-      "generated_at": "2027-01-01",
+      "generated_at": "2027-01-02",
       "observations": 3566,
       "products_tracked": 419,
       "products_on_sale": 254,
@@ -3053,7 +3656,7 @@
       "month": "2026-07",
       "label": "July 2026",
       "is_current": false,
-      "generated_at": "2027-01-01",
+      "generated_at": "2027-01-02",
       "observations": 1963,
       "products_tracked": 285,
       "products_on_sale": 140,
