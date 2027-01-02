@@ -16,6 +16,11 @@ officialUrl: "https://www.uaudio.com/"
 
 **TL;DR:** The UAD API Vision Channel Strip provides a digital version of an analog console, including compression, gating, and EQ. It features switchable EQ modules like the 550L parametric and 560L graphic EQs, which let you shape sound with precision. The 235L Gate/Expander helps control dynamics and reduce noise on individual tracks. This tool is useful for producers and engineers working on vocals, drums, bass, guitar, and overall mixing tasks, offering a familiar and authentic analog feel in a digital format.
 
+
+<div class="video-embed">
+<iframe width="100%" height="400" loading="lazy" src="https://www.youtube-nocookie.com/embed/aTwnR7WAp30" title="UAD API Vision Channel Strip Plug-In Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="aspect-ratio:16/9;max-width:100%;border-radius:8px;margin:0.5rem 0 1rem"></iframe>
+</div>
+
 ## Digital console emulation with switchable EQ modules and compression
 <!-- role:intro -->
 <!-- pick:UAD API Vision Channel Strip -->
