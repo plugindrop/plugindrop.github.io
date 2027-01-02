@@ -876,6 +876,71 @@
       "product": "FilterFreak",
       "brand": "soundtoys",
       "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "MNDR",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "My favorite plug-ins, hands down, are Soundtoys EchoBoy, FilterFreak (1 and 2), and Decapitator… no lip service… they are just awesome and are all over this album and anything I make.",
+      "source_url": "https://www.soundtoys.com/artist/mndr/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2027-01-03",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_attribution",
+      "product": "FilterFreak",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Fab Dupont",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "I use FilterFreak to supplement lacking soft synth filters and bring the texture and feel to the level of analog synths.",
+      "source_url": "https://www.soundtoys.com/artist/fab-dupont/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2027-01-03",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "pending",
+      "reject_reason": "role_unverified",
+      "context_before": "“I use Decapitator for saturation and distortion on all instruments that require standing out in the mix or being ‘undigitalized.'”",
+      "context_after": "You can keep up with Fab on fabulousfab.com and FLUXstudios.net. You can check out his educational series at PureMix.net.",
+      "product": "FilterFreak",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
+    },
+    {
+      "person": "Jad Abumrad",
+      "person_source": "h1",
+      "role": null,
+      "claim_type": "manufacturer_artist_page",
+      "quote": "I use Soundtoys plug-ins on pretty much every track. In fact, FilterFreak’s lowpass sort of defines the Radiolab sound.",
+      "source_url": "https://www.soundtoys.com/artist/jad-abumrad/",
+      "publisher": "soundtoys.com",
+      "retrieved": "2027-01-03",
+      "verification": {
+        "person_found": true,
+        "role_found": false,
+        "product_found": true,
+        "quote_found": true
+      },
+      "status": "rejected",
+      "reject_reason": "other_section",
+      "product": "FilterFreak",
+      "brand": "soundtoys",
+      "vendor_domain": "soundtoys.com"
     }
   ],
   "1803": [

@@ -345919,6 +345919,24 @@
       "category": null,
       "history": [
         {
+          "date": "2025-04-25",
+          "regular": 799.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-06-01",
+          "regular": 799.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
+          "date": "2025-07-31",
+          "regular": 799.0,
+          "sale": null,
+          "source": "wayback"
+        },
+        {
           "date": "2026-11-08",
           "regular": 799.0,
           "sale": 299.0,
@@ -346013,18 +346031,6 @@
           "reg_src": "page",
           "cur": "USD",
           "until": "2026-12-06"
-        },
-        {
-          "date": "2025-04-25",
-          "regular": 799.0,
-          "sale": null,
-          "source": "wayback"
-        },
-        {
-          "date": "2025-06-01",
-          "regular": 799.0,
-          "sale": null,
-          "source": "wayback"
         },
         {
           "date": "2026-11-21",
